@@ -102,7 +102,10 @@ def main():
         vo[i : i + len(x)] += x
     peak = np.max(np.abs(vo))
     vo = vo / peak * 10 ** (-1.5 / 20)
-    write_wav(os.path.join(out_dir, "vo.wav"), vo, sr)
+    raw = os.path.join(out_dir, "vo_raw.wav")
+    write_wav(raw, vo, sr)
+    # gentle compression + loudness normalisation to about -16 LUFS for social
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-16:TP=-1.5:LRA=9", "-ar", str(sr), "-ac", "1", os.path.join(out_dir, "vo.wav")], check=True)
     # mouth envelope (0..1) at 30 fps for lip flaps
     hop = sr // FPS
     env = []
