@@ -94,7 +94,7 @@ def main():
             cur += d
         lines.append({"id": ln["id"], "text": ln["text"], "start": round(t, 3), "end": round(t + dur, 3), "words": wt})
         parts.append((t, x))
-        t += dur + gap
+        t += dur + gap + float(ln.get("pause", 0))  # optional extra silence after a line
     total_len = t + 0.6
     vo = np.zeros(int(total_len * sr), dtype=np.float32)
     for st, x in parts:
