@@ -77,7 +77,7 @@ export const SHOTS = [
   {
     name: "proud-dad",
     t0: 0,
-    t1: 2.5,
+    t1: 2.57,
     from: [0.05, 1.6, 2.0],
     to: [0.05, 1.6, 1.7],
     lookFrom: [0, 1.5, -0.5],
@@ -85,7 +85,7 @@ export const SHOTS = [
   },
   {
     name: "cake-lands",
-    t0: 2.5,
+    t0: 2.57,
     t1: 3.4,
     from: [0.28, 1.1, 1.3],
     to: [0.24, 1.06, 1.15],

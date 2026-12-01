@@ -13,7 +13,7 @@ import numpy as np
 SR = 44100
 OUT = os.path.join(os.path.dirname(__file__), "..", "assets", "sfx")
 rng = np.random.default_rng(1712)
-MASTER = 0.8
+MASTER = 1.2
 
 
 # ---------------------------------------------------------------- helpers
