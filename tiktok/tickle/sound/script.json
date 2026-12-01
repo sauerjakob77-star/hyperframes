@@ -3,14 +3,26 @@
   "speed": 1.08,
   "gap": 0.16,
   "lines": [
-    { "id": "l01", "text": "Try tickling yourself. Right now.", "pause": 1.4 },
-    { "id": "l02", "text": "Nothing. Your brain is blocking it. On purpose." },
-    { "id": "l03", "text": "Every time you move, your brain predicts what you're about to feel." },
+    {
+      "id": "l01",
+      "text": "You can never tickle yourself. Scientists even built a robot to find out why."
+    },
+    {
+      "id": "l02",
+      "text": "Try it. Nothing, right? Your brain is blocking it. On purpose."
+    },
+    {
+      "id": "l03",
+      "text": "Every time you move, your brain predicts what you're about to feel."
+    },
     {
       "id": "l04",
       "text": "And when the touch arrives exactly as predicted, it turns the feeling down."
     },
-    { "id": "l05", "text": "Prediction in, touch in, they cancel out. No tickle." },
+    {
+      "id": "l05",
+      "text": "Prediction in, touch in, they cancel out. No tickle."
+    },
     {
       "id": "l06",
       "text": "But someone else's hand? Your brain can't predict it. So the signal hits at full strength."
@@ -31,7 +43,10 @@
       "id": "l10",
       "text": "Scientists think this is why it exists. Your brain has to tell apart you, from something touching you."
     },
-    { "id": "l11", "text": "Like a bug crawling up your arm." },
+    {
+      "id": "l11",
+      "text": "Like a bug crawling up your arm."
+    },
     {
       "id": "l12",
       "text": "So you can't tickle yourself, because your brain always knows it's you."
@@ -52,10 +67,14 @@
     "matches.",
     "tell",
     "bug",
-    "knows"
+    "knows",
+    "never",
+    "robot"
   ],
   "poses": [
-    ["l01", "Try", "point"],
+    ["l01", "You", "point"],
+    ["l01", "Scientists", "present"],
+    ["l02", "Try", "point"],
     ["l02", "Nothing", "shrug"],
     ["l02", "On", "stop"],
     ["l03", "Every", "think"],
