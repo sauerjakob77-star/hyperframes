@@ -117,9 +117,31 @@ function poseCamera(t) {
   camera.lookAt(_q);
 }
 
+// ---------------- the cake rides on dad's hands while he holds it
+const TABLE_Y = 0.775;
+const _hr = new THREE.Vector3();
+const _hl = new THREE.Vector3();
+function heldCakePos(t) {
+  const p = evalPose(ANIM.dad, Object.assign({}, HUMAN_DEFAULTS, CAST.dad.defaults), t);
+  poseHuman(people.dad, p, t);
+  people.dad.root.updateMatrixWorld(true);
+  people.dad.arms.r.hand.getWorldPosition(_hr);
+  people.dad.arms.l.hand.getWorldPosition(_hl);
+  const m = _hr.clone().add(_hl).multiplyScalar(0.5);
+  // plate rests on the hands, its centre a little in front of them
+  m.x += Math.sin(p.twist) * 0.12;
+  m.z += Math.cos(p.twist) * 0.12;
+  m.y = Math.max(m.y + 0.04, TABLE_Y);
+  return { pos: m, twist: p.twist };
+}
+let LAND = null;
+
 // ---------------- pose everything at time t
 function poseAt(t) {
   poseCamera(t);
+  if (!LAND) LAND = heldCakePos(PROPS.landT).pos.clone();
+  const carry = clamp(evalKeys(PROPS.carry, t), 0, 1);
+  const held = carry > 0 ? heldCakePos(t) : { pos: LAND, twist: 0 };
   for (const [name, h] of Object.entries(people)) {
     const p = evalPose(ANIM[name], Object.assign({}, HUMAN_DEFAULTS, CAST[name].defaults), t);
     p.lidU = Math.max(p.lidU, blinkAt(t, BLINKS[name] || []));
@@ -135,19 +157,11 @@ function poseAt(t) {
   const earS = spring(headMove, t, { t0: Math.max(0, t - 2), k: 120, c: 7 }) - headMove(t);
   poseDog(dog, dp, t, earS);
 
-  // cake
-  const cx = evalKeys(PROPS.cakeX, t);
-  const cy = evalKeys(PROPS.cakeY, t);
-  const cz = evalKeys(PROPS.cakeZ, t);
-  cake.group.position.set(cx, cy, cz);
+  // cake: on dad's hands (carry = 1) or resting where he set it down (carry = 0)
+  cake.group.position.copy(LAND).lerp(held.pos, carry);
+  cake.group.rotation.y = held.twist * carry;
   const squash = evalKeys(PROPS.cakeSquash, t);
-  const jig = (tt) => evalKeys(PROPS.cakeY, tt);
-  const wob = spring(jig, t, { t0: Math.max(0, t - 1.5), k: 300, c: 10 }) - jig(t);
-  cake.cake.scale.set(
-    1 + squash * 0.08 - wob * 0.6,
-    1 - squash * 0.15 + wob * 1.5,
-    1 + squash * 0.08 - wob * 0.6,
-  );
+  cake.cake.scale.set(1 + squash * 0.08, 1 - squash * 0.15, 1 + squash * 0.08);
   cake.group.rotation.z = evalKeys(PROPS.cakeTilt, t);
   poseSmoke(smoke, t, evalKeys(PROPS.smoke, t));
 
