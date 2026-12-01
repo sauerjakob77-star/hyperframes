@@ -1,0 +1,76 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "Try tickling yourself. Right now.", "pause": 1.4 },
+    { "id": "l02", "text": "Nothing. Your brain is blocking it. On purpose." },
+    { "id": "l03", "text": "Every time you move, your brain predicts what you're about to feel." },
+    {
+      "id": "l04",
+      "text": "And when the touch arrives exactly as predicted, it turns the feeling down."
+    },
+    { "id": "l05", "text": "Prediction in, touch in, they cancel out. No tickle." },
+    {
+      "id": "l06",
+      "text": "But someone else's hand? Your brain can't predict it. So the signal hits at full strength."
+    },
+    {
+      "id": "l07",
+      "text": "Scientists in London tested this with a robot. You move one arm, a second robot arm tickles your palm."
+    },
+    {
+      "id": "l08",
+      "text": "With no delay, it barely tickles. Add a delay of a fraction of a second, and it gets more ticklish."
+    },
+    {
+      "id": "l09",
+      "text": "The prediction no longer matches. So your brain treats it like someone else."
+    },
+    {
+      "id": "l10",
+      "text": "Scientists think this is why it exists. Your brain has to tell apart you, from something touching you."
+    },
+    { "id": "l11", "text": "Like a bug crawling up your arm." },
+    {
+      "id": "l12",
+      "text": "So you can't tickle yourself, because your brain always knows it's you."
+    }
+  ],
+  "keys": [
+    "yourself.",
+    "nothing.",
+    "blocking",
+    "predicts",
+    "down.",
+    "cancel",
+    "else's",
+    "full",
+    "robot.",
+    "delay",
+    "ticklish.",
+    "matches.",
+    "tell",
+    "bug",
+    "knows"
+  ],
+  "poses": [
+    ["l01", "Try", "point"],
+    ["l02", "Nothing", "shrug"],
+    ["l02", "On", "stop"],
+    ["l03", "Every", "think"],
+    ["l04", "And", "present"],
+    ["l05", "Prediction", "count"],
+    ["l05", "No", "stop"],
+    ["l06", "But", "present"],
+    ["l06", "So", "point"],
+    ["l07", "Scientists", "present"],
+    ["l08", "With", "count"],
+    ["l08", "Add", "point"],
+    ["l09", "The", "think"],
+    ["l10", "Scientists", "present"],
+    ["l11", "Like", "shrug"],
+    ["l12", "So", "point"],
+    ["l12", "knows", "thumbs"]
+  ]
+}
