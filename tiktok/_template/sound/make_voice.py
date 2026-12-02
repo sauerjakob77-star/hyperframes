@@ -71,7 +71,7 @@ def main():
     gap = spec["gap"]
     out_dir = os.path.join(ROOT, "assets", "voice")
     os.makedirs(out_dir, exist_ok=True)
-    parts, lines, t = [], [], 0.25  # small lead-in
+    parts, lines, t = [], [], 0.05  # start straight into the story
     sr = None
     for ln in spec["lines"]:
         path = os.path.join(out_dir, ln["id"] + ".wav")
