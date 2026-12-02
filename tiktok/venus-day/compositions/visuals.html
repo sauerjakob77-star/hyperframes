@@ -1,0 +1,188 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 420px; line-height: 1.12">
+        <div style="font-size: 54px" class="grey">ON VENUS</div>
+        <div style="font-size: 72px"><span class="cyan">1 YEAR</span> &lt; <span class="yellow">1 SPIN</span></div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 880)"><circle r="230" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 10" />
+          <circle r="60" fill="#ffd23f" />
+          <g id="v-orb"><g transform="translate(230 0) scale(0.55)"><g id="v-spin"><circle r="70" fill="#e8c27a" stroke="#1b1b1b" stroke-width="5" /><path d="M-60,-20 Q0,-40 60,-15" stroke="#c9a05a" stroke-width="10" fill="none" /><path d="M-62,20 Q0,5 62,25" stroke="#c9a05a" stroke-width="10" fill="none" /><line x1="0" y1="-70" x2="0" y2="-100" stroke="#fff" stroke-width="6" /></g></g></g>
+        </g>
+      </svg>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="290" cy="840" r="150" fill="none" stroke="#222" stroke-width="22" /><circle id="v-ry" cx="290" cy="840" r="150" fill="none" stroke="#35d0ff" stroke-width="22" stroke-linecap="round" stroke-dasharray="942.5" stroke-dashoffset="942.5" transform="rotate(-90 290 840)" />
+        <circle cx="790" cy="840" r="150" fill="none" stroke="#222" stroke-width="22" /><circle id="v-rd" cx="790" cy="840" r="150" fill="none" stroke="#ffd23f" stroke-width="22" stroke-linecap="round" stroke-dasharray="942.5" stroke-dashoffset="942.5" transform="rotate(-90 790 840)" />
+      </svg>
+      <div class="mono cyan" style="position: absolute; left: 140px; width: 300px; text-align: center; top: 560px; font-size: 34px">1 YEAR<br /><span class="grey" style="font-size: 26px">around the Sun</span></div>
+      <div class="mono yellow" style="position: absolute; left: 640px; width: 300px; text-align: center; top: 560px; font-size: 34px">1 SPIN<br /><span class="grey" style="font-size: 26px">around itself</span></div>
+      <div class="big cyan" style="position: absolute; left: 140px; width: 300px; text-align: center; top: 800px; font-size: 54px"><span id="v-dy">0</span><span style="font-size: 26px"> d</span></div>
+      <div class="big yellow" style="position: absolute; left: 640px; width: 300px; text-align: center; top: 800px; font-size: 54px"><span id="v-dd">0</span><span style="font-size: 26px"> d</span></div>
+      <div id="v-ydone" class="mono green" style="position: absolute; left: 140px; width: 300px; text-align: center; top: 1010px; font-size: 30px; opacity: 0">year done ✓</div>
+      <div id="v-dlong" class="center big" style="top: 1080px; font-size: 44px; opacity: 0">a day <span class="grey">longer than</span> a year</div>
+      <div class="src" style="top: 1150px">NASA · 243 vs 225 Earth days</div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <path d="M140,1000 Q540,880 940,1000" fill="#c9a05a" />
+        <rect x="140" y="1000" width="800" height="60" fill="#c9a05a" />
+        <circle id="v-sun" cx="220" cy="980" r="46" fill="#ffd23f" />
+        <text x="190" y="1110" font-family="JetBrains Mono" font-size="34" fill="#35d0ff">W</text>
+        <text x="860" y="1110" font-family="JetBrains Mono" font-size="34" fill="#35d0ff">E</text>
+      </svg>
+      <div class="center big" style="top: 520px; font-size: 52px">the Sun rises in the <span class="yellow">west</span></div>
+      <div class="center mono grey" style="top: 600px; font-size: 32px">Venus spins backwards</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="center mono grey" style="top: 520px; font-size: 34px">sunrise → sunrise</div>
+      <div class="center big yellow" style="top: 580px; font-size: 110px">≈ 117 d</div>
+      <div class="center big" style="top: 760px; font-size: 54px"><span class="yellow">☀ ☀</span> <span class="grey">per Venus year</span></div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 800) scale(1.6)"><g id="v-spin2"><circle r="70" fill="#e8c27a" stroke="#1b1b1b" stroke-width="5" /><path d="M-60,-20 Q0,-40 60,-15" stroke="#c9a05a" stroke-width="10" fill="none" /><path d="M-62,20 Q0,5 62,25" stroke="#c9a05a" stroke-width="10" fill="none" /></g></g>
+        <path d="M720,690 A200,200 0 0 0 360,690" fill="none" stroke="#ff5a52" stroke-width="10" />
+        <polygon points="360,690 345,650 395,662" fill="#ff5a52" />
+      </svg>
+      <div class="center big" style="top: 960px; font-size: 48px">slowest spin <span class="grey">·</span> <span class="red">wrong way</span></div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":32.916,"lines":[{"id":"l01","start":0.25,"end":4.926,"words":[{"w":"On","s":0.25,"e":0.441},{"w":"Venus,","s":0.441,"e":0.897},{"w":"a","s":0.897,"e":1.066},{"w":"whole","s":1.066,"e":1.471},{"w":"year","s":1.471,"e":1.706},{"w":"passes","s":1.706,"e":2.132},{"w":"before","s":2.132,"e":2.706},{"w":"the","s":2.706,"e":2.919},{"w":"planet","s":2.919,"e":3.346},{"w":"spins","s":3.346,"e":3.603},{"w":"around","s":3.603,"e":4.029},{"w":"even","s":4.029,"e":4.412},{"w":"once.","s":4.412,"e":4.926}]},{"id":"l02","start":5.087,"end":8.576,"words":[{"w":"One","s":5.087,"e":5.441},{"w":"trip","s":5.441,"e":5.673},{"w":"around","s":5.673,"e":6.093},{"w":"the","s":6.093,"e":6.303},{"w":"Sun:","s":6.303,"e":6.513},{"w":"two","s":6.513,"e":6.723},{"w":"hundred","s":6.723,"e":7.165},{"w":"twenty-five","s":7.165,"e":7.961},{"w":"Earth","s":7.961,"e":8.214},{"w":"days.","s":8.214,"e":8.576}]},{"id":"l03","start":8.736,"end":11.756,"words":[{"w":"One","s":8.736,"e":9.128},{"w":"full","s":9.128,"e":9.383},{"w":"spin:","s":9.383,"e":9.639},{"w":"two","s":9.639,"e":9.871},{"w":"hundred","s":9.871,"e":10.358},{"w":"forty-three","s":10.358,"e":11.077},{"w":"Earth","s":11.077,"e":11.356},{"w":"days.","s":11.356,"e":11.756}]},{"id":"l04","start":11.916,"end":15.179,"words":[{"w":"So","s":11.916,"e":12.102},{"w":"a","s":12.102,"e":12.267},{"w":"Venus","s":12.267,"e":12.662},{"w":"day,","s":12.662,"e":12.92},{"w":"one","s":12.92,"e":13.271},{"w":"full","s":13.271,"e":13.501},{"w":"spin,","s":13.501,"e":13.78},{"w":"is","s":13.78,"e":13.967},{"w":"longer","s":13.967,"e":14.383},{"w":"than","s":14.383,"e":14.612},{"w":"its","s":14.612,"e":14.82},{"w":"year.","s":14.82,"e":15.179}]},{"id":"l05","start":15.339,"end":21.282,"words":[{"w":"And","s":15.339,"e":15.583},{"w":"it","s":15.583,"e":15.801},{"w":"gets","s":15.801,"e":16.07},{"w":"weirder.","s":16.07,"e":16.734},{"w":"Venus","s":16.734,"e":17.197},{"w":"spins","s":17.197,"e":17.491},{"w":"backwards.","s":17.491,"e":18.205},{"w":"The","s":18.205,"e":18.449},{"w":"Sun","s":18.449,"e":18.693},{"w":"rises","s":18.693,"e":19.155},{"w":"in","s":19.155,"e":19.374},{"w":"the","s":19.374,"e":19.618},{"w":"west","s":19.618,"e":19.887},{"w":"and","s":19.887,"e":20.13},{"w":"sets","s":20.13,"e":20.399},{"w":"in","s":20.399,"e":20.618},{"w":"the","s":20.618,"e":20.862},{"w":"east.","s":20.862,"e":21.282}]},{"id":"l06","start":21.442,"end":27.605,"words":[{"w":"Because","s":21.442,"e":22.028},{"w":"of","s":22.028,"e":22.217},{"w":"that,","s":22.217,"e":22.499},{"w":"sunrise","s":22.499,"e":23.086},{"w":"to","s":23.086,"e":23.274},{"w":"sunrise","s":23.274,"e":23.861},{"w":"takes","s":23.861,"e":24.259},{"w":"about","s":24.259,"e":24.657},{"w":"a","s":24.657,"e":24.824},{"w":"hundred","s":24.824,"e":25.266},{"w":"seventeen","s":25.266,"e":25.896},{"w":"days.","s":25.896,"e":26.258},{"w":"Two","s":26.258,"e":26.468},{"w":"sunrises","s":26.468,"e":27.076},{"w":"a","s":27.076,"e":27.242},{"w":"year.","s":27.242,"e":27.605}]},{"id":"l07","start":27.765,"end":32.156,"words":[{"w":"The","s":27.765,"e":27.977},{"w":"slowest-spinning","s":27.977,"e":28.894},{"w":"planet","s":28.894,"e":29.319},{"w":"in","s":29.319,"e":29.509},{"w":"our","s":29.509,"e":29.722},{"w":"solar","s":29.722,"e":30.125},{"w":"system.","s":30.125,"e":30.682},{"w":"And","s":30.682,"e":30.895},{"w":"it","s":30.895,"e":31.086},{"w":"spins","s":31.086,"e":31.342},{"w":"the","s":31.342,"e":31.555},{"w":"wrong","s":31.555,"e":31.812},{"w":"way.","s":31.812,"e":32.156}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // hook: Venus orbiting the Sun, frame 0
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      tl.fromTo("#v-orb", { rotation: 0, svgOrigin: "0 0" }, { rotation: -330, svgOrigin: "0 0", duration: S("l02"), ease: "none" }, 0);
+      tl.fromTo("#v-spin", { rotation: 0, svgOrigin: "0 0" }, { rotation: 20, svgOrigin: "0 0", duration: S("l02"), ease: "none" }, 0);
+
+      // race: the year ring fills to 225, the spin ring only reaches 225/243
+      beat("v-b2", S("l02"), S("l05"));
+      const C = 2 * Math.PI * 150;
+      const run = { d: 0 };
+      const t0 = S("l02") + 0.3, t1 = W("l03", "forty-three") + 0.6;
+      tl.fromTo(run, { d: 0 }, { d: 243, duration: t1 - t0, ease: "none", onUpdate: () => {
+        const y = Math.min(run.d, 224.7), d = run.d;
+        document.getElementById("v-dy").textContent = Math.round(y);
+        document.getElementById("v-dd").textContent = Math.round(d);
+        document.getElementById("v-ry").setAttribute("stroke-dashoffset", (C * (1 - y / 224.7)).toFixed(1));
+        document.getElementById("v-rd").setAttribute("stroke-dashoffset", (C * (1 - d / 243)).toFixed(1));
+      } }, t0);
+      fade("#v-ydone", t0 + (224.7 / 243) * (t1 - t0));
+      pop("#v-dlong", W("l04", "longer"));
+
+      // sun rises in the west
+      beat("v-b3", S("l05"), S("l06"));
+      tl.fromTo("#v-sun", { attr: { cy: 1060 } }, { attr: { cy: 820 }, duration: 1.8, ease: "power2.out" }, W("l05", "rises"));
+
+      beat("v-b4", S("l06"), S("l07"));
+
+      beat("v-b5", S("l07"), null);
+      tl.fromTo("#v-spin2", { rotation: 0, svgOrigin: "0 0" }, { rotation: -25, svgOrigin: "0 0", duration: 3, ease: "none" }, S("l07"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>
