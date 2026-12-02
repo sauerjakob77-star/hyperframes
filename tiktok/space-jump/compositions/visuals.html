@@ -1,0 +1,182 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 420px; line-height: 1.12">
+        <div style="font-size: 50px" class="grey">HE JUMPED FROM SPACE</div>
+        <div style="font-size: 62px">AND BROKE THE</div>
+        <div style="font-size: 62px" class="red">SPEED OF SOUND</div>
+      </div>
+    </div>
+
+    <!-- altitude column: visible the whole film -->
+    <div id="v-col" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <defs><linearGradient id="v-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05061a" /><stop offset="0.6" stop-color="#0d2a5a" /><stop offset="1" stop-color="#3b7bd6" /></linearGradient></defs>
+        <rect x="150" y="620" width="140" height="540" rx="16" fill="url(#v-sky)" />
+        <rect x="150" y="1160" width="140" height="22" rx="6" fill="#39d98a" />
+        <g font-family="JetBrains Mono" font-size="22" fill="#9aa">
+          <line x1="290" y1="640" x2="310" y2="640" stroke="#9aa" stroke-width="3" /><text x="316" y="648">39 km</text>
+          <line x1="290" y1="1013" x2="310" y2="1013" stroke="#9aa" stroke-width="3" /><text x="316" y="1021">✈ 11 km</text>
+          <polygon points="160,1160 205,1043 250,1160" fill="#7d8a99" />
+        </g>
+        <rect x="190" y="606" width="60" height="30" rx="8" fill="#cfd6dd" stroke="#1b1b1b" stroke-width="3" />
+        <g id="v-diver"><circle cx="220" cy="650" r="13" fill="#fff" stroke="#35d0ff" stroke-width="4" />
+          <path id="v-chute" d="M190,628 Q220,585 250,628 Z" fill="#ff5a52" opacity="0" /></g>
+        <circle id="v-boom" cx="220" cy="720" r="20" fill="none" stroke="#ffd23f" stroke-width="6" opacity="0" />
+      </svg>
+    </div>
+
+    <div id="v-hud" class="beat">
+      <div style="position: absolute; left: 470px; right: 90px; top: 690px">
+        <div class="mono grey" style="font-size: 30px">time</div><div id="v-t" class="big cyan" style="font-size: 64px">0:00</div>
+        <div class="mono grey" style="font-size: 30px; margin-top: 18px">speed · km/h</div><div id="v-v" class="big yellow" style="font-size: 64px">0</div>
+        <div class="mono grey" style="font-size: 30px; margin-top: 18px">altitude</div><div id="v-h" class="big" style="font-size: 64px">39 km</div>
+      </div>
+      <div id="v-mach" class="big red" style="position: absolute; left: 470px; top: 1110px; font-size: 56px; opacity: 0">MACH 1 ✓</div>
+      <div class="src" style="top: 1205px; left: 470px; right: 60px; text-align: left">Red Bull Stratos data · approx. curve</div>
+    </div>
+
+    <div id="v-who" class="beat">
+      <div class="center mono" style="top: 440px; font-size: 38px"><span class="yellow">2012</span> · Felix Baumgartner</div>
+      <div class="center mono grey" style="top: 500px; font-size: 34px">stepped off at 38,969 m</div>
+    </div>
+
+    <div id="v-end" class="beat">
+      <div class="center big" style="top: 430px; font-size: 50px; line-height: 1.2">first person to break<br /><span class="red">the sound barrier</span><br /><span class="grey" style="font-size: 40px">in free fall</span></div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":36.404,"lines":[{"id":"l01","start":0.25,"end":5.727,"words":[{"w":"This","s":0.25,"e":0.482},{"w":"man","s":0.482,"e":0.691},{"w":"jumped","s":0.691,"e":1.111},{"w":"from","s":1.111,"e":1.342},{"w":"the","s":1.342,"e":1.552},{"w":"edge","s":1.552,"e":1.928},{"w":"of","s":1.928,"e":2.117},{"w":"space,","s":2.117,"e":2.565},{"w":"and","s":2.565,"e":2.775},{"w":"broke","s":2.775,"e":3.173},{"w":"the","s":3.173,"e":3.383},{"w":"speed","s":3.383,"e":3.636},{"w":"of","s":3.636,"e":3.824},{"w":"sound,","s":3.824,"e":4.128},{"w":"with","s":4.128,"e":4.359},{"w":"nothing","s":4.359,"e":4.801},{"w":"but","s":4.801,"e":5.011},{"w":"his","s":5.011,"e":5.22},{"w":"body.","s":5.22,"e":5.727}]},{"id":"l02","start":5.887,"end":12.0,"words":[{"w":"In","s":5.887,"e":6.068},{"w":"twenty","s":6.068,"e":6.474},{"w":"twelve,","s":6.474,"e":6.928},{"w":"Felix","s":6.928,"e":7.312},{"w":"Baumgartner","s":7.312,"e":7.962},{"w":"stepped","s":7.962,"e":8.388},{"w":"off","s":8.388,"e":8.591},{"w":"a","s":8.591,"e":8.751},{"w":"capsule,","s":8.751,"e":9.366},{"w":"thirty-nine","s":9.366,"e":10.135},{"w":"kilometers","s":10.135,"e":10.903},{"w":"above","s":10.903,"e":11.427},{"w":"the","s":11.427,"e":11.63},{"w":"Earth.","s":11.63,"e":12.0}]},{"id":"l03","start":12.16,"end":16.113,"words":[{"w":"Up","s":12.16,"e":12.347},{"w":"there,","s":12.347,"e":12.792},{"w":"the","s":12.792,"e":13.0},{"w":"air","s":13.0,"e":13.208},{"w":"is","s":13.208,"e":13.394},{"w":"so","s":13.394,"e":13.581},{"w":"thin,","s":13.581,"e":13.861},{"w":"there's","s":13.861,"e":14.277},{"w":"almost","s":14.277,"e":14.693},{"w":"nothing","s":14.693,"e":15.131},{"w":"to","s":15.131,"e":15.317},{"w":"slow","s":15.317,"e":15.547},{"w":"you","s":15.547,"e":15.755},{"w":"down.","s":15.755,"e":16.113}]},{"id":"l04","start":16.273,"end":19.755,"words":[{"w":"After","s":16.273,"e":16.679},{"w":"just","s":16.679,"e":16.915},{"w":"thirty-four","s":16.915,"e":17.579},{"w":"seconds,","s":17.579,"e":18.08},{"w":"he","s":18.08,"e":18.272},{"w":"passed","s":18.272,"e":18.7},{"w":"the","s":18.7,"e":18.914},{"w":"speed","s":18.914,"e":19.172},{"w":"of","s":19.172,"e":19.364},{"w":"sound.","s":19.364,"e":19.755}]},{"id":"l05","start":19.915,"end":24.547,"words":[{"w":"His","s":19.915,"e":20.139},{"w":"top","s":20.139,"e":20.364},{"w":"speed:","s":20.364,"e":20.635},{"w":"one","s":20.635,"e":21.015},{"w":"thousand","s":21.015,"e":21.51},{"w":"three","s":21.51,"e":21.781},{"w":"hundred","s":21.781,"e":22.254},{"w":"fifty-seven","s":22.254,"e":23.106},{"w":"kilometers","s":23.106,"e":23.958},{"w":"an","s":23.958,"e":24.16},{"w":"hour.","s":24.16,"e":24.547}]},{"id":"l06","start":24.707,"end":31.843,"words":[{"w":"Then","s":24.707,"e":24.932},{"w":"the","s":24.932,"e":25.136},{"w":"air","s":25.136,"e":25.34},{"w":"got","s":25.34,"e":25.545},{"w":"thicker","s":25.545,"e":25.974},{"w":"and","s":25.974,"e":26.178},{"w":"slowed","s":26.178,"e":26.586},{"w":"him","s":26.586,"e":26.79},{"w":"down.","s":26.79,"e":27.142},{"w":"Four","s":27.142,"e":27.367},{"w":"minutes","s":27.367,"e":27.937},{"w":"and","s":27.937,"e":28.142},{"w":"twenty","s":28.142,"e":28.55},{"w":"seconds","s":28.55,"e":28.979},{"w":"of","s":28.979,"e":29.162},{"w":"free","s":29.162,"e":29.387},{"w":"fall,","s":29.387,"e":29.662},{"w":"before","s":29.662,"e":30.211},{"w":"his","s":30.211,"e":30.415},{"w":"parachute","s":30.415,"e":31.168},{"w":"opened.","s":31.168,"e":31.843}]},{"id":"l07","start":32.003,"end":35.644,"words":[{"w":"The","s":32.003,"e":32.229},{"w":"first","s":32.229,"e":32.501},{"w":"person","s":32.501,"e":32.953},{"w":"ever","s":32.953,"e":33.357},{"w":"to","s":33.357,"e":33.559},{"w":"break","s":33.559,"e":33.832},{"w":"the","s":33.832,"e":34.057},{"w":"sound","s":34.057,"e":34.33},{"w":"barrier","s":34.33,"e":34.804},{"w":"in","s":34.804,"e":35.006},{"w":"free","s":35.006,"e":35.255},{"w":"fall.","s":35.255,"e":35.644}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-col", "v-hud", "v-who", "v-end"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // hook + column on frame 0
+      tl.set(["#v-b1", "#v-col"], { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      beat("v-who", S("l02"), S("l03"));
+
+      // the fall: real seconds 0..260, compressed onto the narration
+      const TOP = 640, BOT = 1160, Y0 = BOT - (BOT - TOP);
+      const alt = (t) => (t <= 50 ? 39 - 0.0049 * t * t : 26.75 - ((t - 50) / 210) * 24.3);
+      const spd = (t) => (t <= 50 ? 1357.6 * Math.sin((Math.PI / 2) * (t / 50)) : 200 + 1157.6 * Math.exp(-(t - 50) / 45));
+      const st = { t: 0 };
+      const draw = () => {
+        const t = st.t;
+        const s = Math.round(t);
+        document.getElementById("v-t").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+        const v = spd(t);
+        document.getElementById("v-v").textContent = t > 49 && t < 51.5 ? "1,357.6" : Math.round(v / 10) * 10 + "";
+        document.getElementById("v-h").textContent = "≈ " + Math.max(2, Math.round(alt(t))) + " km";
+        const yy = BOT - (alt(t) / 39) * (BOT - TOP) - (BOT - (39 / 39) * (BOT - TOP));
+        document.getElementById("v-diver").setAttribute("transform", "translate(0 " + yy.toFixed(1) + ")");
+      };
+      const a0 = S("l03"), a1 = W("l04", "passed"), a2 = W("l05", "thousand"), a3 = W("l06", "parachute");
+      beat("v-hud", a0 - 0.3, S("l07"));
+      tl.fromTo(st, { t: 0 }, { t: 34, duration: a1 - a0, ease: "none", onUpdate: draw }, a0);
+      tl.to(st, { t: 50, duration: a2 - a1, ease: "none", onUpdate: draw }, a1);
+      tl.to(st, { t: 260, duration: a3 - a2, ease: "none", onUpdate: draw }, a2);
+      pop("#v-mach", a1);
+      tl.fromTo("#v-boom", { opacity: 1, attr: { r: 20 } }, { opacity: 0, attr: { r: 90 }, duration: 0.8, ease: "power2.out", immediateRender: false }, a1);
+      tl.to("#v-chute", { opacity: 1, duration: 0.3 }, a3);
+
+      // ending (holds)
+      beat("v-end", S("l07"), null);
+      tl.to("#v-col", { opacity: 0, duration: 0.3 }, TIMING.duration);
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

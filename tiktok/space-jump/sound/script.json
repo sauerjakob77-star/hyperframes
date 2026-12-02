@@ -1,0 +1,60 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This man jumped from the edge of space, and broke the speed of sound, with nothing but his body."
+    },
+    {
+      "id": "l02",
+      "text": "In twenty twelve, Felix Baumgartner stepped off a capsule, thirty-nine kilometers above the Earth."
+    },
+    {
+      "id": "l03",
+      "text": "Up there, the air is so thin, there's almost nothing to slow you down."
+    },
+    {
+      "id": "l04",
+      "text": "After just thirty-four seconds, he passed the speed of sound."
+    },
+    {
+      "id": "l05",
+      "text": "His top speed: one thousand three hundred fifty-seven kilometers an hour."
+    },
+    {
+      "id": "l06",
+      "text": "Then the air got thicker and slowed him down. Four minutes and twenty seconds of free fall, before his parachute opened."
+    },
+    {
+      "id": "l07",
+      "text": "The first person ever to break the sound barrier in free fall."
+    }
+  ],
+  "keys": [
+    "space,",
+    "sound,",
+    "body.",
+    "thirty-nine",
+    "thin,",
+    "thirty-four",
+    "sound.",
+    "thousand",
+    "fifty-seven",
+    "thicker",
+    "four",
+    "parachute",
+    "first"
+  ],
+  "poses": [
+    ["l01", "This", "point"],
+    ["l01", "with", "stop"],
+    ["l02", "In", "present"],
+    ["l03", "Up", "think"],
+    ["l04", "After", "count"],
+    ["l05", "His", "point"],
+    ["l06", "Then", "present"],
+    ["l07", "The", "thumbs"]
+  ]
+}
