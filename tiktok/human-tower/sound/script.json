@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "Stack every human on Earth, head to toe, and you'd reach the Moon. About thirty times."
+      "text": "Thirty Moons. That's how high you'd reach if you stacked every human on Earth, head to toe."
     },
     {
       "id": "l02",
@@ -37,9 +37,11 @@
     }
   ],
   "keys": [
-    "stack",
-    "moon.",
     "thirty",
+    "moons.",
+    "high",
+    "stacked",
+    "every",
     "one",
     "thousand",
     "building",
@@ -52,7 +54,7 @@
     "thirty"
   ],
   "poses": [
-    ["l01", "Stack", "point"],
+    ["l01", "Thirty", "point"],
     ["l02", "Let's", "present"],
     ["l03", "A", "count"],
     ["l04", "Ten", "point"],
