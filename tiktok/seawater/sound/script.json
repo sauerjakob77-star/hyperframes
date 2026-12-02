@@ -5,11 +5,11 @@
   "lines": [
     {
       "id": "l01",
-      "text": "What happens if you drink saltwater? It makes you thirstier. And if you keep going, it can kill you."
+      "text": "You're stranded at sea. The only thing to drink is seawater. So what happens if you drink it?"
     },
     {
       "id": "l02",
-      "text": "Stranded at sea, surrounded by water, and you can't drink a drop."
+      "text": "It makes you thirstier. And if you keep going, it can kill you."
     },
     {
       "id": "l03",
@@ -37,10 +37,12 @@
     }
   ],
   "keys": [
+    "stranded",
+    "sea.",
+    "seawater.",
+    "what",
     "thirstier.",
     "kill",
-    "stranded",
-    "drop.",
     "three",
     "saltier",
     "cells.",
@@ -55,7 +57,9 @@
     "don't."
   ],
   "poses": [
-    ["l01", "What", "think"],
+    ["l01", "You're", "present"],
+    ["l01", "So", "think"],
+    ["l02", "It", "stop"],
     ["l07", "The", "think"],
     ["l07", "Until", "stop"],
     ["l08", "Seabirds", "present"],
