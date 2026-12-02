@@ -1,0 +1,62 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "That green spot on your bread? It's only the tip. The rest is already hiding inside."
+    },
+    {
+      "id": "l02",
+      "text": "Most people just cut it off. Big mistake."
+    },
+    {
+      "id": "l03",
+      "text": "Mold is a fungus. What you see are its spores. Underneath, it grows thin root threads."
+    },
+    {
+      "id": "l04",
+      "text": "In soft, airy bread, those threads spread deep. Through the whole slice. Sometimes through the whole loaf."
+    },
+    {
+      "id": "l05",
+      "text": "Some molds also make toxins, called mycotoxins. And bacteria can grow right along with them."
+    },
+    {
+      "id": "l06",
+      "text": "That's why food safety experts say moldy bread goes in the trash. Not just the spot."
+    },
+    {
+      "id": "l07",
+      "text": "Hard cheese or a carrot? Cut away about an inch around the mold. Bread? Never."
+    },
+    {
+      "id": "l08",
+      "text": "Send this to the person who still scrapes the mold off."
+    }
+  ],
+  "keys": [
+    "green",
+    "tip.",
+    "hiding",
+    "cut",
+    "mistake.",
+    "fungus.",
+    "spores.",
+    "root",
+    "deep.",
+    "whole",
+    "toxins,",
+    "bacteria",
+    "trash.",
+    "inch",
+    "never.",
+    "send"
+  ],
+  "poses": [
+    ["l07", "Hard", "count"],
+    ["l07", "Bread", "stop"],
+    ["l08", "Send", "thumbs"]
+  ]
+}

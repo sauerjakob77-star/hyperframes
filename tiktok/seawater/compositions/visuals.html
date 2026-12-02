@@ -1,0 +1,240 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-bg" class="beat" style="background: radial-gradient(ellipse at 50% 45%, #10314a 0%, #0a1d2e 55%, #04090f 100%)"></div>
+
+    <div id="v-a" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <ellipse cx="540" cy="1250" rx="230" ry="30" fill="#000" opacity="0.4" />
+        <g transform="translate(540 980)"><g id="v-glass"><defs><linearGradient id="v-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb4e8" /><stop offset="1" stop-color="#1b5fa0" /></linearGradient>
+  <clipPath id="v-gclip"><path d="M-170,-260 L170,-260 L140,260 Q0,285 -140,260 Z" /></clipPath></defs>
+  <g clip-path="url(#v-gclip)"><g id="v-wave"><path d="M-260,-150 Q-195,-180 -130,-150 T0,-150 T130,-150 T260,-150 L260,320 L-260,320 Z" fill="url(#v-water)" /></g>
+  <g id="v-saltA"><rect class="v-sa" x="28" y="142" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(36)" /><rect class="v-sa" x="114" y="141" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(42)" /><rect class="v-sa" x="-132" y="37" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(42)" /><rect class="v-sa" x="35" y="202" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(5)" /><rect class="v-sa" x="-13" y="-46" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(24)" /><rect class="v-sa" x="15" y="-135" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(10)" /><rect class="v-sa" x="-65" y="208" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(34)" /><rect class="v-sa" x="-97" y="163" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(6)" /><rect class="v-sa" x="27" y="-92" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(0)" /><rect class="v-sa" x="95" y="-60" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(10)" /><rect class="v-sa" x="125" y="192" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(13)" /><rect class="v-sa" x="120" y="65" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(31)" /><rect class="v-sa" x="-85" y="218" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(31)" /><rect class="v-sa" x="121" y="200" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(13)" /><rect class="v-sa" x="-42" y="-77" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(7)" /><rect class="v-sa" x="-122" y="-25" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(27)" /><rect class="v-sa" x="-139" y="118" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(15)" /><rect class="v-sa" x="-56" y="171" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(22)" /><rect class="v-sa" x="-55" y="43" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(32)" /><rect class="v-sa" x="-125" y="231" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(1)" /><rect class="v-sa" x="62" y="181" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(1)" /><rect class="v-sa" x="73" y="-1" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(26)" /><rect class="v-sa" x="-138" y="-122" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(8)" /><rect class="v-sa" x="118" y="-65" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(34)" /><rect class="v-sa" x="111" y="218" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(15)" /><rect class="v-sa" x="-44" y="59" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(35)" /></g></g>
+  <path d="M-170,-260 L170,-260 L140,260 Q0,285 -140,260 Z" fill="none" stroke="#dfefff" stroke-width="8" opacity="0.85" />
+  <path d="M-150,-230 L-125,230" stroke="#ffffff" stroke-width="10" opacity="0.25" stroke-linecap="round" /></g></g>
+      </svg>
+      <div id="v-big" class="center big" style="top: 420px; line-height: 1"><div class="cyan" style="font-size: 96px">SEAWATER</div><div style="font-size: 76px; margin-top: 10px">= <span class="red">MORE THIRST</span></div></div>
+    </div>
+
+    <div id="v-b" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="820" cy="560" r="70" fill="#ffd23f" opacity="0.9" />
+        <rect x="0" y="780" width="1080" height="560" fill="#1b5fa0" />
+        <g id="v-waves"><path d="M-200,800 q60,-26 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="#3fb4e8" stroke-width="6" fill="none" opacity="0.90" /><path d="M-200,890 q60,-26 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="#3fb4e8" stroke-width="6" fill="none" opacity="0.78" /><path d="M-200,980 q60,-26 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="#3fb4e8" stroke-width="6" fill="none" opacity="0.66" /><path d="M-200,1070 q60,-26 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="#3fb4e8" stroke-width="6" fill="none" opacity="0.54" /><path d="M-200,1160 q60,-26 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="#3fb4e8" stroke-width="6" fill="none" opacity="0.42" /><path d="M-200,1250 q60,-26 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="#3fb4e8" stroke-width="6" fill="none" opacity="0.30" /></g>
+        <g id="v-raft" transform="translate(540 820)"><rect x="-90" y="-10" width="180" height="24" rx="6" fill="#a0703c" stroke="#1b1b1b" stroke-width="4" />
+          <line x1="0" y1="-10" x2="0" y2="-150" stroke="#a0703c" stroke-width="8" /><path d="M4,-145 L80,-90 L4,-60 Z" fill="#f4ead8" stroke="#1b1b1b" stroke-width="3" /></g>
+      </svg>
+      <div id="v-surr" class="center big" style="top: 1380px; font-size: 52px; opacity: 0">water everywhere · <span class="red">not a drop</span></div>
+    </div>
+
+    <div id="v-c" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(300 950)"><rect x="-130" y="-220" width="260" height="440" rx="30" fill="#7a1d22" opacity="0.85" />
+          <rect class="v-sb" x="-78" y="97" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(36)" /><rect class="v-sb" x="72" y="-166" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(43)" /><rect class="v-sb" x="-82" y="-54" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(27)" /><rect class="v-sb" x="84" y="-54" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(42)" /></g>
+        <g transform="translate(780 950)"><rect x="-130" y="-220" width="260" height="440" rx="30" fill="#1b5fa0" opacity="0.9" />
+          <rect class="v-ss" x="9" y="-64" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(14)" /><rect class="v-ss" x="-65" y="-151" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(7)" /><rect class="v-ss" x="38" y="189" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(7)" /><rect class="v-ss" x="-90" y="185" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(24)" /><rect class="v-ss" x="-19" y="-92" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(27)" /><rect class="v-ss" x="65" y="-11" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(19)" /><rect class="v-ss" x="-89" y="159" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(1)" /><rect class="v-ss" x="-1" y="130" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(6)" /><rect class="v-ss" x="46" y="171" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(28)" /><rect class="v-ss" x="58" y="-141" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(20)" /><rect class="v-ss" x="-70" y="133" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(13)" /><rect class="v-ss" x="-9" y="190" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(38)" /><rect class="v-ss" x="95" y="-12" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(22)" /><rect class="v-ss" x="46" y="-3" width="14" height="14" rx="2" fill="#ffffff" opacity="0.9" transform="rotate(13)" /></g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 170px; width: 260px; text-align: center; top: 1200px; font-size: 34px; color: #ff8a80">your blood<br /><span class="big" style="font-size: 46px">~0.9%</span></div>
+      <div class="mono" style="position: absolute; left: 650px; width: 260px; text-align: center; top: 1200px; font-size: 34px; color: #9ad8ff">seawater<br /><span class="big" style="font-size: 46px">~3.5%</span></div>
+      <div id="v-3x" class="center big yellow" style="top: 480px; font-size: 80px; opacity: 0">~3× saltier</div>
+    </div>
+
+    <div id="v-d" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 920)"><g id="v-cell"><circle r="230" fill="#f2a0a8" fill-opacity="0.55" stroke="#e06b7a" stroke-width="10" /><circle cx="40" cy="-30" r="70" fill="#b8566a" opacity="0.8" /></g>
+          <g class="v-drop" opacity="0"><path d="M150,-18 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M106,88 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M0,132 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M-106,88 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M-150,-18 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M-106,-124 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M-0,-168 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g><g class="v-drop" opacity="0"><path d="M106,-124 q12,18 0,28 q-12,-10 0,-28 Z" fill="#6cc6ff" /></g>
+          <rect x="-249" y="173" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-271" y="265" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="335" y="-88" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-320" y="2" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="267" y="167" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="73" y="-361" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-232" y="276" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="54" y="-348" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-185" y="-307" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-231" y="268" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-64" y="328" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="43" y="-350" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-102" y="361" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-202" y="-276" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="338" y="25" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-1" y="350" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-354" y="84" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-218" y="-289" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-200" y="284" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-29" y="-363" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-215" y="296" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="240" y="-257" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="372" y="-57" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-336" y="-38" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="184" y="316" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="307" y="-129" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-128" y="-331" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-38" y="-303" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="64" y="-336" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /><rect x="-167" y="-282" width="16" height="16" rx="2" fill="#fff" opacity="0.9" /></g>
+      </svg>
+      <div class="center mono" style="top: 470px; font-size: 36px"><span class="grey">salt outside →</span> <span class="cyan">water flows out</span></div>
+      <div id="v-shr" class="center big red" style="top: 1300px; font-size: 60px; opacity: 0">cells shrink</div>
+    </div>
+
+    <div id="v-e" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 780)"><path d="M-60,-170 C-200,-180 -230,40 -120,140 C-40,210 60,180 70,100 C80,40 20,20 30,-40 C40,-110 60,-160 -60,-170 Z" fill="#8a2b35" stroke="#1b1b1b" stroke-width="6" /><path d="M40,-20 C80,-10 120,30 140,80" stroke="#d8c06a" stroke-width="10" fill="none" stroke-linecap="round" /></g>
+      </svg>
+      <div style="position: absolute; left: 110px; right: 110px; top: 1050px">
+        <div class="mono" style="font-size: 34px">seawater salt</div>
+        <div style="margin-top: 10px; height: 56px; background: #151515; border-radius: 14px; overflow: hidden"><div id="v-bs" style="width: 100%; height: 100%; background: #3fb4e8; transform-origin: left center"></div></div>
+        <div class="mono" style="font-size: 34px; margin-top: 40px">saltiest urine your kidneys can make</div>
+        <div style="margin-top: 10px; height: 56px; background: #151515; border-radius: 14px; overflow: hidden"><div id="v-bu" style="width: 62%; height: 100%; background: #d8c06a; transform-origin: left center"></div></div>
+      </div>
+      <div class="src" style="top: 1390px">NOAA Ocean Service · USGS · not to scale</div>
+    </div>
+
+    <div id="v-f" class="beat">
+      <div class="mono" style="position: absolute; left: 110px; right: 110px; top: 560px; font-size: 44px; line-height: 2.1">
+        <div>drink 1 glass <span class="cyan" style="float: right">+ water</span></div>
+        <div id="v-fl" style="opacity: 0">flush its salt <span class="red" style="float: right">− MORE water</span></div>
+        <div style="border-top: 3px solid #444; margin-top: 8px"></div>
+      </div>
+      <div id="v-net" class="center big red" style="top: 870px; font-size: 76px; opacity: 0">net: you lose water</div>
+    </div>
+
+    <div id="v-g" class="beat">
+      <div class="hud" style="top: 470px; opacity: 1"><span class="mono grey" style="font-size: 32px">thirst</span><span id="v-th" class="big red" style="float: right; font-size: 50px">20%</span></div>
+      <div class="hud" style="top: 540px; opacity: 1"><span class="mono grey" style="font-size: 32px">body water</span><span id="v-bw" class="big cyan" style="float: right; font-size: 50px">100%</span></div>
+      <div id="v-dry" class="center big red" style="top: 700px; font-size: 64px; opacity: 0">until you run dry</div>
+    </div>
+
+    <div id="v-h" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 620)"><path d="M-160,20 Q-60,-60 40,0 Q120,-90 200,-60 Q120,-20 60,30 Q-40,80 -160,20 Z" fill="#f4f4f4" stroke="#1b1b1b" stroke-width="5" />
+          <circle cx="120" cy="-62" r="8" fill="#1b1b1b" /><path d="M150,-58 L220,-44 L150,-40 Z" fill="#f0a92a" stroke="#1b1b1b" stroke-width="3" />
+          <g id="v-sdrop"><path d="M185,-30 q10,16 0,26 q-10,-10 0,-26 Z" fill="#fff" stroke="#9ad8ff" stroke-width="2" /></g></g>
+      </svg>
+      <div class="center big" style="top: 760px; font-size: 48px">seabirds: <span class="green">salt gland ✓</span> · you: <span class="red">✗</span></div>
+      <div id="v-send" class="center big yellow" style="top: 850px; font-size: 48px; opacity: 0">📤 send to a seawater sipper</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":36.892,"lines":[{"id":"l01","start":0.6,"end":4.791,"words":[{"w":"Drinking","s":0.6,"e":1.04},{"w":"seawater","s":1.04,"e":1.619},{"w":"makes","s":1.619,"e":1.997},{"w":"you","s":1.997,"e":2.197},{"w":"thirstier.","s":2.197,"e":2.782},{"w":"And","s":2.782,"e":2.981},{"w":"if","s":2.981,"e":3.16},{"w":"you","s":3.16,"e":3.36},{"w":"keep","s":3.36,"e":3.58},{"w":"going,","s":3.58,"e":3.869},{"w":"it","s":3.869,"e":4.048},{"w":"can","s":4.048,"e":4.248},{"w":"kill","s":4.248,"e":4.468},{"w":"you.","s":4.468,"e":4.791}]},{"id":"l02","start":4.951,"end":8.782,"words":[{"w":"Stranded","s":4.951,"e":5.44},{"w":"at","s":5.44,"e":5.638},{"w":"sea,","s":5.638,"e":5.913},{"w":"surrounded","s":5.913,"e":6.599},{"w":"by","s":6.599,"e":6.798},{"w":"water,","s":6.798,"e":7.271},{"w":"and","s":7.271,"e":7.492},{"w":"you","s":7.492,"e":7.713},{"w":"can't","s":7.713,"e":7.958},{"w":"drink","s":7.958,"e":8.225},{"w":"a","s":8.225,"e":8.4},{"w":"drop.","s":8.4,"e":8.782}]},{"id":"l03","start":8.942,"end":11.774,"words":[{"w":"Seawater","s":8.942,"e":9.491},{"w":"is","s":9.491,"e":9.661},{"w":"about","s":9.661,"e":10.021},{"w":"three","s":10.021,"e":10.25},{"w":"times","s":10.25,"e":10.61},{"w":"saltier","s":10.61,"e":11.009},{"w":"than","s":11.009,"e":11.218},{"w":"your","s":11.218,"e":11.428},{"w":"blood.","s":11.428,"e":11.774}]},{"id":"l04","start":11.934,"end":14.855,"words":[{"w":"That","s":11.934,"e":12.179},{"w":"salt","s":12.179,"e":12.424},{"w":"pulls","s":12.424,"e":12.691},{"w":"water","s":12.691,"e":13.112},{"w":"out","s":13.112,"e":13.333},{"w":"of","s":13.333,"e":13.532},{"w":"your","s":13.532,"e":13.777},{"w":"cells.","s":13.777,"e":14.182},{"w":"They","s":14.182,"e":14.427},{"w":"shrink.","s":14.427,"e":14.855}]},{"id":"l05","start":15.015,"end":20.854,"words":[{"w":"Your","s":15.015,"e":15.244},{"w":"kidneys","s":15.244,"e":15.68},{"w":"try","s":15.68,"e":15.888},{"w":"to","s":15.888,"e":16.074},{"w":"flush","s":16.074,"e":16.324},{"w":"the","s":16.324,"e":16.532},{"w":"salt","s":16.532,"e":16.761},{"w":"out.","s":16.761,"e":17.097},{"w":"But","s":17.097,"e":17.305},{"w":"they","s":17.305,"e":17.534},{"w":"can","s":17.534,"e":17.741},{"w":"only","s":17.741,"e":18.113},{"w":"make","s":18.113,"e":18.486},{"w":"urine","s":18.486,"e":19.022},{"w":"that's","s":19.022,"e":19.273},{"w":"less","s":19.273,"e":19.502},{"w":"salty","s":19.502,"e":19.895},{"w":"than","s":19.895,"e":20.124},{"w":"seawater.","s":20.124,"e":20.854}]},{"id":"l06","start":21.014,"end":25.297,"words":[{"w":"So","s":21.014,"e":21.193},{"w":"to","s":21.193,"e":21.372},{"w":"get","s":21.372,"e":21.572},{"w":"rid","s":21.572,"e":21.772},{"w":"of","s":21.772,"e":21.951},{"w":"the","s":21.951,"e":22.151},{"w":"salt","s":22.151,"e":22.371},{"w":"from","s":22.371,"e":22.591},{"w":"one","s":22.591,"e":22.929},{"w":"glass,","s":22.929,"e":23.218},{"w":"you","s":23.218,"e":23.418},{"w":"lose","s":23.418,"e":23.776},{"w":"more","s":23.776,"e":24.134},{"w":"water","s":24.134,"e":24.512},{"w":"than","s":24.512,"e":24.733},{"w":"you","s":24.733,"e":24.932},{"w":"drank.","s":24.932,"e":25.297}]},{"id":"l07","start":25.457,"end":29.583,"words":[{"w":"The","s":25.457,"e":25.678},{"w":"more","s":25.678,"e":26.074},{"w":"you","s":26.074,"e":26.295},{"w":"drink,","s":26.295,"e":26.615},{"w":"the","s":26.615,"e":26.835},{"w":"thirstier","s":26.835,"e":27.345},{"w":"you","s":27.345,"e":27.566},{"w":"get.","s":27.566,"e":27.924},{"w":"Until","s":27.924,"e":28.343},{"w":"your","s":28.343,"e":28.586},{"w":"body","s":28.586,"e":28.982},{"w":"runs","s":28.982,"e":29.226},{"w":"dry.","s":29.226,"e":29.583}]},{"id":"l08","start":29.743,"end":36.132,"words":[{"w":"Seabirds","s":29.743,"e":30.233},{"w":"can","s":30.233,"e":30.455},{"w":"do","s":30.455,"e":30.654},{"w":"it.","s":30.654,"e":30.991},{"w":"They","s":30.991,"e":31.235},{"w":"have","s":31.235,"e":31.633},{"w":"a","s":31.633,"e":31.809},{"w":"special","s":31.809,"e":32.276},{"w":"salt","s":32.276,"e":32.521},{"w":"gland.","s":32.521,"e":32.926},{"w":"You","s":32.926,"e":33.148},{"w":"don't.","s":33.148,"e":33.531},{"w":"Send","s":33.531,"e":33.776},{"w":"this","s":33.776,"e":34.021},{"w":"to","s":34.021,"e":34.219},{"w":"the","s":34.219,"e":34.441},{"w":"friend","s":34.441,"e":34.732},{"w":"who'd","s":34.732,"e":34.977},{"w":"try","s":34.977,"e":35.199},{"w":"it","s":35.199,"e":35.398},{"w":"anyway.","s":35.398,"e":36.132}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-bg", "v-a", "v-b", "v-c", "v-d", "v-e", "v-f", "v-g", "v-h"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // frame 0: the glass, waves moving, salt sinking, text punch
+      tl.set(["#v-bg", "#v-a"], { opacity: 1 }, 0);
+      tl.fromTo("#v-big", { scale: 1.1 }, { scale: 1, duration: 0.4, ease: "back.out(2.2)" }, 0);
+      tl.fromTo("#v-glass", { scale: 1.08, svgOrigin: "0 0" }, { scale: 1, svgOrigin: "0 0", duration: 0.5, ease: "power3.out" }, 0);
+      tl.fromTo("#v-wave", { x: 0 }, { x: -130, duration: 1.4, ease: "none", repeat: Math.ceil(S("l02") / 1.4) }, 0);
+      tl.fromTo(".v-sa", { y: -40 }, { y: 30, duration: 2.5, ease: "sine.inOut", stagger: 0.05, yoyo: true, repeat: 2 }, 0);
+      tl.to("#v-a", { opacity: 0, duration: 0.25 }, S("l02") - 0.2);
+
+      // B: stranded at sea
+      beat("v-b", S("l02"), S("l03"));
+      tl.fromTo("#v-waves", { x: 0 }, { x: -240, duration: 2, ease: "none", repeat: 2 }, S("l02"));
+      tl.fromTo("#v-raft", { rotation: -4, svgOrigin: "540 820" }, { rotation: 4, svgOrigin: "540 820", duration: 1, ease: "sine.inOut", yoyo: true, repeat: 3 }, S("l02"));
+      pop("#v-surr", W("l02", "can't"));
+
+      // C: blood vs seawater
+      beat("v-c", S("l03"), S("l04"));
+      tl.fromTo(".v-ss", { y: -300, opacity: 0 }, { y: 0, opacity: 0.9, duration: 0.6, stagger: 0.05, ease: "bounce.out" }, S("l03") + 0.3);
+      pop("#v-3x", W("l03", "three"));
+
+      // D: the cell shrinks as water leaves
+      beat("v-d", S("l04"), S("l05"));
+      tl.to(".v-drop", { opacity: 1, duration: 0.2, stagger: 0.05 }, W("l04", "pulls"));
+      tl.fromTo(".v-drop", { scale: 1 }, { x: (i) => Math.cos(i * 0.785) * 180, y: (i) => Math.sin(i * 0.785) * 180, duration: 1.4, ease: "power2.out" }, W("l04", "pulls") + 0.2);
+      tl.to("#v-cell", { scale: 0.62, svgOrigin: "0 0", duration: 1.6, ease: "power2.inOut" }, W("l04", "pulls") + 0.3);
+      pop("#v-shr", W("l04", "shrink"));
+
+      // E: kidneys can't out-salt the sea
+      beat("v-e", S("l05"), S("l06"));
+      tl.fromTo("#v-bs", { scaleX: 0 }, { scaleX: 1, duration: 0.8 }, S("l05") + 0.5);
+      tl.fromTo("#v-bu", { scaleX: 0 }, { scaleX: 1, duration: 0.8 }, W("l05", "less"));
+
+      // F: the water balance
+      beat("v-f", S("l06"), S("l07"));
+      fade("#v-fl", W("l06", "lose"));
+      pop("#v-net", W("l06", "drank"));
+
+      // G: thirst up, body water down (presenter steps in)
+      beat("v-g", S("l07"), S("l08"));
+      const g = { p: 0 };
+      tl.fromTo(g, { p: 0 }, { p: 1, duration: S("l08") - S("l07") - 0.3, ease: "power1.in", onUpdate: () => {
+        document.getElementById("v-th").textContent = Math.round(20 + g.p * 80) + "%";
+        document.getElementById("v-bw").textContent = Math.round(100 - g.p * 18) + "%";
+      } }, S("l07"));
+      pop("#v-dry", W("l07", "Until"));
+
+      // H: seabirds can (holds)
+      beat("v-h", S("l08"), null);
+      tl.fromTo("#v-sdrop", { y: 0, opacity: 1 }, { y: 60, opacity: 0, duration: 0.9, repeat: 3, ease: "power1.in" }, S("l08") + 0.3);
+      pop("#v-send", W("l08", "Send"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

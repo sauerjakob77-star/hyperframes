@@ -1,0 +1,63 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Drinking seawater makes you thirstier. And if you keep going, it can kill you."
+    },
+    {
+      "id": "l02",
+      "text": "Stranded at sea, surrounded by water, and you can't drink a drop."
+    },
+    {
+      "id": "l03",
+      "text": "Seawater is about three times saltier than your blood."
+    },
+    {
+      "id": "l04",
+      "text": "That salt pulls water out of your cells. They shrink."
+    },
+    {
+      "id": "l05",
+      "text": "Your kidneys try to flush the salt out. But they can only make urine that's less salty than seawater."
+    },
+    {
+      "id": "l06",
+      "text": "So to get rid of the salt from one glass, you lose more water than you drank."
+    },
+    {
+      "id": "l07",
+      "text": "The more you drink, the thirstier you get. Until your body runs dry."
+    },
+    {
+      "id": "l08",
+      "text": "Seabirds can do it. They have a special salt gland. You don't. Send this to the friend who'd try it anyway."
+    }
+  ],
+  "keys": [
+    "thirstier.",
+    "kill",
+    "stranded",
+    "drop.",
+    "three",
+    "saltier",
+    "cells.",
+    "shrink.",
+    "kidneys",
+    "less",
+    "more",
+    "drank.",
+    "thirstier",
+    "dry.",
+    "seabirds",
+    "don't."
+  ],
+  "poses": [
+    ["l07", "The", "think"],
+    ["l07", "Until", "stop"],
+    ["l08", "Seabirds", "present"],
+    ["l08", "Send", "thumbs"]
+  ]
+}
