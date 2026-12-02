@@ -155,6 +155,11 @@
         </g></g>
       </svg>
     </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1085px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 46px; padding: 14px 44px; border-radius: 16px">+ Follow</span>
+      <div class="mono" style="margin-top: 14px; font-size: 32px; color: #cfcfcf">a new mind-blowing fact every day</div>
+    </div>
   </div>
 
   <script>
@@ -209,6 +214,9 @@
       // B5 back to the scale (holds)
       beat("v-b5", S("l07"), null);
       tip("v-z", W("l07", "Heavier"), 0.9);
+
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
 
       window.__timelines["visuals"] = tl;
     })();
