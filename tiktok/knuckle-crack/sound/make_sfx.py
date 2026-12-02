@@ -13,26 +13,7 @@ t = np.arange(n) / SR
 rng = np.random.default_rng(7)
 out = np.zeros(n)
 
-# whoosh: noise swept upward over 0.0-0.35 s, then the impact at 0.30 s
-w = int(0.35 * SR)
-noise = rng.standard_normal(w)
-env = np.sin(np.linspace(0, np.pi, w)) ** 2
-# crude rising band-pass: difference of two moving averages that shorten over time
-whoosh = np.zeros(w)
-for i in range(w):
-    k = int(40 - 35 * i / w) + 2
-    a = noise[max(0, i - k):i + 1].mean()
-    b = noise[max(0, i - 2 * k):i + 1].mean()
-    whoosh[i] = a - b
-whoosh = whoosh / (np.abs(whoosh).max() + 1e-9) * env * 0.55
-out[:w] += whoosh
-
-i0 = int(0.30 * SR)
-L = int(0.9 * SR)
-tt = np.arange(L) / SR
-boom = np.sin(2 * np.pi * (55 + 60 * np.exp(-tt * 18)) * tt) * np.exp(-tt * 5.5) * 0.9
-click = rng.standard_normal(L) * np.exp(-tt * 60) * 0.25
-out[i0:i0 + L] += (boom + click)[: n - i0]
+# (no whoosh/boom in this film: the knuckle crack is the opening hit)
 
 # music bed: soft minor pad (A2 E3 A3 C4) with slow swell and a gentle 100 bpm pulse
 pad = np.zeros(n)
@@ -53,13 +34,15 @@ if len(sys.argv) > 2:
         j = int(tc * SR)
         Lc = int(0.12 * SR)
         tt = np.arange(Lc) / SR
-        snap = rng.standard_normal(Lc) * np.exp(-tt * 140)
-        snap = np.diff(np.concatenate([[0], snap]))  # brighter
-        thump = np.sin(2 * np.pi * 180 * tt) * np.exp(-tt * 45)
-        crack = (snap * 0.9 + thump * 0.5)
-        for k, dt in enumerate([0.0, 0.018, 0.041]):  # a tiny triple pop
+        snap = rng.standard_normal(Lc) * np.exp(-tt * 260)
+        snap = np.diff(np.concatenate([[0], np.diff(np.concatenate([[0], snap]))]))  # very bright, like a joint pop
+        snap /= np.abs(snap).max() + 1e-9
+        body = np.sin(2 * np.pi * 1900 * tt) * np.exp(-tt * 180) * 0.6 + np.sin(2 * np.pi * 240 * tt) * np.exp(-tt * 60) * 0.45
+        crack = snap * 0.95 + body
+        crack /= np.abs(crack).max() + 1e-9
+        for k, (dt, g) in enumerate([(0.0, 0.95), (0.022, 0.6), (0.047, 0.4)]):  # a quick triple pop
             jj = j + int(dt * SR)
-            seg = crack[: max(0, min(Lc, n - jj))] * (1.0 - 0.3 * k)
+            seg = crack[: max(0, min(Lc, n - jj))] * g
             out[jj:jj + len(seg)] += seg
 
 out = np.clip(out, -0.98, 0.98)
