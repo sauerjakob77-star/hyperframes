@@ -5,31 +5,31 @@
   "lines": [
     {
       "id": "l01",
-      "text": "You're stranded at sea. The only thing to drink is seawater. So what happens if you drink it?"
+      "text": "You're stranded at sea. Nothing to drink but seawater. So you take a big sip. Here's what happens next."
     },
     {
       "id": "l02",
-      "text": "It makes you thirstier. And if you keep going, it can kill you."
+      "text": "First, it tastes like water. But it carries about three times more salt than your blood."
     },
     {
       "id": "l03",
-      "text": "Seawater is about three times saltier than your blood."
+      "text": "Then the salt reaches your blood, and starts pulling water out of your cells. They shrink."
     },
     {
       "id": "l04",
-      "text": "That salt pulls water out of your cells. They shrink."
+      "text": "Your kidneys jump in to flush the salt out. But they can only make urine that's less salty than seawater."
     },
     {
       "id": "l05",
-      "text": "Your kidneys try to flush the salt out. But they can only make urine that's less salty than seawater."
+      "text": "So to get rid of that one sip, they use up more water than you drank."
     },
     {
       "id": "l06",
-      "text": "So to get rid of the salt from one glass, you lose more water than you drank."
+      "text": "And that leaves you even thirstier than before."
     },
     {
       "id": "l07",
-      "text": "The more you drink, the thirstier you get. Until your body runs dry."
+      "text": "So you drink again. And it gets worse. Until your body runs dry."
     },
     {
       "id": "l08",
@@ -38,30 +38,33 @@
   ],
   "keys": [
     "stranded",
-    "sea.",
     "seawater.",
-    "what",
-    "thirstier.",
-    "kill",
+    "sip.",
+    "next.",
+    "first,",
     "three",
-    "saltier",
-    "cells.",
+    "salt",
+    "blood,",
     "shrink.",
     "kidneys",
     "less",
     "more",
-    "drank.",
     "thirstier",
+    "again.",
+    "worse.",
     "dry.",
     "seabirds",
     "don't."
   ],
   "poses": [
     ["l01", "You're", "present"],
-    ["l01", "So", "think"],
-    ["l02", "It", "stop"],
-    ["l07", "The", "think"],
-    ["l07", "Until", "stop"],
+    ["l01", "Here's", "think"],
+    ["l02", "First", "count"],
+    ["l03", "Then", "point"],
+    ["l04", "Your", "present"],
+    ["l05", "So", "count"],
+    ["l06", "And", "shrug"],
+    ["l07", "So", "stop"],
     ["l08", "Seabirds", "present"],
     ["l08", "Send", "thumbs"]
   ]
