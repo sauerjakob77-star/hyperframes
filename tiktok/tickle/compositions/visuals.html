@@ -210,10 +210,14 @@
         <g transform="translate(540 700)"><use href="#v-brain" /></g>
       </svg>
       <div id="v-you" class="center big" style="top: 880px; font-size: 64px; opacity: 0"><span class="green">✓</span> "it's you"</div>
-      <div class="meter" style="top: 1010px">
+      <div id="v-b7m" class="meter" style="top: 1010px">
         <div class="lbl">TICKLE <b class="green">0 %</b></div>
         <div class="track"><div class="fill" style="background: #39d98a; transform: scaleX(0.02)"></div></div>
       </div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
     </div>
   </div>
 
@@ -326,6 +330,10 @@
       // B7 (holds to the end)
       beat("v-b7", S("l12"), null);
       pop("#v-you", W("l12", "knows"));
+
+      // end card in the silent tail (the meter steps aside)
+      tl.to("#v-b7m", { opacity: 0, duration: 0.25 }, TIMING.duration);
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
 
       window.__timelines["visuals"] = tl;
     })();
