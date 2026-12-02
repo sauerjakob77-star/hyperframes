@@ -1,0 +1,206 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 440px; line-height: 1.12">
+        <div style="font-size: 54px" class="grey">YOUR STOMACH ACID</div>
+        <div style="font-size: 76px" class="red">EATS RAZOR</div>
+        <div style="font-size: 76px" class="red">BLADES</div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 920) scale(1.6)"><g id="v-blade1"><rect x="-150" y="-55" width="300" height="110" rx="10" fill="#cfd6dd" stroke="#1b1b1b" stroke-width="5" />
+          <rect x="-150" y="-55" width="300" height="14" fill="#eef2f5" />
+          <rect x="-150" y="41" width="300" height="14" fill="#eef2f5" />
+          <rect x="-70" y="-14" width="140" height="28" rx="14" fill="#000" />
+          <circle cx="-95" cy="0" r="14" fill="#000" /><circle cx="95" cy="0" r="14" fill="#000" /></g></g>
+        <g id="v-drips" fill="#c6f24e">
+          <ellipse cx="400" cy="780" rx="12" ry="20" /><ellipse cx="560" cy="760" rx="14" ry="22" /><ellipse cx="690" cy="785" rx="11" ry="18" />
+        </g>
+      </svg>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <div class="center mono grey" style="top: 470px; font-size: 34px">lab test · simulated stomach acid</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="300" y="700" width="480" height="300" rx="30" fill="#c6f24e" opacity="0.25" stroke="#c6f24e" stroke-width="4" />
+        <g transform="translate(540 850) scale(1.35)"><g id="v-blade2"><rect x="-150" y="-55" width="300" height="110" rx="10" fill="#cfd6dd" stroke="#1b1b1b" stroke-width="5" />
+          <rect x="-150" y="-55" width="300" height="14" fill="#eef2f5" />
+          <rect x="-150" y="41" width="300" height="14" fill="#eef2f5" />
+          <rect x="-70" y="-14" width="140" height="28" rx="14" fill="#000" />
+          <circle cx="-95" cy="0" r="14" fill="#000" /><circle cx="95" cy="0" r="14" fill="#000" /></g></g>
+      </svg>
+      <div class="hud" style="top: 560px; opacity: 1"><span class="mono grey" style="font-size: 32px">time</span><span id="v-hrs" class="big cyan" style="float: right; font-size: 50px">0 h</span></div>
+      <div class="hud" style="top: 625px; opacity: 1"><span class="mono grey" style="font-size: 32px">blade left</span><span id="v-pct" class="big yellow" style="float: right; font-size: 50px">100%</span></div>
+      <div class="src" style="top: 1040px">Gastrointestinal Endoscopy, 1997 (in vitro) · 63% left after 24 h</div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <div class="center big" style="top: 500px; font-size: 64px">pH <span class="red">1–2</span></div>
+      <div class="center mono grey" style="top: 900px; font-size: 36px">close to <span class="red">battery acid</span> (~0.8)</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(0 700)"><rect x="110" y="0" width="61" height="70" fill="#e0312b" /><rect x="171" y="0" width="61" height="70" fill="#ee5a24" /><rect x="232" y="0" width="61" height="70" fill="#f39c12" /><rect x="293" y="0" width="61" height="70" fill="#f6c23e" /><rect x="354" y="0" width="61" height="70" fill="#d4e157" /><rect x="415" y="0" width="61" height="70" fill="#8bc34a" /><rect x="476" y="0" width="61" height="70" fill="#4caf50" /><rect x="537" y="0" width="61" height="70" fill="#2e9e6e" /><rect x="598" y="0" width="61" height="70" fill="#26a69a" /><rect x="659" y="0" width="61" height="70" fill="#2a8fbd" /><rect x="720" y="0" width="61" height="70" fill="#3f6fd1" /><rect x="781" y="0" width="61" height="70" fill="#5b4fcf" /><rect x="842" y="0" width="61" height="70" fill="#7b3fbf" /><rect x="903" y="0" width="61" height="70" fill="#8e2fa8" /></g>
+        <g font-family="JetBrains Mono" font-size="34" fill="#ccc" text-anchor="middle">
+          <text id="v-stl" x="201" y="670" fill="#ff5a52" font-size="38" font-weight="700">stomach</text>
+          <text x="537" y="830">water 7</text>
+          <text x="110" y="830" text-anchor="start">0</text><text x="964" y="830" text-anchor="end">14</text>
+        </g>
+        <polygon id="v-mark" points="201,698 186,680 216,680" fill="#ff5a52" />
+      </svg>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="center big" style="top: 470px; font-size: 52px">why doesn't it <span class="red">digest itself?</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 860)">
+          <path id="v-wall" d="M-200,-120 Q-240,80 -60,170 Q120,240 210,90 Q260,-40 150,-90 Q90,-120 40,-60 Q-20,10 -90,-60 Q-130,-160 -200,-120 Z" fill="#f2a0a8" stroke="#1b1b1b" stroke-width="6" />
+          <path id="v-mucus" d="M-170,-100 Q-205,70 -55,145 Q110,205 185,85 Q225,-30 140,-68 Q95,-90 50,-38 Q-20,40 -105,-40 Q-140,-130 -170,-100 Z" fill="none" stroke="#39d98a" stroke-width="16" opacity="0" />
+          <path d="M-150,-60 Q-170,60 -50,120 Q90,170 160,70 Q190,-10 130,-40 Q80,-50 40,0 Q-30,70 -110,-10 Z" fill="#c6f24e" opacity="0.7" />
+          <g id="v-cells" opacity="0">
+            <rect x="-238" y="-20" width="26" height="26" rx="6" fill="#ffd23f" /><rect x="-232" y="30" width="26" height="26" rx="6" fill="#ffd23f" />
+            <rect x="200" y="110" width="26" height="26" rx="6" fill="#ffd23f" /><rect x="-20" y="196" width="26" height="26" rx="6" fill="#ffd23f" />
+          </g>
+        </g>
+      </svg>
+      <div id="v-lm" class="center mono green" style="top: 1100px; font-size: 34px; opacity: 0">mucus layer neutralizes the acid</div>
+      <div id="v-lc" class="center mono yellow" style="top: 1100px; font-size: 34px; opacity: 0">cells replaced every few days</div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 560px; font-size: 56px">your stomach</div>
+      <div id="v-rb" class="center big green" style="top: 650px; font-size: 72px; opacity: 0">rebuilds itself</div>
+      <div id="v-sv" class="center big grey" style="top: 760px; font-size: 44px; opacity: 0">just to survive its own acid</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":29.931,"lines":[{"id":"l01","start":0.25,"end":3.891,"words":[{"w":"Your","s":0.25,"e":0.454},{"w":"stomach","s":0.454,"e":0.842},{"w":"is","s":0.842,"e":1.007},{"w":"full","s":1.007,"e":1.211},{"w":"of","s":1.211,"e":1.377},{"w":"acid","s":1.377,"e":1.708},{"w":"strong","s":1.708,"e":1.949},{"w":"enough","s":1.949,"e":2.319},{"w":"to","s":2.319,"e":2.484},{"w":"eat","s":2.484,"e":2.669},{"w":"through","s":2.669,"e":2.93},{"w":"a","s":2.93,"e":3.076},{"w":"razor","s":3.076,"e":3.426},{"w":"blade.","s":3.426,"e":3.891}]},{"id":"l02","start":4.051,"end":10.348,"words":[{"w":"In","s":4.051,"e":4.244},{"w":"a","s":4.244,"e":4.415},{"w":"lab","s":4.415,"e":4.631},{"w":"test,","s":4.631,"e":4.921},{"w":"simulated","s":4.921,"e":5.716},{"w":"stomach","s":5.716,"e":6.17},{"w":"acid","s":6.17,"e":6.556},{"w":"dissolved","s":6.556,"e":7.203},{"w":"over","s":7.203,"e":7.59},{"w":"a","s":7.59,"e":7.761},{"w":"third","s":7.761,"e":8.021},{"w":"of","s":8.021,"e":8.214},{"w":"a","s":8.214,"e":8.385},{"w":"razor","s":8.385,"e":8.794},{"w":"blade","s":8.794,"e":9.203},{"w":"in","s":9.203,"e":9.396},{"w":"just","s":9.396,"e":9.634},{"w":"one","s":9.634,"e":9.999},{"w":"day.","s":9.999,"e":10.348}]},{"id":"l03","start":10.508,"end":14.023,"words":[{"w":"Its","s":10.508,"e":10.715},{"w":"pH","s":10.715,"e":10.9},{"w":"is","s":10.9,"e":11.086},{"w":"around","s":11.086,"e":11.499},{"w":"one","s":11.499,"e":11.848},{"w":"to","s":11.848,"e":12.034},{"w":"two.","s":12.034,"e":12.369},{"w":"Close","s":12.369,"e":12.761},{"w":"to","s":12.761,"e":12.946},{"w":"battery","s":12.946,"e":13.524},{"w":"acid.","s":13.524,"e":14.023}]},{"id":"l04","start":14.183,"end":16.552,"words":[{"w":"So","s":14.183,"e":14.375},{"w":"why","s":14.375,"e":14.59},{"w":"doesn't","s":14.59,"e":14.871},{"w":"your","s":14.871,"e":15.108},{"w":"stomach","s":15.108,"e":15.56},{"w":"digest","s":15.56,"e":15.989},{"w":"itself?","s":15.989,"e":16.552}]},{"id":"l05","start":16.712,"end":21.051,"words":[{"w":"It","s":16.712,"e":16.912},{"w":"coats","s":16.912,"e":17.182},{"w":"itself","s":17.182,"e":17.629},{"w":"in","s":17.629,"e":17.83},{"w":"a","s":17.83,"e":18.007},{"w":"thick","s":18.007,"e":18.277},{"w":"layer","s":18.277,"e":18.546},{"w":"of","s":18.546,"e":18.747},{"w":"mucus","s":18.747,"e":19.171},{"w":"that","s":19.171,"e":19.417},{"w":"neutralizes","s":19.417,"e":20.288},{"w":"the","s":20.288,"e":20.512},{"w":"acid.","s":20.512,"e":21.051}]},{"id":"l06","start":21.211,"end":24.373,"words":[{"w":"And","s":21.211,"e":21.407},{"w":"the","s":21.407,"e":21.602},{"w":"cells","s":21.602,"e":21.837},{"w":"underneath","s":21.837,"e":22.442},{"w":"are","s":22.442,"e":22.772},{"w":"replaced","s":22.772,"e":23.337},{"w":"every","s":23.337,"e":23.842},{"w":"few","s":23.842,"e":24.037},{"w":"days.","s":24.037,"e":24.373}]},{"id":"l07","start":24.533,"end":29.171,"words":[{"w":"Your","s":24.533,"e":24.768},{"w":"stomach","s":24.768,"e":25.217},{"w":"is","s":25.217,"e":25.408},{"w":"constantly","s":25.408,"e":26.069},{"w":"rebuilding","s":26.069,"e":26.731},{"w":"itself,","s":26.731,"e":27.208},{"w":"just","s":27.208,"e":27.443},{"w":"to","s":27.443,"e":27.635},{"w":"survive","s":27.635,"e":28.23},{"w":"its","s":28.23,"e":28.443},{"w":"own","s":28.443,"e":28.656},{"w":"acid.","s":28.656,"e":29.171}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // B1 hook on frame 0: acid drips onto the blade
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      tl.fromTo("#v-drips", { y: -60, opacity: 1 }, { y: 60, opacity: 0, duration: 0.9, ease: "power2.in", repeat: Math.floor(S("l02") / 0.9) - 1 }, 0);
+
+      // B2 the blade dissolves to 63% over a simulated day
+      beat("v-b2", S("l02"), S("l03"));
+      const d2 = W("l02", "day") - S("l02") + 0.4;
+      const pr = { p: 0 };
+      tl.fromTo(pr, { p: 0 }, { p: 1, duration: d2, ease: "none", onUpdate: () => {
+        document.getElementById("v-hrs").textContent = Math.round(pr.p * 24) + " h";
+        document.getElementById("v-pct").textContent = Math.round(100 - pr.p * 37) + "%";
+      } }, S("l02") + 0.2);
+      tl.fromTo("#v-blade2", { scale: 1, opacity: 1, svgOrigin: "0 0" }, { scale: 0.79, opacity: 0.75, svgOrigin: "0 0", duration: d2, ease: "none" }, S("l02") + 0.2);
+
+      // B3 pH scale
+      beat("v-b3", S("l03"), S("l04"));
+      tl.fromTo(["#v-mark", "#v-stl"], { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "bounce.out" }, S("l03") + 0.3);
+
+      // B4 the stomach protects itself
+      beat("v-b4", S("l04"), S("l07"));
+      tl.to("#v-mucus", { opacity: 1, duration: 0.5 }, W("l05", "mucus"));
+      fade("#v-lm", W("l05", "mucus"));
+      tl.to("#v-lm", { opacity: 0, duration: 0.2 }, S("l06"));
+      tl.fromTo("#v-cells", { opacity: 0 }, { opacity: 1, duration: 0.3, yoyo: true, repeat: 3 }, W("l06", "replaced"));
+      fade("#v-lc", S("l06") + 0.1);
+
+      // B5 takeaway
+      beat("v-b5", S("l07"), null);
+      pop("#v-rb", W("l07", "rebuilding"));
+      fade("#v-sv", W("l07", "survive"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

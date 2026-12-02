@@ -1,0 +1,59 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "If you jumped into a tunnel straight through Earth, you'd pop out the other side in just thirty-eight minutes."
+    },
+    {
+      "id": "l02",
+      "text": "No engine. Just gravity."
+    },
+    {
+      "id": "l03",
+      "text": "First you fall through the crust. Then the mantle. Faster and faster."
+    },
+    {
+      "id": "l04",
+      "text": "At the core, you're flying at over twenty-eight thousand kilometers an hour."
+    },
+    {
+      "id": "l05",
+      "text": "Then gravity starts pulling you back, and you slow down all the way up."
+    },
+    {
+      "id": "l06",
+      "text": "On the other side, you stop. Right at the surface. Thirty-eight minutes later."
+    },
+    {
+      "id": "l07",
+      "text": "Miss the edge, and you fall back. Forever."
+    }
+  ],
+  "keys": [
+    "tunnel",
+    "earth,",
+    "thirty-eight",
+    "gravity.",
+    "crust.",
+    "mantle.",
+    "faster",
+    "core,",
+    "twenty-eight",
+    "slow",
+    "stop.",
+    "thirty-eight",
+    "forever."
+  ],
+  "poses": [
+    ["l01", "If", "point"],
+    ["l02", "No", "stop"],
+    ["l03", "First", "present"],
+    ["l04", "At", "point"],
+    ["l05", "Then", "think"],
+    ["l06", "On", "present"],
+    ["l07", "Miss", "shrug"]
+  ]
+}

@@ -1,0 +1,171 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 330px; line-height: 1.1">
+        <div style="font-size: 58px" class="grey">JUMP THROUGH</div>
+        <div style="font-size: 84px" class="yellow">EARTH</div>
+      </div>
+      <div class="center big cyan" style="top: 510px; font-size: 60px">= 38 MINUTES</div>
+    </div>
+
+    <!-- the cross-section stays for the whole film -->
+    <div id="v-earth" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 900)">
+          <circle r="250" fill="#7a4a2a" />
+          <circle r="238" fill="#e2763a" />
+          <circle r="138" fill="#f2a93b" />
+          <circle r="62" fill="#ffd23f" />
+          <rect x="-9" y="-250" width="18" height="500" fill="#0b0b0b" />
+          <g id="v-lyr" font-family="JetBrains Mono" font-size="24" fill="#fff">
+            <text id="v-lc" x="30" y="-228" opacity="0">crust</text>
+            <text id="v-lm" x="30" y="-170" opacity="0">mantle</text>
+            <text id="v-lk" x="30" y="-8" opacity="0">core</text>
+          </g>
+          <g id="v-me"><circle cx="0" cy="-266" r="16" fill="#35d0ff" stroke="#fff" stroke-width="4" /></g>
+        </g>
+      </svg>
+    </div>
+
+    <div id="v-hud" class="beat">
+      <div class="hud" style="top: 440px; opacity: 1"><span class="mono grey" style="font-size: 32px">time</span><span id="v-time" class="big cyan" style="float: right; font-size: 52px">0:00</span></div>
+      <div class="hud" style="top: 505px; opacity: 1"><span class="mono grey" style="font-size: 32px">speed · km/h</span><span id="v-speed" class="big yellow" style="float: right; font-size: 52px">0</span></div>
+      <div class="src" style="top: 1330px; opacity: 0.0"></div>
+    </div>
+
+    <div id="v-note" class="beat">
+      <div class="center mono grey" style="top: 585px; font-size: 26px">no air · realistic density · Klotz, Am. J. Phys. 2015</div>
+    </div>
+
+    <div id="v-end" class="beat">
+      <div class="center big" style="top: 430px; font-size: 56px">miss the edge →</div>
+      <div class="center big red" style="top: 510px; font-size: 72px">fall back forever</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":28.001,"lines":[{"id":"l01","start":0.25,"end":5.916,"words":[{"w":"If","s":0.25,"e":0.428},{"w":"you","s":0.428,"e":0.626},{"w":"jumped","s":0.626,"e":1.022},{"w":"into","s":1.022,"e":1.378},{"w":"a","s":1.378,"e":1.535},{"w":"tunnel","s":1.535,"e":1.931},{"w":"straight","s":1.931,"e":2.232},{"w":"through","s":2.232,"e":2.512},{"w":"Earth,","s":2.512,"e":2.799},{"w":"you'd","s":2.799,"e":3.018},{"w":"pop","s":3.018,"e":3.216},{"w":"out","s":3.216,"e":3.415},{"w":"the","s":3.415,"e":3.613},{"w":"other","s":3.613,"e":3.989},{"w":"side","s":3.989,"e":4.344},{"w":"in","s":4.344,"e":4.522},{"w":"just","s":4.522,"e":4.74},{"w":"thirty-eight","s":4.74,"e":5.239},{"w":"minutes.","s":5.239,"e":5.916}]},{"id":"l02","start":6.076,"end":7.753,"words":[{"w":"No","s":6.076,"e":6.248},{"w":"engine.","s":6.248,"e":6.885},{"w":"Just","s":6.885,"e":7.097},{"w":"gravity.","s":7.097,"e":7.753}]},{"id":"l03","start":7.913,"end":11.777,"words":[{"w":"First","s":7.913,"e":8.174},{"w":"you","s":8.174,"e":8.39},{"w":"fall","s":8.39,"e":8.628},{"w":"through","s":8.628,"e":8.933},{"w":"the","s":8.933,"e":9.149},{"w":"crust.","s":9.149,"e":9.544},{"w":"Then","s":9.544,"e":9.782},{"w":"the","s":9.782,"e":9.998},{"w":"mantle.","s":9.998,"e":10.564},{"w":"Faster","s":10.564,"e":10.995},{"w":"and","s":10.995,"e":11.211},{"w":"faster.","s":11.211,"e":11.777}]},{"id":"l04","start":11.937,"end":16.035,"words":[{"w":"At","s":11.937,"e":12.112},{"w":"the","s":12.112,"e":12.308},{"w":"core,","s":12.308,"e":12.705},{"w":"you're","s":12.705,"e":13.076},{"w":"flying","s":13.076,"e":13.332},{"w":"at","s":13.332,"e":13.507},{"w":"over","s":13.507,"e":13.858},{"w":"twenty-eight","s":13.858,"e":14.35},{"w":"thousand","s":14.35,"e":14.781},{"w":"kilometers","s":14.781,"e":15.522},{"w":"an","s":15.522,"e":15.698},{"w":"hour.","s":15.698,"e":16.035}]},{"id":"l05","start":16.195,"end":20.18,"words":[{"w":"Then","s":16.195,"e":16.434},{"w":"gravity","s":16.434,"e":17.04},{"w":"starts","s":17.04,"e":17.324},{"w":"pulling","s":17.324,"e":17.78},{"w":"you","s":17.78,"e":17.997},{"w":"back,","s":17.997,"e":18.288},{"w":"and","s":18.288,"e":18.505},{"w":"you","s":18.505,"e":18.722},{"w":"slow","s":18.722,"e":18.961},{"w":"down","s":18.961,"e":19.2},{"w":"all","s":19.2,"e":19.417},{"w":"the","s":19.417,"e":19.634},{"w":"way","s":19.634,"e":19.851},{"w":"up.","s":19.851,"e":20.18}]},{"id":"l06","start":20.34,"end":24.756,"words":[{"w":"On","s":20.34,"e":20.513},{"w":"the","s":20.513,"e":20.705},{"w":"other","s":20.705,"e":21.071},{"w":"side,","s":21.071,"e":21.464},{"w":"you","s":21.464,"e":21.657},{"w":"stop.","s":21.657,"e":21.989},{"w":"Right","s":21.989,"e":22.222},{"w":"at","s":22.222,"e":22.395},{"w":"the","s":22.395,"e":22.588},{"w":"surface.","s":22.588,"e":23.246},{"w":"Thirty-eight","s":23.246,"e":23.732},{"w":"minutes","s":23.732,"e":24.271},{"w":"later.","s":24.271,"e":24.756}]},{"id":"l07","start":24.916,"end":27.241,"words":[{"w":"Miss","s":24.916,"e":25.123},{"w":"the","s":25.123,"e":25.311},{"w":"edge,","s":25.311,"e":25.693},{"w":"and","s":25.693,"e":25.881},{"w":"you","s":25.881,"e":26.069},{"w":"fall","s":26.069,"e":26.276},{"w":"back.","s":26.276,"e":26.6},{"w":"Forever.","s":26.6,"e":27.241}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-earth", "v-hud", "v-note", "v-end"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // B1 hook + cross-section, both on frame 0
+      tl.set(["#v-b1", "#v-earth"], { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
+
+      // the fall: top (t0) to bottom (t1), fastest at the centre
+      const t0 = S("l03"), t1 = W("l06", "stop");
+      beat("v-hud", t0 - 0.3, S("l07"));
+      beat("v-note", t0, S("l07"));
+      tl.fromTo("#v-me", { y: 0 }, { y: 532, duration: t1 - t0, ease: "sine.inOut" }, t0);
+      const st = { p: 0 };
+      tl.fromTo(st, { p: 0 }, { p: 1, duration: t1 - t0, ease: "none", onUpdate: () => {
+        const sec = Math.round(st.p * 2291);
+        document.getElementById("v-time").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+        const v = Math.round((Math.sin(st.p * Math.PI) * 28800) / 100) * 100;
+        document.getElementById("v-speed").textContent = (st.p > 0.47 && st.p < 0.53 ? "28,000+" : v.toLocaleString("en-US"));
+      } }, t0);
+      fade("#v-lc", W("l03", "crust"));
+      fade("#v-lm", W("l03", "mantle"));
+      fade("#v-lk", W("l04", "core"));
+
+      // the ending: overshoot and fall back, forever
+      beat("v-end", S("l07"), null);
+      tl.to("#v-earth", { opacity: 0, duration: 0.3 }, TIMING.duration);
+      tl.to("#v-me", { y: 0, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 1 }, S("l07") + 0.2);
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

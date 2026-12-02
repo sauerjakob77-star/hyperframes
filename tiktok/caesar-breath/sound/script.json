@@ -1,0 +1,61 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You just breathed in a molecule from Julius Caesar's last breath."
+    },
+    {
+      "id": "l02",
+      "text": "And with your next breath, you'll probably get another one."
+    },
+    {
+      "id": "l03",
+      "text": "Here's why. One breath holds about ten thousand billion billion molecules."
+    },
+    {
+      "id": "l04",
+      "text": "When Caesar died, over two thousand years ago, his last breath escaped into the air."
+    },
+    {
+      "id": "l05",
+      "text": "Within a few years, the wind had spread it around the whole planet."
+    },
+    {
+      "id": "l06",
+      "text": "It's mixed incredibly thin. But your breath is so huge, the numbers almost cancel out. On average, about one of his molecules in every breath you take."
+    },
+    {
+      "id": "l07",
+      "text": "So take a deep breath. A little bit of history just went in."
+    }
+  ],
+  "keys": [
+    "breathed",
+    "caesar's",
+    "last",
+    "next",
+    "ten",
+    "billion",
+    "died,",
+    "two",
+    "planet.",
+    "thin.",
+    "huge,",
+    "one",
+    "history"
+  ],
+  "poses": [
+    ["l01", "You", "point"],
+    ["l02", "And", "think"],
+    ["l03", "Here's", "present"],
+    ["l03", "ten", "count"],
+    ["l04", "When", "present"],
+    ["l05", "Within", "point"],
+    ["l06", "It's", "think"],
+    ["l06", "On", "count"],
+    ["l07", "So", "thumbs"]
+  ]
+}
