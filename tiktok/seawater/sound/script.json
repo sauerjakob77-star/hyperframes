@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "Drinking seawater makes you thirstier. And if you keep going, it can kill you."
+      "text": "What happens if you drink saltwater? It makes you thirstier. And if you keep going, it can kill you."
     },
     {
       "id": "l02",
@@ -55,6 +55,7 @@
     "don't."
   ],
   "poses": [
+    ["l01", "What", "think"],
     ["l07", "The", "think"],
     ["l07", "Until", "stop"],
     ["l08", "Seabirds", "present"],

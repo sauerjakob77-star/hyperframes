@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "That green spot on your bread? It's only the tip. The rest is already hiding inside."
+      "text": "What really happens when your bread gets moldy? That green spot is only the tip. The rest is already hiding inside."
     },
     {
       "id": "l02",
@@ -55,6 +55,7 @@
     "send"
   ],
   "poses": [
+    ["l01", "What", "think"],
     ["l07", "Hard", "count"],
     ["l07", "Bread", "stop"],
     ["l08", "Send", "thumbs"]
