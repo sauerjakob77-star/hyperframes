@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "If you jumped into a tunnel straight through Earth, you'd pop out the other side in just thirty-eight minutes."
+      "text": "Thirty-eight minutes. That's how long it takes to fall straight through the Earth, and pop out the other side."
     },
     {
       "id": "l02",
@@ -48,7 +48,7 @@
     "forever."
   ],
   "poses": [
-    ["l01", "If", "point"],
+    ["l01", "Thirty-eight", "point"],
     ["l02", "No", "stop"],
     ["l03", "First", "present"],
     ["l04", "At", "point"],

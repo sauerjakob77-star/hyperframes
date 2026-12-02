@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "All the gold humans have ever mined, in all of history, would fit in one single cube. About twenty-two meters wide."
+      "text": "One cube. All the gold humans have ever mined, in all of history, fits inside it. About twenty-two meters wide."
     },
     {
       "id": "l02",
@@ -44,8 +44,7 @@
     "debris."
   ],
   "poses": [
-    ["l01", "All", "point"],
-    ["l01", "About", "count"],
+    ["l01", "One", "point"],
     ["l02", "That's", "present"],
     ["l03", "Over", "count"],
     ["l04", "Or", "present"],

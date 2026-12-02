@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "If Earth's whole history were one day, your entire life would last one and a half milliseconds."
+      "text": "One and a half milliseconds. That's your whole life, if Earth's history were a single day."
     },
     {
       "id": "l02",
@@ -52,7 +52,7 @@
     "milliseconds."
   ],
   "poses": [
-    ["l01", "If", "point"],
+    ["l01", "One", "point"],
     ["l02", "Let's", "present"],
     ["l03", "Around", "count"],
     ["l04", "Then", "shrug"],

@@ -73,17 +73,14 @@
   <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
 
     <div id="v-b1" class="beat">
-      <div class="center big" style="top: 460px; line-height: 1.12">
-        <div style="font-size: 54px" class="grey">YOU JUST BREATHED IN</div>
-        <div style="font-size: 76px" class="yellow">CAESAR'S</div>
-        <div style="font-size: 76px">LAST BREATH</div>
-      </div>
+      <div id="v-sub" class="center mono grey" style="top: 430px; font-size: 40px">you just breathed in</div>
+      <div id="v-big" class="center big" style="top: 480px; line-height: 1"><div class="yellow" style="font-size: 130px">CAESAR'S</div><div style="font-size: 88px; margin-top: 8px">LAST BREATH</div></div>
       <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
-        <g transform="translate(540 870)"><ellipse cx="-41" cy="113" rx="26" ry="11" fill="#39d98a" transform="rotate(170 -41 113)" /><ellipse cx="-77" cy="92" rx="26" ry="11" fill="#39d98a" transform="rotate(190 -77 92)" /><ellipse cx="-104" cy="60" rx="26" ry="11" fill="#39d98a" transform="rotate(210 -104 60)" /><ellipse cx="-118" cy="21" rx="26" ry="11" fill="#39d98a" transform="rotate(230 -118 21)" /><ellipse cx="-118" cy="-21" rx="26" ry="11" fill="#39d98a" transform="rotate(250 -118 -21)" /><ellipse cx="-104" cy="-60" rx="26" ry="11" fill="#39d98a" transform="rotate(270 -104 -60)" /><ellipse cx="-77" cy="-92" rx="26" ry="11" fill="#39d98a" transform="rotate(290 -77 -92)" /><ellipse cx="41" cy="-113" rx="26" ry="11" fill="#39d98a" transform="rotate(-10 41 -113)" /><ellipse cx="77" cy="-92" rx="26" ry="11" fill="#39d98a" transform="rotate(10 77 -92)" /><ellipse cx="104" cy="-60" rx="26" ry="11" fill="#39d98a" transform="rotate(30 104 -60)" /><ellipse cx="118" cy="-21" rx="26" ry="11" fill="#39d98a" transform="rotate(50 118 -21)" /><ellipse cx="118" cy="21" rx="26" ry="11" fill="#39d98a" transform="rotate(70 118 21)" /><ellipse cx="104" cy="60" rx="26" ry="11" fill="#39d98a" transform="rotate(90 104 60)" /><ellipse cx="77" cy="92" rx="26" ry="11" fill="#39d98a" transform="rotate(110 77 92)" /><ellipse cx="41" cy="113" rx="26" ry="11" fill="#39d98a" transform="rotate(130 41 113)" />
+        <g transform="translate(540 900)"><ellipse cx="-41" cy="113" rx="26" ry="11" fill="#39d98a" transform="rotate(170 -41 113)" /><ellipse cx="-77" cy="92" rx="26" ry="11" fill="#39d98a" transform="rotate(190 -77 92)" /><ellipse cx="-104" cy="60" rx="26" ry="11" fill="#39d98a" transform="rotate(210 -104 60)" /><ellipse cx="-118" cy="21" rx="26" ry="11" fill="#39d98a" transform="rotate(230 -118 21)" /><ellipse cx="-118" cy="-21" rx="26" ry="11" fill="#39d98a" transform="rotate(250 -118 -21)" /><ellipse cx="-104" cy="-60" rx="26" ry="11" fill="#39d98a" transform="rotate(270 -104 -60)" /><ellipse cx="-77" cy="-92" rx="26" ry="11" fill="#39d98a" transform="rotate(290 -77 -92)" /><ellipse cx="41" cy="-113" rx="26" ry="11" fill="#39d98a" transform="rotate(-10 41 -113)" /><ellipse cx="77" cy="-92" rx="26" ry="11" fill="#39d98a" transform="rotate(10 77 -92)" /><ellipse cx="104" cy="-60" rx="26" ry="11" fill="#39d98a" transform="rotate(30 104 -60)" /><ellipse cx="118" cy="-21" rx="26" ry="11" fill="#39d98a" transform="rotate(50 118 -21)" /><ellipse cx="118" cy="21" rx="26" ry="11" fill="#39d98a" transform="rotate(70 118 21)" /><ellipse cx="104" cy="60" rx="26" ry="11" fill="#39d98a" transform="rotate(90 104 60)" /><ellipse cx="77" cy="92" rx="26" ry="11" fill="#39d98a" transform="rotate(110 77 92)" /><ellipse cx="41" cy="113" rx="26" ry="11" fill="#39d98a" transform="rotate(130 41 113)" />
           <g id="v-mol"><circle r="34" fill="#35d0ff" opacity="0.25" /><circle r="16" fill="#35d0ff" /></g>
         </g>
       </svg>
-      <div id="v-next" class="center mono cyan" style="top: 1030px; font-size: 40px; opacity: 0">next breath: probably another one</div>
+      <div id="v-next" class="center mono cyan" style="top: 1070px; font-size: 40px; opacity: 0">next breath: probably another one</div>
     </div>
 
     <div id="v-b2" class="beat">
@@ -150,6 +147,8 @@
 
       // B1 hook on frame 0
       tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.fromTo("#v-big", { scale: 1.15 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, 0);
+      tl.fromTo("#v-sub", { y: -20, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
       tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
       tl.fromTo("#v-mol", { scale: 0.8, svgOrigin: "0 0" }, { scale: 1.25, svgOrigin: "0 0", duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
       fade("#v-next", W("l02", "next"));

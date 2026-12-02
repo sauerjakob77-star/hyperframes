@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "By the end of this video, your body will have made fifty million new red blood cells."
+      "text": "Fifty million. That's how many new red blood cells your body makes before this video ends."
     },
     {
       "id": "l02",
@@ -44,7 +44,7 @@
     "new."
   ],
   "poses": [
-    ["l01", "By", "point"],
+    ["l01", "Fifty", "point"],
     ["l02", "Watch", "point"],
     ["l02", "That's", "count"],
     ["l03", "They're", "present"],

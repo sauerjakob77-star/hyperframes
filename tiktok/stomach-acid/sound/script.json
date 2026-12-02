@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "Your stomach is full of acid strong enough to eat through a razor blade."
+      "text": "Razor blades. Your stomach acid is strong enough to eat through them."
     },
     {
       "id": "l02",
@@ -48,7 +48,7 @@
     "survive"
   ],
   "poses": [
-    ["l01", "Your", "point"],
+    ["l01", "Razor", "point"],
     ["l02", "In", "present"],
     ["l02", "over", "count"],
     ["l03", "Its", "present"],

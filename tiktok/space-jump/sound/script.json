@@ -5,7 +5,7 @@
   "lines": [
     {
       "id": "l01",
-      "text": "This man jumped from the edge of space, and broke the speed of sound, with nothing but his body."
+      "text": "Faster than sound, with no plane. Just his body. This man jumped from the edge of space."
     },
     {
       "id": "l02",
@@ -48,8 +48,7 @@
     "first"
   ],
   "poses": [
-    ["l01", "This", "point"],
-    ["l01", "with", "stop"],
+    ["l01", "Faster", "point"],
     ["l02", "In", "present"],
     ["l03", "Up", "think"],
     ["l04", "After", "count"],
