@@ -1,0 +1,216 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 hook, visible from frame 0 -->
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 470px; line-height: 1.1">
+        <div style="font-size: 70px" class="cyan">THIS TEASPOON</div>
+        <div style="font-size: 46px" class="grey">weighs more than</div>
+        <div style="font-size: 62px" class="yellow">EVERY HUMAN ON EARTH</div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="528" y="830" width="24" height="230" fill="#555" />
+        <rect x="440" y="1050" width="200" height="20" rx="8" fill="#555" />
+        <g transform="translate(540 830)">
+          <g id="v-a-beam"><rect x="-270" y="-8" width="540" height="16" rx="8" fill="#8a8a8a" /></g>
+          <circle r="16" fill="#bbb" />
+        </g>
+        <g transform="translate(280 830)"><g id="v-a-lp">
+          <line x1="0" y1="0" x2="-60" y2="110" stroke="#777" stroke-width="3" /><line x1="0" y1="0" x2="60" y2="110" stroke="#777" stroke-width="3" />
+          <path d="M-90,110 Q0,150 90,110 Z" fill="#666" />
+          <g transform="translate(0 112)"><g id="v-a-sp"><ellipse cx="0" cy="-26" rx="46" ry="22" fill="#9ad8ff" stroke="#1b1b1b" stroke-width="4" /><ellipse cx="0" cy="-30" rx="30" ry="10" fill="#e8f7ff" opacity="0.9" /><rect x="40" y="-34" width="110" height="12" rx="6" fill="#bfc7cf" stroke="#1b1b1b" stroke-width="3" transform="rotate(-14 40 -28)" /></g></g>
+        </g></g>
+        <g transform="translate(800 830)"><g id="v-a-rp">
+          <line x1="0" y1="0" x2="-60" y2="110" stroke="#777" stroke-width="3" /><line x1="0" y1="0" x2="60" y2="110" stroke="#777" stroke-width="3" />
+          <path d="M-90,110 Q0,150 90,110 Z" fill="#666" />
+          <g transform="translate(0 112)"><g transform="translate(-64 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#ff5a52" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(-32 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#39d98a" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(0 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#35d0ff" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(32 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#ffd23f" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(64 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#c58cff" stroke="#1b1b1b" stroke-width="3" /></g></g>
+        </g></g>
+      </svg>
+    </div>
+
+    <!-- B2 what's inside: a glowing spoon -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(470 860)"><g id="v-bigspoon">
+          <circle cx="0" cy="-68" r="170" fill="#35d0ff" opacity="0.12" /><circle cx="0" cy="-68" r="130" fill="#35d0ff" opacity="0.12" />
+          <g transform="scale(2.6)"><g id="v-sp2"><ellipse cx="0" cy="-26" rx="46" ry="22" fill="#9ad8ff" stroke="#1b1b1b" stroke-width="4" /><ellipse cx="0" cy="-30" rx="30" ry="10" fill="#e8f7ff" opacity="0.9" /><rect x="40" y="-34" width="110" height="12" rx="6" fill="#bfc7cf" stroke="#1b1b1b" stroke-width="3" transform="rotate(-14 40 -28)" /></g></g>
+        </g></g>
+      </svg>
+      <div id="v-ns" class="center big" style="top: 1010px; font-size: 54px; opacity: 0"><span class="cyan">neutron star</span> <span class="grey">matter</span></div>
+      <div id="v-dead" class="center mono grey" style="top: 1090px; font-size: 32px; opacity: 0">the crushed core of a dead star</div>
+    </div>
+
+    <!-- B3 a Sun's mass squeezed to city size -->
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle id="v-star" cx="540" cy="820" r="220" fill="#ffd23f" stroke="#ff9a1a" stroke-width="6" />
+        <circle id="v-core" cx="540" cy="820" r="14" fill="#9ad8ff" opacity="0" />
+      </svg>
+      <div class="center mono grey" style="top: 500px; font-size: 34px">more mass than <span class="yellow">our Sun</span> …</div>
+      <div id="v-city" class="center big" style="top: 1080px; font-size: 54px; opacity: 0">… <span class="cyan">~20 km</span> wide<br /><span class="grey" style="font-size: 36px">the size of a city</span></div>
+    </div>
+
+    <!-- B4 the weights -->
+    <div id="v-b4" class="beat">
+      <div style="position: absolute; left: 110px; right: 110px; top: 560px">
+        <div class="mono" style="font-size: 36px"><span class="cyan">1 teaspoon</span> <span class="yellow" style="float: right">≈ 1,000,000,000 t</span></div>
+        <div style="margin-top: 14px; height: 70px; background: #151515; border-radius: 16px; overflow: hidden"><div id="v-bs" style="width: 100%; height: 100%; background: #35d0ff; transform-origin: left center"></div></div>
+        <div id="v-hrow" style="opacity: 0">
+          <div class="mono" style="font-size: 36px; margin-top: 80px">all 8 billion humans <span class="yellow" style="float: right">≈ 400,000,000 t</span></div>
+          <div style="margin-top: 14px; height: 70px; background: #151515; border-radius: 16px; overflow: hidden"><div id="v-bh" style="width: 40%; height: 100%; background: #ffd23f; transform-origin: left center"></div></div>
+        </div>
+      </div>
+      <div class="src" style="top: 1110px">estimates: Live Science · Science News · Scientific American</div>
+    </div>
+
+    <!-- B5 back to the scale -->
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 520px; font-size: 64px"><span class="cyan">1 spoon</span> <span class="red">&gt;</span> <span class="yellow">all of us</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="528" y="830" width="24" height="230" fill="#555" />
+        <rect x="440" y="1050" width="200" height="20" rx="8" fill="#555" />
+        <g transform="translate(540 830)">
+          <g id="v-z-beam"><rect x="-270" y="-8" width="540" height="16" rx="8" fill="#8a8a8a" /></g>
+          <circle r="16" fill="#bbb" />
+        </g>
+        <g transform="translate(280 830)"><g id="v-z-lp">
+          <line x1="0" y1="0" x2="-60" y2="110" stroke="#777" stroke-width="3" /><line x1="0" y1="0" x2="60" y2="110" stroke="#777" stroke-width="3" />
+          <path d="M-90,110 Q0,150 90,110 Z" fill="#666" />
+          <g transform="translate(0 112)"><g id="v-z-sp"><ellipse cx="0" cy="-26" rx="46" ry="22" fill="#9ad8ff" stroke="#1b1b1b" stroke-width="4" /><ellipse cx="0" cy="-30" rx="30" ry="10" fill="#e8f7ff" opacity="0.9" /><rect x="40" y="-34" width="110" height="12" rx="6" fill="#bfc7cf" stroke="#1b1b1b" stroke-width="3" transform="rotate(-14 40 -28)" /></g></g>
+        </g></g>
+        <g transform="translate(800 830)"><g id="v-z-rp">
+          <line x1="0" y1="0" x2="-60" y2="110" stroke="#777" stroke-width="3" /><line x1="0" y1="0" x2="60" y2="110" stroke="#777" stroke-width="3" />
+          <path d="M-90,110 Q0,150 90,110 Z" fill="#666" />
+          <g transform="translate(0 112)"><g transform="translate(-64 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#ff5a52" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(-32 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#39d98a" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(0 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#35d0ff" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(32 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#ffd23f" stroke="#1b1b1b" stroke-width="3" /></g><g transform="translate(64 -6)"><circle cx="0" cy="-58" r="13" fill="#d9a27a" stroke="#1b1b1b" stroke-width="3" /><path d="M-15,-6 Q-15,-42 0,-42 Q15,-42 15,-6 Z" fill="#c58cff" stroke="#1b1b1b" stroke-width="3" /></g></g>
+        </g></g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":29.135,"lines":[{"id":"l01","start":0.25,"end":3.996,"words":[{"w":"This","s":0.25,"e":0.477},{"w":"teaspoon","s":0.477,"e":0.93},{"w":"weighs","s":0.93,"e":1.199},{"w":"more","s":1.199,"e":1.567},{"w":"than","s":1.567,"e":1.794},{"w":"every","s":1.794,"e":2.325},{"w":"human","s":2.325,"e":2.714},{"w":"on","s":2.714,"e":2.898},{"w":"Earth.","s":2.898,"e":3.274},{"w":"Combined.","s":3.274,"e":3.996}]},{"id":"l02","start":4.156,"end":6.876,"words":[{"w":"Not","s":4.156,"e":4.342},{"w":"because","s":4.342,"e":4.862},{"w":"it's","s":4.862,"e":5.048},{"w":"big.","s":5.048,"e":5.349},{"w":"Because","s":5.349,"e":5.869},{"w":"of","s":5.869,"e":6.036},{"w":"what's","s":6.036,"e":6.26},{"w":"inside.","s":6.26,"e":6.876}]},{"id":"l03","start":7.036,"end":11.437,"words":[{"w":"It's","s":7.036,"e":7.244},{"w":"filled","s":7.244,"e":7.658},{"w":"with","s":7.658,"e":7.887},{"w":"matter","s":7.887,"e":8.301},{"w":"from","s":8.301,"e":8.53},{"w":"a","s":8.53,"e":8.694},{"w":"neutron","s":8.694,"e":9.13},{"w":"star.","s":9.13,"e":9.487},{"w":"The","s":9.487,"e":9.694},{"w":"crushed","s":9.694,"e":10.13},{"w":"core","s":10.13,"e":10.501},{"w":"of","s":10.501,"e":10.687},{"w":"a","s":10.687,"e":10.852},{"w":"dead","s":10.852,"e":11.08},{"w":"star.","s":11.08,"e":11.437}]},{"id":"l04","start":11.597,"end":18.085,"words":[{"w":"More","s":11.597,"e":11.972},{"w":"mass","s":11.972,"e":12.203},{"w":"than","s":12.203,"e":12.434},{"w":"our","s":12.434,"e":12.643},{"w":"whole","s":12.643,"e":13.039},{"w":"Sun,","s":13.039,"e":13.299},{"w":"squeezed","s":13.299,"e":13.76},{"w":"into","s":13.76,"e":14.135},{"w":"a","s":14.135,"e":14.3},{"w":"ball","s":14.3,"e":14.531},{"w":"about","s":14.531,"e":14.928},{"w":"twenty","s":14.928,"e":15.346},{"w":"kilometers","s":15.346,"e":16.138},{"w":"wide.","s":16.138,"e":16.643},{"w":"The","s":16.643,"e":16.852},{"w":"size","s":16.852,"e":17.227},{"w":"of","s":17.227,"e":17.414},{"w":"a","s":17.414,"e":17.58},{"w":"city.","s":17.58,"e":18.085}]},{"id":"l05","start":18.245,"end":21.438,"words":[{"w":"So","s":18.245,"e":18.428},{"w":"dense","s":18.428,"e":18.816},{"w":"that","s":18.816,"e":19.041},{"w":"one","s":19.041,"e":19.386},{"w":"teaspoon","s":19.386,"e":19.838},{"w":"weighs","s":19.838,"e":20.105},{"w":"about","s":20.105,"e":20.493},{"w":"a","s":20.493,"e":20.655},{"w":"billion","s":20.655,"e":21.085},{"w":"tons.","s":21.085,"e":21.438}]},{"id":"l06","start":21.598,"end":26.217,"words":[{"w":"All","s":21.598,"e":21.822},{"w":"eight","s":21.822,"e":22.094},{"w":"billion","s":22.094,"e":22.566},{"w":"humans","s":22.566,"e":23.016},{"w":"together?","s":23.016,"e":23.807},{"w":"Only","s":23.807,"e":24.21},{"w":"about","s":24.21,"e":24.636},{"w":"four","s":24.636,"e":24.884},{"w":"hundred","s":24.884,"e":25.357},{"w":"million","s":25.357,"e":25.83},{"w":"tons.","s":25.83,"e":26.217}]},{"id":"l07","start":26.377,"end":28.375,"words":[{"w":"One","s":26.377,"e":26.71},{"w":"spoon.","s":26.71,"e":27.07},{"w":"Heavier","s":27.07,"e":27.485},{"w":"than","s":27.485,"e":27.702},{"w":"all","s":27.702,"e":27.899},{"w":"of","s":27.899,"e":28.076},{"w":"us.","s":28.076,"e":28.375}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+
+      const tl = gsap.timeline({ paused: true });
+      ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      // the scale drops to the spoon side: beam tilts, left pan sinks, right pan rises
+      function tip(p, t, d) {
+        tl.fromTo("#" + p + "-beam", { rotation: 0, svgOrigin: "0 0" }, { rotation: -9, svgOrigin: "0 0", duration: d, ease: "bounce.out" }, t);
+        tl.fromTo("#" + p + "-lp", { y: 0 }, { y: 41, duration: d, ease: "bounce.out" }, t);
+        tl.fromTo("#" + p + "-rp", { y: 0 }, { y: -41, duration: d, ease: "bounce.out" }, t);
+      }
+
+      // B1 hook: on screen from frame 0, the scale slams down on "weighs"
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      tip("v-a", W("l01", "weighs"), 0.9);
+
+      // B2 inside the spoon
+      beat("v-b2", S("l02"), S("l04"));
+      tl.fromTo("#v-bigspoon", { scale: 0.7, svgOrigin: "0 -68" }, { scale: 1, svgOrigin: "0 -68", duration: 0.6, ease: "back.out(1.6)" }, S("l02"));
+      pop("#v-ns", W("l03", "neutron"));
+      tl.fromTo("#v-dead", { opacity: 0 }, { opacity: 1, duration: 0.3 }, W("l03", "crushed"));
+
+      // B3 the star collapses to a city-sized dot
+      beat("v-b3", S("l04"), S("l05"));
+      tl.to("#v-star", { attr: { r: 14 }, duration: 1.0, ease: "power4.in" }, W("l04", "squeezed"));
+      tl.to("#v-star", { opacity: 0, duration: 0.1 }, W("l04", "squeezed") + 1.0);
+      tl.fromTo("#v-core", { opacity: 0 }, { opacity: 1, duration: 0.1 }, W("l04", "squeezed") + 0.95);
+      pop("#v-city", W("l04", "twenty"));
+
+      // B4 weights
+      beat("v-b4", S("l05"), S("l07"));
+      tl.fromTo("#v-bs", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power2.out" }, W("l05", "billion"));
+      tl.fromTo("#v-hrow", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.35 }, S("l06"));
+      tl.fromTo("#v-bh", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power2.out" }, W("l06", "four"));
+
+      // B5 back to the scale (holds)
+      beat("v-b5", S("l07"), null);
+      tip("v-z", W("l07", "Heavier"), 0.9);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>
