@@ -5,59 +5,62 @@
   "lines": [
     {
       "id": "l01",
-      "text": "What really happens when your bread gets moldy? That green spot is only the tip. The rest is already hiding inside."
+      "text": "Your bread just got moldy. One small green spot. Here's what's happening inside it right now."
     },
     {
       "id": "l02",
-      "text": "Most people just cut it off. Big mistake."
+      "text": "First, a single mold spore lands on the bread. It's invisible, and it floats everywhere in the air."
     },
     {
       "id": "l03",
-      "text": "Mold is a fungus. What you see are its spores. Underneath, it grows thin root threads."
+      "text": "Then it starts to grow. Thin root threads push down into the soft, airy bread."
     },
     {
       "id": "l04",
-      "text": "In soft, airy bread, those threads spread deep. Through the whole slice. Sometimes through the whole loaf."
+      "text": "A few days later, you finally see the spot. That fuzzy part is what makes new spores."
     },
     {
       "id": "l05",
-      "text": "Some molds also make toxins, called mycotoxins. And bacteria can grow right along with them."
+      "text": "But underneath, the threads have already spread. Through the whole slice. Sometimes through the whole loaf."
     },
     {
       "id": "l06",
-      "text": "That's why food safety experts say moldy bread goes in the trash. Not just the spot."
+      "text": "Some molds also make toxins, called mycotoxins. And bacteria can grow right along with them."
     },
     {
       "id": "l07",
-      "text": "Hard cheese or a carrot? Cut away about an inch around the mold. Bread? Never."
+      "text": "So cutting off the spot doesn't help. Food safety experts say moldy bread goes in the trash."
     },
     {
       "id": "l08",
-      "text": "Send this to the person who still scrapes the mold off."
+      "text": "Hard cheese or a carrot? Cut away about an inch. Bread? Never. Send this to the person who still scrapes it off."
     }
   ],
   "keys": [
-    "green",
-    "tip.",
-    "hiding",
-    "cut",
-    "mistake.",
-    "fungus.",
-    "spores.",
+    "moldy.",
+    "spot.",
+    "inside",
+    "spore",
+    "invisible,",
+    "air.",
+    "grow.",
     "root",
-    "deep.",
+    "see",
+    "spores.",
+    "underneath,",
     "whole",
     "toxins,",
     "bacteria",
+    "doesn't",
     "trash.",
-    "inch",
-    "never.",
-    "send"
+    "inch.",
+    "never."
   ],
   "poses": [
-    ["l01", "What", "think"],
-    ["l07", "Hard", "count"],
-    ["l07", "Bread", "stop"],
+    ["l01", "Your", "point"],
+    ["l01", "Here's", "think"],
+    ["l08", "Hard", "count"],
+    ["l08", "Bread", "stop"],
     ["l08", "Send", "thumbs"]
   ]
 }

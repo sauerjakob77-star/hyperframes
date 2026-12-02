@@ -13,26 +13,7 @@ t = np.arange(n) / SR
 rng = np.random.default_rng(7)
 out = np.zeros(n)
 
-# whoosh: noise swept upward over 0.0-0.35 s, then the impact at 0.30 s
-w = int(0.35 * SR)
-noise = rng.standard_normal(w)
-env = np.sin(np.linspace(0, np.pi, w)) ** 2
-# crude rising band-pass: difference of two moving averages that shorten over time
-whoosh = np.zeros(w)
-for i in range(w):
-    k = int(40 - 35 * i / w) + 2
-    a = noise[max(0, i - k):i + 1].mean()
-    b = noise[max(0, i - 2 * k):i + 1].mean()
-    whoosh[i] = a - b
-whoosh = whoosh / (np.abs(whoosh).max() + 1e-9) * env * 0.55
-out[:w] += whoosh
-
-i0 = int(0.30 * SR)
-L = int(0.9 * SR)
-tt = np.arange(L) / SR
-boom = np.sin(2 * np.pi * (55 + 60 * np.exp(-tt * 18)) * tt) * np.exp(-tt * 5.5) * 0.9
-click = rng.standard_normal(L) * np.exp(-tt * 60) * 0.25
-out[i0:i0 + L] += (boom + click)[: n - i0]
+# (no opening whoosh/boom: the film starts straight into the story)
 
 # music bed: soft minor pad (A2 E3 A3 C4) with slow swell and a gentle 100 bpm pulse
 pad = np.zeros(n)
@@ -43,7 +24,7 @@ beat = 60 / 100
 ph = (t % beat) / beat
 pulse = np.sin(2 * np.pi * 70 * t) * np.exp(-ph * 9) * 0.6
 bed = (pad / 4 + pulse) * 0.055
-fade_in = np.clip((t - 0.25) / 1.2, 0, 1)
+fade_in = np.clip(t / 1.5, 0, 1)
 fade_out = np.clip((dur - t) / 1.5, 0, 1)
 out += bed * fade_in * fade_out
 
