@@ -1,0 +1,167 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 420px; line-height: 1.12">
+        <div style="font-size: 52px" class="grey">STACK EVERY HUMAN</div>
+        <div style="font-size: 70px">= <span class="cyan">30 MOONS</span> HIGH</div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="540" cy="1120" r="90" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="4" />
+        <line id="v-hl" x1="540" y1="1030" x2="540" y2="660" stroke="#35d0ff" stroke-width="10" stroke-linecap="round" />
+        <circle cx="540" cy="640" r="40" fill="#cfcfcf" stroke="#1b1b1b" stroke-width="4" />
+      </svg>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 1110)"><g id="v-m1" opacity="0"><g transform="translate(0 0) scale(2.2)"><circle cx="0" cy="-86" r="16" fill="#35d0ff" /><path d="M-18,-66 L18,-66 L22,-20 L10,-20 L10,0 L-10,0 L-10,-20 L-22,-20 Z" fill="#35d0ff" /></g></g><g id="v-m2" opacity="0"><rect x="-35.0" y="-380" width="70" height="380" fill="#123a4a" stroke="#35d0ff" stroke-width="3" /><line x1="-35.0" y1="-34" x2="35.0" y2="-34" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-68" x2="35.0" y2="-68" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-102" x2="35.0" y2="-102" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-136" x2="35.0" y2="-136" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-170" x2="35.0" y2="-170" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-204" x2="35.0" y2="-204" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-238" x2="35.0" y2="-238" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-272" x2="35.0" y2="-272" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-306" x2="35.0" y2="-306" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-340" x2="35.0" y2="-340" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><g transform="translate(150 0)"><polygon points="-22,0 22,0 6,-190 0,-210 -6,-190" fill="#9aa4b2" /><text x="0" y="40" text-anchor="middle" font-family="JetBrains Mono" font-size="24" fill="#9aa">tallest building</text></g></g><g id="v-m3" opacity="0"><rect x="-35.0" y="-380" width="70" height="380" fill="#123a4a" stroke="#35d0ff" stroke-width="3" /><line x1="-35.0" y1="-34" x2="35.0" y2="-34" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-68" x2="35.0" y2="-68" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-102" x2="35.0" y2="-102" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-136" x2="35.0" y2="-136" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-170" x2="35.0" y2="-170" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-204" x2="35.0" y2="-204" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-238" x2="35.0" y2="-238" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-272" x2="35.0" y2="-272" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-306" x2="35.0" y2="-306" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-35.0" y1="-340" x2="35.0" y2="-340" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><g transform="translate(170 0)"><polygon points="-120,0 0,-220 120,0" fill="#7d8a99" /><polygon points="-30,-165 0,-220 30,-165" fill="#fff" /><text x="0" y="40" text-anchor="middle" font-family="JetBrains Mono" font-size="24" fill="#9aa">Everest</text></g></g><g id="v-m4" opacity="0"><path d="M-420,0 Q0,-60 420,0 L420,60 L-420,60 Z" fill="#2f7cf6" /><line x1="-420" y1="-260" x2="420" y2="-260" stroke="#ffd23f" stroke-width="3" stroke-dasharray="12 10" /><text x="140" y="-275" font-family="JetBrains Mono" font-size="26" fill="#ffd23f">space · 100 km</text><g transform="translate(0 -30)"><rect x="-15.0" y="-360" width="30" height="360" fill="#123a4a" stroke="#35d0ff" stroke-width="3" /><line x1="-15.0" y1="-34" x2="15.0" y2="-34" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-68" x2="15.0" y2="-68" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-102" x2="15.0" y2="-102" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-136" x2="15.0" y2="-136" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-170" x2="15.0" y2="-170" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-204" x2="15.0" y2="-204" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-238" x2="15.0" y2="-238" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-272" x2="15.0" y2="-272" stroke="#35d0ff" stroke-width="2" opacity="0.5" /><line x1="-15.0" y1="-306" x2="15.0" y2="-306" stroke="#35d0ff" stroke-width="2" opacity="0.5" /></g></g><g id="v-m5" opacity="0"><circle cx="0" cy="40" r="70" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="4" /><circle cx="0" cy="-390" r="44" fill="#cfcfcf" stroke="#1b1b1b" stroke-width="4" /><line x1="0" y1="-30" x2="0" y2="-346" stroke="#35d0ff" stroke-width="8" /></g></g>
+      </svg>
+      <div class="hud" id="v-h1"><span class="big" style="font-size: 50px">1 <span class="grey" style="font-size: 30px">person</span></span><span class="big cyan" style="float: right; font-size: 52px">1.5 m</span></div>
+      <div class="hud" id="v-h2"><span class="big" style="font-size: 50px">1,000 <span class="grey" style="font-size: 30px">people</span></span><span class="big cyan" style="float: right; font-size: 52px">1.5 km</span></div>
+      <div class="hud" id="v-h3"><span class="big" style="font-size: 50px">10,000 <span class="grey" style="font-size: 30px">people</span></span><span class="big cyan" style="float: right; font-size: 52px">15 km</span></div>
+      <div class="hud" id="v-h4"><span class="big" style="font-size: 50px">100,000 <span class="grey" style="font-size: 30px">people</span></span><span class="big cyan" style="float: right; font-size: 52px">150 km</span></div>
+      <div class="hud" id="v-h5"><span class="big" style="font-size: 50px">260 million <span class="grey" style="font-size: 30px">people</span></span><span class="big cyan" style="float: right; font-size: 52px">Moon</span></div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <div class="center big" style="top: 470px; font-size: 52px">8 billion people <span class="grey">≈</span> <span class="cyan">12,000,000 km</span></div>
+      <div class="center mono grey" style="top: 550px; font-size: 32px">Moon distances</div>
+      <div class="center big yellow" style="top: 600px; font-size: 120px">× <span id="v-x">0</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0"><circle id="v-md0" cx="150" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md1" cx="261" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md2" cx="372" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md3" cx="483" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md4" cx="594" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md5" cx="705" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md6" cx="816" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md7" cx="927" cy="820" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md8" cx="150" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md9" cx="261" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md10" cx="372" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md11" cx="483" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md12" cx="594" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md13" cx="705" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md14" cx="816" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md15" cx="927" cy="900" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md16" cx="150" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md17" cx="261" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md18" cx="372" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md19" cx="483" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md20" cx="594" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md21" cx="705" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md22" cx="816" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md23" cx="927" cy="980" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md24" cx="150" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md25" cx="261" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md26" cx="372" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md27" cx="483" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md28" cx="594" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md29" cx="705" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /><circle id="v-md30" cx="816" cy="1060" r="26" fill="#cfcfcf" opacity="0.12" /></svg>
+      <div class="src" style="top: 1160px">~1.5 m average incl. children · Moon ≈ 384,400 km</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="center big" style="top: 620px; font-size: 60px; line-height: 1.3">all of humanity<br />one tower<br /><span class="cyan" style="font-size: 76px">30 Moons high</span></div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":31.288,"lines":[{"id":"l01","start":0.25,"end":5.437,"words":[{"w":"Stack","s":0.25,"e":0.514},{"w":"every","s":0.514,"e":1.079},{"w":"human","s":1.079,"e":1.494},{"w":"on","s":1.494,"e":1.69},{"w":"Earth,","s":1.69,"e":2.007},{"w":"head","s":2.007,"e":2.248},{"w":"to","s":2.248,"e":2.444},{"w":"toe,","s":2.444,"e":2.715},{"w":"and","s":2.715,"e":2.934},{"w":"you'd","s":2.934,"e":3.175},{"w":"reach","s":3.175,"e":3.439},{"w":"the","s":3.439,"e":3.657},{"w":"Moon.","s":3.657,"e":4.034},{"w":"About","s":4.034,"e":4.449},{"w":"thirty","s":4.449,"e":4.886},{"w":"times.","s":4.886,"e":5.437}]},{"id":"l02","start":5.597,"end":9.833,"words":[{"w":"Let's","s":5.597,"e":5.828},{"w":"build","s":5.828,"e":6.082},{"w":"it.","s":6.082,"e":6.4},{"w":"One","s":6.4,"e":6.755},{"w":"person:","s":6.755,"e":7.175},{"w":"about","s":7.175,"e":7.574},{"w":"one","s":7.574,"e":7.929},{"w":"and","s":7.929,"e":8.139},{"w":"a","s":8.139,"e":8.305},{"w":"half","s":8.305,"e":8.537},{"w":"meters,","s":8.537,"e":9.008},{"w":"counting","s":9.008,"e":9.471},{"w":"kids.","s":9.471,"e":9.833}]},{"id":"l03","start":9.993,"end":13.59,"words":[{"w":"A","s":9.993,"e":10.16},{"w":"thousand","s":10.16,"e":10.623},{"w":"people:","s":10.623,"e":11.043},{"w":"taller","s":11.043,"e":11.462},{"w":"than","s":11.462,"e":11.694},{"w":"the","s":11.694,"e":11.904},{"w":"tallest","s":11.904,"e":12.345},{"w":"building","s":12.345,"e":12.809},{"w":"in","s":12.809,"e":12.997},{"w":"the","s":12.997,"e":13.207},{"w":"world.","s":13.207,"e":13.59}]},{"id":"l04","start":13.75,"end":16.105,"words":[{"w":"Ten","s":13.75,"e":13.966},{"w":"thousand:","s":13.966,"e":14.441},{"w":"higher","s":14.441,"e":14.872},{"w":"than","s":14.872,"e":15.11},{"w":"Mount","s":15.11,"e":15.37},{"w":"Everest.","s":15.37,"e":16.105}]},{"id":"l05","start":16.265,"end":18.405,"words":[{"w":"A","s":16.265,"e":16.428},{"w":"hundred","s":16.428,"e":16.86},{"w":"thousand:","s":16.86,"e":17.314},{"w":"you're","s":17.314,"e":17.703},{"w":"in","s":17.703,"e":17.888},{"w":"space.","s":17.888,"e":18.405}]},{"id":"l06","start":18.565,"end":22.134,"words":[{"w":"About","s":18.565,"e":18.959},{"w":"two","s":18.959,"e":19.167},{"w":"hundred","s":19.167,"e":19.604},{"w":"sixty","s":19.604,"e":19.998},{"w":"million","s":19.998,"e":20.436},{"w":"people,","s":20.436,"e":20.901},{"w":"and","s":20.901,"e":21.109},{"w":"you","s":21.109,"e":21.317},{"w":"touch","s":21.317,"e":21.568},{"w":"the","s":21.568,"e":21.776},{"w":"Moon.","s":21.776,"e":22.134}]},{"id":"l07","start":22.294,"end":27.322,"words":[{"w":"But","s":22.294,"e":22.488},{"w":"there","s":22.488,"e":22.857},{"w":"are","s":22.857,"e":23.186},{"w":"over","s":23.186,"e":23.534},{"w":"eight","s":23.534,"e":23.769},{"w":"billion","s":23.769,"e":24.178},{"w":"of","s":24.178,"e":24.352},{"w":"us.","s":24.352,"e":24.647},{"w":"Enough","s":24.647,"e":25.036},{"w":"to","s":25.036,"e":25.21},{"w":"go","s":25.21,"e":25.385},{"w":"to","s":25.385,"e":25.559},{"w":"the","s":25.559,"e":25.753},{"w":"Moon","s":25.753,"e":25.968},{"w":"and","s":25.968,"e":26.162},{"w":"back,","s":26.162,"e":26.424},{"w":"fifteen","s":26.424,"e":26.833},{"w":"times.","s":26.833,"e":27.322}]},{"id":"l08","start":27.482,"end":30.528,"words":[{"w":"All","s":27.482,"e":27.682},{"w":"of","s":27.682,"e":27.861},{"w":"humanity.","s":27.861,"e":28.702},{"w":"One","s":28.702,"e":29.04},{"w":"tower.","s":29.04,"e":29.543},{"w":"Thirty","s":29.543,"e":29.943},{"w":"Moons","s":29.943,"e":30.184},{"w":"high.","s":30.184,"e":30.528}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b2", "v-b3", "v-b4"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // hook on frame 0: Earth, the human line, the Moon
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      tl.fromTo("#v-hl", { attr: { y2: 1030 } }, { attr: { y2: 660 }, duration: 1.6, ease: "power2.inOut" }, 0.3);
+
+      // milestone climb
+      beat("v-b2", S("l02"), S("l07"));
+      const MS = [[1, S("l02")], [2, S("l03")], [3, S("l04")], [4, S("l05")], [5, S("l06")]];
+      MS.forEach(([n, t], i) => {
+        tl.fromTo("#v-m" + n, { opacity: 0, scale: 2.4, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.65, ease: "power3.out" }, t - 0.1);
+        tl.fromTo("#v-h" + n, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3 }, t + 0.1);
+        if (i < MS.length - 1) {
+          const tn = MS[i + 1][1];
+          tl.to("#v-m" + n, { opacity: 0, scale: 0.3, svgOrigin: "0 0", duration: 0.5, ease: "power3.in" }, tn - 0.2);
+          tl.to("#v-h" + n, { opacity: 0, duration: 0.2 }, tn - 0.15);
+        }
+      });
+
+      // 8 billion: count Moon distances
+      beat("v-b3", S("l07"), S("l08"));
+      const x = { v: 0 };
+      const t0 = W("l07", "Enough");
+      tl.fromTo(x, { v: 0 }, { v: 31, duration: 2.2, ease: "power1.in", onUpdate: () => (document.getElementById("v-x").textContent = Math.floor(x.v)) }, t0 - 0.6);
+      for (let k = 0; k < 31; k++) tl.to("#v-md" + k, { opacity: 1, duration: 0.1 }, t0 - 0.6 + (k / 31) * 2.2);
+
+      // takeaway (holds)
+      beat("v-b4", S("l08"), null);
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

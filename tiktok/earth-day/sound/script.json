@@ -1,0 +1,65 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "If Earth's whole history were one day, your entire life would last one and a half milliseconds."
+    },
+    {
+      "id": "l02",
+      "text": "Let's run the clock. Midnight: Earth is born."
+    },
+    {
+      "id": "l03",
+      "text": "Around four in the morning, the first tiny life appears."
+    },
+    {
+      "id": "l04",
+      "text": "Then, for most of the day, almost nothing but microbes."
+    },
+    {
+      "id": "l05",
+      "text": "Dinosaurs show up at ten forty-seven at night. And they're gone by eleven thirty-nine."
+    },
+    {
+      "id": "l06",
+      "text": "Humans? Six seconds before midnight."
+    },
+    {
+      "id": "l07",
+      "text": "All of written history fits into the last tenth of a second."
+    },
+    {
+      "id": "l08",
+      "text": "And your whole life? One and a half milliseconds. Too fast to even see."
+    }
+  ],
+  "keys": [
+    "day,",
+    "entire",
+    "milliseconds.",
+    "midnight:",
+    "four",
+    "life",
+    "microbes.",
+    "dinosaurs",
+    "gone",
+    "six",
+    "tenth",
+    "whole",
+    "milliseconds."
+  ],
+  "poses": [
+    ["l01", "If", "point"],
+    ["l02", "Let's", "present"],
+    ["l03", "Around", "count"],
+    ["l04", "Then", "shrug"],
+    ["l05", "Dinosaurs", "point"],
+    ["l06", "Humans", "think"],
+    ["l06", "Six", "stop"],
+    ["l07", "All", "present"],
+    ["l08", "And", "point"]
+  ]
+}
