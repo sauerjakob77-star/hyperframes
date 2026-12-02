@@ -1,0 +1,68 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "That crack you hear? It's not your bones. It's something being born inside your finger."
+    },
+    {
+      "id": "l02",
+      "text": "Most people think it's bubbles popping. Not exactly."
+    },
+    {
+      "id": "l03",
+      "text": "Every knuckle is a joint, wrapped in a capsule, and filled with a slippery fluid."
+    },
+    {
+      "id": "l04",
+      "text": "When you pull or bend your finger, the joint stretches apart, and the pressure inside drops."
+    },
+    {
+      "id": "l05",
+      "text": "In less than a third of a second, a gas bubble suddenly forms. That's the crack."
+    },
+    {
+      "id": "l06",
+      "text": "Scientists actually filmed it happening, inside an MRI scanner."
+    },
+    {
+      "id": "l07",
+      "text": "Try cracking the same knuckle again, right now. You can't. The joint needs about twenty minutes to reset."
+    },
+    {
+      "id": "l08",
+      "text": "And no, studies haven't linked it to arthritis. Send this to the friend who cracks their knuckles all day."
+    }
+  ],
+  "keys": [
+    "crack",
+    "not",
+    "bones.",
+    "born",
+    "bubbles",
+    "exactly.",
+    "joint,",
+    "capsule,",
+    "fluid.",
+    "stretches",
+    "pressure",
+    "third",
+    "bubble",
+    "crack.",
+    "mri",
+    "again,",
+    "can't.",
+    "twenty",
+    "arthritis.",
+    "send"
+  ],
+  "poses": [
+    ["l01", "That", "point"],
+    ["l07", "Try", "count"],
+    ["l07", "You", "shrug"],
+    ["l08", "And", "stop"],
+    ["l08", "Send", "thumbs"]
+  ]
+}
