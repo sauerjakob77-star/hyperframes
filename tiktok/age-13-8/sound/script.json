@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You are thirteen point eight billion years old. At least, part of you is."
+    },
+    {
+      "id": "l02",
+      "text": "Six out of every ten atoms in your body are hydrogen."
+    },
+    {
+      "id": "l03",
+      "text": "And almost all the hydrogen in the universe was made in the Big Bang. Thirteen point eight billion years ago."
+    },
+    {
+      "id": "l04",
+      "text": "The carbon and oxygen in you are younger. They were forged inside stars, long before Earth existed."
+    },
+    {
+      "id": "l05",
+      "text": "So your body is new. But what it's made of is almost as old as time."
+    }
+  ],
+  "keys": [
+    "thirteen",
+    "billion",
+    "part",
+    "six",
+    "hydrogen.",
+    "big",
+    "bang.",
+    "carbon",
+    "oxygen",
+    "stars,",
+    "new.",
+    "old"
+  ],
+  "poses": [
+    ["l01", "You", "point"],
+    ["l01", "At", "shrug"],
+    ["l02", "Six", "count"],
+    ["l03", "And", "present"],
+    ["l03", "Thirteen", "point"],
+    ["l04", "The", "present"],
+    ["l04", "They", "think"],
+    ["l05", "So", "present"],
+    ["l05", "But", "point"]
+  ]
+}

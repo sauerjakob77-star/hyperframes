@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 440px; line-height: 1.1">
+        <div style="font-size: 76px">YOU'RE <span class="red">SHORTER</span></div>
+        <div style="font-size: 76px">RIGHT NOW</div>
+        <div class="grey" style="font-size: 38px; margin-top: 14px">than when you woke up</div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="380" y="780" width="60" height="340" fill="#ffd23f" stroke="#1b1b1b" stroke-width="4" />
+        <line x1="380" y1="780" x2="420" y2="780" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="800" x2="410" y2="800" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="820" x2="410" y2="820" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="840" x2="410" y2="840" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="860" x2="410" y2="860" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="880" x2="420" y2="880" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="900" x2="410" y2="900" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="920" x2="410" y2="920" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="940" x2="410" y2="940" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="960" x2="410" y2="960" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="980" x2="420" y2="980" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="1000" x2="410" y2="1000" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="1020" x2="410" y2="1020" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="1040" x2="410" y2="1040" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="1060" x2="410" y2="1060" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="1080" x2="420" y2="1080" stroke="#1b1b1b" stroke-width="3" /><line x1="380" y1="1100" x2="410" y2="1100" stroke="#1b1b1b" stroke-width="3" />
+        <line x1="450" y1="810" x2="700" y2="810" stroke="#39d98a" stroke-width="5" stroke-dasharray="10 8" />
+        <line id="v-now" x1="450" y1="810" x2="700" y2="810" stroke="#ff5a52" stroke-width="5" />
+        <text x="710" y="820" font-family="JetBrains Mono" font-size="30" fill="#39d98a">morning</text>
+        <text id="v-nowt" x="710" y="870" font-family="JetBrains Mono" font-size="30" fill="#ff5a52" opacity="0">now: −1 cm</text>
+      </svg>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <div class="center big" style="top: 480px; font-size: 90px"><span id="v-clock" class="cyan">7:00</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 680)"><g id="v-spine"><g id="v-vt0"><rect x="-70" y="0" width="140" height="60" rx="14" fill="#efe6d6" stroke="#1b1b1b" stroke-width="5" /></g><g id="v-vt1"><rect x="-70" y="90" width="140" height="60" rx="14" fill="#efe6d6" stroke="#1b1b1b" stroke-width="5" /></g><g id="v-vt2"><rect x="-70" y="180" width="140" height="60" rx="14" fill="#efe6d6" stroke="#1b1b1b" stroke-width="5" /></g><g id="v-vt3"><rect x="-70" y="270" width="140" height="60" rx="14" fill="#efe6d6" stroke="#1b1b1b" stroke-width="5" /></g><g id="v-vt4"><rect x="-70" y="360" width="140" height="60" rx="14" fill="#efe6d6" stroke="#1b1b1b" stroke-width="5" /></g><g transform="translate(0 75)"><g id="v-dk0"><ellipse rx="62" ry="15" fill="#35d0ff" stroke="#1b1b1b" stroke-width="4" /></g></g><g transform="translate(0 165)"><g id="v-dk1"><ellipse rx="62" ry="15" fill="#35d0ff" stroke="#1b1b1b" stroke-width="4" /></g></g><g transform="translate(0 255)"><g id="v-dk2"><ellipse rx="62" ry="15" fill="#35d0ff" stroke="#1b1b1b" stroke-width="4" /></g></g><g transform="translate(0 345)"><g id="v-dk3"><ellipse rx="62" ry="15" fill="#35d0ff" stroke="#1b1b1b" stroke-width="4" /></g></g></g></g>
+        <g id="v-grav" opacity="0" fill="#ff5a52">
+          <polygon points="300,640 340,640 320,690" /><polygon points="740,640 780,640 760,690" />
+          <rect x="314" y="600" width="12" height="40" /><rect x="754" y="600" width="12" height="40" />
+        </g>
+        <g id="v-drops" opacity="0" fill="#35d0ff">
+          <circle cx="640" cy="760" r="9" /><circle cx="440" cy="850" r="8" /><circle cx="650" cy="940" r="7" /><circle cx="430" cy="1030" r="9" />
+        </g>
+      </svg>
+      <div id="v-lbl" class="center mono grey" style="top: 1150px; font-size: 32px; opacity: 0">discs lose water → flatter</div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <div class="center mono grey" style="top: 560px; font-size: 38px">shorter by evening</div>
+      <div class="center big red" style="top: 630px; font-size: 140px">1–2 cm</div>
+      <div class="src" style="top: 840px">studies: RSNA MRI study · University of Manchester · field studies</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="540" cy="700" r="90" fill="#cfd8ff" />
+        <circle cx="580" cy="670" r="90" fill="#000" />
+        <polygon points="520,980 560,980 540,900" fill="#39d98a" />
+        <rect x="532" y="980" width="16" height="60" fill="#39d98a" />
+      </svg>
+      <div class="center big" style="top: 1080px; font-size: 54px">discs refill → <span class="green">you grow back</span></div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 620px; font-size: 60px">want to measure tall?</div>
+      <div id="v-am" class="center big yellow" style="top: 730px; font-size: 96px; opacity: 0">☀ MORNING</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":28.72,"lines":[{"id":"l01","start":0.25,"end":3.727,"words":[{"w":"You're","s":0.25,"e":0.583},{"w":"shorter","s":0.583,"e":0.951},{"w":"right","s":0.951,"e":1.163},{"w":"now","s":1.163,"e":1.338},{"w":"than","s":1.338,"e":1.532},{"w":"when","s":1.532,"e":1.725},{"w":"you","s":1.725,"e":1.901},{"w":"woke","s":1.901,"e":2.215},{"w":"up.","s":2.215,"e":2.481},{"w":"About","s":2.481,"e":2.814},{"w":"a","s":2.814,"e":2.953},{"w":"centimeter.","s":2.953,"e":3.727}]},{"id":"l02","start":3.887,"end":5.806,"words":[{"w":"Every","s":3.887,"e":4.317},{"w":"morning,","s":4.317,"e":4.706},{"w":"you're","s":4.706,"e":5.021},{"w":"at","s":5.021,"e":5.17},{"w":"your","s":5.17,"e":5.354},{"w":"tallest.","s":5.354,"e":5.806}]},{"id":"l03","start":5.966,"end":10.705,"words":[{"w":"Then","s":5.966,"e":6.218},{"w":"gravity","s":6.218,"e":6.854},{"w":"goes","s":6.854,"e":7.106},{"w":"to","s":7.106,"e":7.31},{"w":"work.","s":7.31,"e":7.703},{"w":"All","s":7.703,"e":7.931},{"w":"day,","s":7.931,"e":8.214},{"w":"it","s":8.214,"e":8.418},{"w":"squeezes","s":8.418,"e":8.921},{"w":"the","s":8.921,"e":9.149},{"w":"soft","s":9.149,"e":9.401},{"w":"discs","s":9.401,"e":9.676},{"w":"in","s":9.676,"e":9.88},{"w":"your","s":9.88,"e":10.131},{"w":"spine.","s":10.131,"e":10.705}]},{"id":"l04","start":10.865,"end":16.52,"words":[{"w":"They","s":10.865,"e":11.088},{"w":"lose","s":11.088,"e":11.449},{"w":"water","s":11.449,"e":11.832},{"w":"and","s":11.832,"e":12.034},{"w":"get","s":12.034,"e":12.235},{"w":"a","s":12.235,"e":12.395},{"w":"little","s":12.395,"e":12.799},{"w":"flatter.","s":12.799,"e":13.348},{"w":"Most","s":13.348,"e":13.571},{"w":"of","s":13.571,"e":13.752},{"w":"it","s":13.752,"e":13.933},{"w":"happens","s":13.933,"e":14.357},{"w":"in","s":14.357,"e":14.538},{"w":"the","s":14.538,"e":14.739},{"w":"first","s":14.739,"e":14.983},{"w":"few","s":14.983,"e":15.185},{"w":"hours","s":15.185,"e":15.428},{"w":"after","s":15.428,"e":15.811},{"w":"you","s":15.811,"e":16.012},{"w":"get","s":16.012,"e":16.214},{"w":"up.","s":16.214,"e":16.52}]},{"id":"l05","start":16.68,"end":20.179,"words":[{"w":"Studies","s":16.68,"e":17.063},{"w":"measured","s":17.063,"e":17.589},{"w":"it.","s":17.589,"e":17.865},{"w":"On","s":17.865,"e":18.028},{"w":"average,","s":18.028,"e":18.705},{"w":"one","s":18.705,"e":19.012},{"w":"to","s":19.012,"e":19.175},{"w":"two","s":19.175,"e":19.357},{"w":"centimeters.","s":19.357,"e":20.179}]},{"id":"l06","start":20.339,"end":24.774,"words":[{"w":"Then","s":20.339,"e":20.585},{"w":"at","s":20.585,"e":20.785},{"w":"night,","s":20.785,"e":21.109},{"w":"you","s":21.109,"e":21.332},{"w":"lie","s":21.332,"e":21.555},{"w":"down,","s":21.555,"e":21.855},{"w":"the","s":21.855,"e":22.079},{"w":"discs","s":22.079,"e":22.348},{"w":"soak","s":22.348,"e":22.595},{"w":"up","s":22.595,"e":22.795},{"w":"water","s":22.795,"e":23.218},{"w":"again,","s":23.218,"e":23.696},{"w":"and","s":23.696,"e":23.919},{"w":"you","s":23.919,"e":24.142},{"w":"grow","s":24.142,"e":24.389},{"w":"back.","s":24.389,"e":24.774}]},{"id":"l07","start":24.934,"end":27.96,"words":[{"w":"So","s":24.934,"e":25.1},{"w":"if","s":25.1,"e":25.266},{"w":"you","s":25.266,"e":25.451},{"w":"want","s":25.451,"e":25.655},{"w":"to","s":25.655,"e":25.821},{"w":"be","s":25.821,"e":25.987},{"w":"measured","s":25.987,"e":26.523},{"w":"tall,","s":26.523,"e":26.772},{"w":"do","s":26.772,"e":26.938},{"w":"it","s":26.938,"e":27.104},{"w":"in","s":27.104,"e":27.27},{"w":"the","s":27.27,"e":27.455},{"w":"morning.","s":27.455,"e":27.96}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // B1 hook: frame 0, the "now" line drops below the morning mark
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      tl.to("#v-now", { attr: { y1: 860, y2: 860 }, duration: 0.6, ease: "bounce.out" }, W("l01", "shorter"));
+      fade("#v-nowt", W("l01", "About"));
+
+      // B2: the day squeezes the spine, the clock runs 7:00 → 22:00
+      beat("v-b2", S("l02"), S("l05"));
+      const ck = { h: 7 };
+      tl.fromTo(ck, { h: 7 }, { h: 22, duration: S("l05") - S("l03"), ease: "none", onUpdate: () => {
+        const m = Math.floor((ck.h % 1) * 60 / 15) * 15;
+        document.getElementById("v-clock").textContent = Math.floor(ck.h) + ":" + String(m).padStart(2, "0");
+      } }, S("l03"));
+      tl.fromTo("#v-grav", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4 }, W("l03", "gravity"));
+      const sq = W("l03", "squeezes");
+      for (let i = 0; i < 4; i++) tl.to("#v-dk" + i, { scaleY: 0.5, y: (3 - i) * 8 + 4, svgOrigin: "0 0", duration: 1.6, ease: "power2.out" }, sq);
+      for (let i = 0; i < 5; i++) tl.to("#v-vt" + i, { y: (4 - i) * 8, duration: 1.6, ease: "power2.out" }, sq);
+      tl.fromTo("#v-drops", { opacity: 0, x: 0 }, { opacity: 1, x: 30, duration: 0.8 }, W("l04", "water"));
+      fade("#v-lbl", W("l04", "flatter"));
+
+      // B3 numbers
+      beat("v-b3", S("l05"), S("l06"));
+
+      // B4 night
+      beat("v-b4", S("l06"), S("l07"));
+      tl.fromTo("#v-b4 polygon, #v-b4 rect", { y: 30 }, { y: -10, duration: 0.8, ease: "back.out(2)" }, W("l06", "grow"));
+
+      // B5 takeaway (holds)
+      beat("v-b5", S("l07"), null);
+      pop("#v-am", W("l07", "morning"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>
