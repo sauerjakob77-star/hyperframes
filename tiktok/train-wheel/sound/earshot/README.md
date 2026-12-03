@@ -18,3 +18,9 @@ ffmpeg -i renders/train-wheel_v2_music<id>.mp4 -loop 1 -t 1.7 -framerate 30 -i s
   -filter_complex "[1:v]format=rgba,fade=t=out:st=1.3:d=0.2:alpha=1[c];[0:v][c]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]" \
   -map "[v]" -map 0:a -c:v libx264 -preset medium -crf 16 -c:a copy -movflags +faststart renders/train-wheel_v3_hook_music<id>.mp4
 ```
+
+## v4: quieter rolling at start and end
+
+The rolling sounds at 0-3.2 s and 28.4-35.1 s are 8 dB lower (mix.py gains -20 / -23 / -23). The new SFX track was mixed
+with music 480 (`mixmusic.py t_480.mp3 -13.6 mix.wav`, reading the new SFX track), gained to -13.3 LUFS with
+alimiter 0.89, and muxed onto `train-wheel_v3_hook_music480.mp4` with `-c:v copy` to make `train-wheel_v4_hook_music480_quietroll.mp4`.
