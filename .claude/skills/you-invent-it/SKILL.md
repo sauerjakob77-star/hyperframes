@@ -12,7 +12,7 @@ error has to be caught on stills before the render. The user speaks German: talk
 
 - **Story, 5-6 lines, ~25 s of voice (the user found 33 s too long; 24-27 s is the target; shorten lines, not the speed):**
   - l01 hook: a question or a surprising fact, gripping from frame 0 (no pause, no intro).
-  - l02 "Let's build one. <naive build>. <first flaw>."
+  - l02 "<naive build>. <first flaw>." (no "Let's build one." intro: the user wants the explaining to start at once)
   - l03 "So <fix 1>. But <flaw 2>."
   - l04 "So <fix 2>. But <flaw 3>." (or the fix that works)
   - l05 "So <the real trick>. <how it works in one sentence>."
