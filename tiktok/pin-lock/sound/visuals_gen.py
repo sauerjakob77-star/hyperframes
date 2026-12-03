@@ -7,6 +7,7 @@ def label(i, text, color="#ffffff"):
             f'<div class="lbl-line" style="background: {color}"></div><div class="lbl-txt" style="color: {color}">{text}</div></div>')
 
 LABELS = [
+    ("yours", "YOURS", "#f2c35a"), ("nbr", "NEIGHBOR'S", "#dfe6ee"),
     ("bolt", "BOLT"), ("cyl", "CYLINDER"), ("hous", "HOUSING"), ("plug", "CYLINDER"),
     ("pins", "PINS"), ("spr", "SPRINGS"), ("kp", "KEY PIN", "#f2c35a"), ("dp", "DRIVER PIN", "#dfe6ee"),
     ("edge", "edge of the cylinder", "#ffd23f"),
@@ -23,6 +24,7 @@ body = f'''
     <div id="v-bg" class="beat" style="background: radial-gradient(ellipse at 50% 38%, #4d433b 0%, #2a221e 55%, #0f0c0b 100%)"></div>
     <canvas id="v-gl" width="1080" height="1920" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px"></canvas>
     <div id="v-lbls" class="beat">{"".join(label(*l) for l in LABELS)}</div>
+    <div id="v-p0" class="center big red" style="top: 1460px; font-size: 54px; opacity: 0"><span style="{PILL}">✗ won't open your door</span></div>
     <div id="v-p1" class="center big red" style="top: 1460px; font-size: 54px; opacity: 0"><span style="{PILL}">✗ anyone can open it</span></div>
     <div id="v-p2" class="center big red" style="top: 1460px; font-size: 54px; opacity: 0"><span style="{PILL}">✗ a screwdriver opens it</span></div>
     <div id="v-p3" class="center big red" style="top: 1460px; font-size: 60px; opacity: 0"><span style="{PILL}">✗ JAMMED</span></div>
@@ -243,9 +245,13 @@ js = r'''
       };
       const keyR = makeKey(RIGHT, MAT.brass);
       const keyW = makeKey(WRONG, MAT.steel);
+      // hook: your key and the neighbor's, floating in front of the door
+      const kY = keyR.clone(true), kN = keyW.clone(true);
+      [kY, kN].forEach((k, i) => { k.scale.setScalar(0.25); k.rotation.z = Math.PI / 2; k.position.set(i ? 0.4 : -0.3, 2.67, 3.5); A.add(k); });
 
       // ---------- word times ----------
       const tSw = S("l04") + 0.15;
+      const tDoor = W("l01", "door"), tAway = S("l02") + 0.2;
       const tBolt = W("l02", "bolt"), tBack = W("l02", "slide", 1);
       const tHide = W("l03", "hide"), tCyl = W("l03", "cylinder"), tSd = W("l03", "screwdriver");
       const tDrill = Math.max(W("l04", "drill"), S("l04") + 1.5), tDrop = W("l04", "drop"), tSpr = W("l04", "Springs"), tJam = W("l04", "jammed");
@@ -256,8 +262,9 @@ js = r'''
       const VA = (x, y, z) => new T.Vector3(x, y, z);
       const VB = (x, y, z) => new T.Vector3(BX + x, 1.42 + y, z);
       const CAM = [
-        [0, VA(3.0, 3.7, 13.8), VA(-0.1, 3.3, 0), eio],
-        [S("l02") - 0.3, VA(2.4, 3.6, 11.0), VA(-0.4, 3.25, 0), eio],
+        [0, VA(0.2, 3.35, 9.8), VA(0.05, 3.25, 3.5), eio],
+        [tAway, VA(0.15, 3.32, 9.3), VA(0.05, 3.25, 3.5), eio],
+        [tAway + 1.4, VA(3.0, 3.7, 13.8), VA(-0.1, 3.3, 0), eio],
         [tBolt - 0.1, VA(1.6, 3.5, 6.8), VA(-1.15, 3.15, 0), eio],
         [S("l03") + 0.2, VA(1.5, 3.55, 6.4), VA(-1.1, 3.1, 0), eio],
         [tSd - 0.3, VA(1.7, 3.9, 5.6), VA(-0.95, 3.1, 0), eio],
@@ -284,6 +291,8 @@ js = r'''
 
       // ---------- labels pinned to 3D points ----------
       const LB = {
+        yours: [() => kY.localToWorld(VA(4.4, 0.6, 0)), -50, -190],
+        nbr: [() => kN.localToWorld(VA(4.4, 0.6, 0)), 50, -190],
         bolt: [() => boltS.getWorldPosition(new T.Vector3()).add(VA(0.1, 0.05, 0.05)), 170, -230],
         cyl: [() => cylA.getWorldPosition(new T.Vector3()), 150, -230],
         hous: [() => B.localToWorld(VA(-2.0, 2.9, 0.4)), 60, -230],
@@ -319,6 +328,14 @@ js = r'''
         key.position.copy(base).add(VA(5, 12, 9)); key.target.position.copy(base); key.target.updateMatrixWorld();
 
         if (inA) {
+          // the two keys turn slowly in the light, the neighbor's shakes, then both fly off
+          const away = ei(prog(t, tAway, 0.9));
+          [kY, kN].forEach((k, i) => {
+            k.visible = away < 1;
+            k.rotation.y = 0.45 * Math.sin(t * 1.3 + i * 1.4);
+            const sh = i && t > tDoor && t < tDoor + 0.6 ? 0.05 * Math.sin((t - tDoor) * 60) * (1 - (t - tDoor) / 0.6) : 0;
+            k.position.set((i ? 0.4 : -0.3) + sh + (i ? 1 : -1) * away * 2.5, 2.67 + away * 3.5, 3.5);
+          });
           // step 1: bolt in, then anyone slides it back
           const e = eio(prog(t, tBolt, 0.45)) - eio(prog(t, tBack + 0.05, 0.45));
           boltS.position.x = -1.0 - 0.55 * e;
@@ -390,7 +407,11 @@ js = r'''
       };
 
       // ---------- overlays ----------
+      const pill = (sel, a, b) => { pop(sel, a); tl.to(sel, { opacity: 0, duration: 0.2 }, b); };
       const show = (id, a, b) => { tl.fromTo("#lb-" + id, { opacity: 0 }, { opacity: 1, duration: 0.25 }, a); tl.to("#lb-" + id, { opacity: 0, duration: 0.2 }, b); };
+      show("yours", 0.25, tAway);
+      show("nbr", 0.45, tAway);
+      pill("#v-p0", tDoor, tAway + 0.2);
       show("bolt", tBolt + 0.2, tHide);
       show("cyl", tCyl + 0.2, tSw - 0.6);
       show("hous", W("l04", "housing"), tDrop - 0.1);
@@ -400,7 +421,6 @@ js = r'''
       show("kp", tCut + 0.6, tKey + 0.2);
       show("dp", tCut + 0.8, tKey + 0.2);
       show("edge", tEdge, tW0);
-      const pill = (sel, a, b) => { pop(sel, a); tl.to(sel, { opacity: 0, duration: 0.2 }, b); };
       pill("#v-p1", W("l02", "anyone"), S("l03"));
       pill("#v-p2", tSd + 0.9, tSw - 0.4);
       pill("#v-p3", tJam, S("l05"));
