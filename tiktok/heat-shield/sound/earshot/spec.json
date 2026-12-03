@@ -1,0 +1,52 @@
+{
+  "sounds": [
+    {
+      "name": "roarA",
+      "want": "a long low roar of rushing fire",
+      "sound": "rocket/launch",
+      "seed": 0
+    },
+    {
+      "name": "roarB",
+      "want": "a long low roar of rushing fire",
+      "sound": "rocket/launch",
+      "seed": 1
+    },
+    {
+      "name": "sizzle",
+      "want": "hot metal hissing",
+      "sound": "water/sizzle",
+      "seed": 0
+    },
+    {
+      "name": "boom",
+      "want": "a deep heavy thud",
+      "sound": "boom/deep",
+      "seed": 0
+    },
+    {
+      "name": "morph",
+      "want": "a soft whoosh",
+      "sound": "whoosh/sweep",
+      "seed": 0
+    },
+    {
+      "name": "flare",
+      "want": "a burst of flame",
+      "sound": "fire/whoosh",
+      "seed": 0
+    },
+    {
+      "name": "crackle",
+      "want": "crackling fire",
+      "sound": "fire/camp",
+      "seed": 0
+    },
+    {
+      "name": "wind",
+      "want": "high wind rushing",
+      "sound": "wind/mountain",
+      "seed": 0
+    }
+  ]
+}

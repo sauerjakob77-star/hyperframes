@@ -1,6 +1,6 @@
 ---
 name: you-invent-it
-description: Make the next episode of the "You just invented X" TikTok series - a ~30 s English 3D (Three.js in HyperFrames) explainer, 1080x1920, where the viewer re-invents an everyday machine step by step (problem, naive fix, flaw, better fix, reveal). Use whenever the user asks for a new invention / "how does X work" video in this series, a new topic for it, or changes to one of its episodes (tiktok/pin-lock, ballpoint, elevator, airbag, train-wheel).
+description: Make the next episode of the "You just invented X" TikTok series - a ~30 s English 3D (Three.js in HyperFrames) explainer, 1080x1920, where the viewer re-invents an everyday machine step by step (problem, naive fix, flaw, better fix, reveal). Use whenever the user asks for a new invention / "how does X work" video in this series, a new topic for it, or changes to one of its episodes (tiktok/pin-lock, ballpoint, elevator, airbag, train-wheel, heat-shield).
 ---
 
 # You just invented X
@@ -10,7 +10,7 @@ error has to be caught on stills before the render. The user speaks German: talk
 
 ## The episode
 
-- **Story, 6 lines, ~30 s of voice (28-34 s is fine, 37 s is too long: shorten lines, not the speed):**
+- **Story, 5-6 lines, ~25 s of voice (the user found 33 s too long; 24-27 s is the target; shorten lines, not the speed):**
   - l01 hook: a question or a surprising fact, gripping from frame 0 (no pause, no intro).
   - l02 "Let's build one. <naive build>. <first flaw>."
   - l03 "So <fix 1>. But <flaw 2>."
@@ -73,3 +73,9 @@ meta.json package.json sound src` and `assets/three-0.159.0.min.js`; set the id 
 - The subject hidden behind the title card or the presenter at the end.
 - Something passing through something else (a head into a seat, a rebound too large).
 - Point-light glows flooding the floor: small distance and intensity.
+- After every run of `sound/visuals_gen.py`, run `python3 sound/build.py` again: the generator writes an empty TIMING
+  table, and without it the whole scene renders black.
+- `src/host.template.html` shows the presenter at `W("l06", "You")`: if the episode has fewer lines, change the id to
+  the last line, or the presenter stays on screen the whole film.
+- Big hook card (3-5 words, e.g. "28,000 KM/H / WHY NO MELT?") from frame 0 to ~1.9 s, placed at y 450-750 under the
+  caption line so both stay readable (see tiktok/heat-shield).

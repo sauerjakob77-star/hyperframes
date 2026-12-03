@@ -1,0 +1,48 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This capsule hits the air at 28,000 km/h. Why doesn't it melt?",
+      "say": "This capsule hits the air at twenty-eight thousand kilometers an hour. Why doesn't it melt?"
+    },
+    {
+      "id": "l02",
+      "text": "Let's build one. Give it a sharp metal nose. The air slams into the tip, and it melts."
+    },
+    {
+      "id": "l03",
+      "text": "So make it blunt. Now a shock wave forms in front and keeps the hottest air away."
+    },
+    {
+      "id": "l04",
+      "text": "But it still glows. So add a layer that chars and flakes off, taking the heat with it."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the heat shield. Follow for videos like this every day."
+    }
+  ],
+  "keys": [
+    "28,000",
+    "km/h.",
+    "melt?",
+    "sharp",
+    "melts.",
+    "blunt.",
+    "shock",
+    "hottest",
+    "glows.",
+    "chars",
+    "flakes",
+    "heat",
+    "shield.",
+    "Follow"
+  ],
+  "poses": [
+    ["l05", "You", "point"],
+    ["l05", "Follow", "thumbs"]
+  ]
+}
