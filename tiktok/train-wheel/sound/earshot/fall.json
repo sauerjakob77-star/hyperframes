@@ -1,0 +1,8 @@
+{
+  "name": "fall_low",
+  "says": "a heavy steel wheelset dropping onto sleepers",
+  "layers": [
+    { "sound": "metal/drop", "seed": 2, "pitch": -6 },
+    { "sound": "thump/door", "pitch": -5, "gain": -4 }
+  ]
+}
