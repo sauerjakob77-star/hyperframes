@@ -30,7 +30,7 @@ body = f'''
 {pill(0, "✗ it drips", "red", 60)}{pill(1, "✓ no drips")}{pill(2, "✗ too thick: it clogs", "red")}{pill(3, "✓ sealed: no drips")}{pill(4, "✓ it writes", "", 60)}
     <div id="v-title" class="center big" style="top: 600px; font-size: 76px; line-height: 1.05; opacity: 0"><span style="{PILL}; display: inline-block; padding: 18px 34px">THE<br /><span class="yellow">BALLPOINT PEN</span></span></div>
     <div id="v-biro" class="center mono" style="top: 815px; font-size: 30px; color: #cdbfb2; opacity: 0"><span style="{PILL}">László Bíró · patented 1938</span></div>
-    <div id="v-part2" class="center big" style="top: 885px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">part 2: why it won't write upside down 🙃</span></div>
+    <div id="v-part2" class="center big" style="top: 885px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">a new one every day 📅</span></div>
 '''
 
 js = r'''

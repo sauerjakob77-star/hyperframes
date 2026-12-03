@@ -3,20 +3,29 @@
   "speed": 1.08,
   "gap": 0.16,
   "lines": [
-    { "id": "l01", "text": "Why doesn't your pen leak in your pocket?" },
-    { "id": "l02", "text": "Let's build one. Fill a tube with ink. But the ink just drips out." },
+    {
+      "id": "l01",
+      "text": "Why doesn't your pen leak in your pocket?"
+    },
+    {
+      "id": "l02",
+      "text": "Let's build one. Fill a tube with ink. But the ink just drips out."
+    },
     {
       "id": "l03",
       "text": "So use thick ink, like newspaper ink. No drips. But it's too thick to flow. It clogs."
     },
-    { "id": "l04", "text": "So plug the tip with a tiny metal ball. It seals the ink in." },
+    {
+      "id": "l04",
+      "text": "So plug the tip with a tiny metal ball. It seals the ink in."
+    },
     {
       "id": "l05",
       "text": "But when you write, the ball rolls. It picks up ink on top, and paints it onto the paper."
     },
     {
       "id": "l06",
-      "text": "You just invented the ballpoint pen. Follow for part two: why it won't write upside down."
+      "text": "You just invented the ballpoint pen. Follow for videos like this every day."
     }
   ],
   "keys": [
