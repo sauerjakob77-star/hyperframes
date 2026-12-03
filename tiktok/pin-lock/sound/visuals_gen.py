@@ -32,7 +32,7 @@ body = f'''
     <div id="v-p5" class="center big" style="top: 1460px; font-size: 60px; color: #5ee08a; opacity: 0"><span style="{PILL}">✓ it turns</span></div>
     <div id="v-title" class="center big" style="top: 760px; font-size: 76px; line-height: 1.05; opacity: 0"><span style="{PILL}; display: inline-block; padding: 18px 34px">THE PIN<br /><span class="yellow">TUMBLER LOCK</span></span></div>
     <div id="v-yale" class="center mono" style="top: 975px; font-size: 30px; color: #cdbfb2; opacity: 0">Linus Yale Jr. · patented 1861–65</div>
-    <div id="v-part2" class="center big" style="top: 1035px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">part 2: how thieves pick it 🔓</span></div>
+    <div id="v-part2" class="center big" style="top: 1035px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">a new one every day 📅</span></div>
 '''
 
 js = r'''
