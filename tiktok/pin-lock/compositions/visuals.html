@@ -138,7 +138,7 @@
       renderer.toneMapping = T.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.25;
       renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = T.PCFSoftShadowMap;
+      renderer.shadowMap.type = T.PCFShadowMap;
       const scene = new T.Scene();
       scene.fog = new T.Fog(0x2a221e, 26, 70);
       const camera = new T.PerspectiveCamera(34, 1080 / 1920, 0.05, 300);
@@ -159,7 +159,7 @@
 
       const key = new T.DirectionalLight(0xffe9d2, 2.4);
       key.castShadow = true;
-      key.shadow.mapSize.set(2048, 2048);
+      key.shadow.mapSize.set(1024, 1024);
       key.shadow.camera.left = -8; key.shadow.camera.right = 8; key.shadow.camera.top = 9; key.shadow.camera.bottom = -2;
       key.shadow.camera.near = 1; key.shadow.camera.far = 40;
       key.shadow.bias = -0.0004;
@@ -252,7 +252,7 @@
       const hole = new T.Path(); hole.absarc(0, 0, 1.0, 0, Math.PI * 2, true); hs.holes.push(hole);
       const hg = new T.ExtrudeGeometry(hs, { depth: 6.2, bevelEnabled: false, curveSegments: 48 });
       hg.rotateY(Math.PI / 2); hg.translate(-3.1, 0, 0);
-      const housing = new T.Mesh(hg, new T.MeshPhysicalMaterial({ color: 0xbfd6ea, metalness: 0.0, roughness: 0.08, transparent: true, opacity: 0.17, depthWrite: false, side: T.DoubleSide, clearcoat: 1 }));
+      const housing = new T.Mesh(hg, new T.MeshStandardMaterial({ color: 0xbfd6ea, metalness: 0.0, roughness: 0.08, transparent: true, opacity: 0.17, depthWrite: false, side: T.DoubleSide }));
       housing.renderOrder = 3; B.add(housing);
       const hEdges = new T.LineSegments(new T.EdgesGeometry(hg, 25), new T.LineBasicMaterial({ color: 0xe6f1ff, transparent: true, opacity: 0.55 }));
       hEdges.renderOrder = 4; B.add(hEdges);
@@ -284,7 +284,7 @@
       const dpg = new T.CylinderGeometry(0.17, 0.17, DRV, 32); dpg.translate(0, DRV / 2, 0);
       const dps = PX.map((x) => { const m = mesh(dpg, MAT.steel); m.position.x = x; B.add(m); return m; });
       class Helix extends T.Curve { getPoint(t, o = new T.Vector3()) { const a = t * 9 * Math.PI * 2; return o.set(0.13 * Math.cos(a), t, 0.13 * Math.sin(a)); } }
-      const spg = new T.TubeGeometry(new Helix(), 360, 0.024, 8, false);
+      const spg = new T.TubeGeometry(new Helix(), 220, 0.024, 6, false);
       const sps = PX.map((x) => { const m = mesh(spg, MAT.chrome); m.position.x = x; B.add(m); return m; });
       // cut flashes
       const flashG = new T.CylinderGeometry(0.3, 0.3, 0.02, 32);
