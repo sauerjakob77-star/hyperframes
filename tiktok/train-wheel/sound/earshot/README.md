@@ -7,3 +7,14 @@ ffmpeg -i ../../renders/train-wheel_v1.mp4 -i sfx_track.wav -filter_complex "[0:
 Music versions (Mixkit Stock Music Free License): 173 "Better Times are Coming", 480 "Curiosity", 175 "Digital Clouds",
 from https://assets.mixkit.co/music/<id>/<id>.mp3. Mixed ~15 LU under the voice, lifted after the last word:
 python3 mixmusic.py <track.mp3> <track LUFS over 35.1 s> mix.wav, then gain to -13.3 LUFS and mux (alimiter 0.89).
+
+## Hook card (v3)
+
+Big "NO STEERING / WHEEL?" card over seconds 0-1.5, burned onto a finished render without re-rendering the scene:
+
+```bash
+python3 sound/earshot/card.py   # writes card.png (run it from sound/earshot/)
+ffmpeg -i renders/train-wheel_v2_music<id>.mp4 -loop 1 -t 1.7 -framerate 30 -i sound/earshot/card.png \
+  -filter_complex "[1:v]format=rgba,fade=t=out:st=1.3:d=0.2:alpha=1[c];[0:v][c]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]" \
+  -map "[v]" -map 0:a -c:v libx264 -preset medium -crf 16 -c:a copy -movflags +faststart renders/train-wheel_v3_hook_music<id>.mp4
+```
