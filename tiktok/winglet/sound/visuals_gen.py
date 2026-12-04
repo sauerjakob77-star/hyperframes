@@ -212,7 +212,7 @@ js = r'''
       // ---------- labels ----------
       const LB = {
         q: [() => plane.W[1].ext.localToWorld(V(EXT * 0.7, 0, 0.1)), -170, -220],
-        vx: [() => plane.P.localToWorld(V(HS + 0.2, -0.6, 9)), 120, 230],
+        vx: [() => plane.P.localToWorld(V(HS + 0.2, -0.6, 9)), -150, 230],
         drag: [() => dragA.localToWorld(V(0, 0, 5)), 150, -170],
         long: [() => plane.W[1].ext.localToWorld(V(EXT * 0.6, 0, 0.1)), -160, -220],
         gate: [() => ours.W[-1].ext.localToWorld(V(EXT * 0.6, 0, 0)), 130, 250],
