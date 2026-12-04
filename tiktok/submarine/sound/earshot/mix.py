@@ -47,11 +47,11 @@ def loop(name, gain):
 t = np.arange(N) / SR
 # under water everywhere, quieter while the sub sits at the surface (l03, start of l04) where the waves come in
 atSurf = ((t >= L3) & (t < tDives)).astype(float)
-sm = np.convolve(atSurf, np.ones(int(0.3 * SR)) / int(0.3 * SR), "same")
+K = int(0.3 * SR); cs = np.concatenate([[0], np.cumsum(atSurf)]); ix = np.arange(N); sm = (cs[np.clip(ix + K // 2, 0, N)] - cs[np.clip(ix - K // 2, 0, N)]) / K
 sfx += loop("under", -6) * (1 - 0.6 * sm)[:, None] + loop("waves", -14) * sm[:, None]
 sfx[: int(0.03 * SR)] *= np.linspace(0, 1, int(0.03 * SR))[:, None]
 # frame 0: the giant dives, bubbling
-hit("heavy", 0.0, -3); place("low", 0.0, -8, fo=0.6)
+hit("heavy", 0.0, -6); place("low", 0.0, -8, fo=0.6)
 for k, tb in enumerate([0.05, 0.9, 1.7, 2.6, 3.4]): place("bub", tb, -8 - (k % 2) * 3)
 place("straw", 0.1, -14, fi=0.2, fo=0.6)
 # l02: solid steel - sinks like a stone, hits the seabed
@@ -59,26 +59,26 @@ place("low", tSinks - 0.6, -6, fi=0.2)
 place("straw", L2 + 0.4, -16, fi=0.3, fo=0.4)
 hit("boom", tImp, -2); hit("hdrop", tImp, -6); hit("gate", tImp + 0.02, -16, cut=(0, 1.2), fo=0.6)
 # l03: hollow - dropped in, floats, bobs back up
-hit("plunge", L3, -6); hit("plop", L3 + 0.1, -8)
+hit("plunge", L3, -10); hit("plop", L3 + 0.1, -8)
 place("bub", L3 + 0.2, -10)
 place("low", tCant - 0.2, -12, cut=(0, 1.2), fi=0.1, fo=0.4)
 hit("plop", tCant + 0.55, -12)
 # l04: tanks appear, vents open (air hisses out), water rushes in, it dives
 hit("metal", tTanks, -16)
 hit("latch", tOpen, -4); hit("latch", tOpen + 0.08, -8)
-place("airsw", tOpen + 0.05, -6, fo=0.4)
+place("airsw", tOpen + 0.05, -9, fo=0.4)
 place("spray", tOpen + 0.1, -14, fo=0.3)
-place("river", tWater - 0.35, -10, cut=(0, 2.2), fi=0.15, fo=0.5)
+place("river", tWater - 0.35, -13, cut=(0, 2.2), fi=0.15, fo=0.5)
 place("gurgle", tWater - 0.2, -12, cut=(0.5, 2.6), fi=0.1, fo=0.5)
 hit("latch", tDives + 0.3, -8)
-place("low", tDives - 0.25, -6, fi=0.2)
+place("low", tDives - 0.25, -11, fi=0.2)
 place("bub", tDives + 0.2, -12)
 # compressed air blown in: hiss, bubbles in the tanks, water pushed out, it rises
-place("airsw", tBlow, -5, fo=0.6)
-place("spray", tComp, -12, loop_to=1.4, fi=0.05, fo=0.4)
-place("straw", tComp + 0.1, -10, fi=0.1, fo=0.4, loop_to=2.0)
+place("airsw", tBlow, -9, fo=0.6)
+place("spray", tComp, -16, loop_to=1.4, fi=0.05, fo=0.4)
+place("straw", tComp + 0.1, -14, fi=0.1, fo=0.4, loop_to=2.0)
 place("hose", tComp + 0.25, -16, cut=(0, 2.2), fi=0.2, fo=0.5)
-place("low", tRises - 1.4, -8, fi=0.4)
+place("low", tRises - 1.4, -13, fi=0.4)
 for k, tb in enumerate([tPushed - 0.2, tRises - 0.3, L5 + 0.3, L5 + 1.5]): place("bub", tb, -12 - (k % 2) * 3)
 
 # the presenter presses the follow button (no voice): PRESS as in sound/common.py
