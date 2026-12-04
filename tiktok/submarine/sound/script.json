@@ -5,20 +5,32 @@
   "lines": [
     {
       "id": "l01",
-      "text": "This steel giant weighs thousands of tons. How can it float, and dive?"
+      "text": "Why can this submarine float, and dive, even though it weighs 7,800 tons?",
+      "say": "Why can this submarine float, and dive, even though it weighs seven thousand eight hundred tons?"
     },
-    { "id": "l02", "text": "Build it from solid steel, and it sinks like a stone." },
-    { "id": "l03", "text": "So make it hollow. It floats, but now it can't dive." },
+    {
+      "id": "l02",
+      "text": "Build it from solid steel, and it sinks like a stone."
+    },
+    {
+      "id": "l03",
+      "text": "So make it hollow. It floats, but now it can't dive."
+    },
     {
       "id": "l04",
       "text": "So add tanks along the hull. Open the vents: water rushes in, and it dives. Blow in compressed air: the water is pushed out, and it rises."
     },
-    { "id": "l05", "text": "You just invented the submarine." }
+    {
+      "id": "l05",
+      "text": "You just invented the submarine."
+    }
   ],
   "keys": [
-    "thousands",
-    "tons.",
-    "dive?",
+    "Why",
+    "float,",
+    "dive,",
+    "7,800",
+    "tons?",
     "solid",
     "stone.",
     "hollow.",
