@@ -49,8 +49,8 @@ place("roarA", L5, -16, cut=(4.0, 4.0 + (DUR - L5)), fi=0.3, fo=1.4)
 
 # the presenter presses the follow button (no voice): PRESS as in sound/common.py
 PRESS = TM["duration"] + 1.15
-place("tap", PRESS - 0.01, -6)
-place("click", PRESS, -4)
+place("tap", PRESS - 0.01, -2)
+place("click", PRESS, 0)
 
 vo = fit(dec(os.path.join(ROOT, "assets", "voice", "vo.wav")))
 mu = fit(dec(music_file))
