@@ -246,9 +246,10 @@ js = r'''
       const proj = (v) => { const p = v.clone().project(camera); return [(p.x + 1) * 540, (1 - p.y) * 960]; };
       const placeLabels = () => {
         for (const id in LB) {
-          const [anchor, dx, dy] = LB[id];
+          const [anchor, dx0, dy] = LB[id];
           const el = document.getElementById("lb-" + id);
           const [x, y] = proj(anchor());
+          const dx = id === "ball" ? (x < 540 ? 160 : -160) : dx0;
           el.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
           const ln = el.children[1], txt = el.children[2];
           ln.style.width = Math.hypot(dx, dy).toFixed(1) + "px";
@@ -306,7 +307,7 @@ js = r'''
         // camera
         const [co, cl] = camAt(t);
         const shk = 0.5 * Q(t) * (t < L5 ? 1 : 0) * (0.04 * Math.sin(t * 41) + 0.03 * Math.sin(t * 29 + 1)) + (t >= tCracks && t < tCracks + 0.6 ? 0.12 * Math.exp(-(t - tCracks) * 5) * Math.sin((t - tCracks) * 50) : 0);
-        camera.position.set(co.x + shk, co.y + shk * 0.6, co.z); camera.lookAt(cl); camera.updateMatrixWorld();
+        const fol = t >= L4 && t < L5 ? 0.8 * U * f(sb) * (1 - prog(t, tThe - 0.1, 0.7)) : 0; cl.x += fol; camera.position.set(co.x + fol + shk, co.y + shk * 0.6, co.z); camera.lookAt(cl); camera.updateMatrixWorld();
         // sky, rain, flashes
         CLOUDS.forEach((c) => (c.s.position.x = c.x + c.sp * t));
         const cp = camera.position;
