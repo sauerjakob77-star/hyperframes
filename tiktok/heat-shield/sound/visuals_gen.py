@@ -9,6 +9,8 @@ def label(i, text, color="#ffffff"):
 LABELS = [
     ("nose", "SHARP METAL NOSE", "#dfe6f0"), ("shock", "SHOCK WAVE", "#ffd23f"),
     ("hot", "HOTTEST AIR", "#ff8a3a"), ("layer", "NEW LAYER", "#ffd23f"),
+    ("xgas", "HOT AIR", "#ff8a3a"), ("xchar", "CHAR", "#dfe6f0"), ("xpyro", "GAS", "#ffd23f"),
+    ("xav", "AVCOAT", "#e8c08a"), ("xsteel", "STEEL", "#c9cfdc"), ("xcrew", "CREW: COOL", "#6ec8ff"),
 ]
 
 def pill(i, text, red=False, size=54):
@@ -31,7 +33,7 @@ body = f'''
     <canvas id="v-gl" width="1080" height="1920" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px"></canvas>
     <div id="v-lbls" class="beat">{"".join(label(*l) for l in LABELS)}</div>
     <div id="v-hud" class="center mono" style="top: 1460px; font-size: 58px; color: #ffd23f; opacity: 0"><span style="{PILL}">SPEED <span id="v-spd">28,000</span> km/h</span></div>
-{pill(0, "✗ the tip melts", True, 60)}{pill(1, "✓ hot air stays off")}{pill(2, "✗ still glows", True, 60)}{pill(3, "✓ the heat flakes away")}
+{pill(0, "✗ the tip melts", True, 60)}{pill(1, "✓ hot air stays off")}{pill(2, "✗ still glows", True, 60)}{pill(3, "✓ the crew stays cool")}
     <div id="v-title" class="center big" style="top: 600px; font-size: 76px; line-height: 1.05; opacity: 0"><span style="{PILL}; display: inline-block; padding: 18px 34px">THE<br /><span class="yellow">HEAT SHIELD</span></span></div>
     <div id="v-pat" class="center mono" style="top: 815px; font-size: 30px; color: #c9cfdc; opacity: 0"><span style="{PILL}">blunt-body idea: Allen &amp; Eggers, 1951</span></div>
     <div id="v-daily" class="center big" style="top: 885px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">a new one every day 📅</span></div>
@@ -214,7 +216,8 @@ js = r'''
       const L2 = S("l02"), L3 = S("l03"), L4 = S("l04"), L5 = S("l05");
       const tSharp = W("l02", "sharp"), tSlams = W("l02", "slams"), tTip = W("l02", "tip"), tMelts = W("l02", "melts");
       const tBlunt = W("l03", "blunt"), tShock = W("l03", "shock"), tHottest = W("l03", "hottest"), tAway = W("l03", "away");
-      const tGlows = W("l04", "glows"), tLayer = W("l04", "layer"), tChars = W("l04", "chars"), tFlakes = W("l04", "flakes"), tTaking = W("l04", "taking");
+      const tGlows = W("l04", "glows"), tLayer = W("l04", "layer"), tChars = W("l04", "chars"), tFlakes = W("l04", "flakes");
+      const tOff = W("l04", "off"), tGas = W("l04", "gas"), tBlasts = W("l04", "blasts"), tCrew = W("l04", "crew"), tCut = tOff + 0.05;
       const st = (t) => {
         const o = { mode: 1, sharpS: 0, bluntS: 1, tipHeat: 0, melt: 0, shock: 1, air: 1, hotAir: 1, face: 0, th: 0.055, char: 1, lglow: 1, flakes: 1, drops: 0, front: 1 };
         if (t >= L2 && t < L3) {
@@ -238,6 +241,65 @@ js = r'''
         return o;
       };
 
+
+      // ---------- cross-section of the shield (a cutaway slab far from the capsule) ----------
+      const XS = V(0, 30, 30), XW = 1.2, XD = 0.5;
+      const xs = new T.Group(); xs.position.copy(XS); scene.add(xs);
+      const hexTex = (base, line) => canvasTex(256, 256, (g, w, h) => {
+        g.fillStyle = base; g.fillRect(0, 0, w, h); g.strokeStyle = line; g.lineWidth = 4;
+        const r = 18, dx = r * 1.5, dy = r * Math.sqrt(3);
+        for (let i = -1; i < w / dx + 1; i++) for (let j = -1; j < h / dy + 1; j++) {
+          const cx = i * dx, cy = j * dy + (i % 2 ? dy / 2 : 0); g.beginPath();
+          for (let k = 0; k <= 6; k++) { const a = (k / 6) * Math.PI * 2; g.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); } g.stroke();
+        }
+      });
+      const slab = (y0, y1, mat) => { const m = new T.Mesh(new T.BoxGeometry(2 * XW, y1 - y0, 2 * XD), mat); m.position.y = (y0 + y1) / 2; xs.add(m); return m; };
+      const XM = {
+        cabin: std({ color: 0xbcc6d4, roughness: 0.6, emissive: 0x3a9cff, emissiveIntensity: 0 }),
+        steel: std({ map: hexTex("#8d939c", "#4b5059"), metalness: 0.7, roughness: 0.35 }),
+        av: std({ map: hexTex("#c89a5e", "#8a6436"), roughness: 0.85 }),
+        pyro: std({ color: 0x5a2c14, roughness: 0.8, emissive: 0xff5a10, emissiveIntensity: 0.6 }),
+        char: std({ color: 0x0d0b0a, roughness: 0.95, emissive: 0xff4a0a, emissiveIntensity: 0 }),
+      };
+      slab(-1.6, 0, XM.cabin); slab(0, 0.14, XM.steel); slab(0.14, 0.52, XM.av); slab(0.52, 0.7, XM.pyro); slab(0.7, 0.92, XM.char);
+      const crust = new T.Mesh(new T.BoxGeometry(2 * XW, 0.02, 2 * XD), MAT.glow(0xff7a20)); crust.position.y = 0.93; xs.add(crust);
+      const gasTex = canvasTex(64, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, "rgba(255,90,20,0)"); gr.addColorStop(0.5, "rgba(255,140,40,0.6)"); gr.addColorStop(0.85, "rgba(255,220,150,0.95)"); gr.addColorStop(1, "rgba(255,200,120,0)"); g.fillStyle = gr; g.fillRect(0, 0, w, h); g.globalCompositeOperation = "destination-in"; const hx = g.createLinearGradient(0, 0, w, 0); hx.addColorStop(0, "rgba(0,0,0,0)"); hx.addColorStop(0.15, "rgba(0,0,0,1)"); hx.addColorStop(0.85, "rgba(0,0,0,1)"); hx.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = hx; g.fillRect(0, 0, w, h); });
+      const gas = new T.Mesh(new T.PlaneGeometry(2 * XW + 0.6, 0.9), new T.MeshBasicMaterial({ map: gasTex, transparent: true, opacity: 0, depthWrite: false, toneMapped: false, blending: T.AdditiveBlending }));
+      gas.position.set(0, 1.4, XD + 0.02); xs.add(gas);
+      const coolL = new T.PointLight(0x4aa8ff, 0, 2.5, 2); coolL.position.set(0.3, -0.3, 1.2); xs.add(coolL);
+      const hotL = new T.PointLight(0xff7a2a, 0, 3, 2); hotL.position.set(0.3, 1.3, 1.0); xs.add(hotL);
+      const XP = [];
+      const dashG = new T.BoxGeometry(0.16, 0.014, 0.014), bubG = new T.SphereGeometry(0.022, 8, 6), chipG = new T.BoxGeometry(0.05, 0.014, 0.04);
+      const addP = (n, geo, color, kind, add = true) => { for (let i = 0; i < n; i++) { const m = new T.Mesh(geo, new T.MeshBasicMaterial({ color, transparent: true, depthWrite: false, toneMapped: false, blending: add ? T.AdditiveBlending : T.NormalBlending })); m.renderOrder = 9; xs.add(m); XP.push({ m, kind, o: rnd(), a: rnd(), b: rnd(), c: rnd() }); } };
+      addP(46, dashG, 0xffa040, "air"); addP(70, bubG, 0xfff0c0, "jet"); addP(36, chipG, 0xff8a30, "chip", false);
+      let xLift = 0;
+      const updateXS = (t) => {
+        const on = t >= tCut && t < L5; xs.visible = on; if (!on) return;
+        const flick = 0.88 + 0.12 * Math.sin(t * 37) * Math.sin(t * 23 + 1);
+        const jets = prog(t, tGas - 0.1, 0.4), cool = prog(t, tCrew - 0.05, 0.5);
+        xLift = 0.32 * eo(prog(t, tBlasts - 0.1, 0.6));
+        gas.position.y = 1.4 + xLift; gas.material.opacity = 0.9 * flick;
+        crust.material.opacity = 0.75 * flick; XM.char.emissiveIntensity = 0.06 * flick; XM.pyro.emissiveIntensity = 0.3 + 0.25 * jets;
+        hotL.intensity = 2.2 * flick; coolL.intensity = 2.5 * cool; XM.cabin.emissiveIntensity = 0.55 * cool;
+        XP.forEach((p) => {
+          const m = p.m; m.visible = false;
+          if (p.kind === "air") {
+            const per = 0.55, k = ((t + p.o * per) % per) / per;
+            m.position.set(-XW - 0.3 + k * (2 * XW + 0.6), 1.02 + xLift + p.a * 0.6, -XD + p.b * 2 * XD + 0.05);
+            m.material.opacity = Math.sin(Math.PI * k) * 0.9; m.visible = true;
+          } else if (p.kind === "jet") {
+            if (p.o > jets) return;
+            const per = 0.6, k = ((t + p.o * per) % per) / per;
+            m.position.set(-XW + p.a * 2 * XW, 0.6 + k * (0.95 + xLift), -XD + 0.08 + p.b * (2 * XD - 0.1));
+            m.scale.setScalar(0.7 + 1.2 * k); m.material.opacity = (k < 0.55 ? 0.9 : 0.9 * (1 - (k - 0.55) / 0.45)); m.visible = true;
+          } else {
+            const per = 0.9, age = (t + p.o * per) % per, k = age / per;
+            m.position.set(-XW + p.a * 2 * XW + 1.1 * age, 0.93 + (0.6 + p.b * 0.8) * age, -XD + p.c * 2 * XD);
+            m.rotation.set(t * (3 + p.a * 5), t * (2 + p.b * 4), 0);
+            m.material.color.setRGB(1.5 * (1 - k) + 0.1, 0.55 * (1 - k) + 0.07, 0.15 * (1 - k) + 0.05); m.material.opacity = 1 - 0.7 * k; m.visible = true;
+          }
+        });
+      };
       // ---------- camera keyframes, world space (the capsule sits at the origin, nose down-left) ----------
       const CAM = [
         [0, V(2.3, 1.1, 4.4), V(-0.35, -0.05, 0)],
@@ -251,8 +313,11 @@ js = r'''
         [L4 - 1e-4, V(0.2, 0.5, 5.2), V(-0.5, -0.2, 0)],
         [L4, V(-2.9, 0.55, 4.3), V(-0.35, -0.12, 0)],
         [tFlakes, V(-2.6, 0.7, 4.6), V(-0.25, -0.08, 0)],
-        [tTaking + 0.35, V(1.7, 0.8, 5.0), V(0.45, 0.12, 0)],
-        [L5 - 1e-4, V(1.9, 0.9, 5.3), V(0.5, 0.15, 0)],
+        [tCut - 1e-4, V(-2.4, 0.8, 4.8), V(-0.2, -0.06, 0)],
+        [tCut, XS.clone().add(V(-0.5, 1.9, 5.0)), XS.clone().add(V(0.8, 0.65, 0))],
+        [tCrew - 0.35, XS.clone().add(V(-0.3, 1.6, 4.6)), XS.clone().add(V(0.8, 0.55, 0))],
+        [tCrew + 0.35, XS.clone().add(V(-0.3, 0.9, 4.5)), XS.clone().add(V(0.8, 0.2, 0))],
+        [L5 - 1e-4, XS.clone().add(V(-0.3, 0.85, 4.3)), XS.clone().add(V(0.8, 0.15, 0))],
         [L5, V(-0.6, -0.2, 9.8), V(-0.95, 0.45, 0)],
         [END, V(-0.9, -0.25, 10.3), V(-0.95, 0.45, 0)],
       ];
@@ -270,6 +335,12 @@ js = r'''
         shock: [() => cap.localToWorld(V(0, shockY(0.95), 0.95)), 120, -300],
         hot: [() => cap.localToWorld(V(0, capY(0.35, 0) + 0.18, 0.35)), -80, 230],
         layer: [() => cap.localToWorld(V(0, capY(0.55, 0.07), 0.55)), 40, 330],
+        xgas: [() => xs.localToWorld(V(XW, 1.25 + xLift, XD)), 40, 0],
+        xchar: [() => xs.localToWorld(V(XW, 0.81, XD)), 40, 0],
+        xpyro: [() => xs.localToWorld(V(XW, 0.61, XD)), 40, 0],
+        xav: [() => xs.localToWorld(V(XW, 0.33, XD)), 40, 0],
+        xsteel: [() => xs.localToWorld(V(XW, 0.07, XD)), 40, 10],
+        xcrew: [() => xs.localToWorld(V(XW - 0.05, -0.3, XD)), -60, 0],
       };
       const proj = (v) => { const p = v.clone().project(camera); return [(p.x + 1) * 540, (1 - p.y) * 960]; };
       const placeLabels = () => {
@@ -316,6 +387,7 @@ js = r'''
         updateStreaks(t, o.mode, o.air, o.hotAir);
         updateFlakes(t, o.flakes, Math.max(0, o.th));
         updateDrops(t, o.drops, tipTop);
+        updateXS(t);
         // Earth sweeps by below
         earth.rotation.set(0.35, 0, -0.02 * t);
         // speed readout
@@ -344,7 +416,13 @@ js = r'''
       pill("#v-p1", tAway - 0.05, L4 - 0.05);
       pill("#v-p2", tGlows, tLayer - 0.05);
       show("layer", tLayer + 0.3, tFlakes + 0.2);
-      pill("#v-p3", tTaking - 0.1, L5 - 0.35);
+      show("xgas", tCut + 0.15, L5 - 0.1);
+      show("xchar", tCut + 0.35, L5 - 0.1);
+      show("xav", tCut + 0.55, L5 - 0.1);
+      show("xsteel", tCut + 0.75, L5 - 0.1);
+      show("xpyro", tGas - 0.05, L5 - 0.1);
+      show("xcrew", tCrew + 0.1, L5 - 0.1);
+      pill("#v-p3", tCrew + 0.2, L5 - 0.45);
       pop("#v-title", W("l05", "heat") - 0.15);
       fade("#v-pat", W("l05", "shield") + 0.4);
       pop("#v-daily", W("l05", "Follow"));

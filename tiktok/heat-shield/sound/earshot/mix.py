@@ -3,7 +3,7 @@
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 
-SR = 48000; DUR = 27.8; N = int(DUR * SR)
+SR = 48000; DUR = 29.0; N = int(DUR * SR)
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sfx_dir, music_file, music_lufs, out_path = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 TM = json.load(open(os.path.join(ROOT, "sound", "timing.json")))
@@ -42,6 +42,8 @@ place("morph", W("l03", "blunt") - 0.4, -12)
 place("boom", W("l03", "shock") - 0.05, -2, fo=0.1)
 place("roarA", W("l03", "shock"), -12, cut=(3.0, 3.0 + (L4 - W("l03", "shock"))), fi=0.3, fo=0.3)
 place("roarB", L4, -10, cut=(1.0, 1.0 + (L5 - L4)), fi=0.2, fo=0.4)
+place("flare", W("l04", "blasts") - 0.1, -11, fo=0.4)                      # gas blasts the heat away
+place("sizzle", W("l04", "gas") - 0.05, -15, fo=0.3)
 place("crackle", W("l04", "flakes") - 0.15, 8, cut=(2.0, 2.0 + (L5 + 0.6 - W("l04", "flakes"))), fi=0.15, fo=0.5)
 place("roarA", L5, -16, cut=(4.0, 4.0 + (DUR - L5)), fi=0.3, fo=1.4)
 

@@ -10,7 +10,7 @@
     },
     {
       "id": "l02",
-      "text": "Let's build one. Give it a sharp metal nose. The air slams into the tip, and it melts."
+      "text": "Give it a sharp metal nose. The air slams into the tip, and it melts."
     },
     {
       "id": "l03",
@@ -18,7 +18,7 @@
     },
     {
       "id": "l04",
-      "text": "But it still glows. So add a layer that chars and flakes off, taking the heat with it."
+      "text": "But it still glows. So add a layer that chars and flakes off. Its gas blasts the heat away, and the crew stays cool."
     },
     {
       "id": "l05",
@@ -37,6 +37,8 @@
     "glows.",
     "chars",
     "flakes",
+    "blasts",
+    "cool.",
     "heat",
     "shield.",
     "Follow"
