@@ -3,7 +3,7 @@
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 
-SR = 48000; DUR = 29.0; N = int(DUR * SR)
+SR = 48000; DUR = 27.7; N = int(DUR * SR)
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sfx_dir, music_file, music_lufs, out_path = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 TM = json.load(open(os.path.join(ROOT, "sound", "timing.json")))
@@ -46,6 +46,11 @@ place("flare", W("l04", "blasts") - 0.1, -11, fo=0.4)                      # gas
 place("sizzle", W("l04", "gas") - 0.05, -15, fo=0.3)
 place("crackle", W("l04", "flakes") - 0.15, 8, cut=(2.0, 2.0 + (L5 + 0.6 - W("l04", "flakes"))), fi=0.15, fo=0.5)
 place("roarA", L5, -16, cut=(4.0, 4.0 + (DUR - L5)), fi=0.3, fo=1.4)
+
+# the presenter presses the follow button (no voice): PRESS as in sound/common.py
+PRESS = TM["duration"] + 1.15
+place("tap", PRESS - 0.01, -6)
+place("click", PRESS, -4)
 
 vo = fit(dec(os.path.join(ROOT, "assets", "voice", "vo.wav")))
 mu = fit(dec(music_file))

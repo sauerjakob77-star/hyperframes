@@ -22,7 +22,7 @@
     },
     {
       "id": "l05",
-      "text": "You just invented the heat shield. Follow for videos like this every day."
+      "text": "You just invented the heat shield."
     }
   ],
   "keys": [
@@ -40,11 +40,7 @@
     "blasts",
     "cool.",
     "heat",
-    "shield.",
-    "Follow"
+    "shield."
   ],
-  "poses": [
-    ["l05", "You", "point"],
-    ["l05", "Follow", "thumbs"]
-  ]
+  "poses": [["l05", "You", "point"]]
 }

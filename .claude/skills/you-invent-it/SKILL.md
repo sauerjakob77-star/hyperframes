@@ -16,15 +16,17 @@ error has to be caught on stills before the render. The user speaks German: talk
   - l03 "So <fix 1>. But <flaw 2>."
   - l04 "So <fix 2>. But <flaw 3>." (or the fix that works)
   - l05 "So <the real trick>. <how it works in one sentence>."
-  - l06 "You just invented the <X>. Follow for videos like this every day."
-    Never tease a "part 2".
+  - last line "You just invented the <X>." and nothing more. The follow ask is silent: in the ~2.7 s tail the red
+    "+ Follow" button pops in next to the presenter, he presses it ("Following ✓", click sound) and winks
+    (tiktok/heat-shield: FOLLOW_HTML/FOLLOW_JS in sound/common.py, the reach/press poses and WINK in
+    src/host.template.html, data-duration = voice + 2.8 s). Never tease a "part 2".
 - **Facts first.** Check each claim with 2+ sources before writing a line; drop what you cannot verify. Give the user
   the sources as links when you send the video.
 - **More motion** (user feedback after the airbag episode): pick topics where things move (vehicles driving,
   wheels rolling, things falling) and let the camera follow the moving object.
 - **Fixed elements:** Kokoro voice `am_michael`, speed 1.08, gap 0.16, voice starts at 0.05 s; music bed, no
   whoosh at the start; the presenter (teal beanie, round glasses, yellow bolt hoodie) only at the end; the red
-  "+ Follow" button; title card "THE / <X>" at 600 px, a small fact line at 815 px, "a new one every day 📅" at 885 px.
+  "+ Follow" button that the presenter presses; title card "THE / <X>" at 600 px, a small fact line at 815 px, "a new one every day 📅" at 885 px.
 
 ## Pipeline (copy the newest episode, e.g. tiktok/train-wheel)
 

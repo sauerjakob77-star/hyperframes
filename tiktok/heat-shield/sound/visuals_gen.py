@@ -318,8 +318,8 @@ js = r'''
         [tCrew - 0.35, XS.clone().add(V(-0.3, 1.6, 4.6)), XS.clone().add(V(0.8, 0.55, 0))],
         [tCrew + 0.35, XS.clone().add(V(-0.3, 0.9, 4.5)), XS.clone().add(V(0.8, 0.2, 0))],
         [L5 - 1e-4, XS.clone().add(V(-0.3, 0.85, 4.3)), XS.clone().add(V(0.8, 0.15, 0))],
-        [L5, V(-0.6, -0.2, 9.8), V(-0.95, 0.45, 0)],
-        [END, V(-0.9, -0.25, 10.3), V(-0.95, 0.45, 0)],
+        [L5, V(-0.6, -0.2, 10.8), V(-0.95, 0.22, 0)],
+        [END, V(-0.9, -0.25, 11.2), V(-0.95, 0.22, 0)],
       ];
       const camAt = (t) => {
         let k = 0; while (k < CAM.length - 1 && t >= CAM[k + 1][0]) k++;
@@ -425,8 +425,7 @@ js = r'''
       pill("#v-p3", tCrew + 0.2, L5 - 0.45);
       pop("#v-title", W("l05", "heat") - 0.15);
       fade("#v-pat", W("l05", "shield") + 0.4);
-      pop("#v-daily", W("l05", "Follow"));
-      tl.to(["#v-title", "#v-pat", "#v-daily"], { opacity: 0, duration: 0.25 }, TIMING.duration - 0.2);
+      pop("#v-daily", W("l05", "shield") + 0.75);
 
       window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
       tl.eventCallback("onUpdate", () => renderAt(tl.time()));

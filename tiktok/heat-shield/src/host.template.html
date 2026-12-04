@@ -117,6 +117,7 @@
                   <g class="h-hand-open"><ellipse rx="30" ry="34" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M22 -18 L22 -48 M8 -24 L8 -58 M-6 -24 L-6 -56 M-20 -16 L-22 -44" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round" /><path d="M22 -18 L22 -48 M8 -24 L8 -58 M-6 -24 L-6 -56 M-20 -16 L-22 -44" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round" /><path d="M-28 6 L-48 -10" stroke="#1b1b1b" stroke-width="17" stroke-linecap="round" /><path d="M-28 6 L-48 -10" stroke="#f2c9a0" stroke-width="8" stroke-linecap="round" /></g>
                   <g class="h-hand-point" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M4 -22 L4 -76" stroke="#1b1b1b" stroke-width="18" stroke-linecap="round" /><path d="M4 -22 L4 -76" stroke="#f2c9a0" stroke-width="8" stroke-linecap="round" /></g>
                   <g class="h-hand-thumb" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M6 -20 L10 -66" stroke="#1b1b1b" stroke-width="20" stroke-linecap="round" /><path d="M6 -20 L10 -66" stroke="#f2c9a0" stroke-width="9" stroke-linecap="round" /></g>
+                  <g class="h-hand-press" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M2 22 L2 76" stroke="#1b1b1b" stroke-width="20" stroke-linecap="round" /><path d="M2 22 L2 76" stroke="#f2c9a0" stroke-width="9" stroke-linecap="round" /></g>
                 </g>
               </g>
             </g>
@@ -169,8 +170,12 @@
         stop: { a: [12, -8, "open"], b: [-38, -112, "open"], brow: -0.5, tilt: -2 },
         thumbs: { a: [12, -8, "open"], b: [-40, -118, "thumb"], brow: 0.5, tilt: -5 },
         facepalm: { a: [24, 164, "open"], b: [-12, 8, "open"], brow: -0.8, tilt: 10 },
+        reach: { a: [12, -8, "open"], b: [-148, -18, "press"], brow: 0.4, tilt: 4 },
+        press: { a: [12, -8, "open"], b: [-152, -6, "press"], brow: 0.5, tilt: 5 },
       };
-      const SCHEDULE = [[0, "present"]].concat(__POSES__.map(([id, w, pose, n]) => [W(id, w, n), pose]));
+      const VE = TIMING.duration, TAIL = 2.7, PRESS = VE + 1.15, WINK = VE + 1.45;
+      const SCHEDULE = [[0, "present"]].concat(__POSES__.map(([id, w, pose, n]) => [W(id, w, n), pose]))
+        .concat([[VE + 0.4, "reach"], [PRESS - 0.05, "press"], [PRESS + 0.35, "reach"], [VE + 2.0, "thumbs"]]);
       // build per-channel keys: each pose change eases over 0.45 s, forearm trails by 0.06 s
       const ch = { aU: [], aF: [], bU: [], bF: [], brow: [], tilt: [] };
       const handA = [];
@@ -242,16 +247,23 @@
         let blink = 0;
         for (const b of BLINKS) if (t >= b && t < b + 0.16) blink = Math.sin(((t - b) / 0.16) * Math.PI);
         const sy = (1 - blink * 0.92).toFixed(3);
-        els.eyeL.setAttribute("transform", `scale(1 ${sy})`);
+        const wk = t >= WINK && t < WINK + 0.5 ? Math.sin(((t - WINK) / 0.5) * Math.PI) : 0;
+        const wink = Math.min(1, wk * 1.6);
+        els.eyeL.setAttribute("transform", `scale(1 ${Math.min(+sy, 1 - wink * 0.92).toFixed(3)})`);
+        if (wink > 0) els.browL.setAttribute("transform", `translate(-48 ${(4 + wink * 6).toFixed(2)}) rotate(${(wink * 8).toFixed(2)})`);
         els.eyeR.setAttribute("transform", `scale(1 ${sy})`);
         const open = 4 + talk * 30;
         const w = 34 - talk * 6;
-        els.mouth.setAttribute("d", `M${-w} 0 Q0 ${(6 - talk * 4).toFixed(1)} ${w} 0 Q0 ${open.toFixed(1)} ${-w} 0 Z`);
+        const smile = t > VE + 0.1 ? Math.min(1, (t - VE - 0.1) / 0.3) : 0;
+        if (smile > 0 && talk < 0.05) {
+          const lift = (-6 * smile).toFixed(1), wd = (34 + 4 * smile).toFixed(1);
+          els.mouth.setAttribute("d", `M${-wd} ${lift} Q0 ${(4 + 4 * smile).toFixed(1)} ${wd} ${lift} Q0 ${(10 + 18 * smile).toFixed(1)} ${-wd} ${lift} Z`);
+        } else els.mouth.setAttribute("d", `M${-w} 0 Q0 ${(6 - talk * 4).toFixed(1)} ${w} 0 Q0 ${open.toFixed(1)} ${-w} 0 Z`);
       }
 
       const tl = gsap.timeline({ paused: true });
       const state = { t: 0 };
-      tl.to(state, { t: TIMING.duration, duration: TIMING.duration, ease: "none", onUpdate: () => render(state.t) }, 0);
+      tl.to(state, { t: VE + TAIL, duration: VE + TAIL, ease: "none", onUpdate: () => render(state.t) }, 0);
       render(0);
       // pilot layout: the presenter only steps into the scene for the try-it moment and the ending
       const hv = document.getElementById("h-svg");

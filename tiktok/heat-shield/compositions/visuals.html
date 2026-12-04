@@ -96,15 +96,17 @@
     <div id="v-daily" class="center big" style="top: 885px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="background: rgba(10, 12, 20, 0.86); padding: 8px 26px; border-radius: 18px">a new one every day 📅</span></div>
     <div id="v-hook"><div style="font-size: 132px; color: #ffffff; white-space: nowrap">28,000 KM/H</div><div style="font-size: 104px; color: #ffce3d; margin-top: 6px; white-space: nowrap">WHY NO MELT?</div></div>
 
-    <!-- end card: follow prompt in the silent tail after the voice -->
-    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
-      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    <!-- end card: a follow button that the presenter presses (no voice) -->
+    <div id="v-follow" style="position: absolute; left: 680px; top: 1232px; width: 360px; height: 110px; opacity: 0">
+      <div id="v-fol-a" style="position: absolute; inset: 0; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 60px; line-height: 110px; text-align: center; border-radius: 24px; box-shadow: 0 10px 30px rgba(254, 44, 85, 0.45)">+ Follow</div>
+      <div id="v-fol-b" style="position: absolute; inset: 0; background: #3a3d46; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 50px; line-height: 110px; text-align: center; border-radius: 24px; opacity: 0">Following ✓</div>
+      <div id="v-fol-ring" style="position: absolute; left: 0; top: 0; width: 360px; height: 110px; border-radius: 30px; border: 6px solid #fe2c55; opacity: 0"></div>
     </div>
   </div>
 
   <script>
     (function () {
-      const TIMING = /*TIMING*/{"duration":27.413,"lines":[{"id":"l01","start":0.05,"end":5.207,"words":[{"w":"This","s":0.05,"e":0.387},{"w":"capsule","s":0.387,"e":1.242},{"w":"hits","s":1.242,"e":1.579},{"w":"the","s":1.579,"e":1.885},{"w":"air","s":1.885,"e":2.191},{"w":"at","s":2.191,"e":2.465},{"w":"28,000","s":2.465,"e":3.203},{"w":"km/h.","s":3.203,"e":3.699},{"w":"Why","s":3.699,"e":4.004},{"w":"doesn't","s":4.004,"e":4.405},{"w":"it","s":4.405,"e":4.679},{"w":"melt?","s":4.679,"e":5.207}]},{"id":"l02","start":5.367,"end":9.472,"words":[{"w":"Give","s":5.367,"e":5.735},{"w":"it","s":5.735,"e":5.92},{"w":"a","s":5.92,"e":6.083},{"w":"sharp","s":6.083,"e":6.331},{"w":"metal","s":6.331,"e":6.721},{"w":"nose.","s":6.721,"e":7.217},{"w":"The","s":7.217,"e":7.423},{"w":"air","s":7.423,"e":7.628},{"w":"slams","s":7.628,"e":7.877},{"w":"into","s":7.877,"e":8.245},{"w":"the","s":8.245,"e":8.451},{"w":"tip,","s":8.451,"e":8.706},{"w":"and","s":8.706,"e":8.912},{"w":"it","s":8.912,"e":9.096},{"w":"melts.","s":9.096,"e":9.472}]},{"id":"l03","start":9.632,"end":14.711,"words":[{"w":"So","s":9.632,"e":9.837},{"w":"make","s":9.837,"e":10.246},{"w":"it","s":10.246,"e":10.451},{"w":"blunt.","s":10.451,"e":10.868},{"w":"Now","s":10.868,"e":11.097},{"w":"a","s":11.097,"e":11.278},{"w":"shock","s":11.278,"e":11.553},{"w":"wave","s":11.553,"e":11.963},{"w":"forms","s":11.963,"e":12.238},{"w":"in","s":12.238,"e":12.443},{"w":"front","s":12.443,"e":12.719},{"w":"and","s":12.719,"e":12.947},{"w":"keeps","s":12.947,"e":13.223},{"w":"the","s":13.223,"e":13.451},{"w":"hottest","s":13.451,"e":13.932},{"w":"air","s":13.932,"e":14.16},{"w":"away.","s":14.16,"e":14.711}]},{"id":"l04","start":14.871,"end":22.084,"words":[{"w":"But","s":14.871,"e":15.118},{"w":"it","s":15.118,"e":15.339},{"w":"still","s":15.339,"e":15.637},{"w":"glows.","s":15.637,"e":16.088},{"w":"So","s":16.088,"e":16.309},{"w":"add","s":16.309,"e":16.555},{"w":"a","s":16.555,"e":16.751},{"w":"layer","s":16.751,"e":17.049},{"w":"that","s":17.049,"e":17.321},{"w":"chars","s":17.321,"e":17.618},{"w":"and","s":17.618,"e":17.865},{"w":"flakes","s":17.865,"e":18.358},{"w":"off.","s":18.358,"e":18.758},{"w":"Its","s":18.758,"e":19.005},{"w":"gas","s":19.005,"e":19.251},{"w":"blasts","s":19.251,"e":19.575},{"w":"the","s":19.575,"e":19.821},{"w":"heat","s":19.821,"e":20.093},{"w":"away,","s":20.093,"e":20.595},{"w":"and","s":20.595,"e":20.842},{"w":"the","s":20.842,"e":21.089},{"w":"crew","s":21.089,"e":21.361},{"w":"stays","s":21.361,"e":21.658},{"w":"cool.","s":21.658,"e":22.084}]},{"id":"l05","start":22.244,"end":26.653,"words":[{"w":"You","s":22.244,"e":22.452},{"w":"just","s":22.452,"e":22.682},{"w":"invented","s":22.682,"e":23.287},{"w":"the","s":23.287,"e":23.495},{"w":"heat","s":23.495,"e":23.725},{"w":"shield.","s":23.725,"e":24.128},{"w":"Follow","s":24.128,"e":24.545},{"w":"for","s":24.545,"e":24.754},{"w":"videos","s":24.754,"e":25.171},{"w":"like","s":25.171,"e":25.545},{"w":"this","s":25.545,"e":25.775},{"w":"every","s":25.775,"e":26.315},{"w":"day.","s":26.315,"e":26.653}]}]}/*END*/;
+      const TIMING = /*TIMING*/{"duration":24.909,"lines":[{"id":"l01","start":0.05,"end":5.207,"words":[{"w":"This","s":0.05,"e":0.387},{"w":"capsule","s":0.387,"e":1.242},{"w":"hits","s":1.242,"e":1.579},{"w":"the","s":1.579,"e":1.885},{"w":"air","s":1.885,"e":2.191},{"w":"at","s":2.191,"e":2.465},{"w":"28,000","s":2.465,"e":3.203},{"w":"km/h.","s":3.203,"e":3.699},{"w":"Why","s":3.699,"e":4.004},{"w":"doesn't","s":4.004,"e":4.405},{"w":"it","s":4.405,"e":4.679},{"w":"melt?","s":4.679,"e":5.207}]},{"id":"l02","start":5.367,"end":9.472,"words":[{"w":"Give","s":5.367,"e":5.735},{"w":"it","s":5.735,"e":5.92},{"w":"a","s":5.92,"e":6.083},{"w":"sharp","s":6.083,"e":6.331},{"w":"metal","s":6.331,"e":6.721},{"w":"nose.","s":6.721,"e":7.217},{"w":"The","s":7.217,"e":7.423},{"w":"air","s":7.423,"e":7.628},{"w":"slams","s":7.628,"e":7.877},{"w":"into","s":7.877,"e":8.245},{"w":"the","s":8.245,"e":8.451},{"w":"tip,","s":8.451,"e":8.706},{"w":"and","s":8.706,"e":8.912},{"w":"it","s":8.912,"e":9.096},{"w":"melts.","s":9.096,"e":9.472}]},{"id":"l03","start":9.632,"end":14.711,"words":[{"w":"So","s":9.632,"e":9.837},{"w":"make","s":9.837,"e":10.246},{"w":"it","s":10.246,"e":10.451},{"w":"blunt.","s":10.451,"e":10.868},{"w":"Now","s":10.868,"e":11.097},{"w":"a","s":11.097,"e":11.278},{"w":"shock","s":11.278,"e":11.553},{"w":"wave","s":11.553,"e":11.963},{"w":"forms","s":11.963,"e":12.238},{"w":"in","s":12.238,"e":12.443},{"w":"front","s":12.443,"e":12.719},{"w":"and","s":12.719,"e":12.947},{"w":"keeps","s":12.947,"e":13.223},{"w":"the","s":13.223,"e":13.451},{"w":"hottest","s":13.451,"e":13.932},{"w":"air","s":13.932,"e":14.16},{"w":"away.","s":14.16,"e":14.711}]},{"id":"l04","start":14.871,"end":22.084,"words":[{"w":"But","s":14.871,"e":15.118},{"w":"it","s":15.118,"e":15.339},{"w":"still","s":15.339,"e":15.637},{"w":"glows.","s":15.637,"e":16.088},{"w":"So","s":16.088,"e":16.309},{"w":"add","s":16.309,"e":16.555},{"w":"a","s":16.555,"e":16.751},{"w":"layer","s":16.751,"e":17.049},{"w":"that","s":17.049,"e":17.321},{"w":"chars","s":17.321,"e":17.618},{"w":"and","s":17.618,"e":17.865},{"w":"flakes","s":17.865,"e":18.358},{"w":"off.","s":18.358,"e":18.758},{"w":"Its","s":18.758,"e":19.005},{"w":"gas","s":19.005,"e":19.251},{"w":"blasts","s":19.251,"e":19.575},{"w":"the","s":19.575,"e":19.821},{"w":"heat","s":19.821,"e":20.093},{"w":"away,","s":20.093,"e":20.595},{"w":"and","s":20.595,"e":20.842},{"w":"the","s":20.842,"e":21.089},{"w":"crew","s":21.089,"e":21.361},{"w":"stays","s":21.361,"e":21.658},{"w":"cool.","s":21.658,"e":22.084}]},{"id":"l05","start":22.244,"end":24.149,"words":[{"w":"You","s":22.244,"e":22.455},{"w":"just","s":22.455,"e":22.687},{"w":"invented","s":22.687,"e":23.298},{"w":"the","s":23.298,"e":23.509},{"w":"heat","s":23.509,"e":23.741},{"w":"shield.","s":23.741,"e":24.149}]}]}/*END*/;
       const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
       function W(id, prefix, n) {
         const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
@@ -398,8 +400,8 @@
         [tCrew - 0.35, XS.clone().add(V(-0.3, 1.6, 4.6)), XS.clone().add(V(0.8, 0.55, 0))],
         [tCrew + 0.35, XS.clone().add(V(-0.3, 0.9, 4.5)), XS.clone().add(V(0.8, 0.2, 0))],
         [L5 - 1e-4, XS.clone().add(V(-0.3, 0.85, 4.3)), XS.clone().add(V(0.8, 0.15, 0))],
-        [L5, V(-0.6, -0.2, 9.8), V(-0.95, 0.45, 0)],
-        [END, V(-0.9, -0.25, 10.3), V(-0.95, 0.45, 0)],
+        [L5, V(-0.6, -0.2, 10.8), V(-0.95, 0.22, 0)],
+        [END, V(-0.9, -0.25, 11.2), V(-0.95, 0.22, 0)],
       ];
       const camAt = (t) => {
         let k = 0; while (k < CAM.length - 1 && t >= CAM[k + 1][0]) k++;
@@ -505,14 +507,19 @@
       pill("#v-p3", tCrew + 0.2, L5 - 0.45);
       pop("#v-title", W("l05", "heat") - 0.15);
       fade("#v-pat", W("l05", "shield") + 0.4);
-      pop("#v-daily", W("l05", "Follow"));
-      tl.to(["#v-title", "#v-pat", "#v-daily"], { opacity: 0, duration: 0.25 }, TIMING.duration - 0.2);
+      pop("#v-daily", W("l05", "shield") + 0.75);
 
       window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
       tl.eventCallback("onUpdate", () => renderAt(tl.time()));
       renderAt(0);
-      // end card in the silent tail
-      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+      // end card in the silent tail: the button pops in, the presenter presses it
+      const PRESS = TIMING.duration + 1.15;
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2.2)" }, TIMING.duration + 0.05);
+      tl.to("#v-follow", { scale: 0.88, duration: 0.07, ease: "power2.in" }, PRESS - 0.07);
+      tl.set("#v-fol-b", { opacity: 1 }, PRESS);
+      tl.set("#v-fol-a", { opacity: 0 }, PRESS);
+      tl.to("#v-follow", { scale: 1, duration: 0.35, ease: "back.out(3)" }, PRESS);
+      tl.fromTo("#v-fol-ring", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.35, duration: 0.5, ease: "power2.out" }, PRESS);
 
       window.__timelines["visuals"] = tl;
     })();

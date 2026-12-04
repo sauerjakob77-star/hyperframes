@@ -47,6 +47,18 @@
       "want": "high wind rushing",
       "sound": "wind/mountain",
       "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
     }
   ]
 }
