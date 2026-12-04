@@ -19,7 +19,7 @@ error has to be caught on stills before the render. The user speaks German: talk
   - last line "You just invented the <X>." and nothing more. The follow ask is silent: in the ~2.7 s tail the red
     "+ Follow" button pops in next to the presenter, he presses it ("Following ✓", click sound) and winks
     (tiktok/heat-shield: FOLLOW_HTML/FOLLOW_JS in sound/common.py, the reach/press poses and WINK in
-    src/host.template.html, data-duration = voice + 2.8 s). Never tease a "part 2".
+    src/host.template.html; PRESS = TIMING.duration - 0.6, data-duration = voice + 1.4 s). Never tease a "part 2".
 - **Facts first.** Check each claim with 2+ sources before writing a line; drop what you cannot verify. Give the user
   the sources as links when you send the video.
 - **More motion** (user feedback after the airbag episode): pick topics where things move (vehicles driving,
@@ -37,7 +37,10 @@ meta.json package.json sound src` and `assets/three-0.159.0.min.js`; set the id 
    (`["l06","You","point"]`, `["l06","Follow","thumbs"]`).
 3. `python3 sound/make_voice.py` (cached per line: delete `assets/voice/lXX.wav` and `vo*.wav` of changed lines first).
    Print every word time from `sound/timing.json` and plan all beats on them.
-4. Duration = voice total + 1.5 s, rounded up to 0.1: replace all 6 `data-duration` values in index.html (sed), then
+   The word times are proportional guesses and can be 0.5 s off (numbers read out are long): find the pauses in
+   `assets/voice/vo.wav` by energy and re-time the words inside each pause-bounded segment (tiktok/bullet-vest
+   `sound/fix_timing.py`), then plan the beats.
+4. Duration = voice total + 1.4 s, rounded up to 0.1 (the silent follow press ends ~1.35 s after the voice file): replace all 6 `data-duration` values in index.html (sed), then
    `python3 sound/make_sfx.py <duration>` for the music bed.
 5. Write the scene generator `sound/visuals_gen.py` (uses `sound/common.py`: `write(project, body, beats, js)`; in the
    JS `W(id, prefix, n)` = start of a word, `S(id)` = start of a line, `pop`, `fade`). Run it, then

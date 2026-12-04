@@ -3,7 +3,7 @@
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 
-SR = 48000; DUR = 26.3; N = int(DUR * SR)
+SR = 48000; DUR = 25.6; N = int(DUR * SR)
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sfx_dir, music_file, music_lufs, out_path = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 TM = json.load(open(os.path.join(ROOT, "sound", "timing.json")))
@@ -31,21 +31,48 @@ def place(name, t0, gain, cut=None, fi=0.0, fo=0.05, loop_to=None):
     sfx[i:j] += x[: j - i] * 10 ** (gain / 20)
 
 L2, L3, L4, L5 = (L[k]["start"] for k in ("l02", "l03", "l04", "l05"))
-# re-entry rush: wind under everything, rocket roar while there is fire on screen (no hit at the start)
-place("wind", 0.0, 4, loop_to=DUR, fi=0.1, fo=1.2)
-place("roarA", 0.0, -9, cut=(4.0, 9.4), fi=0.15, fo=0.4)                    # hook
-place("flare", W("l02", "slams") - 0.15, -10, fo=0.3)                       # the air slams into the tip
-place("roarB", W("l02", "slams"), -12, cut=(0.2, 0.2 + (L3 - W("l02", "slams"))), fi=0.2, fo=0.3)
-place("sizzle", W("l02", "melts") - 0.05, -9, fo=0.2)
-place("sizzle", W("l02", "melts") + 0.45, -13, fo=0.3)
-place("morph", W("l03", "blunt") - 0.4, -12)
-place("boom", W("l03", "shock") - 0.05, -2, fo=0.1)
-place("roarA", W("l03", "shock"), -12, cut=(3.0, 3.0 + (L4 - W("l03", "shock"))), fi=0.3, fo=0.3)
-place("roarB", L4, -10, cut=(1.0, 1.0 + (L5 - L4)), fi=0.2, fo=0.4)
-place("flare", W("l04", "blasts") - 0.1, -11, fo=0.4)                      # gas blasts the heat away
-place("sizzle", W("l04", "gas") - 0.05, -15, fo=0.3)
-place("crackle", W("l04", "flakes") - 0.15, 8, cut=(2.0, 2.0 + (L5 + 0.6 - W("l04", "flakes"))), fi=0.15, fo=0.5)
-place("roarA", L5, -16, cut=(4.0, 4.0 + (DUR - L5)), fi=0.3, fo=1.4)
+def onset(name):
+    x = dec(os.path.join(sfx_dir, name + ".wav")); e = np.abs(x).max(1); return int(np.argmax(e > e.max() * 0.25)) / SR
+def hit(name, t, gain, **kw):  # place a sound so that its attack lands on t
+    place(name, max(0.0, t - onset(name)), gain, **kw)
+tStops, tWay, tSteel = W("l02", "stops"), W("l02", "way"), W("l02", "steel")
+tFabric, tRips = W("l03", "fabric"), W("l03", "rips")
+tWeave, tStack, tThey, tStretch = W("l04", "weave"), W("l04", "stack"), W("l04", "They"), W("l04", "stretch")
+tSpread, tStop = W("l04", "spread"), W("l04", "stop")
+BY = 1.45
+# hook: the shot on frame 0, the casing lands, slow-motion swell, a pass as the dummy appears
+hit("shot", 0.02, 0); hit("boom", 0.03, -4)
+hit("tink", 0.89, -14)
+place("swell", 0.25, -8, fi=0.4, fo=0.8)
+place("pass", L2 - 1.0, -10, fo=0.3)
+# steel plate: it slams on, the bullet clangs and drops, the dummy sinks, the plate falls off
+hit("boom", tSteel + 0.05, -10)
+place("pass", tStops - 0.75, -14, fo=0.2)
+hit("clang", tStops, -2)
+hit("bdrop", tStops + 0.18 + np.sqrt((BY - 0.03) / 4.9), -12)
+hit("heavy", tWay - 0.05, -2)
+hit("pdrop", L3 + np.sqrt(1.2 / 2.2), -10)
+# fabric: it flaps on, the bullet tears through and hits the dummy
+place("flag", tFabric - 0.25, -12, fo=0.3)
+place("pass", tRips - 0.75, -14, fo=0.2)
+hit("tear", tRips, -2); hit("punch", tRips + 0.04, -4)
+# weave and stack
+place("rustle", tWeave - 0.15, -8)
+place("airy", L4 - 0.1, -16, fi=0.2, fo=0.8)
+for i in (0, 4, 8, 12, 16, 19):
+    hit("bag", tStack - 0.12 + i * 0.038 + 0.2, -10 - (0 if i == 19 else 3))
+# cutaway: slow-motion approach, layers tear, the hit spreads, the bullet stops
+XT0 = tStretch - 0.05; XDUR = tStop + 0.05 - XT0; XP = 4 * 0.05 + 0.38
+tip = lambda t: XP * (1 - (1 - min(1, max(0, (t - XT0) / XDUR))) ** 2)
+tearT = []
+for i in range(4):
+    tt = XT0
+    while tip(tt) < i * 0.05 + 0.05: tt += 0.002
+    tearT.append(tt)
+place("swell", tThey - 0.3, -10, fi=0.2, fo=1.0)
+hit("velcro", tearT[0], -8); hit("tear", tearT[2], -9)
+place("airy", tSpread - 0.25, -12, fo=0.6)
+hit("boom", tStop, -2); hit("heavy", tStop + 0.01, -6)
 
 # the presenter presses the follow button (no voice): PRESS as in sound/common.py
 PRESS = TM["duration"] - 0.6

@@ -173,10 +173,10 @@ js = r'''
 
       // ---------- bullet: lathe profile along +y, morphs from round nose to mushroom ----------
       const P0 = [[0, 0], [0.05, 0], [0.05, 0.085], [0.047, 0.11], [0.038, 0.13], [0.024, 0.145], [0.001, 0.155]];
-      const P1 = [[0, 0], [0.05, 0], [0.052, 0.04], [0.075, 0.06], [0.105, 0.075], [0.1, 0.088], [0.001, 0.09]];
+      const P1 = [[0, 0], [0.05, 0], [0.052, 0.045], [0.068, 0.065], [0.086, 0.08], [0.082, 0.092], [0.001, 0.095]];
       const bulGeo = {};
       const bulletGeo = (m) => { const q = Math.round(m * 50) / 50; if (!bulGeo[q]) bulGeo[q] = new T.LatheGeometry(P0.map((p, i) => new T.Vector2(p[0] + (P1[i][0] - p[0]) * q, p[1] + (P1[i][1] - p[1]) * q)), 40); return bulGeo[q]; };
-      const bulLen = (m) => 0.155 + (0.09 - 0.155) * m;
+      const bulLen = (m) => 0.155 + (0.095 - 0.155) * m;
       const copper = std({ color: 0xc8743a, metalness: 0.9, roughness: 0.28 });
       const mkBullet = (s) => { const g = new T.Group(), inner = new T.Mesh(bulletGeo(0), copper); g.rotation.z = -Math.PI / 2; g.scale.setScalar(s); g.add(inner); scene.add(g); return { g, inner }; };
       const B1 = mkBullet(1);
@@ -281,11 +281,11 @@ js = r'''
         [tThey, at(XC, -1.3, 0.9, 3.7), at(XC, 0.45, 0, -0.2)],
         [tNet, at(XC, -0.9, 0.8, 3.2), at(XC, 0.5, 0, -0.2)],
         [tSpread + 0.45, at(XC, -0.5, 1.3, 3.0), at(XC, 0.6, 0, -0.3)],
-        [tFlat - 0.1, at(XC, -0.2, 0.55, 2.2), at(XC, 0.55, 0, 0)],
-        [tFlat + 0.4, at(XC, 0.0, 0.3, 1.7), at(XC, 0.55, 0, 0)],
-        [L5 - 1e-4, at(XC, 0.05, 0.28, 1.6), at(XC, 0.55, 0, 0)],
-        [L5, V(-4.21, 1.84, 2.07), V(0.12, 2.01, 0.67)],
-        [END, V(-4.4, 1.86, 2.17), V(0.12, 2.01, 0.67)],
+        [tFlat - 0.1, at(XC, -0.4, 0.6, 2.8), at(XC, 0.5, 0, -0.1)],
+        [tFlat + 0.4, at(XC, -0.3, 0.45, 2.5), at(XC, 0.5, 0, 0)],
+        [L5 - 1e-4, at(XC, -0.25, 0.42, 2.35), at(XC, 0.5, 0, 0)],
+        [L5, V(-4.21, 1.84, 2.07), V(0.12, 2.32, 0.67)],
+        [END, V(-4.4, 1.86, 2.17), V(0.12, 2.32, 0.67)],
       ];
       const ev = (p, t) => (typeof p === "function" ? p(t) : p);
       const camAt = (t) => {
@@ -301,10 +301,10 @@ js = r'''
         plate: [() => torso.localToWorld(V(PFACE, 0.62, -0.2)), -80, -260],
         cloth: [() => torso.localToWorld(V(CFACE, 0.66, -0.2)), -40, -300],
         fiber: [() => wv.localToWorld(V(0.1, 0.3, 0.06)), 60, -330],
-        x20: [() => xs.localToWorld(V(LAY[NL - 1].x0 + TH, HR, 0)), -40, -250],
+        x20: [() => xs.localToWorld(V(LAY[NL - 1].x0 + TH, -0.7, 0)), 40, 300],
         xtorn: [() => xs.localToWorld(V(LAY[1].x0, 0.17, 0)), -160, -260],
         xnet: [() => xs.localToWorld(V(LAY[NB + 2].x0 + 0.2, -0.3, 0)), 40, 330],
-        xspread: [() => xs.localToWorld(V(LAY[NL - 1].x0 + TH + 0.05, ringNow, 0)), 40, -260],
+        xspread: [() => xs.localToWorld(V(LAY[NL - 1].x0 + TH + 0.05, ringNow, 0)), -120, -200],
         xflat: [() => B2.g.localToWorld(V(0, bulLen(1) * 0.8, 0)), -40, -300],
         xstop: [() => B2.g.localToWorld(V(0, bulLen(1) * 0.5, 0)), 40, 280],
       };
@@ -433,7 +433,7 @@ js = r'''
         const xsOn = macro && t >= tThey; xs.visible = xsOn;
         if (xsOn) {
           const tip = tipX(t), m = eo(prog(t, tFlat - 0.1, 0.8)), D = Math.max(0, tip - LAY[NB].x0);
-          const w = 0.14 + 1.6 * D; const ring = 0.15 + 1.5 * eo(prog(t, tSpread - 0.15, 1.0)), rAmt = prog(t, tSpread - 0.15, 0.2) * (1 - prog(t, tSpread + 0.9, 0.5)); ringNow = ring;
+          const w = 0.14 + 1.6 * D; const ring = 0.1 + 1.1 * prog(t, tSpread - 0.2, 1.1), rAmt = prog(t, tSpread - 0.2, 0.2) * (1 - prog(t, tSpread + 0.8, 0.3)); ringNow = ring;
           LAY.forEach((Ly, i) => {
             const p = Ly.m.geometry.attributes.position.array, c = Ly.m.geometry.attributes.color.array, ep = Ly.e.geometry.attributes.position.array, ec = Ly.e.geometry.attributes.color.array;
             const torn = i < NB && t >= tearT[i], kt = torn ? eo(prog(t, tearT[i], 0.25)) : 0;
@@ -444,7 +444,7 @@ js = r'''
               const rip = i >= NB ? 0.03 * rAmt * Math.exp(-Math.pow((r - ring) / 0.1, 2)) : 0;
               return [dI * Math.exp(-(r * r) / (wI * wI)) + rip, 1];
             };
-            const glow = (y, z) => { const r = Math.sqrt(y * y + z * z); return 1 + (i >= NB ? 2.2 * rAmt * Math.exp(-Math.pow((r - ring) / 0.12, 2)) + 1.2 * Math.min(1, D * 4) * Math.exp(-(r * r) / 0.03) : 0); };
+            const glow = (y, z) => { const r = Math.sqrt(y * y + z * z); return 1 + (i >= NB ? 4.5 * rAmt * Math.exp(-Math.pow((r - ring) / 0.16, 2)) + 1.2 * Math.min(1, D * 4) * Math.exp(-(r * r) / 0.03) : 0); };
             for (let v = 0; v < p.length; v += 3) {
               const a = Math.floor(v / 3 / (NV + 1)), b = (v / 3) % (NV + 1);
               const y0 = -HR + (2 * HR * b) / NV, z0 = -HR + (HR * a) / NU, [dx, s] = disp(y0, z0);
@@ -495,7 +495,7 @@ js = r'''
       show("x20", tThey + 0.1, tStretch + 0.5);
       show("xtorn", tearT[1] + 0.05, tSpread - 0.1);
       show("xnet", tNet - 0.3, tSpread - 0.1);
-      show("xspread", tSpread + 0.35, tFlat - 0.15);
+      show("xspread", tSpread + 0.1, tFlat - 0.15);
       show("xflat", tFlat + 0.35, tStop - 0.1);
       show("xstop", tStop + 0.05, L5 - 0.05);
       pop("#v-title", W("l05", "bulletproof") - 0.15);
