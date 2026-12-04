@@ -1,0 +1,106 @@
+{
+  "sounds": [
+    {
+      "name": "gale",
+      "want": "strong wind",
+      "sound": "wind/gale",
+      "seed": 0
+    },
+    {
+      "name": "mount",
+      "want": "high wind on a mountain",
+      "sound": "wind/mountain",
+      "seed": 0
+    },
+    {
+      "name": "calm",
+      "want": "wind over open land",
+      "sound": "wind/open",
+      "seed": 0
+    },
+    {
+      "name": "jet",
+      "want": "an aircraft passing",
+      "sound": "pass/jet",
+      "seed": 0
+    },
+    {
+      "name": "heavy",
+      "want": "a heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "flag",
+      "want": "a nylon flag flapping",
+      "sound": "cloth/flag",
+      "seed": 0
+    },
+    {
+      "name": "tear",
+      "want": "cloth torn apart",
+      "sound": "cloth/tear",
+      "seed": 0
+    },
+    {
+      "name": "velcro",
+      "want": "a velcro strap ripped",
+      "sound": "velcro/rip",
+      "seed": 0
+    },
+    {
+      "name": "thud",
+      "want": "a heavy thud",
+      "sound": "hit/drop",
+      "seed": 0
+    },
+    {
+      "name": "punch",
+      "want": "a heavy hit",
+      "sound": "hit/punch",
+      "seed": 0
+    },
+    {
+      "name": "rustle",
+      "want": "cloth rustling",
+      "sound": "cloth/rustle",
+      "seed": 0
+    },
+    {
+      "name": "latch",
+      "want": "a latch snapped shut",
+      "sound": "lock/latch",
+      "seed": 0
+    },
+    {
+      "name": "airy",
+      "want": "a breathy whoosh",
+      "sound": "whoosh/airy",
+      "seed": 0
+    },
+    {
+      "name": "rope",
+      "want": "a rope whirled",
+      "sound": "whoosh/rope",
+      "seed": 0
+    },
+    {
+      "name": "swell",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/low",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    }
+  ]
+}
