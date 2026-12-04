@@ -1,0 +1,124 @@
+{
+  "sounds": [
+    {
+      "name": "rain",
+      "want": "rain falling on a terrace",
+      "sound": "rain/street",
+      "seed": 0
+    },
+    {
+      "name": "gale",
+      "want": "a gale blowing",
+      "sound": "wind/gale",
+      "seed": 0
+    },
+    {
+      "name": "howl",
+      "want": "wind howling through a gap",
+      "sound": "wind/window",
+      "seed": 0
+    },
+    {
+      "name": "quake",
+      "want": "a low rumbling earthquake",
+      "sound": "rumble/quake",
+      "seed": 0
+    },
+    {
+      "name": "crack",
+      "want": "a close thunder clap",
+      "sound": "thunder/crack",
+      "seed": 0
+    },
+    {
+      "name": "clap",
+      "want": "a clap of thunder",
+      "sound": "thunder/clap",
+      "seed": 0
+    },
+    {
+      "name": "dist",
+      "want": "distant thunder",
+      "sound": "thunder/distant",
+      "seed": 0
+    },
+    {
+      "name": "rock",
+      "want": "a rock cracking",
+      "sound": "break/rock",
+      "seed": 0
+    },
+    {
+      "name": "pane",
+      "want": "a glass pane shattering",
+      "sound": "break/glass",
+      "seed": 0
+    },
+    {
+      "name": "glass",
+      "want": "a glass breaking",
+      "sound": "glass/break",
+      "seed": 0
+    },
+    {
+      "name": "creak",
+      "want": "a door creaking",
+      "sound": "door/creak",
+      "seed": 0
+    },
+    {
+      "name": "floor",
+      "want": "an oak floor creaking",
+      "sound": "floor/creak",
+      "seed": 0
+    },
+    {
+      "name": "gate",
+      "want": "a large metal gate",
+      "sound": "gate/metal",
+      "seed": 0
+    },
+    {
+      "name": "chain",
+      "want": "a metal chain rattled",
+      "sound": "chain/rattle",
+      "seed": 0
+    },
+    {
+      "name": "hdrop",
+      "want": "something very heavy dropped",
+      "sound": "heavy_drop/floor",
+      "seed": 0
+    },
+    {
+      "name": "airsw",
+      "want": "a rush of air or steam",
+      "sound": "swell/air",
+      "seed": 0
+    },
+    {
+      "name": "low",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/low",
+      "seed": 0
+    },
+    {
+      "name": "sizzle",
+      "want": "hot metal cooled in water",
+      "sound": "water/sizzle",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    }
+  ]
+}
