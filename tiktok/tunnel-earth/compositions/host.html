@@ -1,0 +1,259 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    #h-svg {
+      position: absolute;
+      left: 0;
+      top: 1180px;
+      width: 1080px;
+      height: 740px;
+    }
+  </style>
+  <div id="root" data-composition-id="host" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+    <svg id="h-svg" viewBox="0 0 1080 740" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="h-glow" cx="50%" cy="60%" r="50%">
+          <stop offset="0" stop-color="#2a3550" stop-opacity="0.55" />
+          <stop offset="1" stop-color="#000" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="h-hood" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffcf4a" />
+          <stop offset="1" stop-color="#f0a92a" />
+        </linearGradient>
+        <linearGradient id="h-skin" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f6d2ae" />
+          <stop offset="1" stop-color="#e9b98f" />
+        </linearGradient>
+      </defs>
+      <ellipse cx="540" cy="520" rx="420" ry="300" fill="url(#h-glow)" />
+
+      <g id="h-body">
+        <!-- torso -->
+        <path d="M330 520 Q340 430 440 410 L640 410 Q740 430 750 520 L780 760 L300 760 Z" fill="url(#h-hood)" stroke="#1b1b1b" stroke-width="6" />
+        <path d="M470 412 Q540 470 610 412" fill="none" stroke="#c98612" stroke-width="10" stroke-linecap="round" />
+        <line x1="505" y1="440" x2="500" y2="540" stroke="#fff6dc" stroke-width="7" stroke-linecap="round" />
+        <line x1="575" y1="440" x2="580" y2="540" stroke="#fff6dc" stroke-width="7" stroke-linecap="round" />
+        <!-- bolt logo -->
+        <path d="M548 560 L520 615 L545 615 L530 665 L575 598 L550 598 L565 560 Z" fill="#1b1b1b" opacity="0.85" />
+        <!-- neck -->
+        <rect x="505" y="360" width="70" height="70" rx="20" fill="#e3b089" />
+
+        <!-- head -->
+        <g id="h-head-wrap" transform="translate(540 255)">
+          <g id="h-head">
+            <ellipse cx="-118" cy="10" rx="20" ry="28" fill="#e9b98f" stroke="#1b1b1b" stroke-width="5" />
+            <ellipse cx="118" cy="10" rx="20" ry="28" fill="#e9b98f" stroke="#1b1b1b" stroke-width="5" />
+            <ellipse cx="0" cy="0" rx="118" ry="128" fill="url(#h-skin)" stroke="#1b1b1b" stroke-width="6" />
+            <!-- beanie -->
+            <path d="M-122 -30 Q-118 -150 0 -158 Q118 -150 122 -30 Z" fill="#17b3a3" stroke="#1b1b1b" stroke-width="6" />
+            <rect x="-128" y="-52" width="256" height="40" rx="18" fill="#119184" stroke="#1b1b1b" stroke-width="6" />
+            <circle cx="0" cy="-160" r="18" fill="#17b3a3" stroke="#1b1b1b" stroke-width="5" />
+            <!-- hair tufts -->
+            <path d="M-118 -12 Q-108 10 -96 -10 Q-92 8 -80 -12" fill="#4a2c1a" />
+            <path d="M118 -12 Q108 10 96 -10 Q92 8 80 -12" fill="#4a2c1a" />
+            <!-- brows -->
+            <g id="h-brow-l" transform="translate(-48 -2)"><rect x="-26" y="-6" width="52" height="11" rx="5" fill="#4a2c1a" /></g>
+            <g id="h-brow-r" transform="translate(48 -2)"><rect x="-26" y="-6" width="52" height="11" rx="5" fill="#4a2c1a" /></g>
+            <!-- eyes -->
+            <g id="h-eyes">
+              <g transform="translate(-46 32)"><g id="h-eye-l"><ellipse rx="11" ry="13" fill="#1b1b1b" /><circle cx="-3" cy="-4" r="4" fill="#fff" /></g></g>
+              <g transform="translate(46 32)"><g id="h-eye-r"><ellipse rx="11" ry="13" fill="#1b1b1b" /><circle cx="-3" cy="-4" r="4" fill="#fff" /></g></g>
+            </g>
+            <!-- glasses -->
+            <circle cx="-46" cy="32" r="36" fill="#bfe8ff" fill-opacity="0.12" stroke="#1b1b1b" stroke-width="8" />
+            <circle cx="46" cy="32" r="36" fill="#bfe8ff" fill-opacity="0.12" stroke="#1b1b1b" stroke-width="8" />
+            <path d="M-12 30 Q0 22 12 30" fill="none" stroke="#1b1b1b" stroke-width="7" />
+            <path d="M-34 14 L-22 6" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+            <path d="M58 14 L70 6" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+            <!-- nose -->
+            <path d="M0 50 Q10 70 -4 76" fill="none" stroke="#c88d66" stroke-width="6" stroke-linecap="round" />
+            <!-- cheeks -->
+            <ellipse cx="-78" cy="80" rx="18" ry="10" fill="#ff9a8a" opacity="0.45" />
+            <ellipse cx="78" cy="80" rx="18" ry="10" fill="#ff9a8a" opacity="0.45" />
+            <!-- mouth -->
+            <g transform="translate(0 98)">
+              <g id="h-mouth">
+                <path id="h-mouth-shape" d="M-34 0 Q0 6 34 0 Q0 30 -34 0 Z" fill="#5a1d1d" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round" />
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- arms: screen-left (a) and screen-right (b) -->
+      <g transform="translate(370 455)">
+        <g id="h-arm-a">
+          <line x1="0" y1="0" x2="0" y2="150" stroke="#1b1b1b" stroke-width="60" stroke-linecap="round" />
+          <line x1="0" y1="0" x2="0" y2="150" stroke="#f6b733" stroke-width="48" stroke-linecap="round" />
+          <g transform="translate(0 150)">
+            <g id="h-fore-a">
+              <line x1="0" y1="0" x2="0" y2="135" stroke="#1b1b1b" stroke-width="54" stroke-linecap="round" />
+              <line x1="0" y1="0" x2="0" y2="135" stroke="#f6b733" stroke-width="42" stroke-linecap="round" />
+              <g transform="translate(0 160)">
+                <g id="h-hand-a">
+                  <g class="h-hand-open"><ellipse rx="30" ry="34" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M-22 -18 L-22 -48 M-8 -24 L-8 -58 M6 -24 L6 -56 M20 -16 L22 -44" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round" /><path d="M-22 -18 L-22 -48 M-8 -24 L-8 -58 M6 -24 L6 -56 M20 -16 L22 -44" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round" /><path d="M28 6 L48 -10" stroke="#1b1b1b" stroke-width="17" stroke-linecap="round" /><path d="M28 6 L48 -10" stroke="#f2c9a0" stroke-width="8" stroke-linecap="round" /></g>
+                  <g class="h-hand-point" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M-4 -22 L-4 -76" stroke="#1b1b1b" stroke-width="18" stroke-linecap="round" /><path d="M-4 -22 L-4 -76" stroke="#f2c9a0" stroke-width="8" stroke-linecap="round" /></g>
+                  <g class="h-hand-thumb" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M-6 -20 L-10 -66" stroke="#1b1b1b" stroke-width="20" stroke-linecap="round" /><path d="M-6 -20 L-10 -66" stroke="#f2c9a0" stroke-width="9" stroke-linecap="round" /></g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(710 455)">
+        <g id="h-arm-b">
+          <line x1="0" y1="0" x2="0" y2="150" stroke="#1b1b1b" stroke-width="60" stroke-linecap="round" />
+          <line x1="0" y1="0" x2="0" y2="150" stroke="#f6b733" stroke-width="48" stroke-linecap="round" />
+          <g transform="translate(0 150)">
+            <g id="h-fore-b">
+              <line x1="0" y1="0" x2="0" y2="135" stroke="#1b1b1b" stroke-width="54" stroke-linecap="round" />
+              <line x1="0" y1="0" x2="0" y2="135" stroke="#f6b733" stroke-width="42" stroke-linecap="round" />
+              <g transform="translate(0 160)">
+                <g id="h-hand-b">
+                  <g class="h-hand-open"><ellipse rx="30" ry="34" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M22 -18 L22 -48 M8 -24 L8 -58 M-6 -24 L-6 -56 M-20 -16 L-22 -44" stroke="#1b1b1b" stroke-width="16" stroke-linecap="round" /><path d="M22 -18 L22 -48 M8 -24 L8 -58 M-6 -24 L-6 -56 M-20 -16 L-22 -44" stroke="#f2c9a0" stroke-width="7" stroke-linecap="round" /><path d="M-28 6 L-48 -10" stroke="#1b1b1b" stroke-width="17" stroke-linecap="round" /><path d="M-28 6 L-48 -10" stroke="#f2c9a0" stroke-width="8" stroke-linecap="round" /></g>
+                  <g class="h-hand-point" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M4 -22 L4 -76" stroke="#1b1b1b" stroke-width="18" stroke-linecap="round" /><path d="M4 -22 L4 -76" stroke="#f2c9a0" stroke-width="8" stroke-linecap="round" /></g>
+                  <g class="h-hand-thumb" opacity="0"><ellipse rx="30" ry="32" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" /><path d="M6 -20 L10 -66" stroke="#1b1b1b" stroke-width="20" stroke-linecap="round" /><path d="M6 -20 L10 -66" stroke="#f2c9a0" stroke-width="9" stroke-linecap="round" /></g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = {"duration":27.911,"lines":[{"id":"l01","start":0.25,"end":5.826,"words":[{"w":"Thirty-eight","s":0.25,"e":0.756},{"w":"minutes.","s":0.756,"e":1.443},{"w":"That's","s":1.443,"e":1.686},{"w":"how","s":1.686,"e":1.887},{"w":"long","s":1.887,"e":2.109},{"w":"it","s":2.109,"e":2.289},{"w":"takes","s":2.289,"e":2.671},{"w":"to","s":2.671,"e":2.851},{"w":"fall","s":2.851,"e":3.073},{"w":"straight","s":3.073,"e":3.378},{"w":"through","s":3.378,"e":3.662},{"w":"the","s":3.662,"e":3.864},{"w":"Earth,","s":3.864,"e":4.155},{"w":"and","s":4.155,"e":4.356},{"w":"pop","s":4.356,"e":4.557},{"w":"out","s":4.557,"e":4.758},{"w":"the","s":4.758,"e":4.959},{"w":"other","s":4.959,"e":5.341},{"w":"side.","s":5.341,"e":5.826}]},{"id":"l02","start":5.986,"end":7.663,"words":[{"w":"No","s":5.986,"e":6.159},{"w":"engine.","s":6.159,"e":6.795},{"w":"Just","s":6.795,"e":7.007},{"w":"gravity.","s":7.007,"e":7.663}]},{"id":"l03","start":7.823,"end":11.687,"words":[{"w":"First","s":7.823,"e":8.084},{"w":"you","s":8.084,"e":8.3},{"w":"fall","s":8.3,"e":8.538},{"w":"through","s":8.538,"e":8.843},{"w":"the","s":8.843,"e":9.059},{"w":"crust.","s":9.059,"e":9.454},{"w":"Then","s":9.454,"e":9.692},{"w":"the","s":9.692,"e":9.908},{"w":"mantle.","s":9.908,"e":10.474},{"w":"Faster","s":10.474,"e":10.906},{"w":"and","s":10.906,"e":11.121},{"w":"faster.","s":11.121,"e":11.687}]},{"id":"l04","start":11.847,"end":15.945,"words":[{"w":"At","s":11.847,"e":12.023},{"w":"the","s":12.023,"e":12.218},{"w":"core,","s":12.218,"e":12.616},{"w":"you're","s":12.616,"e":12.986},{"w":"flying","s":12.986,"e":13.242},{"w":"at","s":13.242,"e":13.418},{"w":"over","s":13.418,"e":13.768},{"w":"twenty-eight","s":13.768,"e":14.26},{"w":"thousand","s":14.26,"e":14.691},{"w":"kilometers","s":14.691,"e":15.433},{"w":"an","s":15.433,"e":15.608},{"w":"hour.","s":15.608,"e":15.945}]},{"id":"l05","start":16.105,"end":20.09,"words":[{"w":"Then","s":16.105,"e":16.344},{"w":"gravity","s":16.344,"e":16.95},{"w":"starts","s":16.95,"e":17.234},{"w":"pulling","s":17.234,"e":17.69},{"w":"you","s":17.69,"e":17.907},{"w":"back,","s":17.907,"e":18.198},{"w":"and","s":18.198,"e":18.415},{"w":"you","s":18.415,"e":18.632},{"w":"slow","s":18.632,"e":18.871},{"w":"down","s":18.871,"e":19.11},{"w":"all","s":19.11,"e":19.327},{"w":"the","s":19.327,"e":19.544},{"w":"way","s":19.544,"e":19.761},{"w":"up.","s":19.761,"e":20.09}]},{"id":"l06","start":20.25,"end":24.666,"words":[{"w":"On","s":20.25,"e":20.423},{"w":"the","s":20.423,"e":20.616},{"w":"other","s":20.616,"e":20.982},{"w":"side,","s":20.982,"e":21.374},{"w":"you","s":21.374,"e":21.567},{"w":"stop.","s":21.567,"e":21.899},{"w":"Right","s":21.899,"e":22.132},{"w":"at","s":22.132,"e":22.305},{"w":"the","s":22.305,"e":22.498},{"w":"surface.","s":22.498,"e":23.157},{"w":"Thirty-eight","s":23.157,"e":23.642},{"w":"minutes","s":23.642,"e":24.181},{"w":"later.","s":24.181,"e":24.666}]},{"id":"l07","start":24.826,"end":27.151,"words":[{"w":"Miss","s":24.826,"e":25.034},{"w":"the","s":25.034,"e":25.221},{"w":"edge,","s":25.221,"e":25.604},{"w":"and","s":25.604,"e":25.791},{"w":"you","s":25.791,"e":25.979},{"w":"fall","s":25.979,"e":26.186},{"w":"back.","s":26.186,"e":26.51},{"w":"Forever.","s":26.51,"e":27.151}]}]};
+      const MOUTH = [0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.06,0.19,1.0,1.0,1.0,1.0,0.86,0.42,0.61,0.43,0.41,0.66,0.9,0.85,0.67,0.41,0.12,0.16,0.39,0.64,0.79,0.72,0.6,0.35,0.14,0.05,0.02,0.0,0.11,0.38,0.32,0.14,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.01,0.01,0.01,0.01,0.01,0.41,1.0,1.0,0.66,0.12,0.72,0.27,0.41,0.64,0.94,0.93,1.0,0.59,0.44,0.5,1.0,1.0,0.9,0.64,0.58,0.52,0.38,0.06,0.23,0.28,0.63,0.54,0.33,0.12,0.39,0.55,0.04,0.12,0.45,0.25,0.12,0.1,0.07,0.51,0.64,0.47,0.45,0.36,0.51,0.75,0.67,0.15,0.01,0.1,0.49,0.93,0.71,0.54,0.35,0.15,0.01,0.03,0.11,0.11,0.32,0.4,0.27,0.25,0.43,0.3,0.17,0.11,0.4,0.76,0.94,0.87,0.52,0.35,0.12,0.1,0.06,0.02,0.02,0.01,0.01,0.27,0.63,0.69,0.26,0.03,0.28,0.22,0.46,0.81,0.86,0.86,0.1,0.02,0.53,0.51,0.55,0.31,0.06,0.14,0.4,0.45,0.45,0.21,0.42,0.39,0.3,0.53,0.46,0.32,0.69,0.53,0.52,0.56,0.29,0.12,0.07,0.05,0.03,0.03,0.02,0.01,0.0,0.0,0.0,0.0,0.0,0.01,0.34,0.65,0.87,1.0,1.0,1.0,0.46,0.07,0.49,0.88,1.0,1.0,0.9,0.55,0.53,0.44,0.51,0.44,0.27,0.2,0.09,0.05,0.01,0.0,0.05,0.53,0.75,0.82,0.5,0.8,0.37,0.01,0.05,0.16,0.71,0.77,0.79,0.89,1.0,0.99,0.25,0.24,0.37,0.13,0.24,0.15,0.05,0.05,0.03,0.0,0.0,0.0,0.0,0.0,0.0,0.05,0.17,1.0,1.0,1.0,0.79,0.83,0.4,0.07,0.22,0.47,0.31,0.16,0.12,0.09,0.91,0.92,0.88,0.73,0.68,0.18,0.08,0.11,0.16,0.36,0.45,0.3,0.27,0.41,0.08,0.11,0.14,0.94,1.0,0.73,0.28,0.1,0.25,0.42,0.26,0.01,0.03,0.0,0.0,0.0,0.01,0.01,0.01,0.01,0.0,0.01,0.14,0.29,1.0,1.0,0.88,0.82,0.71,0.6,0.57,0.62,0.71,0.74,0.98,1.0,1.0,0.81,0.25,0.12,0.28,0.43,0.39,0.22,0.13,0.09,0.05,0.01,0.0,0.0,0.02,0.07,0.78,1.0,0.93,0.73,0.63,0.43,0.77,0.46,0.01,0.13,0.39,0.43,0.46,0.48,0.5,0.5,0.23,0.08,0.07,0.65,0.58,0.54,0.59,0.54,0.28,0.63,0.42,0.01,0.1,0.23,0.14,0.04,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.63,0.28,0.01,0.29,0.61,0.07,0.01,0.26,0.16,0.76,1.0,1.0,1.0,0.97,0.56,0.15,0.07,0.02,0.01,0.01,0.01,0.01,0.01,0.0,0.01,0.37,0.83,0.37,0.37,0.29,0.24,0.42,0.83,0.72,0.67,0.78,0.77,0.72,0.67,0.55,0.52,0.45,0.39,0.38,0.38,0.45,0.29,0.53,0.49,0.42,0.18,0.25,0.39,0.32,0.07,0.0,0.44,0.49,0.06,0.28,0.7,0.47,0.35,0.21,0.24,0.13,0.36,0.64,0.61,0.45,0.25,0.03,0.0,0.02,0.06,0.66,0.47,0.39,0.38,0.41,0.4,0.36,0.51,0.33,0.51,0.31,0.07,0.16,0.37,0.39,0.37,0.41,0.48,0.46,0.55,0.72,0.62,0.49,0.47,0.31,0.18,0.31,0.29,0.26,0.28,0.46,0.38,0.46,0.41,0.26,0.04,0.25,0.42,0.66,0.72,0.51,0.23,0.11,0.07,0.06,0.03,0.02,0.01,0.0,0.0,0.0,0.0,0.06,0.51,0.53,0.62,0.51,0.23,0.18,0.73,1.0,0.95,1.0,1.0,0.96,0.2,0.51,0.25,0.44,0.35,0.69,0.77,0.21,0.1,0.57,0.42,0.46,0.4,0.09,0.52,0.05,0.0,0.12,0.07,0.72,0.5,0.38,0.44,0.46,0.53,0.44,0.37,0.36,0.2,0.12,0.63,0.72,0.77,0.46,0.15,0.06,0.03,0.01,0.0,0.03,0.01,0.0,0.0,0.0,0.01,0.01,0.01,0.01,0.01,0.01,0.11,0.56,0.81,0.64,0.5,0.42,0.72,0.93,0.7,0.27,0.21,0.45,1.0,0.94,0.93,0.69,0.32,0.15,0.6,0.7,0.59,0.58,0.52,0.55,0.52,0.48,0.28,0.08,0.0,0.03,0.78,0.72,0.81,0.78,0.63,0.58,0.32,0.17,0.36,0.48,0.29,0.34,0.43,0.42,0.42,0.41,0.45,0.59,0.75,0.46,0.12,0.03,0.01,0.0,0.03,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.71,0.73,0.76,0.6,0.61,0.45,0.29,0.29,0.95,1.0,0.32,0.82,0.73,0.35,0.67,0.48,0.34,0.58,0.52,0.56,0.51,0.49,0.5,0.49,0.45,0.24,0.18,0.29,0.41,0.32,0.57,0.66,0.26,0.0,0.87,0.83,0.85,0.9,0.56,0.17,0.11,0.05,0.0,0.03,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.16,0.5,1.0,1.0,1.0,0.95,0.63,0.8,0.08,0.09,0.34,0.39,0.64,0.43,0.49,0.52,1.0,0.97,0.82,0.3,0.14,0.09,0.16,0.16,0.09,0.05,0.16,0.28,0.22,0.11,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01,0.06,0.09,0.85,1.0,1.0,1.0,0.78,0.37,0.55,0.42,0.42,0.69,0.77,0.69,0.51,0.22,0.1,0.27,0.48,0.61,0.57,0.6,0.59,0.36,0.08,0.35,0.16,0.24,0.41,0.6,0.54,0.56,0.52,0.28,0.16,0.13,0.08,0.03,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.28,0.69,1.0,0.86,1.0,0.28,0.04,0.41,0.49,0.37,0.33,0.63,0.96,1.0,1.0,0.89,0.54,0.3,0.32,0.62,0.5,0.53,0.6,0.61,0.47,0.39,0.22,0.15,0.13,0.09,0.82,0.82,0.76,0.68,0.45,0.25,0.18,0.78,0.86,0.95,0.81,0.32,0.13,0.03,0.01,0.04,0.02,0.01,0.01,0.01,0.0,0.0,0.0,0.04,0.14,0.15,0.68,0.77,0.87,0.84,0.98,0.84,0.2,0.22,0.29,0.1,0.05,0.04,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0];
+      const FPS = 30;
+
+      // ---------- eased keyframes (pure functions of t)
+      const EASE = {
+        io: (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+        sine: (x) => -(Math.cos(Math.PI * x) - 1) / 2,
+        back: (x) => 1 + 2.70158 * Math.pow(x - 1, 3) + 1.70158 * Math.pow(x - 1, 2),
+      };
+      function evalKeys(keys, t) {
+        if (t <= keys[0][0]) return keys[0][1];
+        for (let i = 1; i < keys.length; i++) {
+          if (t < keys[i][0]) {
+            const a = keys[i - 1];
+            const b = keys[i];
+            const p = (t - a[0]) / Math.max(1e-6, b[0] - a[0]);
+            return a[1] + (b[1] - a[1]) * EASE[b[2] || "io"](p);
+          }
+        }
+        return keys[keys.length - 1][1];
+      }
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      // time of the first word in a line that starts with `prefix`
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+
+      // ---------- poses: arm a (screen-left), arm b (screen-right) [upper, fore, hand]
+      const POSES = {
+        rest: { a: [12, -8, "open"], b: [-12, 8, "open"], brow: 0, tilt: 0 },
+        present: { a: [12, -8, "open"], b: [-62, -58, "open"], brow: 0.3, tilt: -3 },
+        point: { a: [12, -8, "open"], b: [-160, -12, "point"], brow: 0.6, tilt: 4 },
+        count: { a: [158, 14, "open"], b: [-12, 8, "open"], brow: 0.4, tilt: -4 },
+        shrug: { a: [48, 112, "open"], b: [-48, -112, "open"], brow: 0.9, tilt: 6 },
+        think: { a: [18, 150, "point"], b: [-12, 8, "open"], brow: -0.3, tilt: 8 },
+        stop: { a: [12, -8, "open"], b: [-38, -112, "open"], brow: -0.5, tilt: -2 },
+        thumbs: { a: [12, -8, "open"], b: [-40, -118, "thumb"], brow: 0.5, tilt: -5 },
+        facepalm: { a: [24, 164, "open"], b: [-12, 8, "open"], brow: -0.8, tilt: 10 },
+      };
+      const SCHEDULE = [[0, "present"]].concat([["l01", "Thirty-eight", "point"], ["l02", "No", "stop"], ["l03", "First", "present"], ["l04", "At", "point"], ["l05", "Then", "think"], ["l06", "On", "present"], ["l07", "Miss", "shrug"]].map(([id, w, pose, n]) => [W(id, w, n), pose]));
+      // build per-channel keys: each pose change eases over 0.45 s, forearm trails by 0.06 s
+      const ch = { aU: [], aF: [], bU: [], bF: [], brow: [], tilt: [] };
+      const handA = [];
+      const handB = [];
+      SCHEDULE.forEach(([t, name], i) => {
+        const p = POSES[name];
+        const t0 = Math.max(0, t - 0.18);
+        const d = i === 0 ? 0 : 0.45;
+        if (i > 0) {
+          const prev = POSES[SCHEDULE[i - 1][1]];
+          ch.aU.push([t0, prev.a[0]]);
+          ch.aF.push([t0 + 0.06, prev.a[1]]);
+          ch.bU.push([t0, prev.b[0]]);
+          ch.bF.push([t0 + 0.06, prev.b[1]]);
+          ch.brow.push([t0, prev.brow]);
+          ch.tilt.push([t0, prev.tilt]);
+        }
+        ch.aU.push([t0 + d, p.a[0], "back"]);
+        ch.aF.push([t0 + d + 0.06, p.a[1], "back"]);
+        ch.bU.push([t0 + d, p.b[0], "back"]);
+        ch.bF.push([t0 + d + 0.06, p.b[1], "back"]);
+        ch.brow.push([t0 + d * 0.6, p.brow, "io"]);
+        ch.tilt.push([t0 + d, p.tilt, "io"]);
+        handA.push([t0 + d * 0.5, p.a[2]]);
+        handB.push([t0 + d * 0.5, p.b[2]]);
+      });
+      const BLINKS = [];
+      for (let t = 1.7; t < TIMING.duration; t += 2.9 + ((Math.floor(t * 7) % 5) * 0.37)) BLINKS.push(t);
+
+      const $ = (id) => document.getElementById(id);
+      const els = {
+        aU: $("h-arm-a"), aF: $("h-fore-a"), bU: $("h-arm-b"), bF: $("h-fore-b"),
+        head: $("h-head"), body: $("h-body"), mouth: $("h-mouth-shape"),
+        eyeL: $("h-eye-l"), eyeR: $("h-eye-r"), browL: $("h-brow-l"), browR: $("h-brow-r"),
+        handA: $("h-hand-a"), handB: $("h-hand-b"),
+      };
+      function handAt(list, t) {
+        let h = list[0][1];
+        for (const [tt, name] of list) if (t >= tt) h = name;
+        return h;
+      }
+      function setHand(g, name) {
+        for (const c of g.children) c.setAttribute("opacity", c.getAttribute("class") === "h-hand-" + name ? "1" : "0");
+      }
+      function mouthAt(t) {
+        const f = t * FPS;
+        const i = Math.floor(f);
+        const a = MOUTH[Math.min(MOUTH.length - 1, Math.max(0, i))] || 0;
+        const b = MOUTH[Math.min(MOUTH.length - 1, Math.max(0, i + 1))] || 0;
+        return a + (b - a) * (f - i);
+      }
+
+      function render(t) {
+        const breath = Math.sin(t * 2 * Math.PI * 0.28);
+        const talk = mouthAt(t);
+        els.body.setAttribute("transform", `translate(0 ${(breath * 3).toFixed(2)})`);
+        const tilt = evalKeys(ch.tilt, t) + Math.sin(t * 1.7) * 1.2;
+        const nod = talk * 4;
+        els.head.setAttribute("transform", `rotate(${tilt.toFixed(2)}) translate(0 ${nod.toFixed(2)})`);
+        els.aU.setAttribute("transform", `rotate(${evalKeys(ch.aU, t).toFixed(2)})`);
+        els.aF.setAttribute("transform", `rotate(${evalKeys(ch.aF, t).toFixed(2)})`);
+        els.bU.setAttribute("transform", `rotate(${evalKeys(ch.bU, t).toFixed(2)})`);
+        els.bF.setAttribute("transform", `rotate(${evalKeys(ch.bF, t).toFixed(2)})`);
+        setHand(els.handA, handAt(handA, t));
+        setHand(els.handB, handAt(handB, t));
+        const brow = evalKeys(ch.brow, t) + talk * 0.25;
+        els.browL.setAttribute("transform", `translate(-48 ${(-2 - brow * 10).toFixed(2)}) rotate(${(brow * -6).toFixed(2)})`);
+        els.browR.setAttribute("transform", `translate(48 ${(-2 - brow * 10).toFixed(2)}) rotate(${(brow * 6).toFixed(2)})`);
+        let blink = 0;
+        for (const b of BLINKS) if (t >= b && t < b + 0.16) blink = Math.sin(((t - b) / 0.16) * Math.PI);
+        const sy = (1 - blink * 0.92).toFixed(3);
+        els.eyeL.setAttribute("transform", `scale(1 ${sy})`);
+        els.eyeR.setAttribute("transform", `scale(1 ${sy})`);
+        const open = 4 + talk * 30;
+        const w = 34 - talk * 6;
+        els.mouth.setAttribute("d", `M${-w} 0 Q0 ${(6 - talk * 4).toFixed(1)} ${w} 0 Q0 ${open.toFixed(1)} ${-w} 0 Z`);
+      }
+
+      const tl = gsap.timeline({ paused: true });
+      const state = { t: 0 };
+      tl.to(state, { t: TIMING.duration, duration: TIMING.duration, ease: "none", onUpdate: () => render(state.t) }, 0);
+      render(0);
+      window.__timelines["host"] = tl;
+    })();
+  </script>
+</template>

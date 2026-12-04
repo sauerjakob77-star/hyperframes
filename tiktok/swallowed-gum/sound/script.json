@@ -1,0 +1,50 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You just swallowed your gum. Here's where it actually goes."
+    },
+    {
+      "id": "l02",
+      "text": "First, it slides down into your stomach. But your stomach acid can't break it down."
+    },
+    {
+      "id": "l03",
+      "text": "So it just keeps moving. Your gut squeezes it along, all the way through your intestines."
+    },
+    {
+      "id": "l04",
+      "text": "And a day or two later, you take a big shit, and it's out."
+    },
+    {
+      "id": "l05",
+      "text": "So no, it doesn't stay in you for seven years. Just don't swallow a lot at once. Send this to whoever told you it would."
+    }
+  ],
+  "keys": [
+    "swallowed",
+    "gum.",
+    "goes.",
+    "stomach.",
+    "can't",
+    "moving.",
+    "squeezes",
+    "intestines.",
+    "day",
+    "out.",
+    "no,",
+    "seven",
+    "years.",
+    "lot",
+    "send"
+  ],
+  "poses": [
+    ["l01", "You", "point"],
+    ["l05", "So", "shrug"],
+    ["l05", "Just", "stop"],
+    ["l05", "Send", "thumbs"]
+  ]
+}

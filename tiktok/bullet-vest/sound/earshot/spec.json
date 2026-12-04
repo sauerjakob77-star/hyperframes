@@ -1,0 +1,112 @@
+{
+  "sounds": [
+    {
+      "name": "shot",
+      "want": "a punchy pistol gunshot",
+      "sound": "shot/pistol",
+      "seed": 0
+    },
+    {
+      "name": "boom",
+      "want": "a deep heavy thud",
+      "sound": "boom/deep",
+      "seed": 0
+    },
+    {
+      "name": "tink",
+      "want": "a small metallic tick",
+      "sound": "tick/metal",
+      "seed": 0
+    },
+    {
+      "name": "swell",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/low",
+      "seed": 0
+    },
+    {
+      "name": "pass",
+      "want": "a heavy whoosh passing",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "clang",
+      "want": "a sharp metal clang",
+      "sound": "hit/metal",
+      "seed": 0
+    },
+    {
+      "name": "bdrop",
+      "want": "a nail dropped on a hard floor",
+      "sound": "nail/drop",
+      "seed": 0
+    },
+    {
+      "name": "heavy",
+      "want": "a heavy thud onto the ground",
+      "sound": "land/heavy",
+      "seed": 0
+    },
+    {
+      "name": "pdrop",
+      "want": "a steel bar falling on the ground",
+      "sound": "metal/drop",
+      "seed": 0
+    },
+    {
+      "name": "flag",
+      "want": "fabric flapping",
+      "sound": "cloth/flag",
+      "seed": 0
+    },
+    {
+      "name": "tear",
+      "want": "cloth torn apart",
+      "sound": "cloth/tear",
+      "seed": 0
+    },
+    {
+      "name": "punch",
+      "want": "a punch on a body",
+      "sound": "hit/punch",
+      "seed": 0
+    },
+    {
+      "name": "rustle",
+      "want": "cloth rustling",
+      "sound": "cloth/rustle",
+      "seed": 0
+    },
+    {
+      "name": "airy",
+      "want": "a breathy whoosh",
+      "sound": "whoosh/airy",
+      "seed": 0
+    },
+    {
+      "name": "bag",
+      "want": "a bag dropped on the floor",
+      "sound": "bag/drop",
+      "seed": 0
+    },
+    {
+      "name": "velcro",
+      "want": "a strap ripped open",
+      "sound": "velcro/rip",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    }
+  ]
+}

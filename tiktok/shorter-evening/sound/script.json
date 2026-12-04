@@ -1,0 +1,61 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You're shorter right now than when you woke up. About a centimeter."
+    },
+    {
+      "id": "l02",
+      "text": "Every morning, you're at your tallest."
+    },
+    {
+      "id": "l03",
+      "text": "Then gravity goes to work. All day, it squeezes the soft discs in your spine."
+    },
+    {
+      "id": "l04",
+      "text": "They lose water and get a little flatter. Most of it happens in the first few hours after you get up."
+    },
+    {
+      "id": "l05",
+      "text": "Studies measured it. On average, one to two centimeters."
+    },
+    {
+      "id": "l06",
+      "text": "Then at night, you lie down, the discs soak up water again, and you grow back."
+    },
+    {
+      "id": "l07",
+      "text": "So if you want to be measured tall, do it in the morning."
+    }
+  ],
+  "keys": [
+    "shorter",
+    "centimeter.",
+    "tallest.",
+    "gravity",
+    "discs",
+    "spine.",
+    "water",
+    "flatter.",
+    "one",
+    "two",
+    "night,",
+    "grow",
+    "morning."
+  ],
+  "poses": [
+    ["l01", "You're", "point"],
+    ["l01", "About", "count"],
+    ["l02", "Every", "present"],
+    ["l03", "Then", "stop"],
+    ["l04", "They", "present"],
+    ["l05", "Studies", "count"],
+    ["l06", "Then", "present"],
+    ["l07", "So", "point"],
+    ["l07", "morning", "thumbs"]
+  ]
+}

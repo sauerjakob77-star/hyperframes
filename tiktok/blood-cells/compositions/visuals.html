@@ -1,0 +1,198 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <!-- live counter: stays on screen the whole film, 2 million per second -->
+    <div id="v-cnt" class="beat">
+      <div class="center mono grey" style="top: 470px; font-size: 32px">new red blood cells since you started watching</div>
+      <div class="center big red" style="top: 515px; font-size: 104px"><span id="v-n">0</span></div>
+    </div>
+
+    <div id="v-b1" class="beat">
+      <div id="v-sub" class="center mono grey" style="top: 680px; font-size: 38px">by the end of this video</div>
+      <div id="v-big" class="center big red" style="top: 725px; font-size: 130px; line-height: 1">50 MILLION</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 1010) scale(1.5)"><g id="v-rc0" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc1" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc2" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc3" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc4" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc5" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc6" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc7" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc8" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc9" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc10" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g><g id="v-rc11" opacity="0"><ellipse cx="0" cy="0" rx="20" ry="14" fill="#e53935" stroke="#7a1010" stroke-width="3" /><ellipse cx="0" cy="0" rx="8" ry="5" fill="#b71c1c" /></g></g>
+      </svg>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <div class="center big" style="top: 720px; font-size: 64px"><span class="red">≈ 2,000,000</span> <span class="grey" style="font-size: 40px">per second</span></div>
+      <div class="src" style="top: 820px">MedlinePlus (NIH) · Science News</div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 930) scale(0.85)">
+          <path d="M-60,-170 q-50,-40 -10,-70 q40,-20 70,20 q30,-40 70,-20 q40,30 -10,70 L 60,170 q50,40 10,70 q-40,20 -70,-20 q-30,40 -70,20 q-40,-30 10,-70 Z" fill="#efe6d6" stroke="#1b1b1b" stroke-width="6" />
+          <rect id="v-marrow" x="-34" y="-150" width="68" height="300" rx="30" fill="#e57373" opacity="0.9" />
+          <g id="v-new"><circle cx="-16" cy="-120" r="8" fill="#e53935" /><circle cx="0" cy="-96" r="8" fill="#e53935" /><circle cx="16" cy="-72" r="8" fill="#e53935" /><circle cx="-16" cy="-48" r="8" fill="#e53935" /><circle cx="0" cy="-24" r="8" fill="#e53935" /><circle cx="16" cy="0" r="8" fill="#e53935" /><circle cx="-16" cy="24" r="8" fill="#e53935" /><circle cx="0" cy="48" r="8" fill="#e53935" /><circle cx="16" cy="72" r="8" fill="#e53935" /><circle cx="-16" cy="96" r="8" fill="#e53935" /><circle cx="0" cy="120" r="8" fill="#e53935" /></g>
+        </g>
+      </svg>
+      <div class="center mono" style="top: 1150px; font-size: 34px"><span class="red">bone marrow</span> <span class="grey">· hips · spine · ribs</span></div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 920) scale(0.85)">
+          <circle cx="0" cy="-170" r="44" fill="none" stroke="#555" stroke-width="6" />
+          <path d="M-60,-110 L60,-110 L80,60 L40,60 L40,230 L-40,230 L-40,60 L-80,60 Z" fill="none" stroke="#555" stroke-width="6" stroke-linejoin="round" />
+          <path id="v-loop" d="M0,-150 C120,-140 90,40 60,120 C40,220 -40,220 -60,120 C-90,40 -120,-140 0,-150 Z" fill="none" stroke="#e53935" stroke-width="4" stroke-dasharray="10 10" />
+          <g id="v-runner"><ellipse cx="0" cy="-150" rx="18" ry="12" fill="#e53935" stroke="#7a1010" stroke-width="3" /></g>
+        </g>
+      </svg>
+      <div class="hud" style="top: 1150px; opacity: 1"><span class="mono grey" style="font-size: 32px">one lap</span><span class="big cyan" style="float: right; font-size: 46px">≈ 1 min</span></div>
+      <div class="hud" style="top: 1205px; opacity: 1"><span class="mono grey" style="font-size: 32px">lifespan</span><span class="big yellow" style="float: right; font-size: 46px">≈ 4 months</span></div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 920)"><g id="v-rec" fill="none" stroke="#39d98a" stroke-width="14" stroke-linecap="round">
+          <path d="M-120,-40 A130,130 0 0 1 100,-80" /><polygon points="100,-110 140,-70 92,-48" fill="#39d98a" stroke="none" />
+          <path d="M120,40 A130,130 0 0 1 -100,80" /><polygon points="-100,110 -140,70 -92,48" fill="#39d98a" stroke="none" />
+        </g>
+        <ellipse cx="0" cy="0" rx="34" ry="24" fill="#8a3030" stroke="#3a0d0d" stroke-width="4" /></g>
+      </svg>
+      <div class="center mono" style="top: 1130px; font-size: 34px"><span class="green">recycled</span> <span class="grey">· spleen &amp; liver</span></div>
+    </div>
+
+    <div id="v-b6" class="beat">
+      <div class="center big" style="top: 720px; font-size: 56px">every second</div>
+      <div id="v-bn" class="center big green" style="top: 810px; font-size: 72px; opacity: 0">2,000,000 of you</div>
+      <div id="v-bn2" class="center big" style="top: 910px; font-size: 56px; opacity: 0">is brand new</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":30.511,"lines":[{"id":"l01","start":0.25,"end":5.693,"words":[{"w":"Fifty","s":0.25,"e":0.659},{"w":"million.","s":0.659,"e":1.246},{"w":"That's","s":1.246,"e":1.507},{"w":"how","s":1.507,"e":1.722},{"w":"many","s":1.722,"e":2.109},{"w":"new","s":2.109,"e":2.324},{"w":"red","s":2.324,"e":2.54},{"w":"blood","s":2.54,"e":2.8},{"w":"cells","s":2.8,"e":3.061},{"w":"your","s":3.061,"e":3.298},{"w":"body","s":3.298,"e":3.685},{"w":"makes","s":3.685,"e":4.094},{"w":"before","s":4.094,"e":4.674},{"w":"this","s":4.674,"e":4.912},{"w":"video","s":4.912,"e":5.321},{"w":"ends.","s":5.321,"e":5.693}]},{"id":"l02","start":5.853,"end":9.521,"words":[{"w":"Watch","s":5.853,"e":6.091},{"w":"the","s":6.091,"e":6.288},{"w":"counter.","s":6.288,"e":6.826},{"w":"That's","s":6.826,"e":7.064},{"w":"about","s":7.064,"e":7.438},{"w":"two","s":7.438,"e":7.636},{"w":"million,","s":7.636,"e":8.099},{"w":"every","s":8.099,"e":8.609},{"w":"single","s":8.609,"e":9.004},{"w":"second.","s":9.004,"e":9.521}]},{"id":"l03","start":9.681,"end":14.854,"words":[{"w":"They're","s":9.681,"e":10.09},{"w":"made","s":10.09,"e":10.456},{"w":"inside","s":10.456,"e":11.006},{"w":"your","s":11.006,"e":11.231},{"w":"bones.","s":11.231,"e":11.746},{"w":"In","s":11.746,"e":11.929},{"w":"the","s":11.929,"e":12.134},{"w":"soft","s":12.134,"e":12.359},{"w":"marrow,","s":12.359,"e":12.817},{"w":"mostly","s":12.817,"e":13.226},{"w":"in","s":13.226,"e":13.409},{"w":"your","s":13.409,"e":13.635},{"w":"hips,","s":13.635,"e":13.91},{"w":"spine","s":13.91,"e":14.297},{"w":"and","s":14.297,"e":14.502},{"w":"ribs.","s":14.502,"e":14.854}]},{"id":"l04","start":15.014,"end":19.858,"words":[{"w":"Each","s":15.014,"e":15.221},{"w":"one","s":15.221,"e":15.538},{"w":"lives","s":15.538,"e":15.894},{"w":"about","s":15.894,"e":16.249},{"w":"four","s":16.249,"e":16.456},{"w":"months,","s":16.456,"e":16.747},{"w":"and","s":16.747,"e":16.935},{"w":"races","s":16.935,"e":17.291},{"w":"around","s":17.291,"e":17.666},{"w":"your","s":17.666,"e":17.873},{"w":"whole","s":17.873,"e":18.228},{"w":"body","s":18.228,"e":18.565},{"w":"in","s":18.565,"e":18.733},{"w":"about","s":18.733,"e":19.088},{"w":"a","s":19.088,"e":19.237},{"w":"minute.","s":19.237,"e":19.858}]},{"id":"l05","start":20.018,"end":24.142,"words":[{"w":"Then","s":20.018,"e":20.264},{"w":"it","s":20.264,"e":20.463},{"w":"wears","s":20.463,"e":20.732},{"w":"out,","s":20.732,"e":21.009},{"w":"and","s":21.009,"e":21.231},{"w":"gets","s":21.231,"e":21.477},{"w":"recycled,","s":21.477,"e":22.176},{"w":"mostly","s":22.176,"e":22.621},{"w":"in","s":22.621,"e":22.821},{"w":"your","s":22.821,"e":23.067},{"w":"spleen","s":23.067,"e":23.358},{"w":"and","s":23.358,"e":23.581},{"w":"liver.","s":23.581,"e":24.142}]},{"id":"l06","start":24.302,"end":29.751,"words":[{"w":"So","s":24.302,"e":24.475},{"w":"you're","s":24.475,"e":24.843},{"w":"never","s":24.843,"e":25.21},{"w":"quite","s":25.21,"e":25.577},{"w":"the","s":25.577,"e":25.771},{"w":"same.","s":25.771,"e":26.238},{"w":"Every","s":26.238,"e":26.739},{"w":"second,","s":26.739,"e":27.173},{"w":"two","s":27.173,"e":27.367},{"w":"million","s":27.367,"e":27.774},{"w":"tiny","s":27.774,"e":28.122},{"w":"pieces","s":28.122,"e":28.509},{"w":"of","s":28.509,"e":28.683},{"w":"you","s":28.683,"e":28.876},{"w":"are","s":28.876,"e":29.203},{"w":"brand","s":29.203,"e":29.437},{"w":"new.","s":29.437,"e":29.751}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-cnt", "v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // live counter, real time: 2 million per second from frame 0
+      tl.set(["#v-cnt", "#v-b1"], { opacity: 1 }, 0);
+      tl.fromTo("#v-big", { scale: 1.15 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, 0);
+      tl.fromTo("#v-sub", { y: -20, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+      const TOTAL = TIMING.duration + 1.5;
+      const c = { v: 0 };
+      tl.fromTo(c, { v: 0 }, { v: TOTAL * 2000000, duration: TOTAL, ease: "none", onUpdate: () => (document.getElementById("v-n").textContent = Math.floor(c.v).toLocaleString("en-US")) }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      for (let k = 0; k < 12; k++) {
+        const a = (k / 12) * Math.PI * 2;
+        tl.fromTo("#v-rc" + k, { x: 0, y: 0, opacity: 0 }, { x: Math.cos(a) * 220, y: Math.sin(a) * 70, opacity: 1, duration: 1.2, ease: "power3.out" }, 0.1 + k * 0.25);
+      }
+
+      beat("v-b2", S("l02"), S("l03"));
+
+      beat("v-b3", S("l03"), S("l04"));
+      tl.fromTo("#v-new", { y: 0, opacity: 0.4 }, { y: -20, opacity: 1, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 7 }, S("l03"));
+
+      beat("v-b4", S("l04"), S("l05"));
+      const lap = { p: 0 };
+      tl.fromTo(lap, { p: 0 }, { p: 2, duration: S("l05") - S("l04"), ease: "none", onUpdate: () => {
+        const path = document.getElementById("v-loop");
+        const L0 = path.getTotalLength();
+        const pt = path.getPointAtLength((lap.p % 1) * L0);
+        document.getElementById("v-runner").setAttribute("transform", "translate(" + pt.x.toFixed(1) + " " + (pt.y + 150).toFixed(1) + ")");
+      } }, S("l04"));
+
+      beat("v-b5", S("l05"), S("l06"));
+      tl.fromTo("#v-rec", { rotation: 0, svgOrigin: "0 0" }, { rotation: 180, svgOrigin: "0 0", duration: S("l06") - S("l05"), ease: "none" }, S("l05"));
+
+      beat("v-b6", S("l06"), null);
+      pop("#v-bn", W("l06", "two"));
+      fade("#v-bn2", W("l06", "brand"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

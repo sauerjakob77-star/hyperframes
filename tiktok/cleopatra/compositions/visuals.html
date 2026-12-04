@@ -1,0 +1,176 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 hook, visible from frame 0 -->
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 470px; line-height: 1.1">
+        <div style="font-size: 76px" class="yellow">CLEOPATRA</div>
+        <div style="font-size: 44px" class="grey">lived closer to</div>
+        <div style="font-size: 72px" class="cyan">THE MOON LANDING</div>
+        <div style="font-size: 44px" class="grey">than to</div>
+        <div style="font-size: 72px">THE PYRAMIDS</div>
+      </div>
+      <div id="v-q" class="center big red" style="top: 1030px; font-size: 64px; opacity: 0">?!</div>
+    </div>
+
+    <!-- B2 timeline -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="120" y1="900" x2="960" y2="900" stroke="#333" stroke-width="8" stroke-linecap="round" />
+        <line id="v-l1" x1="120" y1="900" x2="577" y2="900" stroke="#ff5a52" stroke-width="10" stroke-linecap="round" />
+        <line id="v-l2" x1="577" y1="900" x2="960" y2="900" stroke="#39d98a" stroke-width="10" stroke-linecap="round" />
+        <g transform="translate(120 830)"><g id="v-pyr">
+          <polygon points="-70,40 0,-70 70,40" fill="#e3b860" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round" />
+          <polygon points="0,-70 70,40 22,40" fill="#c4973f" />
+        </g></g>
+        <g transform="translate(577 830)"><g id="v-cleo">
+          <circle cx="0" cy="-10" r="42" fill="#d9a27a" stroke="#1b1b1b" stroke-width="5" />
+          <path d="M-48,-10 Q-50,-62 0,-60 Q50,-62 48,-10 L48,36 L28,36 L30,-24 L-30,-24 L-28,36 L-48,36 Z" fill="#141414" />
+          <rect x="-46" y="-40" width="92" height="10" rx="4" fill="#ffd23f" />
+          <circle cx="0" cy="-48" r="7" fill="#35d0ff" />
+          <circle cx="-14" cy="-8" r="4" fill="#1b1b1b" /><circle cx="14" cy="-8" r="4" fill="#1b1b1b" />
+          <path d="M-10,12 Q0,18 10,12" stroke="#1b1b1b" stroke-width="4" fill="none" stroke-linecap="round" />
+        </g></g>
+        <g transform="translate(960 830)"><g id="v-moon">
+          <circle cx="0" cy="0" r="50" fill="#cfcfcf" stroke="#1b1b1b" stroke-width="5" />
+          <circle cx="-18" cy="-14" r="10" fill="#a9a9a9" /><circle cx="16" cy="18" r="13" fill="#a9a9a9" />
+          <line x1="10" y1="-44" x2="10" y2="-100" stroke="#fff" stroke-width="5" />
+          <rect x="10" y="-100" width="40" height="26" fill="#35d0ff" />
+        </g></g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 40px; width: 160px; top: 940px; text-align: center; font-size: 30px; color: #e3b860">~2500 BC</div>
+      <div id="v-t2" class="mono yellow" style="position: absolute; left: 497px; width: 160px; top: 940px; text-align: center; font-size: 30px">69 BC</div>
+      <div id="v-t3" class="mono cyan" style="position: absolute; left: 880px; width: 160px; top: 940px; text-align: center; font-size: 30px">1969</div>
+      <div id="v-g1" class="big red" style="position: absolute; left: 120px; width: 457px; top: 1010px; text-align: center; font-size: 50px">~2,430<br /><span style="font-size: 28px">years</span></div>
+      <div id="v-g2" class="big green" style="position: absolute; left: 577px; width: 383px; top: 1010px; text-align: center; font-size: 50px">~2,040<br /><span style="font-size: 28px">years</span></div>
+      <div class="src" style="top: 1170px">dates: Britannica · World History Encyclopedia</div>
+    </div>
+
+    <!-- B3 takeaway -->
+    <div id="v-b3" class="beat">
+      <div class="center big" style="top: 560px; font-size: 48px; line-height: 1.3">
+        <span class="grey">pyramids</span> <span class="red">→</span> <span class="yellow">Cleopatra</span><br /><span class="red" style="font-size: 72px">~2,430 years</span>
+      </div>
+      <div id="v-us" class="center big" style="top: 860px; font-size: 48px; line-height: 1.3; opacity: 0">
+        <span class="yellow">Cleopatra</span> <span class="green">→</span> <span class="cyan">you</span><br /><span class="green" style="font-size: 72px">~2,100 years</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":29.109,"lines":[{"id":"l01","start":0.25,"end":5.074,"words":[{"w":"Cleopatra","s":0.25,"e":0.89},{"w":"lived","s":0.89,"e":1.294},{"w":"closer","s":1.294,"e":1.721},{"w":"to","s":1.721,"e":1.912},{"w":"the","s":1.912,"e":2.125},{"w":"Moon","s":2.125,"e":2.36},{"w":"landing","s":2.36,"e":2.809},{"w":"than","s":2.809,"e":3.044},{"w":"to","s":3.044,"e":3.235},{"w":"the","s":3.235,"e":3.449},{"w":"building","s":3.449,"e":3.919},{"w":"of","s":3.919,"e":4.11},{"w":"the","s":4.11,"e":4.324},{"w":"pyramids.","s":4.324,"e":5.074}]},{"id":"l02","start":5.234,"end":7.337,"words":[{"w":"Sounds","s":5.234,"e":5.507},{"w":"wrong,","s":5.507,"e":5.808},{"w":"right?","s":5.808,"e":6.189},{"w":"Look","s":6.189,"e":6.418},{"w":"at","s":6.418,"e":6.605},{"w":"the","s":6.605,"e":6.813},{"w":"dates.","s":6.813,"e":7.337}]},{"id":"l03","start":7.497,"end":11.273,"words":[{"w":"The","s":7.497,"e":7.685},{"w":"Great","s":7.685,"e":7.911},{"w":"Pyramid","s":7.911,"e":8.435},{"w":"was","s":8.435,"e":8.622},{"w":"finished","s":8.622,"e":9.165},{"w":"around","s":9.165,"e":9.54},{"w":"two","s":9.54,"e":9.728},{"w":"thousand","s":9.728,"e":10.142},{"w":"five","s":10.142,"e":10.478},{"w":"hundred","s":10.478,"e":10.873},{"w":"BC.","s":10.873,"e":11.273}]},{"id":"l04","start":11.433,"end":16.834,"words":[{"w":"Cleopatra","s":11.433,"e":12.118},{"w":"was","s":12.118,"e":12.347},{"w":"born","s":12.347,"e":12.598},{"w":"in","s":12.598,"e":12.803},{"w":"sixty-nine","s":12.803,"e":13.645},{"w":"BC.","s":13.645,"e":14.134},{"w":"Almost","s":14.134,"e":14.59},{"w":"two","s":14.59,"e":14.818},{"w":"and","s":14.818,"e":15.047},{"w":"a","s":15.047,"e":15.228},{"w":"half","s":15.228,"e":15.48},{"w":"thousand","s":15.48,"e":15.984},{"w":"years","s":15.984,"e":16.259},{"w":"later.","s":16.259,"e":16.834}]},{"id":"l05","start":16.994,"end":22.246,"words":[{"w":"The","s":16.994,"e":17.216},{"w":"Moon","s":17.216,"e":17.461},{"w":"landing?","s":17.461,"e":18.066},{"w":"Nineteen","s":18.066,"e":18.709},{"w":"sixty-nine.","s":18.709,"e":19.666},{"w":"Only","s":19.666,"e":20.064},{"w":"about","s":20.064,"e":20.485},{"w":"two","s":20.485,"e":20.707},{"w":"thousand","s":20.707,"e":21.197},{"w":"years","s":21.197,"e":21.465},{"w":"after","s":21.465,"e":21.886},{"w":"her.","s":21.886,"e":22.246}]},{"id":"l06","start":22.406,"end":28.349,"words":[{"w":"So","s":22.406,"e":22.594},{"w":"to","s":22.594,"e":22.783},{"w":"Cleopatra,","s":22.783,"e":23.465},{"w":"the","s":23.465,"e":23.676},{"w":"pyramids","s":23.676,"e":24.285},{"w":"were","s":24.285,"e":24.662},{"w":"already","s":24.662,"e":25.25},{"w":"ancient","s":25.25,"e":25.693},{"w":"history.","s":25.693,"e":26.411},{"w":"Older","s":26.411,"e":26.81},{"w":"to","s":26.81,"e":26.999},{"w":"her","s":26.999,"e":27.21},{"w":"than","s":27.21,"e":27.442},{"w":"she","s":27.442,"e":27.652},{"w":"is","s":27.652,"e":27.841},{"w":"to","s":27.841,"e":28.03},{"w":"us.","s":28.03,"e":28.349}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+
+      const tl = gsap.timeline({ paused: true });
+      ["v-b1", "v-b2", "v-b3"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1 hook: visible on frame 0
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
+      pop("#v-q", W("l02", "wrong"));
+
+      // B2 timeline: pyramid, then Cleopatra, then the Moon
+      beat("v-b2", S("l03"), S("l06"));
+      tl.set(["#v-cleo", "#v-moon", "#v-t2", "#v-t3", "#v-g1", "#v-g2"], { opacity: 0 }, 0);
+      tl.set("#v-l1", { attr: { x2: 120 } }, 0);
+      tl.set("#v-l2", { attr: { x2: 577 } }, 0);
+      tl.fromTo("#v-pyr", { scale: 0.3, opacity: 0, svgOrigin: "0 40" }, { scale: 1, opacity: 1, svgOrigin: "0 40", duration: 0.5, ease: "back.out(2)" }, S("l03") + 0.1);
+      tl.to("#v-l1", { attr: { x2: 577 }, duration: 1.2, ease: "power2.inOut" }, S("l04"));
+      pop("#v-cleo", S("l04") + 0.9);
+      pop("#v-t2", S("l04") + 1.0);
+      pop("#v-g1", W("l04", "Almost"));
+      tl.to("#v-l2", { attr: { x2: 960 }, duration: 1.0, ease: "power2.inOut" }, S("l05"));
+      pop("#v-moon", S("l05") + 0.8);
+      pop("#v-t3", W("l05", "Nineteen"));
+      pop("#v-g2", W("l05", "Only"));
+
+      // B3 takeaway
+      beat("v-b3", S("l06"), null);
+      pop("#v-us", W("l06", "Older"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

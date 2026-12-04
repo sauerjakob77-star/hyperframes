@@ -1,0 +1,107 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "We count almost everything in tens. So why does a minute have sixty seconds, and not a hundred?"
+    },
+    {
+      "id": "l02",
+      "text": "Blame the Babylonians. Four thousand years ago, they counted in sixties."
+    },
+    {
+      "id": "l03",
+      "text": "And sixty is a genius number."
+    },
+    {
+      "id": "l04",
+      "text": "A hundred splits evenly only nine ways. Sixty splits twelve ways."
+    },
+    {
+      "id": "l05",
+      "text": "Try sharing a hundred coins between three people. You can't. Sixty? Twenty each."
+    },
+    {
+      "id": "l06",
+      "text": "One popular theory: they counted on their hands. Your thumb taps the twelve finger segments. The other hand counts the dozens. Twelve times five, sixty."
+    },
+    {
+      "id": "l07",
+      "text": "Later, Greek astronomers used this system to map the sky, splitting every part into sixty smaller parts."
+    },
+    {
+      "id": "l08",
+      "text": "In Latin: pars minuta prima. The first small part. That's your minute.",
+      "say": "In Latin: parss minoota preema. The first small part. That's your minute."
+    },
+    {
+      "id": "l09",
+      "text": "Split it again: pars minuta secunda. The second small part. That's literally why it's called a second.",
+      "say": "Split it again: parss minoota sekoonda. The second small part. That's literally why it's called a second."
+    },
+    {
+      "id": "l10",
+      "text": "In 1793, France tried to fix it. Ten hours a day. A hundred minutes an hour.",
+      "say": "In seventeen ninety-three, France tried to fix it. Ten hours a day. A hundred minutes an hour."
+    },
+    {
+      "id": "l11",
+      "text": "People hated it. New clocks were expensive, and nobody wanted to relearn time. It was dropped after seventeen months."
+    },
+    {
+      "id": "l12",
+      "text": "So every time you check the clock, you're using a four thousand year old math trick."
+    }
+  ],
+  "keys": [
+    "tens",
+    "sixty",
+    "sixty?",
+    "hundred",
+    "babylonians",
+    "genius",
+    "nine",
+    "twelve",
+    "can't",
+    "twenty",
+    "hands",
+    "dozens",
+    "sky",
+    "minute",
+    "minuta",
+    "prima",
+    "secunda",
+    "second",
+    "1793",
+    "france",
+    "hated",
+    "seventeen",
+    "trick"
+  ],
+  "poses": [
+    ["l01", "So", "think"],
+    ["l01", "hundred", "shrug"],
+    ["l02", "Blame", "point"],
+    ["l03", "And", "present"],
+    ["l04", "A", "count"],
+    ["l04", "Sixty", "thumbs"],
+    ["l05", "Try", "present"],
+    ["l05", "You", "stop"],
+    ["l05", "Twenty", "thumbs"],
+    ["l06", "One", "think"],
+    ["l06", "Your", "count"],
+    ["l06", "Twelve", "point", 1],
+    ["l07", "Later", "present"],
+    ["l08", "In", "point"],
+    ["l08", "That's", "thumbs"],
+    ["l09", "Split", "present"],
+    ["l09", "literally", "point"],
+    ["l10", "In", "present"],
+    ["l11", "People", "facepalm"],
+    ["l11", "It", "shrug"],
+    ["l12", "So", "present"],
+    ["l12", "math", "thumbs"]
+  ]
+}

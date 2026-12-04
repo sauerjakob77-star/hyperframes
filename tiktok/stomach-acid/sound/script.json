@@ -1,0 +1,60 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Razor blades. Your stomach acid is strong enough to eat through them."
+    },
+    {
+      "id": "l02",
+      "text": "In a lab test, simulated stomach acid dissolved over a third of a razor blade in just one day."
+    },
+    {
+      "id": "l03",
+      "text": "Its pH is around one to two. Close to battery acid."
+    },
+    {
+      "id": "l04",
+      "text": "So why doesn't your stomach digest itself?"
+    },
+    {
+      "id": "l05",
+      "text": "It coats itself in a thick layer of mucus that neutralizes the acid."
+    },
+    {
+      "id": "l06",
+      "text": "And the cells underneath are replaced every few days."
+    },
+    {
+      "id": "l07",
+      "text": "Your stomach is constantly rebuilding itself, just to survive its own acid."
+    }
+  ],
+  "keys": [
+    "stomach",
+    "acid",
+    "razor",
+    "third",
+    "one",
+    "battery",
+    "digest",
+    "mucus",
+    "neutralizes",
+    "replaced",
+    "few",
+    "rebuilding",
+    "survive"
+  ],
+  "poses": [
+    ["l01", "Razor", "point"],
+    ["l02", "In", "present"],
+    ["l02", "over", "count"],
+    ["l03", "Its", "present"],
+    ["l04", "So", "think"],
+    ["l05", "It", "present"],
+    ["l06", "And", "point"],
+    ["l07", "Your", "thumbs"]
+  ]
+}

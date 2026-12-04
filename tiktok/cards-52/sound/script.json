@@ -1,0 +1,99 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Shuffle a deck of cards. That exact order has almost certainly never existed before. Ever."
+    },
+    {
+      "id": "l02",
+      "text": "Sounds crazy. Let's check."
+    },
+    {
+      "id": "l03",
+      "text": "The first card can be any of fifty-two. The second, any of fifty-one. Then fifty. And so on."
+    },
+    {
+      "id": "l04",
+      "text": "Multiply them all, and you get this number."
+    },
+    {
+      "id": "l05",
+      "text": "Sixty-eight digits. About eight, followed by sixty-seven zeros."
+    },
+    {
+      "id": "l06",
+      "text": "How big is that? Eight billion people live on Earth."
+    },
+    {
+      "id": "l07",
+      "text": "Now imagine every single one of them shuffling a deck every second, since the Big Bang."
+    },
+    {
+      "id": "l08",
+      "text": "That's a number with twenty-eight digits. Our deck has sixty-eight."
+    },
+    {
+      "id": "l09",
+      "text": "There are more ways to shuffle a deck than there are atoms in the entire Earth. Hundreds of quadrillions of times more."
+    },
+    {
+      "id": "l10",
+      "text": "So the chance that your order ever happened before is basically zero."
+    },
+    {
+      "id": "l11",
+      "text": "One condition: shuffle well. About seven riffle shuffles. A brand new deck, barely shuffled, can repeat."
+    },
+    {
+      "id": "l12",
+      "text": "So next time you shuffle, you're holding something no one has ever held before."
+    }
+  ],
+  "keys": [
+    "never",
+    "ever.",
+    "check.",
+    "fifty-two.",
+    "fifty-one.",
+    "multiply",
+    "sixty-eight",
+    "sixty-seven",
+    "eight",
+    "billion",
+    "second,",
+    "big",
+    "bang.",
+    "twenty-eight",
+    "atoms",
+    "earth.",
+    "zero.",
+    "seven",
+    "well.",
+    "repeat.",
+    "no"
+  ],
+  "poses": [
+    ["l01", "That", "point"],
+    ["l01", "Ever", "thumbs"],
+    ["l02", "Sounds", "shrug"],
+    ["l02", "Let's", "point"],
+    ["l03", "The", "count"],
+    ["l03", "And", "present"],
+    ["l04", "Multiply", "point"],
+    ["l05", "Sixty-eight", "present"],
+    ["l06", "How", "think"],
+    ["l06", "Eight", "present"],
+    ["l07", "Now", "point"],
+    ["l08", "That's", "shrug"],
+    ["l09", "There", "point"],
+    ["l10", "So", "present"],
+    ["l11", "One", "stop"],
+    ["l11", "About", "count"],
+    ["l11", "A", "present"],
+    ["l12", "So", "present"],
+    ["l12", "no", "thumbs"]
+  ]
+}

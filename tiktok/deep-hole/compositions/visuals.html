@@ -1,0 +1,316 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 32px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <linearGradient id="v-soil" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#4a3222" />
+          <stop offset="1" stop-color="#1a0f08" />
+        </linearGradient>
+        <linearGradient id="v-sea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1f6fb2" />
+          <stop offset="1" stop-color="#071a33" />
+        </linearGradient>
+        <radialGradient id="v-moon" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#f3f1ea" />
+          <stop offset="1" stop-color="#9c9a93" />
+        </radialGradient>
+      </defs>
+    </svg>
+
+    <!-- B1 Moon vs 12 km -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(800 640)"><g id="v-moon1"><circle r="80" fill="url(#v-moon)" /><circle cx="-24" cy="-18" r="14" fill="#b9b6ad" /><circle cx="26" cy="22" r="9" fill="#b9b6ad" /></g></g>
+        <rect x="0" y="900" width="1080" height="300" fill="url(#v-soil)" />
+        <rect x="0" y="890" width="1080" height="14" fill="#5fae5a" />
+        <g transform="translate(300 900)"><g id="v-hole1"><rect x="-6" y="0" width="12" height="220" fill="#000" /><path d="M-14 220 L14 220 L0 244 Z" fill="#cfd6df" /></g></g>
+      </svg>
+      <div id="v-moonl" class="mono" style="position: absolute; left: 700px; top: 740px; font-size: 32px; opacity: 0"><span class="green">✓</span> 384,400 km</div>
+      <div id="v-holel" class="mono" style="position: absolute; left: 340px; top: 1060px; font-size: 32px; opacity: 0"><span class="red">max</span> 12 km</div>
+    </div>
+
+    <!-- B2 descent: milestones -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="0" y="600" width="1080" height="560" fill="url(#v-soil)" opacity="0.55" />
+        <rect x="0" y="592" width="1080" height="12" fill="#5fae5a" />
+        <g transform="translate(540 604)">
+          <!-- Eiffel tower, upside down -->
+          <g id="v-m1" opacity="0">
+            <path d="M-170 0 L170 0 L70 130 L44 130 L22 300 L10 300 L0 460 L-10 300 L-22 300 L-44 130 L-70 130 Z" fill="#b89b6a" stroke="#e5cf9f" stroke-width="3" />
+            <path d="M-80 0 Q0 70 80 0" fill="#000" opacity="0.55" />
+            <rect x="-90" y="128" width="180" height="10" fill="#e5cf9f" />
+          </g>
+          <!-- tallest building, upside down -->
+          <g id="v-m2" opacity="0">
+            <path d="M-80 0 L-60 140 L-44 150 L-36 280 L-22 290 L-16 380 L-6 390 L0 460 L6 390 L16 380 L22 290 L36 280 L44 150 L60 140 L80 0 Z" fill="#8fa3c0" stroke="#c9d6ea" stroke-width="3" />
+          </g>
+          <!-- Everest, upside down -->
+          <g id="v-m3" opacity="0">
+            <path d="M-300 0 L-110 260 L-60 210 L20 460 L120 230 L300 0 Z" fill="#4c5a6e" />
+            <path d="M20 460 L-12 380 L8 392 L20 366 L36 392 L56 382 Z" fill="#fff" />
+          </g>
+          <!-- ocean & trench -->
+          <g id="v-m4" opacity="0">
+            <path d="M-540 0 L540 0 L540 300 L160 300 L60 460 L-40 460 L-140 300 L-540 300 Z" fill="url(#v-sea)" />
+          </g>
+          <!-- comparison bars incl. Kola -->
+          <g id="v-m5" opacity="0">
+            <rect x="-330" y="0" width="150" height="317" rx="8" fill="#4c5a6e" />
+            <rect x="-100" y="0" width="150" height="393" rx="8" fill="#1f6fb2" />
+            <rect x="230" y="0" width="16" height="440" fill="#000" stroke="#ffd23f" stroke-width="3" />
+            <path d="M226 440 L250 440 L238 470 Z" fill="#cfd6df" />
+            <text x="-255" y="350" text-anchor="middle" font-family="JetBrains Mono" font-size="28" fill="#cfd6df">8.8 km</text>
+            <text x="-25" y="426" text-anchor="middle" font-family="JetBrains Mono" font-size="28" fill="#cfd6df">10.9 km</text>
+            <text x="238" y="508" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#ffd23f">12.26 km</text>
+          </g>
+        </g>
+      </svg>
+      <div class="hud" id="v-h1"><span class="mono grey" style="font-size: 34px">DEPTH</span><span class="big cyan" style="float: right; font-size: 54px">330 m</span></div>
+      <div class="hud" id="v-h2"><span class="mono grey" style="font-size: 34px">DEPTH</span><span class="big cyan" style="float: right; font-size: 54px">828 m</span></div>
+      <div class="hud" id="v-h3"><span class="mono grey" style="font-size: 34px">DEPTH</span><span class="big cyan" style="float: right; font-size: 54px">8.8 km</span></div>
+      <div class="hud" id="v-h4"><span class="mono grey" style="font-size: 34px">DEPTH</span><span class="big cyan" style="float: right; font-size: 54px">~11 km</span></div>
+      <div class="hud" id="v-h5"><span class="mono grey" style="font-size: 34px">DEPTH</span><span class="big yellow" style="float: right; font-size: 54px">12.26 km</span></div>
+      <div class="cmp" id="v-c1">Eiffel Tower, upside down</div>
+      <div class="cmp" id="v-c2">tallest building, upside down</div>
+      <div class="cmp" id="v-c3">Mount Everest, upside down</div>
+      <div class="cmp" id="v-c4">deepest point of the ocean</div>
+      <div class="cmp" id="v-c5" style="top: 1130px"><span class="yellow">Kola Superdeep Borehole</span> · USSR · from 1970</div>
+    </div>
+
+    <!-- B3 20 years, dinner-plate wide -->
+    <div id="v-b3" class="beat">
+      <div class="center big" style="top: 540px; font-size: 56px"><span class="grey">1970</span> → <span class="yellow">1989</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 870)"><g id="v-plate"><circle r="190" fill="#f4f1ea" /><circle r="140" fill="none" stroke="#d8d2c2" stroke-width="6" /><circle r="115" fill="#000" /></g></g>
+      </svg>
+      <div id="v-23" class="center mono" style="top: 1090px; font-size: 40px; opacity: 0"><span class="grey">hole ≈</span> <span class="cyan">23 cm</span> <span class="grey">wide</span></div>
+    </div>
+
+    <!-- B4 why stop -->
+    <div id="v-b4" class="beat">
+      <div id="v-why" class="center big" style="top: 720px; font-size: 130px">WHY <span class="red">STOP?</span></div>
+    </div>
+
+    <!-- B5 heat -->
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(360 0)">
+          <rect x="-34" y="580" width="68" height="420" rx="34" fill="#1a1a1a" stroke="#555" stroke-width="5" />
+          <circle cx="0" cy="1020" r="58" fill="#35d0ff" />
+          <rect id="v-t1" x="-20" y="790" width="40" height="230" rx="20" fill="#35d0ff" />
+        </g>
+        <g transform="translate(720 0)">
+          <rect x="-34" y="580" width="68" height="420" rx="34" fill="#1a1a1a" stroke="#555" stroke-width="5" />
+          <circle cx="0" cy="1020" r="58" fill="#ff5a52" />
+          <rect id="v-t2" x="-20" y="610" width="40" height="410" rx="20" fill="#ff5a52" />
+        </g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 190px; width: 340px; top: 1100px; text-align: center; font-size: 34px"><span class="grey">expected</span> <span class="cyan">100°C</span></div>
+      <div class="mono" style="position: absolute; left: 550px; width: 340px; top: 1100px; text-align: center; font-size: 34px"><span class="grey">actual</span> <span class="red">180°C</span></div>
+    </div>
+
+    <!-- B6 rock flows back -->
+    <div id="v-b6" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="140" y="560" width="800" height="520" fill="url(#v-soil)" />
+        <rect x="490" y="560" width="100" height="520" fill="#000" />
+        <g transform="translate(490 820)"><g id="v-bulgeL"><path d="M0 -180 Q70 0 0 180 Z" fill="#7a4a2a" /></g></g>
+        <g transform="translate(590 820)"><g id="v-bulgeR"><path d="M0 -180 Q-70 0 0 180 Z" fill="#7a4a2a" /></g></g>
+      </svg>
+      <div class="center mono" style="top: 1100px; font-size: 38px"><span class="grey">rock flows like</span> <span class="yellow">soft plastic</span></div>
+    </div>
+
+    <!-- B7 money ran out -->
+    <div id="v-b7" class="beat">
+      <div class="center big" style="top: 600px; font-size: 64px"><span class="grey">1991 ·</span> USSR <span class="red">collapses</span></div>
+      <div style="position: absolute; left: 200px; right: 200px; top: 800px; height: 70px; border: 4px solid #444; border-radius: 18px; overflow: hidden">
+        <div id="v-fund" style="width: 100%; height: 100%; background: #39d98a; transform-origin: left center"></div>
+      </div>
+      <div class="center mono" style="top: 900px; font-size: 40px"><span class="grey">funding</span></div>
+      <div class="src">Drilling stopped in the early 1990s (heat, broken equipment, no money)</div>
+    </div>
+
+    <!-- B8 Earth scale -->
+    <div id="v-b8" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(500 820)">
+          <circle r="270" fill="#d9772f" />
+          <circle r="150" fill="#f2a33a" />
+          <circle r="66" fill="#ffd86b" />
+          <circle r="270" fill="none" stroke="#5fae5a" stroke-width="6" />
+          <circle id="v-mark" cx="0" cy="-270" r="24" fill="none" stroke="#ff5a52" stroke-width="5" />
+          <line x1="0" y1="-270" x2="0" y2="0" stroke="#fff" stroke-width="3" stroke-dasharray="10 10" opacity="0.6" />
+        </g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 545px; top: 528px; font-size: 32px"><span class="red">← 12 km hole</span></div>
+      <div class="mono" style="position: absolute; left: 800px; top: 780px; font-size: 30px; color: #fff">6,371 km<br />to center</div>
+      <div id="v-pct" class="center big" style="top: 1110px; font-size: 64px; opacity: 0"><span class="red">0.2%</span> <span class="grey" style="font-size: 36px">of the way</span></div>
+    </div>
+
+    <!-- B9 ending -->
+    <div id="v-b9" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(820 600)"><circle r="70" fill="url(#v-moon)" /></g>
+        <text x="820" y="710" text-anchor="middle" font-family="JetBrains Mono" font-size="30" fill="#39d98a">✓ visited</text>
+        <rect x="0" y="880" width="1080" height="300" fill="url(#v-soil)" />
+        <rect x="0" y="870" width="1080" height="14" fill="#5fae5a" />
+        <text id="v-q" x="540" y="1060" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="120" fill="#ffd23f" opacity="0">?</text>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":64.004,"lines":[{"id":"l01","start":0.25,"end":4.982,"words":[{"w":"Humans","s":0.25,"e":0.634},{"w":"have","s":0.634,"e":0.979},{"w":"walked","s":0.979,"e":1.363},{"w":"on","s":1.363,"e":1.536},{"w":"the","s":1.536,"e":1.728},{"w":"Moon.","s":1.728,"e":2.059},{"w":"But","s":2.059,"e":2.252},{"w":"we've","s":2.252,"e":2.596},{"w":"never","s":2.596,"e":2.961},{"w":"dug","s":2.961,"e":3.153},{"w":"deeper","s":3.153,"e":3.537},{"w":"than","s":3.537,"e":3.749},{"w":"twelve","s":3.749,"e":4.134},{"w":"kilometers.","s":4.134,"e":4.982}]},{"id":"l02","start":5.142,"end":8.398,"words":[{"w":"This","s":5.142,"e":5.379},{"w":"is","s":5.379,"e":5.572},{"w":"the","s":5.572,"e":5.787},{"w":"deepest","s":5.787,"e":6.24},{"w":"hole","s":6.24,"e":6.625},{"w":"ever","s":6.625,"e":7.011},{"w":"drilled.","s":7.011,"e":7.597},{"w":"Let's","s":7.597,"e":7.834},{"w":"go","s":7.834,"e":8.027},{"w":"down.","s":8.027,"e":8.398}]},{"id":"l03","start":8.558,"end":12.102,"words":[{"w":"Three","s":8.558,"e":8.812},{"w":"hundred","s":8.812,"e":9.254},{"w":"thirty","s":9.254,"e":9.674},{"w":"meters:","s":9.674,"e":10.094},{"w":"the","s":10.094,"e":10.305},{"w":"Eiffel","s":10.305,"e":10.725},{"w":"Tower,","s":10.725,"e":11.174},{"w":"upside","s":11.174,"e":11.739},{"w":"down.","s":11.739,"e":12.102}]},{"id":"l04","start":12.262,"end":15.389,"words":[{"w":"Eight","s":12.262,"e":12.534},{"w":"hundred","s":12.534,"e":13.009},{"w":"twenty-eight:","s":13.009,"e":13.576},{"w":"the","s":13.576,"e":13.802},{"w":"tallest","s":13.802,"e":14.276},{"w":"building","s":14.276,"e":14.774},{"w":"on","s":14.774,"e":14.977},{"w":"Earth.","s":14.977,"e":15.389}]},{"id":"l05","start":15.549,"end":19.037,"words":[{"w":"Eight","s":15.549,"e":15.811},{"w":"point","s":15.811,"e":16.073},{"w":"eight","s":16.073,"e":16.335},{"w":"kilometers:","s":16.335,"e":17.158},{"w":"Mount","s":17.158,"e":17.42},{"w":"Everest,","s":17.42,"e":18.079},{"w":"upside","s":18.079,"e":18.663},{"w":"down.","s":18.663,"e":19.037}]},{"id":"l06","start":19.197,"end":22.211,"words":[{"w":"Eleven","s":19.197,"e":19.73},{"w":"kilometers:","s":19.73,"e":20.482},{"w":"the","s":20.482,"e":20.68},{"w":"deepest","s":20.68,"e":21.097},{"w":"point","s":21.097,"e":21.336},{"w":"of","s":21.336,"e":21.514},{"w":"the","s":21.514,"e":21.712},{"w":"ocean.","s":21.712,"e":22.211}]},{"id":"l07","start":22.371,"end":30.897,"words":[{"w":"And","s":22.371,"e":22.601},{"w":"here,","s":22.601,"e":23.071},{"w":"at","s":23.071,"e":23.278},{"w":"twelve","s":23.278,"e":23.74},{"w":"point","s":23.74,"e":24.018},{"w":"two","s":24.018,"e":24.249},{"w":"six","s":24.249,"e":24.48},{"w":"kilometers:","s":24.48,"e":25.356},{"w":"the","s":25.356,"e":25.587},{"w":"Kola","s":25.587,"e":26.001},{"w":"Superdeep","s":26.001,"e":26.693},{"w":"Borehole.","s":26.693,"e":27.664},{"w":"Drilled","s":27.664,"e":28.15},{"w":"by","s":28.15,"e":28.357},{"w":"the","s":28.357,"e":28.588},{"w":"Soviet","s":28.588,"e":29.05},{"w":"Union,","s":29.05,"e":29.543},{"w":"starting","s":29.543,"e":30.053},{"w":"in","s":30.053,"e":30.26},{"w":"1970.","s":30.26,"e":30.897}]},{"id":"l08","start":31.057,"end":35.719,"words":[{"w":"It","s":31.057,"e":31.223},{"w":"took","s":31.223,"e":31.428},{"w":"almost","s":31.428,"e":31.8},{"w":"twenty","s":31.8,"e":32.171},{"w":"years.","s":32.171,"e":32.51},{"w":"And","s":32.51,"e":32.696},{"w":"the","s":32.696,"e":32.882},{"w":"hole","s":32.882,"e":33.215},{"w":"is","s":33.215,"e":33.382},{"w":"only","s":33.382,"e":33.715},{"w":"about","s":33.715,"e":34.067},{"w":"as","s":34.067,"e":34.233},{"w":"wide","s":34.233,"e":34.566},{"w":"as","s":34.566,"e":34.733},{"w":"a","s":34.733,"e":34.88},{"w":"dinner","s":34.88,"e":35.252},{"w":"plate.","s":35.252,"e":35.719}]},{"id":"l09","start":35.879,"end":37.222,"words":[{"w":"So","s":35.879,"e":36.09},{"w":"why","s":36.09,"e":36.324},{"w":"did","s":36.324,"e":36.559},{"w":"they","s":36.559,"e":36.818},{"w":"stop?","s":36.818,"e":37.222}]},{"id":"l10","start":37.382,"end":42.685,"words":[{"w":"Heat.","s":37.382,"e":37.734},{"w":"Down","s":37.734,"e":37.96},{"w":"there","s":37.96,"e":38.347},{"w":"it","s":38.347,"e":38.53},{"w":"was","s":38.53,"e":38.734},{"w":"a","s":38.734,"e":38.896},{"w":"hundred","s":38.896,"e":39.326},{"w":"eighty","s":39.326,"e":39.734},{"w":"degrees","s":39.734,"e":40.164},{"w":"Celsius.","s":40.164,"e":40.72},{"w":"Almost","s":40.72,"e":41.129},{"w":"twice","s":41.129,"e":41.516},{"w":"what","s":41.516,"e":41.742},{"w":"they","s":41.742,"e":41.967},{"w":"expected.","s":41.967,"e":42.685}]},{"id":"l11","start":42.845,"end":47.668,"words":[{"w":"The","s":42.845,"e":43.05},{"w":"rock","s":43.05,"e":43.276},{"w":"started","s":43.276,"e":43.707},{"w":"to","s":43.707,"e":43.89},{"w":"behave","s":43.89,"e":44.441},{"w":"like","s":44.441,"e":44.808},{"w":"soft","s":44.808,"e":45.034},{"w":"plastic,","s":45.034,"e":45.514},{"w":"and","s":45.514,"e":45.719},{"w":"kept","s":45.719,"e":45.945},{"w":"flowing","s":45.945,"e":46.376},{"w":"back","s":46.376,"e":46.602},{"w":"into","s":46.602,"e":46.969},{"w":"the","s":46.969,"e":47.174},{"w":"hole.","s":47.174,"e":47.668}]},{"id":"l12","start":47.828,"end":50.873,"words":[{"w":"Then","s":47.828,"e":48.041},{"w":"the","s":48.041,"e":48.235},{"w":"Soviet","s":48.235,"e":48.621},{"w":"Union","s":48.621,"e":48.988},{"w":"collapsed,","s":48.988,"e":49.614},{"w":"and","s":49.614,"e":49.807},{"w":"the","s":49.807,"e":50.0},{"w":"money","s":50.0,"e":50.367},{"w":"ran","s":50.367,"e":50.56},{"w":"out.","s":50.56,"e":50.873}]},{"id":"l13","start":51.033,"end":57.394,"words":[{"w":"And","s":51.033,"e":51.231},{"w":"here's","s":51.231,"e":51.606},{"w":"the","s":51.606,"e":51.804},{"w":"crazy","s":51.804,"e":52.178},{"w":"part.","s":52.178,"e":52.519},{"w":"Compared","s":52.519,"e":53.092},{"w":"to","s":53.092,"e":53.269},{"w":"the","s":53.269,"e":53.467},{"w":"whole","s":53.467,"e":53.842},{"w":"Earth,","s":53.842,"e":54.128},{"w":"that's","s":54.128,"e":54.367},{"w":"only","s":54.367,"e":54.721},{"w":"two","s":54.721,"e":54.919},{"w":"tenths","s":54.919,"e":55.178},{"w":"of","s":55.178,"e":55.355},{"w":"a","s":55.355,"e":55.512},{"w":"percent","s":55.512,"e":55.928},{"w":"of","s":55.928,"e":56.105},{"w":"the","s":56.105,"e":56.303},{"w":"way","s":56.303,"e":56.501},{"w":"to","s":56.501,"e":56.678},{"w":"the","s":56.678,"e":56.876},{"w":"center.","s":56.876,"e":57.394}]},{"id":"l14","start":57.554,"end":63.244,"words":[{"w":"We","s":57.554,"e":57.742},{"w":"made","s":57.742,"e":58.118},{"w":"it","s":58.118,"e":58.306},{"w":"to","s":58.306,"e":58.494},{"w":"the","s":58.494,"e":58.703},{"w":"Moon.","s":58.703,"e":59.065},{"w":"But","s":59.065,"e":59.275},{"w":"the","s":59.275,"e":59.484},{"w":"ground","s":59.484,"e":59.759},{"w":"beneath","s":59.759,"e":60.2},{"w":"your","s":60.2,"e":60.431},{"w":"feet","s":60.431,"e":60.663},{"w":"is","s":60.663,"e":60.851},{"w":"still","s":60.851,"e":61.104},{"w":"almost","s":61.104,"e":61.523},{"w":"completely","s":61.523,"e":62.319},{"w":"unexplored.","s":62.319,"e":63.244}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7", "v-b8", "v-b9"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1
+      beat("v-b1", 0, S("l02"));
+      pop("#v-moon1", 0.1, { transformOrigin: "50% 50%" });
+      pop("#v-moonl", W("l01", "Moon"), { y: 10, scale: 1 });
+      tl.fromTo("#v-hole1", { scaleY: 0, transformOrigin: "50% 0%" }, { scaleY: 1, duration: 0.8, ease: "power2.out" }, W("l01", "But"));
+      pop("#v-holel", W("l01", "twelve"), { y: 10, scale: 1 });
+
+      // B2 the descent (each milestone zooms the previous one out toward the surface)
+      beat("v-b2", S("l02"), S("l08"));
+      const MS = [
+        [1, S("l03")],
+        [2, S("l04")],
+        [3, S("l05")],
+        [4, S("l06")],
+        [5, W("l07", "twelve")],
+      ];
+      MS.forEach(([n, t], i) => {
+        tl.fromTo("#v-m" + n, { opacity: 0, scale: 2.4, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.7, ease: "power3.out" }, t - 0.1);
+        tl.fromTo("#v-h" + n, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+        tl.fromTo("#v-c" + n, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t + 0.25);
+        if (i < MS.length - 1) {
+          const tn = MS[i + 1][1];
+          tl.to("#v-m" + n, { opacity: 0, scale: 0.3, svgOrigin: "0 0", duration: 0.6, ease: "power3.in" }, tn - 0.2);
+          tl.to(["#v-h" + n, "#v-c" + n], { opacity: 0, duration: 0.2 }, tn - 0.15);
+        }
+      });
+
+      // B3 plate
+      beat("v-b3", S("l08"), S("l09"));
+      pop("#v-plate", W("l08", "dinner"), { transformOrigin: "50% 50%" });
+      pop("#v-23", W("l08", "plate"));
+
+      // B4 why
+      beat("v-b4", S("l09"), S("l10"));
+      tl.fromTo("#v-why", { scale: 0.7 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, S("l09"));
+
+      // B5 heat
+      beat("v-b5", S("l10"), S("l11"));
+      tl.fromTo("#v-t1", { scaleY: 0, svgOrigin: "0 1020" }, { scaleY: 1, svgOrigin: "0 1020", duration: 0.8, ease: "power2.out" }, S("l10") + 0.2);
+      tl.fromTo("#v-t2", { scaleY: 0, svgOrigin: "0 1020" }, { scaleY: 1, svgOrigin: "0 1020", duration: 1.2, ease: "power2.out" }, W("l10", "hundred"));
+
+      // B6 rock flows back in
+      beat("v-b6", S("l11"), S("l12"));
+      tl.fromTo("#v-bulgeL", { scaleX: 0.2, svgOrigin: "0 0" }, { scaleX: 1, svgOrigin: "0 0", duration: 2.2, ease: "sine.inOut" }, W("l11", "rock"));
+      tl.fromTo("#v-bulgeR", { scaleX: 0.2, svgOrigin: "0 0" }, { scaleX: 1, svgOrigin: "0 0", duration: 2.2, ease: "sine.inOut" }, W("l11", "rock") + 0.1);
+
+      // B7 money
+      beat("v-b7", S("l12"), S("l13"));
+      tl.fromTo("#v-fund", { scaleX: 1 }, { scaleX: 0.02, duration: 1.4, ease: "power2.in" }, W("l12", "money"));
+      tl.to("#v-fund", { backgroundColor: "#ff5a52", duration: 0.6 }, W("l12", "money") + 0.6);
+
+      // B8 earth scale
+      beat("v-b8", S("l13"), S("l14"));
+      tl.fromTo("#v-mark", { scale: 2.5, opacity: 0, svgOrigin: "0 -270" }, { scale: 1, opacity: 1, svgOrigin: "0 -270", duration: 0.5, ease: "back.out(2)" }, W("l13", "Compared"));
+      pop("#v-pct", W("l13", "percent"));
+
+      // B9 ending (holds)
+      beat("v-b9", S("l14"), null);
+      pop("#v-q", W("l14", "unexplored"), { transformOrigin: "50% 50%" });
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

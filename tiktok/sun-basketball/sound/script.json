@@ -1,0 +1,67 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This basketball is the Sun. Now guess how big Earth is, and where it goes."
+    },
+    { "id": "l02", "text": "Let's build the solar system to scale." },
+    { "id": "l03", "text": "Earth is a peppercorn. Two millimeters wide." },
+    { "id": "l04", "text": "And it's not next to the ball. It's twenty-six meters away." },
+    { "id": "l05", "text": "The Moon? A grain of sand, six centimeters from the peppercorn." },
+    {
+      "id": "l06",
+      "text": "Jupiter is a grape, a hundred thirty-four meters out. Longer than a soccer field."
+    },
+    { "id": "l07", "text": "Neptune: almost eight hundred meters. A ten-minute walk." },
+    {
+      "id": "l08",
+      "text": "And the nearest star, another basketball, is about seven thousand kilometers away. Farther than Europe to New York."
+    },
+    { "id": "l09", "text": "In between? Almost nothing. Empty space." },
+    {
+      "id": "l10",
+      "text": "That's why, when two galaxies crash into each other, the stars almost never hit."
+    },
+    { "id": "l11", "text": "Space isn't full of stars. It's almost entirely nothing." }
+  ],
+  "keys": [
+    "basketball",
+    "sun.",
+    "earth",
+    "scale.",
+    "peppercorn.",
+    "two",
+    "twenty-six",
+    "moon?",
+    "sand,",
+    "jupiter",
+    "grape,",
+    "neptune:",
+    "ten-minute",
+    "star,",
+    "seven",
+    "nothing.",
+    "galaxies",
+    "never",
+    "nothing."
+  ],
+  "poses": [
+    ["l01", "Now", "think"],
+    ["l02", "Let's", "point"],
+    ["l03", "Earth", "present"],
+    ["l04", "And", "stop"],
+    ["l04", "twenty-six", "point"],
+    ["l05", "The", "present"],
+    ["l06", "Jupiter", "point"],
+    ["l07", "Neptune", "present"],
+    ["l08", "And", "point"],
+    ["l08", "Farther", "shrug"],
+    ["l09", "In", "present"],
+    ["l10", "That's", "point"],
+    ["l11", "Space", "present"],
+    ["l11", "nothing", "thumbs"]
+  ]
+}

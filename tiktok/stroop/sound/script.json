@@ -1,0 +1,63 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "Say the color out loud. Not the word. Go.", "pause": 1.0 },
+    { "id": "l02", "text": "Easy, right? Round one. Read each color.", "pause": 3.0 },
+    { "id": "l03", "text": "Round two. Colors only. Ignore the words. Go.", "pause": 4.2 },
+    { "id": "l04", "text": "Round three. Faster. Three, two, one, go.", "pause": 4.2 },
+    { "id": "l05", "text": "Harder than it should be, right?" },
+    { "id": "l06", "text": "That's because reading is automatic. You can't switch it off." },
+    {
+      "id": "l07",
+      "text": "Your brain reads the word before it names the color. So it has to fight itself."
+    },
+    {
+      "id": "l08",
+      "text": "This is called the Stroop effect, published by John Ridley Stroop in 1935.",
+      "say": "This is called the Stroop effect, published by John Ridley Stroop in nineteen thirty-five."
+    },
+    { "id": "l09", "text": "Psychologists still use it today to measure focus and attention." },
+    {
+      "id": "l10",
+      "text": "If round three got you, your brain is just doing its job. Comment your round three score."
+    }
+  ],
+  "keys": [
+    "color",
+    "word.",
+    "go.",
+    "easy,",
+    "one.",
+    "two.",
+    "three.",
+    "faster.",
+    "harder",
+    "automatic.",
+    "fight",
+    "stroop",
+    "1935.",
+    "focus",
+    "attention.",
+    "better",
+    "score."
+  ],
+  "poses": [
+    ["l01", "Say", "point"],
+    ["l02", "Easy", "thumbs"],
+    ["l02", "Round", "present"],
+    ["l03", "Round", "count"],
+    ["l04", "Round", "count"],
+    ["l04", "go", "point"],
+    ["l05", "Harder", "shrug"],
+    ["l06", "That's", "present"],
+    ["l06", "You", "stop"],
+    ["l07", "Your", "think"],
+    ["l07", "So", "facepalm"],
+    ["l08", "This", "point"],
+    ["l09", "Psychologists", "present"],
+    ["l10", "If", "point"],
+    ["l10", "Comment", "thumbs"]
+  ]
+}

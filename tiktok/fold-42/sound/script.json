@@ -1,0 +1,82 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This paper is a tenth of a millimeter thick. Fold it forty-two times, and it reaches the Moon."
+    },
+    { "id": "l02", "text": "Sounds impossible. Let's check." },
+    { "id": "l03", "text": "Every fold doubles the thickness. Seven folds: about a finger." },
+    { "id": "l04", "text": "Ten folds: ten centimeters. Twenty folds: a hundred meters." },
+    { "id": "l05", "text": "Twenty-three folds: taller than the tallest building on Earth." },
+    {
+      "id": "l06",
+      "text": "Twenty-seven: higher than Mount Everest. Thirty: it crosses the edge of space."
+    },
+    {
+      "id": "l07",
+      "text": "And at forty-two folds, the stack is about four hundred forty thousand kilometers tall. The Moon is only three hundred eighty-four thousand away."
+    },
+    { "id": "l08", "text": "So why can't you actually do it?" },
+    {
+      "id": "l09",
+      "text": "Because every fold eats paper. The curve around each fold needs more and more length, and the stack gets too thick to bend."
+    },
+    {
+      "id": "l10",
+      "text": "Most people give up at seven. The record for a single sheet is twelve folds, set in 2002 by a high school student, Britney Gallivan.",
+      "say": "Most people give up at seven. The record for a single sheet is twelve folds, set in two thousand two by a high school student, Britney Gallivan."
+    },
+    { "id": "l11", "text": "She needed a strip of paper more than a kilometer long." },
+    {
+      "id": "l12",
+      "text": "That's the trick. Your brain thinks in plus. Doubling thinks in times two. And it gets huge, fast."
+    }
+  ],
+  "keys": [
+    "moon.",
+    "moon",
+    "doubles",
+    "seven",
+    "finger.",
+    "ten",
+    "twenty",
+    "tallest",
+    "everest.",
+    "space.",
+    "forty-two",
+    "thousand",
+    "eats",
+    "twelve",
+    "2002",
+    "kilometer",
+    "plus.",
+    "two.",
+    "huge"
+  ],
+  "poses": [
+    ["l01", "Fold", "point"],
+    ["l02", "Sounds", "shrug"],
+    ["l02", "Let's", "thumbs"],
+    ["l03", "Every", "present"],
+    ["l03", "Seven", "count"],
+    ["l04", "Ten", "present"],
+    ["l04", "Twenty", "point"],
+    ["l05", "Twenty-three", "point"],
+    ["l06", "Twenty-seven", "present"],
+    ["l06", "Thirty", "point"],
+    ["l07", "And", "present"],
+    ["l07", "The", "thumbs"],
+    ["l08", "So", "think"],
+    ["l09", "Because", "present"],
+    ["l09", "and", "shrug", 1],
+    ["l10", "Most", "stop"],
+    ["l10", "The", "point"],
+    ["l11", "She", "present"],
+    ["l12", "That's", "point"],
+    ["l12", "Doubling", "count"],
+    ["l12", "huge", "thumbs"]
+  ]
+}

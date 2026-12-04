@@ -1,0 +1,61 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why can't your neighbor's key open your door?"
+    },
+    {
+      "id": "l02",
+      "text": "To find out, let's build a lock. First, slide a metal bolt into the frame. But anyone can just slide it back."
+    },
+    {
+      "id": "l03",
+      "text": "So hide the bolt inside, and turn it with a cylinder from outside. But a screwdriver turns that too."
+    },
+    {
+      "id": "l04",
+      "text": "So drill holes through the cylinder and its housing, and drop in metal pins. Springs push them down, and now the cylinder is jammed."
+    },
+    {
+      "id": "l05",
+      "text": "Then cut every pin at a different height. Only a key with the right bumps lifts every cut exactly to the edge of the cylinder."
+    },
+    {
+      "id": "l06",
+      "text": "Wrong key? One pin still blocks it."
+    },
+    {
+      "id": "l07",
+      "text": "Right key? Everything lines up, and it turns."
+    },
+    {
+      "id": "l08",
+      "text": "You just invented the pin tumbler lock. It's in most front doors. Follow for videos like this every day."
+    }
+  ],
+  "keys": [
+    "neighbor's",
+    "bolt",
+    "anyone",
+    "cylinder",
+    "screwdriver",
+    "pins.",
+    "jammed.",
+    "height.",
+    "key",
+    "edge",
+    "Wrong",
+    "blocks",
+    "Right",
+    "turns.",
+    "tumbler",
+    "Follow"
+  ],
+  "poses": [
+    ["l08", "You", "point"],
+    ["l08", "Follow", "thumbs"]
+  ]
+}
