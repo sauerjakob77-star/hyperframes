@@ -3,7 +3,7 @@
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 
-SR = 48000; DUR = 25.2; N = int(DUR * SR)
+SR = 48000; DUR = 23.9; N = int(DUR * SR)
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sfx_dir, music_file, music_lufs, out_path = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 TM = json.load(open(os.path.join(ROOT, "sound", "timing.json")))

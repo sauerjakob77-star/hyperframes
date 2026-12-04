@@ -1,0 +1,36 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "Why do these road studs glow at night, with no power at all?" },
+    {
+      "id": "l02",
+      "text": "In the rain, painted lines vanish. Your headlights just bounce off the wet road."
+    },
+    {
+      "id": "l03",
+      "text": "So put a mirror on the road. It shines, but it throws the light away from you."
+    },
+    {
+      "id": "l04",
+      "text": "The trick: glass lenses with a mirror behind them. They send the light straight back, right into your eyes."
+    },
+    { "id": "l05", "text": "You just invented the cat's eye." }
+  ],
+  "keys": [
+    "glow",
+    "power",
+    "vanish.",
+    "bounce",
+    "mirror",
+    "away",
+    "trick:",
+    "lenses",
+    "mirror",
+    "straight",
+    "eyes.",
+    "eye."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

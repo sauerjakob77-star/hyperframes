@@ -184,7 +184,7 @@ js = r'''
       // ---------- camera ----------
       const CAM = [
         [0, V(HS + 2.6, 1.0, 10.5), V(HS - 0.6, 2.1, 2.6)],
-        [2.6, V(HS + 2.2, 0.9, 11.0), V(HS - 0.9, 1.9, 2.6)],
+        [1.2, V(HS + 2.2, 0.9, 11.0), V(HS - 0.9, 1.9, 2.6)],
         [L2 - 1e-4, V(HS + 2.1, 0.9, 11.1), V(HS - 1.0, 1.9, 2.6)],
         [L2, V(24, 7.0, 32), V(1.0, -1.4, 8)],
         [tDrags, V(27, 5.0, 26), V(0, -0.8, 7)],
@@ -280,7 +280,7 @@ js = r'''
       const show = (id, a, b) => { tl.fromTo("#lb-" + id, { opacity: 0 }, { opacity: 1, duration: 0.25 }, a); tl.to("#lb-" + id, { opacity: 0, duration: 0.2 }, b); };
       tl.set("#v-hook", { opacity: 1, scale: 1 }, 0);
       tl.fromTo("#v-hook", { scale: 1.12 }, { scale: 1, duration: 0.35, ease: "back.out(2)" }, 0);
-      tl.to("#v-hook", { opacity: 0, duration: 0.2 }, 2.1);
+      tl.to("#v-hook", { opacity: 0, duration: 0.2 }, L2 - 0.1);
       show("q", 0.3, L2 - 0.1);
       show("vx", tWhirl - 0.1, tDrags - 0.1);
       show("drag", tDrags + 0.1, L3 - 0.2);

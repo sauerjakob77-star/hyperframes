@@ -3,7 +3,10 @@
   "speed": 1.08,
   "gap": 0.16,
   "lines": [
-    { "id": "l01", "text": "Look at the tips of this plane's wings. Why are they bent up?" },
+    {
+      "id": "l01",
+      "text": "Why are this plane's wingtips bent up?"
+    },
     {
       "id": "l02",
       "text": "At every wingtip, air curls into a giant whirl. It drags the plane back and burns fuel."
@@ -16,10 +19,14 @@
       "id": "l04",
       "text": "The trick: bend the tip straight up. Same width, but the whirl shrinks. That saves about five percent fuel."
     },
-    { "id": "l05", "text": "You just invented the winglet." }
+    {
+      "id": "l05",
+      "text": "You just invented the winglet."
+    }
   ],
   "keys": [
-    "tips",
+    "Why",
+    "wingtips",
     "bent",
     "whirl.",
     "drags",

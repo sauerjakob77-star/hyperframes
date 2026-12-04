@@ -241,7 +241,7 @@ js = r'''
 
       // ---------- timeline ----------
       const L2 = S("l02"), L3 = S("l03"), L4 = S("l04"), L5 = S("l05");
-      const tSpr = W("l01", "sprinkler"), tOnly1 = W("l01", "only");
+      const tSpr = W("l01", "sprinkler"), tOnly1 = W("l01", "fire");
       const tAll = W("l02", "all"), tOn = W("l02", "on"), tNow = W("l02", "Now"), tFloods = W("l02", "floods");
       const tSwitch = W("l03", "switch"), tNight = W("l03", "night"), tNobody = W("l03", "nobody");
       const tPlug = W("l04", "plug"), tTiny = W("l04", "tiny"), tGlass = W("l04", "glass"), tBulb = W("l04", "bulb"), tLiquid = W("l04", "liquid"), tAt = W("l04", "At");
@@ -366,9 +366,9 @@ js = r'''
       const pill = (sel, a, b) => { pop(sel, a); tl.to(sel, { opacity: 0, duration: 0.2 }, b); };
       const show = (id, a, b) => { tl.fromTo("#lb-" + id, { opacity: 0 }, { opacity: 1, duration: 0.25 }, a); tl.to("#lb-" + id, { opacity: 0, duration: 0.2 }, b); };
       tl.set("#v-hook", { opacity: 1, scale: 1 }, 0);
-      tl.fromTo("#v-hook", { scale: 1 }, { scale: 1.04, duration: 1.7, ease: "sine.inOut" }, 0);
-      tl.to("#v-hook", { opacity: 0, duration: 0.2 }, 1.85);
-      show("this", tOnly1 - 0.3, L2 - 0.25);
+      tl.fromTo("#v-hook", { scale: 1 }, { scale: 1.04, duration: 2.0, ease: "sine.inOut" }, 0);
+      tl.to("#v-hook", { opacity: 0, duration: 0.2 }, L2 - 0.15);
+      show("this", tSpr + 0.35, L2 - 0.2);
       pill("#v-p0", tFloods - 0.1, L3 - 0.05);
       show("switch", tSwitch, tNight + 0.3);
       pill("#v-p1", tNobody + 0.1, L4 - 0.05);
