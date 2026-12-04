@@ -1,0 +1,37 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "Look at the tips of this plane's wings. Why are they bent up?" },
+    {
+      "id": "l02",
+      "text": "At every wingtip, air curls into a giant whirl. It drags the plane back and burns fuel."
+    },
+    {
+      "id": "l03",
+      "text": "So make the wings longer. The whirl gets weaker, but now the plane won't fit the gate."
+    },
+    {
+      "id": "l04",
+      "text": "The trick: bend the tip straight up. Same width, but the whirl shrinks. That saves about five percent fuel."
+    },
+    { "id": "l05", "text": "You just invented the winglet." }
+  ],
+  "keys": [
+    "tips",
+    "bent",
+    "whirl.",
+    "drags",
+    "fuel.",
+    "longer.",
+    "weaker,",
+    "gate.",
+    "trick:",
+    "up.",
+    "shrinks.",
+    "five",
+    "winglet."
+  ],
+  "poses": [["l05", "You", "point"]]
+}
