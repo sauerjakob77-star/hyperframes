@@ -3,7 +3,7 @@
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 
-SR = 48000; DUR = 26.2; N = int(DUR * SR)
+SR = 48000; DUR = 24.7; N = int(DUR * SR)
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sfx_dir, music_file, music_lufs, out_path = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
 TM = json.load(open(os.path.join(ROOT, "sound", "timing.json")))
@@ -52,7 +52,7 @@ sfx += loop("under", -6) * (1 - 0.6 * sm)[:, None] + loop("waves", -14) * sm[:, 
 sfx[: int(0.03 * SR)] *= np.linspace(0, 1, int(0.03 * SR))[:, None]
 # frame 0: the giant dives, bubbling
 hit("heavy", 0.0, -6); place("low", 0.0, -8, fo=0.6)
-for k, tb in enumerate([0.05, 0.9, 1.7, 2.6, 3.4, 4.3, 5.1]): place("bub", tb, -8 - (k % 2) * 3)
+for k, tb in enumerate([0.05, 0.9, 1.7, 2.6, 3.4]): place("bub", tb, -8 - (k % 2) * 3)
 place("straw", 0.1, -14, fi=0.2, fo=0.6)
 # l02: solid steel - sinks like a stone, hits the seabed
 place("low", tSinks - 0.6, -6, fi=0.2)
