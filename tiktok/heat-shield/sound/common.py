@@ -33,8 +33,8 @@ FOLLOW_HTML = '''
       <div id="v-fol-ring" style="position: absolute; left: 0; top: 0; width: 360px; height: 110px; border-radius: 30px; border: 6px solid #fe2c55; opacity: 0"></div>
     </div>'''
 FOLLOW_JS = '''      // end card in the silent tail: the button pops in, the presenter presses it
-      const PRESS = TIMING.duration + 1.15;
-      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2.2)" }, TIMING.duration + 0.05);
+      const PRESS = TIMING.duration - 0.6; // 0.2 s after the last word (the voice file ends ~0.8 s after the speech)
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, PRESS - 0.75);
       tl.to("#v-follow", { scale: 0.88, duration: 0.07, ease: "power2.in" }, PRESS - 0.07);
       tl.set("#v-fol-b", { opacity: 1 }, PRESS);
       tl.set("#v-fol-a", { opacity: 0 }, PRESS);

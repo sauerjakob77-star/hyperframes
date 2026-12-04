@@ -173,9 +173,9 @@
         reach: { a: [12, -8, "open"], b: [-148, -18, "press"], brow: 0.4, tilt: 4 },
         press: { a: [12, -8, "open"], b: [-152, -6, "press"], brow: 0.5, tilt: 5 },
       };
-      const VE = TIMING.duration, TAIL = 2.7, PRESS = VE + 1.15, WINK = VE + 1.45;
+      const VE = TIMING.duration, PRESS = VE - 0.6, TAIL = PRESS + 1.95 - VE, WINK = PRESS + 0.3;
       const SCHEDULE = [[0, "present"]].concat(__POSES__.map(([id, w, pose, n]) => [W(id, w, n), pose]))
-        .concat([[VE + 0.4, "reach"], [PRESS - 0.05, "press"], [PRESS + 0.35, "reach"], [VE + 2.0, "thumbs"]]);
+        .concat([[PRESS - 0.55, "reach"], [PRESS - 0.05, "press"], [PRESS + 0.35, "reach"], [PRESS + 0.85, "thumbs"]]);
       // build per-channel keys: each pose change eases over 0.45 s, forearm trails by 0.06 s
       const ch = { aU: [], aF: [], bU: [], bF: [], brow: [], tilt: [] };
       const handA = [];
@@ -254,7 +254,7 @@
         els.eyeR.setAttribute("transform", `scale(1 ${sy})`);
         const open = 4 + talk * 30;
         const w = 34 - talk * 6;
-        const smile = t > VE + 0.1 ? Math.min(1, (t - VE - 0.1) / 0.3) : 0;
+        const smile = t > PRESS - 0.2 ? Math.min(1, (t - PRESS + 0.2) / 0.3) : 0;
         if (smile > 0 && talk < 0.05) {
           const lift = (-6 * smile).toFixed(1), wd = (34 + 4 * smile).toFixed(1);
           els.mouth.setAttribute("d", `M${-wd} ${lift} Q0 ${(4 + 4 * smile).toFixed(1)} ${wd} ${lift} Q0 ${(10 + 18 * smile).toFixed(1)} ${-wd} ${lift} Z`);
