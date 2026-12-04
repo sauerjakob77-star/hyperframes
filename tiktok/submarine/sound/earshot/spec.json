@@ -1,0 +1,124 @@
+{
+  "sounds": [
+    {
+      "name": "under",
+      "want": "the rush of water heard under water",
+      "sound": "underwater/deep",
+      "seed": 0
+    },
+    {
+      "name": "waves",
+      "want": "waves washing over rocks",
+      "sound": "waves/rocks",
+      "seed": 0
+    },
+    {
+      "name": "bub",
+      "want": "a few bubbles rising in water",
+      "sound": "bubble/rise",
+      "seed": 0
+    },
+    {
+      "name": "straw",
+      "want": "bubbles blown into water",
+      "sound": "straw/bubbles",
+      "seed": 0
+    },
+    {
+      "name": "plop",
+      "want": "something dipped into water",
+      "sound": "water/plop",
+      "seed": 0
+    },
+    {
+      "name": "plunge",
+      "want": "something plunging into water",
+      "sound": "splash/plunge",
+      "seed": 0
+    },
+    {
+      "name": "heavy",
+      "want": "a heavy deep whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "low",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/low",
+      "seed": 0
+    },
+    {
+      "name": "boom",
+      "want": "a heavy low boom",
+      "sound": "boom/heavy",
+      "seed": 0
+    },
+    {
+      "name": "hdrop",
+      "want": "something very heavy dropped",
+      "sound": "heavy_drop/floor",
+      "seed": 0
+    },
+    {
+      "name": "gate",
+      "want": "a large metal gate swung shut",
+      "sound": "gate/metal",
+      "seed": 0
+    },
+    {
+      "name": "latch",
+      "want": "a metal latch snapped shut",
+      "sound": "lock/latch",
+      "seed": 0
+    },
+    {
+      "name": "airsw",
+      "want": "a rush of air or steam",
+      "sound": "swell/air",
+      "seed": 0
+    },
+    {
+      "name": "spray",
+      "want": "a spray can sprayed",
+      "sound": "spray_can/spray",
+      "seed": 0
+    },
+    {
+      "name": "gurgle",
+      "want": "a sink draining",
+      "sound": "drain/gurgle",
+      "seed": 0
+    },
+    {
+      "name": "river",
+      "want": "a river flowing fast",
+      "sound": "stream/river",
+      "seed": 0
+    },
+    {
+      "name": "hose",
+      "want": "a garden hose spraying",
+      "sound": "hose/spray",
+      "seed": 0
+    },
+    {
+      "name": "metal",
+      "want": "a steel bar falling",
+      "sound": "metal/drop",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    }
+  ]
+}
