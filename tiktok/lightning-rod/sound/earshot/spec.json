@@ -1,0 +1,118 @@
+{
+  "sounds": [
+    {
+      "name": "thunder",
+      "want": "a close thunder clap",
+      "sound": "thunder/crack",
+      "seed": 0
+    },
+    {
+      "name": "roll",
+      "want": "distant thunder",
+      "sound": "thunder/roll",
+      "seed": 0
+    },
+    {
+      "name": "rain",
+      "want": "steady rain",
+      "sound": "rain/window",
+      "seed": 0
+    },
+    {
+      "name": "near",
+      "want": "a small explosion close by",
+      "sound": "explosion/near",
+      "seed": 0
+    },
+    {
+      "name": "whip",
+      "want": "a whip cracked",
+      "sound": "whip/crack",
+      "seed": 0
+    },
+    {
+      "name": "camp",
+      "want": "a crackling fire",
+      "sound": "fire/camp",
+      "seed": 0
+    },
+    {
+      "name": "large",
+      "want": "a large roaring fire",
+      "sound": "fire/large",
+      "seed": 0
+    },
+    {
+      "name": "whoosh",
+      "want": "flame whooshing up",
+      "sound": "fire/whoosh",
+      "seed": 0
+    },
+    {
+      "name": "glass",
+      "want": "glass breaking",
+      "sound": "glass/break",
+      "seed": 0
+    },
+    {
+      "name": "zap",
+      "want": "a sizzling crackle",
+      "sound": "water/sizzle",
+      "seed": 0
+    },
+    {
+      "name": "buzz",
+      "want": "a fly buzzing",
+      "sound": "fly/buzz",
+      "seed": 0
+    },
+    {
+      "name": "clang",
+      "want": "a metal clang",
+      "sound": "hit/metal",
+      "seed": 0
+    },
+    {
+      "name": "swell",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/low",
+      "seed": 0
+    },
+    {
+      "name": "airy",
+      "want": "a breathy whoosh",
+      "sound": "whoosh/airy",
+      "seed": 0
+    },
+    {
+      "name": "heavy",
+      "want": "a heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "drop",
+      "want": "a heavy thud",
+      "sound": "hit/drop",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    },
+    {
+      "name": "debris",
+      "want": "a nail dropped",
+      "sound": "nail/drop",
+      "seed": 0
+    }
+  ]
+}
