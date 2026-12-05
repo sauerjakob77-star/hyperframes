@@ -1,0 +1,44 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why are cars built to crumple in a crash?"
+    },
+    {
+      "id": "l02",
+      "text": "In a crash, your car stops in a split second. That sudden stop is what hurts you."
+    },
+    {
+      "id": "l03",
+      "text": "So build it like a tank. Nothing bends, but now you stop even faster. The force on you is huge."
+    },
+    {
+      "id": "l04",
+      "text": "The trick: let the front fold up slowly, around a rigid cage. The stop takes longer, so the force on you drops."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the crumple zone."
+    }
+  ],
+  "keys": [
+    "crumple",
+    "crash",
+    "stop",
+    "hurts",
+    "tank.",
+    "bends,",
+    "faster.",
+    "huge.",
+    "trick:",
+    "fold",
+    "cage.",
+    "longer,",
+    "drops.",
+    "zone."
+  ],
+  "poses": [["l05", "You", "point"]]
+}
