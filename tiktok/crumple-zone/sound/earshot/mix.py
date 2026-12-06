@@ -47,8 +47,9 @@ sfx[: int(0.03 * SR)] *= np.linspace(0, 1, int(0.03 * SR))[:, None]
 def approach(t0, th, g):  # the car pass, its loudest point just before the hit
     pk = 2.91; st = max(0.0, pk - (th - t0) - 0.05)
     place("pass", t0, g, cut=(st, pk + 0.02), fi=0.05 if t0 > 0 else 0.0, fo=0.03)
-approach(0.0, tA, -14)
-hit("boom", tA, -13); hit("glass", tA + 0.05, -15); hit("debris", tA + 0.35, -20)
+tA = 0.25
+place("pass", 0.0, -16, cut=(2.91 - 0.27, 2.93), fo=0.03)
+hit("boom", tA, -15); hit("glass", tA + 0.05, -17); hit("debris", tA + 0.5, -22); hit("debris", tA + 1.2, -24)
 approach(L2, tStops, -18)
 hit("boom", tStops, -14); hit("glass", tStops + 0.05, -17)
 hit("bad", tSecond + 0.2, -16)

@@ -22,11 +22,10 @@ body = f'''
       .lbl-line {{ position: absolute; left: 0; top: -1.5px; height: 3px; transform-origin: 0 50%; }}
       .lbl-txt {{ position: absolute; white-space: nowrap; font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 36px; letter-spacing: 2px;
                   background: rgba(10, 12, 20, 0.82); padding: 4px 16px; border-radius: 12px; }}
-      #v-hook {{ position: absolute; left: 40px; top: 400px; width: 1000px; height: 400px; border-radius: 36px; background: rgba(14, 17, 26, 0.92);
-                 border: 3px solid rgba(255, 255, 255, 0.16); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55); text-align: center;
-                 font-family: Inter, sans-serif; font-weight: 900; line-height: 1.02; padding-top: 34px; }}
+      #v-hook {{ position: absolute; left: 0; top: 110px; width: 1080px; text-align: center; font-family: Inter, sans-serif; font-weight: 900; font-size: 60px; line-height: 1.32; }}
+      #v-hook span {{ background: rgba(0, 0, 0, 0.86); color: #ffffff; padding: 2px 18px; border-radius: 8px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
     </style>
-    <div id="v-bg" class="beat" style="background: linear-gradient(180deg, #0b0f16 0%, #121924 45%, #1a2330 75%, #232d3b 100%)"></div>
+    <div id="v-bg" class="beat" style="background: linear-gradient(180deg, #2a3442 0%, #3a4656 45%, #4a5768 75%, #56657a 100%)"></div>
     <canvas id="v-gl" width="1080" height="1920" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px"></canvas>
     <div id="v-lbls" class="beat">{"".join(label(*l) for l in LABELS)}</div>
         <div id="v-hud" class="center mono" style="top: 1580px; font-size: 50px; color: #ffffff; opacity: 0"><span style="{PILL}"><span id="v-kmh" style="display: inline-block; width: 80px; text-align: right">50</span> km/h<span id="v-gw" style="opacity: 0"> · FORCE <span id="v-g" style="display: inline-block; width: 100px; text-align: right; color: #ffd23f">0</span> g</span></span></div>
@@ -34,7 +33,7 @@ body = f'''
     <div id="v-title" class="center big" style="top: 600px; font-size: 76px; line-height: 1.05; opacity: 0"><span style="{PILL}; display: inline-block; padding: 18px 34px">THE<br /><span class="yellow">CRUMPLE ZONE</span></span></div>
     <div id="v-pat" class="center mono" style="top: 815px; font-size: 30px; color: #c9cfdc; opacity: 0"><span style="{PILL}">patented 1952 · Béla Barényi</span></div>
     <div id="v-daily" class="center big" style="top: 885px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">a new one every day 📅</span></div>
-    <div id="v-hook"><div style="font-size: 96px; color: #ffffff; white-space: nowrap; line-height: 1.05">WHY ARE CARS<br>BUILT TO CRUMPLE</div><div style="font-size: 80px; color: #ffce3d; margin-top: 12px; white-space: nowrap">IN A CRASH?</div></div>
+    <div id="v-hook"><span>WHY ARE CARS BUILT</span><br><span>TO <span style="color: #ffd23f; padding: 0">CRUMPLE</span> IN A CRASH?</span></div>
 '''
 
 js = r'''
@@ -91,7 +90,7 @@ js = r'''
 
       // ---------- a crash-test hall ----------
       camera.far = 300; camera.updateProjectionMatrix();
-      scene.fog = new T.Fog(0x141a24, 22, 90);
+      scene.fog = new T.Fog(0x3a4656, 22, 90); renderer.toneMappingExposure = 1.3;
       sun.intensity = 2.0; sun.position.set(4, 9, 7);
       hemi.intensity = 0.7;
       const L2 = S("l02"), L3 = S("l03"), L4 = S("l04"), L5 = S("l05");
@@ -99,14 +98,14 @@ js = r'''
       const tTank = W("l03", "tank"), tNothing = W("l03", "Nothing"), tFaster = W("l03", "faster"), tHuge = W("l03", "huge");
       const tFold = W("l04", "fold"), tRigid = W("l04", "rigid"), tStop2 = W("l04", "stop"), tDrops = W("l04", "drops");
       // ---------- hall ----------
-      const floorM = std({ color: 0x2a2e35, roughness: 0.55, metalness: 0.2 });
+      const floorM = std({ color: 0x4a505a, roughness: 0.55, metalness: 0.2 });
       const floor = new T.Mesh(new T.PlaneGeometry(220, 60), floorM); floor.rotation.x = -Math.PI / 2; floor.position.set(-80, 0, 0); scene.add(floor);
       const lineM = std({ color: 0xd8d8d0, roughness: 0.6 });
       const ticks = new T.InstancedMesh(new T.PlaneGeometry(0.08, 3.2), lineM, 60);
       for (let i = 0; i < 60; i++) ticks.setMatrixAt(i, new T.Matrix4().makeRotationX(-Math.PI / 2).setPosition(-1 - i * 2, 0.01, 0));
       scene.add(ticks);
       for (const z of [-1.7, 1.7]) { const e = new T.Mesh(new T.PlaneGeometry(220, 0.12), std({ color: 0xffc83a, roughness: 0.6 })); e.rotation.x = -Math.PI / 2; e.position.set(-80, 0.012, z); scene.add(e); }
-      const backM = std({ color: 0x1c222c, roughness: 0.9 });
+      const backM = std({ color: 0x3a4452, roughness: 0.9 });
       const back = new T.Mesh(new T.PlaneGeometry(220, 16), backM); back.position.set(-80, 8, -9); scene.add(back);
       const lampM = new T.MeshBasicMaterial({ color: 0xdfe8ff });
       const lamps = new T.InstancedMesh(new T.BoxGeometry(2.2, 0.18, 0.1), lampM, 30);
@@ -169,7 +168,7 @@ js = r'''
       const CARS = { n: makeCar("n"), t: makeCar("t"), x: makeCar("x") };
       // runs: kind, start, hit, crush (m), crush time (slow motion), peak g, lean
       const RUNS = [
-        { k: "n", a: 0, hit: tA, c: 0.75, d: 0.7, g: 0, lean: 0.75 },
+        { k: "n", a: 0, hit: 0.25, c: 0.85, d: 1.7, g: 0, lean: 0.8 },
         { k: "n", a: L2, hit: tStops, c: 0.75, d: 0.7, g: 0, lean: 0.85 },
         { k: "t", a: L3, hit: tFaster, c: 0.02, d: 0.16, g: 98, lean: 1.25 },
         { k: "x", a: L4, hit: tFold, c: 0.8, d: 1.9, g: 15, lean: 0.38 },
@@ -206,7 +205,7 @@ js = r'''
 
       // ---------- camera ----------
       const OFF = [
-        [V(2.4, 2.1, 8.6), V(2.0, 1.9, 7.8), 1.3],
+        [V(2.2, 1.7, 7.4), V(1.7, 1.5, 6.4), 0.9],
         [V(1.8, 1.7, 6.6), V(1.5, 1.5, 6.0), 1.0],
         [V(2.6, 2.0, 7.6), V(2.2, 1.8, 7.0), 1.2],
         [V(-0.4, 2.1, 7.6), V(-0.6, 1.8, 6.6), 1.0],
@@ -259,7 +258,7 @@ js = r'''
         const sh = t >= R.hit ? (R.k === "t" ? 0.14 : 0.05) * Math.exp(-(t - R.hit) * 6) : 0;
         camera.position.copy(co).add(V(sh * Math.sin(t * 91), sh * Math.sin(t * 77 + 1), 0)); camera.lookAt(cl); camera.updateMatrixWorld();
         // debris (slow motion after the hit)
-        const tau = (t - R.hit) * (R.k === "x" ? 0.45 : 0.8);
+        const tau = (t - R.hit) * (R.k === "x" || runAt(t) === 0 ? 0.45 : 0.8);
         for (let i = 0; i < ND; i++) {
           const D = DEB[i]; const on = tau > 0 && tau < 2.4 && (R.k !== "t" || i % 3 !== 0);
           const p = D.o.clone().addScaledVector(D.v, tau); p.y += -4.9 * tau * tau; p.y = Math.max(0.025, p.y);
