@@ -30,7 +30,10 @@ H, tS, tTop, tOver = 8.0, 7.45, 7.6, 8.15
 tH = -10.0
 cl = lambda v: min(1.0, max(0.0, v))
 ropeY = lambda s: 5.5 * (1 - (1 - cl(s / tS)) ** 1.9)
-wallY = lambda s: (H - 1.0) * cl(s / tTop) ** 1.12
+import math
+ROUTE = [(0, 0), (0.8, 0.9), (1.4, 1.5), (0.1, 2.1), (-1.0, 2.7), (-1.5, 3.7), (-1.4, 4.6), (-0.4, 5.0), (0.9, 5.15), (1.5, 5.7), (1.1, 6.5), (0.3, 6.9), (0, H - 1.0)]
+RLEN = sum(math.hypot(ROUTE[i][0] - ROUTE[i - 1][0], ROUTE[i][1] - ROUTE[i - 1][1]) for i in range(1, len(ROUTE)))
+wallY = lambda s: RLEN * cl(s / tTop) ** 1.12   # distance along the winding route
 def crossings(f, t1, step):
     out, k, t = [], 1, 0.0
     while t < t1:
@@ -39,7 +42,7 @@ def crossings(f, t1, step):
     return out
 # hand over hand up the rope (soft), hold by hold up the wall (clicks)
 for t0 in crossings(ropeY, tS, 0.275): place("tap", t0, -27)
-for t0 in crossings(wallY, tTop, 0.275): place("click", t0, -24)
+for t0 in crossings(wallY, tTop, 0.36): place("click", t0, -24)
 # the rope rubbing on the edge, then the snap, the fall, the landing
 for i, t0 in enumerate((5.3, 6.0, 6.6, 7.05)): place("pebbles", t0, -30 + 3 * i, cut=(0.4, 0.75), fo=0.1)
 place("slam", tS, -12, at_onset=True)

@@ -70,7 +70,13 @@ js = r'''
       const tTop = 7.6, tOver = 8.15; // the wall climber reaches the edge, then stands on top
       const yF = H - 0.15;           // the rope frays where it rubs over the edge
       const ropeY = (s) => 5.5 * (1 - Math.pow(1 - prog(s, 0, tS), 1.9));          // fast, easy, always ahead
-      const wallY = (s) => (H - 1.0) * Math.pow(prog(s, 0, tTop), 1.12);           // steady, hold by hold
+      // the long way winds: right, back left, up past an overhang, across its top, then up to the edge
+      const ROUTE = [[0, 0], [0.8, 0.9], [1.4, 1.5], [0.1, 2.1], [-1.0, 2.7], [-1.5, 3.7], [-1.4, 4.6], [-0.4, 5.0], [0.9, 5.15], [1.5, 5.7], [1.1, 6.5], [0.3, 6.9], [0, H - 1.0]];
+      const RL = [0]; for (let i = 1; i < ROUTE.length; i++) RL.push(RL[i - 1] + Math.hypot(ROUTE[i][0] - ROUTE[i - 1][0], ROUTE[i][1] - ROUTE[i - 1][1]));
+      const RLEN = RL[RL.length - 1];
+      const routeAt = (d) => { d = clamp(d, 0, RLEN); let i = 1; while (i < RL.length - 1 && RL[i] < d) i++; const u = (d - RL[i - 1]) / (RL[i] - RL[i - 1]); const a = ROUTE[i - 1], b = ROUTE[i]; const e = 0.5 - 0.5 * Math.cos(Math.PI * u); return [lerp(a[0], b[0], u), lerp(a[1], b[1], e * 0.35 + u * 0.65)]; };
+      const wallD = (s) => RLEN * Math.pow(prog(s, 0, tTop), 1.12);                // steady, hold by hold
+      const wallY = (s) => routeAt(wallD(s))[1];
       const fray = (s) => Math.pow(prog(s, 2.2, tS - 2.2), 1.6);
       const dayAt = (s) => 1 + 99 * prog(s, 0, tOver);
 
@@ -150,7 +156,11 @@ js = r'''
           for (let i = 0; i < 20; i++) { const st = new T.Mesh(new T.BoxGeometry(0.022, 0.3, 0.022), sm); st.userData = { a: R1() * 6.28, tilt: 0.7 + R1() * 0.9, dy: (R1() - 0.5) * 0.22, th: i / 20 }; scene.add(st); W.strands.push(st); }
         } else {
           const R1 = mkRnd(23), cols = [0xff6b5e, 0xffd23f, 0x5fb0ff, 0x7be07b];
-          for (let i = 0; i < 46; i++) { const m = new T.Mesh(new T.SphereGeometry(0.07 + R1() * 0.05, 10, 8), std({ color: cols[i % 4], roughness: 0.6 })); m.position.set(-0.6 + R1() * 1.2, 0.5 + (H - 0.5) * (i / 46) + (R1() - 0.5) * 0.25, 0.04); m.scale.z = 0.6; scene.add(m); }
+          const nH = Math.round(RLEN / 0.24);
+          for (let i = 0; i < nH; i++) { const [hx, hy] = routeAt((i + 0.5) * RLEN / nH); const m = new T.Mesh(new T.SphereGeometry(0.07 + R1() * 0.05, 10, 8), std({ color: cols[i % 4], roughness: 0.6 })); m.position.set(hx + (i % 2 ? 0.26 : -0.26) + (R1() - 0.5) * 0.06, hy + (i % 2 ? 1.95 : 0.15) + (R1() - 0.5) * 0.12, 0.04); m.scale.z = 0.6; scene.add(m); }
+          // the overhang he has to climb around
+          const lg = new T.Mesh(new T.BoxGeometry(2.0, 0.7, 1.1), std({ map: rockTex, roughness: 0.95, color: 0xb8b8bc })); lg.position.set(1.35, 4.3, 0.55); scene.add(lg);
+          const lgTop = new T.Mesh(new T.BoxGeometry(2.02, 0.08, 1.12), std({ color: 0x5f9a4a, roughness: 0.9 })); lgTop.position.set(1.35, 4.68, 0.55); scene.add(lgTop);
           W.sun = new T.Sprite(new T.SpriteMaterial({ map: glowTex, transparent: true, depthWrite: false, blending: T.AdditiveBlending, toneMapped: false, fog: false, opacity: 0 }));
           W.sun.position.set(4, H + 5, -30); W.sun.scale.setScalar(26); scene.add(W.sun);
         }
@@ -191,8 +201,9 @@ js = r'''
           rootY = wallY(s);
           const over = prog(s, tTop, tOver - tTop);
           if (over > 0) { rootY = lerp(H - 1.0, H + 0.02, eo(over)); z = lerp(0.5, -0.45, eio(over)); }
-          F.fig.position.set(0, rootY, z);
-          if (over < 1) climbPose(F, (rootY / 0.55) * 2 * Math.PI, 1);
+          const rx = over > 0 ? 0 : routeAt(wallD(s))[0];
+          F.fig.position.set(rx, rootY, z);
+          if (over < 1) climbPose(F, (wallD(Math.min(s, tTop)) / 0.55) * 2 * Math.PI, 1);
           const up = eo(prog(s, tOver + 0.05, 0.4));
           if (over >= 1) { F.fig.rotation.y = lerp(Math.PI / 2, 0.15, eio(prog(s, tOver, 0.35))); standPose(F, up); }
           const w = clamp(rootY / H, 0, 1) * 0.6 + 0.4 * up;
@@ -202,8 +213,9 @@ js = r'''
         // camera: follow the climber up the face, then pull back to see the whole cliff
         const cam = W.camera;
         const followY = k === 0 ? ropeY(Math.min(s, tS)) : Math.min(rootY, H);
-        const look = V(0.1, followY + 1.4, 0);
-        const pos = V(2.6, followY + 2.2, 8.6);
+        const fx = k === 1 ? 0.5 * routeAt(wallD(Math.min(s, tTop)))[0] : 0;
+        const look = V(0.1 + fx, followY + 1.4, 0);
+        const pos = V(2.6 + fx, followY + 2.2, 8.6);
         const pb = eio(prog(s, k === 0 ? tS + 0.35 : tOver - 0.1, 0.9));
         look.lerp(V(0, H * 0.5 + (k === 1 ? 1.4 : 0.3), -0.5), pb); pos.lerp(V(4.0, H * 0.5 + (k === 1 ? 2.6 : 1.6), k === 1 ? 17.5 : 16.5), pb);
         cam.position.copy(pos); cam.lookAt(look); cam.updateMatrixWorld();
