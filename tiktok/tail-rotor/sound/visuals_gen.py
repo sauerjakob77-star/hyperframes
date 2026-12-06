@@ -22,9 +22,8 @@ body = f'''
       .lbl-line {{ position: absolute; left: 0; top: -1.5px; height: 3px; transform-origin: 0 50%; }}
       .lbl-txt {{ position: absolute; white-space: nowrap; font-family: "JetBrains Mono", monospace; font-weight: 700; font-size: 36px; letter-spacing: 2px;
                   background: rgba(10, 12, 20, 0.82); padding: 4px 16px; border-radius: 12px; }}
-      #v-hook {{ position: absolute; left: 40px; top: 400px; width: 1000px; height: 400px; border-radius: 36px; background: rgba(14, 17, 26, 0.92);
-                 border: 3px solid rgba(255, 255, 255, 0.16); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55); text-align: center;
-                 font-family: Inter, sans-serif; font-weight: 900; line-height: 1.02; padding-top: 34px; }}
+      #v-hook {{ position: absolute; left: 0; top: 110px; width: 1080px; text-align: center; font-family: Inter, sans-serif; font-weight: 900; font-size: 54px; line-height: 1.34; }}
+      #v-hook span {{ background: rgba(0, 0, 0, 0.86); color: #ffffff; padding: 2px 18px; border-radius: 8px; }}
     </style>
     <div id="v-bg" class="beat" style="background: linear-gradient(180deg, #3f78b8 0%, #6fa0d4 40%, #a9c9e6 70%, #d4e4f0 100%)"></div>
     <canvas id="v-gl" width="1080" height="1920" style="position: absolute; left: 0; top: 0; width: 1080px; height: 1920px"></canvas>
@@ -34,7 +33,7 @@ body = f'''
     <div id="v-title" class="center big" style="top: 600px; font-size: 76px; line-height: 1.05; opacity: 0"><span style="{PILL}; display: inline-block; padding: 18px 34px">THE<br /><span class="yellow">TAIL ROTOR</span></span></div>
     <div id="v-pat" class="center mono" style="top: 815px; font-size: 30px; color: #c9cfdc; opacity: 0"><span style="{PILL}">first flew 1939 · Igor Sikorsky</span></div>
     <div id="v-daily" class="center big" style="top: 885px; font-size: 40px; color: #ffd23f; opacity: 0"><span style="{PILL}">a new one every day 📅</span></div>
-    <div id="v-hook"><div style="font-size: 96px; color: #ffffff; white-space: nowrap; line-height: 1.05">WHY DOES A<br>HELICOPTER NEED</div><div style="font-size: 70px; color: #ffce3d; margin-top: 14px; white-space: nowrap">THAT TINY TAIL ROTOR?</div></div>
+    <div id="v-hook"><span>WHY DOES A HELICOPTER NEED</span><br><span>THAT TINY <span style="color: #ffd23f; padding: 0">TAIL ROTOR</span>?</span></div>
 '''
 
 js = r'''
@@ -95,7 +94,7 @@ js = r'''
       sun.intensity = 2.6; sun.position.set(6, 12, 8);
       hemi.color.set(0xcfe4ff); hemi.groundColor.set(0x3d4a2a); hemi.intensity = 0.9;
       const L2 = S("l02"), L3 = S("l03"), L4 = S("l04"), L5 = S("l05");
-      const tTail = W("l01", "tail"), tThat = W("l01", "that");
+      const tTail = 0.2, tThat = W("l01", "that");
       const tSpins = W("l02", "spins"), tBody = W("l02", "body"), tOther = W("l02", "other");
       const tHeavier = W("l03", "heavier"), tStill = W("l03", "still"), tBarely = W("l03", "barely");
       const tSide = W("l04", "side"), tPushes = W("l04", "pushes"), tHolds = W("l04", "holds");
@@ -172,7 +171,7 @@ js = r'''
       const RS = [0, L2, L3, L4, L5];
       const omega = (t) => {
         const r = runAt(t);
-        if (r === 0) return t < tTail ? 0 : 150 * Math.pow(prog(t, tTail, 1.0), 1.4);
+        if (r === 0) return t < tTail ? 0 : 150 * Math.pow(prog(t, tTail, 1.6), 1.3);
         if (r === 1) return 150 + 90 * prog(t, L2, 3.6);
         if (r === 2) return t < tStill ? 0 : 55 * eo(prog(t, tStill, 1.6));
         if (r === 3) return 200 * (1 - eio(prog(t, tPushes, 2.2)));
@@ -189,7 +188,7 @@ js = r'''
 
       // ---------- camera ----------
       const CAMS = [
-        [V(5.5, 3.0, 15.5), V(5.0, 2.9, 14.2), V(-1.4, 5.6, 0)],
+        [V(5.0, 3.2, 14.5), V(4.4, 3.0, 13.0), V(-1.6, 3.6, 0)],
         [V(8.0, 14.0, 14), V(7.4, 13.4, 12.8), V(-0.8, 3.6, 0)],
         [V(6.5, 3.0, 8.5), V(5.8, 2.6, 7.6), V(-0.5, 2.0, 0)],
         [V(-1.0, 11.5, 18), V(-1.2, 11.0, 16.6), V(-1.6, 3.4, 0)],

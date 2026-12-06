@@ -39,7 +39,7 @@ def prog(t, a, d): return np.clip((t - a) / d, 0, 1)
 def eio(x): return np.where(x < 0.5, 4 * x ** 3, 1 - (-2 * x + 2) ** 3 / 2)
 def loop(name, gain):
     x = dec(os.path.join(sfx_dir, name + ".wav")); k = int(np.ceil(N / len(x))); return np.tile(x, (k, 1))[:N] * 10 ** (gain / 20)
-tTail, tSpins, tOther = W("l01", "tail"), W("l02", "spins"), W("l02", "other")
+tTail, tSpins, tOther = 0.2, W("l02", "spins"), W("l02", "other")
 tHeavier, tStill, tBarely = W("l03", "heavier"), W("l03", "still"), W("l03", "barely")
 tSide, tPushes, tHolds = W("l04", "side"), W("l04", "pushes"), W("l04", "holds")
 t = np.arange(N) / SR
@@ -48,7 +48,7 @@ hv = np.where((t >= L3) & (t < L4), 0.55 + 0.25 * prog(t, tBarely - 0.2, 0.5), 1
 sfx += loop("heli", -15) * hv[:, None]
 sfx += loop("wind", -24)
 sfx[: int(0.03 * SR)] *= np.linspace(0, 1, int(0.03 * SR))[:, None]
-hit("clang", tTail + 0.05, -21); hit("pdown", tTail + 0.1, -19); hit("beep", tTail + 0.35, -19)
+hit("clang", tTail + 0.05, -20); hit("pdown", tTail + 0.1, -20); hit("beep", 1.55, -22); hit("spin", 1.2, -22)
 for k in range(5): hit("spin", L2 + 0.25 + k * 0.95, -19 - (2 if k % 2 else 0))
 hit("bad", tOther + 0.5, -20)
 hit("slam", tHeavier + 0.05, -15)
