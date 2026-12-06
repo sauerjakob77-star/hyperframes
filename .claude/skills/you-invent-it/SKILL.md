@@ -35,19 +35,19 @@ meta.json package.json sound src` and `assets/three-0.159.0.min.js`; set the id 
    folders (a safety check blocks it): copy what you need instead.
 2. `sound/script.json`: lines, `keys` (highlighted caption words, with their punctuation: "fine.", "turn?"), `poses`
    (`["l06","You","point"]`, `["l06","Follow","thumbs"]`).
-3. `python3 sound/make_voice.py` (cached per line: delete `assets/voice/lXX.wav` and `vo*.wav` of changed lines first).
+3. Run the project's voice script, make_voice.py in its sound folder, with python3 (cached per line: delete `assets/voice/lXX.wav` and `vo*.wav` of changed lines first).
    Print every word time from `sound/timing.json` and plan all beats on them.
    The word times are proportional guesses and can be 0.5 s off (numbers read out are long): find the pauses in
    `assets/voice/vo.wav` by energy and re-time the words inside each pause-bounded segment (tiktok/bullet-vest
    `sound/fix_timing.py`), then plan the beats.
 4. Duration = voice total + 1.4 s, rounded up to 0.1 (the silent follow press ends ~1.35 s after the voice file): replace all 6 `data-duration` values in index.html (sed), then
-   `python3 sound/make_sfx.py <duration>` for the music bed.
+   run the project's make_sfx.py (sound folder) with the duration for the music bed.
 5. Write the scene generator `sound/visuals_gen.py` (uses `sound/common.py`: `write(project, body, beats, js)`; in the
    JS `W(id, prefix, n)` = start of a word, `S(id)` = start of a line, `pop`, `fade`). Run it, then
-   `python3 sound/build.py` (injects TIMING, writes captions and host).
+   run the project's build.py in its sound folder (injects TIMING, writes captions and host).
 6. `plugin-cli.mjs lint`, then `snapshot --at ...` at every beat, cut and camera move, read every contact sheet,
    fix, repeat. Then render in the background:
-   `node skills/hyperframes/scripts/plugin-cli.mjs render --quality delivery --fps 30 --workers 4 -o renders/<id>_v1.mp4 --quiet`
+   the plugin-cli.mjs launcher of the hyperframes skill, with: render --quality delivery --fps 30 --workers 4 -o renders/ID_v1.mp4 --quiet
    (`run_in_background`, timeout 7200000).
 7. Check the render: ffprobe duration, `ebur128` loudness (~ -13 LUFS like the others), a tile of frames.
 8. Sound effects go in after the render (no re-render needed): make them with earshot, place them with a small numpy
@@ -78,7 +78,7 @@ meta.json package.json sound src` and `assets/three-0.159.0.min.js`; set the id 
 - The subject hidden behind the title card or the presenter at the end.
 - Something passing through something else (a head into a seat, a rebound too large).
 - Point-light glows flooding the floor: small distance and intensity.
-- After every run of `sound/visuals_gen.py`, run `python3 sound/build.py` again: the generator writes an empty TIMING
+- After every run of the scene generator (visuals_gen.py), run the project's build.py again: the generator writes an empty TIMING
   table, and without it the whole scene renders black.
 - `src/host.template.html` shows the presenter at `W("l06", "You")`: if the episode has fewer lines, change the id to
   the last line, or the presenter stays on screen the whole film.

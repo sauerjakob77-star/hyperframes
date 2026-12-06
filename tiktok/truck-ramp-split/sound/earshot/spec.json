@@ -1,0 +1,15 @@
+{
+  "sounds": [
+    { "name": "pebbles", "want": "footsteps on gravel", "sound": "step/pebbles", "seed": 0 },
+    { "name": "dirt", "want": "landing on a dirt road", "sound": "land/dirt", "seed": 0 },
+    { "name": "diesel", "want": "a diesel engine chugging", "sound": "tractor/idle", "seed": 0 },
+    { "name": "screech", "want": "tyres screeching", "sound": "tyres/screech", "seed": 0 },
+    { "name": "horn", "want": "a loud deep horn", "sound": "train/horn", "seed": 0 },
+    { "name": "rewind", "want": "a record scratch", "sound": "record/scratch", "seed": 0 },
+    { "name": "rise", "want": "a reversed whoosh swelling up", "sound": "rise/reverse", "seed": 0 },
+    { "name": "wind", "want": "wind on a mountain", "sound": "wind/mountain", "seed": 0 },
+    { "name": "drum", "want": "a deep bass drum boom", "sound": "bass_drum/orchestral", "seed": 0 },
+    { "name": "good", "want": "a rising major arpeggio", "sound": "success/triad", "seed": 0 },
+    { "name": "bad", "want": "a short low double buzz", "sound": "ui/error_buzz", "seed": 0 }
+  ]
+}
