@@ -1,0 +1,245 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 the hook (visible from frame 0) -->
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 500px; line-height: 1.05">
+        <div style="font-size: 70px">WHAT IF YOU GOT</div>
+        <div style="font-size: 82px"><span class="green">$1</span> EVERY <span class="yellow">SECOND?</span></div>
+      </div>
+      <div class="center big" style="top: 740px; font-size: 150px"><span class="green">$</span><span id="v-count">0</span></div>
+      <div class="center mono grey" style="top: 930px; font-size: 34px">+$1 every second · since birth</div>
+      <div id="v-goal" class="center big" style="top: 1010px; font-size: 54px; opacity: 0"><span class="yellow">$1,000,000,000</span> <span class="grey">= when?</span></div>
+      <div id="v-guess" class="center mono" style="top: 1090px; font-size: 40px; opacity: 0">"a few years?" <span class="red">✗</span></div>
+    </div>
+
+    <!-- B2 the climb -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 1060)">
+          <g id="v-m1" opacity="0"></g>
+          <g id="v-m2" opacity="0"></g>
+          <g id="v-m3" opacity="0"></g>
+          <g id="v-m4" opacity="0"></g>
+          <g id="v-m5" opacity="0"></g>
+        </g>
+      </svg>
+      <div class="hud" id="v-h1"><span class="big" style="font-size: 50px">1 <span class="grey" style="font-size: 30px">day</span></span><span class="big green" style="float: right; font-size: 54px">$86,400</span></div>
+      <div class="hud" id="v-h2"><span class="big" style="font-size: 50px">12 <span class="grey" style="font-size: 30px">days</span></span><span class="big green" style="float: right; font-size: 54px">$1,000,000</span></div>
+      <div class="hud" id="v-h3"><span class="big" style="font-size: 50px">1 <span class="grey" style="font-size: 30px">year</span></span><span class="big green" style="float: right; font-size: 54px">$31.5 M</span></div>
+      <div class="hud" id="v-h4"><span class="big" style="font-size: 50px">10 <span class="grey" style="font-size: 30px">years</span></span><span class="big green" style="float: right; font-size: 54px">$315 M</span></div>
+      <div class="hud" id="v-h5"><span class="big" style="font-size: 50px">31.7 <span class="grey" style="font-size: 30px">years</span></span><span class="big yellow" style="float: right; font-size: 54px">$1 B</span></div>
+      <div class="cmp" id="v-c1">a stack of bills</div>
+      <div class="cmp" id="v-c2"><span class="green">millionaire</span> · day 12</div>
+      <div class="cmp" id="v-c3">first birthday</div>
+      <div class="cmp" id="v-c4">tenth birthday</div>
+      <div class="cmp" id="v-c5"><span class="yellow">BILLIONAIRE</span> · age ~32</div>
+    </div>
+
+    <!-- B3 million vs billion -->
+    <div id="v-b3" class="beat">
+      <div style="position: absolute; left: 110px; right: 110px; top: 600px">
+        <div class="mono" style="font-size: 36px">1 million <span class="grey" style="float: right">≈ 12 days</span></div>
+        <div style="margin-top: 14px; height: 70px; background: #151515; border-radius: 16px; overflow: hidden"><div id="v-bm" style="width: 0.1%; min-width: 8px; height: 100%; background: #39d98a"></div></div>
+        <div class="mono" style="font-size: 36px; margin-top: 80px">1 billion <span class="yellow" style="float: right">≈ 32 years</span></div>
+        <div style="margin-top: 14px; height: 70px; background: #151515; border-radius: 16px; overflow: hidden"><div id="v-bb" style="width: 100%; height: 100%; background: #ffd23f; transform-origin: left center"></div></div>
+      </div>
+      <div class="cmp" style="top: 1060px; opacity: 1">same "-illion" · <span class="red">1,000× apart</span></div>
+    </div>
+
+    <!-- B4 a trillion: the ice age -->
+    <div id="v-b4" class="beat">
+      <div class="center big" style="top: 540px; font-size: 64px"><span class="cyan">$1 T</span> <span class="grey">=</span> 31,700 <span class="grey" style="font-size: 40px">years</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="120" y1="900" x2="960" y2="900" stroke="#444" stroke-width="8" stroke-linecap="round" />
+        <line id="v-tline" x1="960" y1="900" x2="120" y2="900" stroke="#35d0ff" stroke-width="8" stroke-linecap="round" />
+        <circle cx="960" cy="900" r="14" fill="#39d98a" />
+        <circle cx="120" cy="900" r="14" fill="#9ad3ff" />
+        <g id="v-snow" opacity="0" stroke="#cfe9ff" stroke-width="5" stroke-linecap="round">
+          <g transform="translate(170 780)"><line x1="-26" y1="0" x2="26" y2="0" /><line x1="-13" y1="-22" x2="13" y2="22" /><line x1="-13" y1="22" x2="13" y2="-22" /></g>
+          <g transform="translate(260 720)"><line x1="-18" y1="0" x2="18" y2="0" /><line x1="-9" y1="-15" x2="9" y2="15" /><line x1="-9" y1="15" x2="9" y2="-15" /></g>
+          <g transform="translate(110 690)"><line x1="-14" y1="0" x2="14" y2="0" /><line x1="-7" y1="-12" x2="7" y2="12" /><line x1="-7" y1="12" x2="7" y2="-12" /></g>
+        </g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 70px; top: 940px; font-size: 32px; color: #9ad3ff">31,700 years ago</div>
+      <div class="mono" style="position: absolute; right: 80px; top: 940px; font-size: 32px; color: #39d98a">today</div>
+      <div id="v-ice" class="cmp" style="top: 1030px"><span class="cyan">last ice age</span></div>
+    </div>
+
+    <!-- B5 takeaway -->
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 620px; font-size: 60px"><span class="green">million</span> <span class="grey">≈</span> 12 days</div>
+      <div id="v-life" class="center big" style="top: 760px; font-size: 60px; opacity: 0"><span class="yellow">billion</span> <span class="grey">≈</span> almost<br />half a life</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":44.082,"lines":[{"id":"l01","start":0.25,"end":7.128,"words":[{"w":"What","s":0.25,"e":0.455},{"w":"if","s":0.455,"e":0.621},{"w":"someone","s":0.621,"e":1.139},{"w":"gave","s":1.139,"e":1.472},{"w":"you","s":1.472,"e":1.658},{"w":"one","s":1.658,"e":1.971},{"w":"dollar","s":1.971,"e":2.342},{"w":"every","s":2.342,"e":2.822},{"w":"second,","s":2.822,"e":3.238},{"w":"from","s":3.238,"e":3.443},{"w":"the","s":3.443,"e":3.628},{"w":"day","s":3.628,"e":3.814},{"w":"you","s":3.814,"e":3.999},{"w":"were","s":3.999,"e":4.332},{"w":"born?","s":4.332,"e":4.652},{"w":"Day","s":4.652,"e":4.837},{"w":"and","s":4.837,"e":5.023},{"w":"night.","s":5.023,"e":5.362},{"w":"When","s":5.362,"e":5.567},{"w":"would","s":5.567,"e":5.791},{"w":"you","s":5.791,"e":5.976},{"w":"be","s":5.976,"e":6.142},{"w":"a","s":6.142,"e":6.29},{"w":"billionaire?","s":6.29,"e":7.128}]},{"id":"l02","start":7.288,"end":10.193,"words":[{"w":"Most","s":7.288,"e":7.53},{"w":"people","s":7.53,"e":7.969},{"w":"guess","s":7.969,"e":8.233},{"w":"a","s":8.233,"e":8.407},{"w":"few","s":8.407,"e":8.627},{"w":"years.","s":8.627,"e":9.028},{"w":"Not","s":9.028,"e":9.247},{"w":"even","s":9.247,"e":9.641},{"w":"close.","s":9.641,"e":10.193}]},{"id":"l03","start":10.353,"end":13.365,"words":[{"w":"After","s":10.353,"e":10.72},{"w":"one","s":10.72,"e":11.047},{"w":"day,","s":11.047,"e":11.288},{"w":"you","s":11.288,"e":11.482},{"w":"have","s":11.482,"e":11.829},{"w":"eighty-six","s":11.829,"e":12.41},{"w":"thousand","s":12.41,"e":12.837},{"w":"dollars.","s":12.837,"e":13.365}]},{"id":"l04","start":13.525,"end":15.553,"words":[{"w":"After","s":13.525,"e":13.834},{"w":"twelve","s":13.834,"e":14.159},{"w":"days,","s":14.159,"e":14.378},{"w":"you're","s":14.378,"e":14.687},{"w":"a","s":14.687,"e":14.817},{"w":"millionaire.","s":14.817,"e":15.553}]},{"id":"l05","start":15.713,"end":17.561,"words":[{"w":"After","s":15.713,"e":16.042},{"w":"one","s":16.042,"e":16.335},{"w":"year,","s":16.335,"e":16.568},{"w":"thirty-one","s":16.568,"e":17.089},{"w":"million.","s":17.089,"e":17.561}]},{"id":"l06","start":17.721,"end":20.589,"words":[{"w":"On","s":17.721,"e":17.907},{"w":"your","s":17.907,"e":18.137},{"w":"tenth","s":18.137,"e":18.388},{"w":"birthday,","s":18.388,"e":18.897},{"w":"three","s":18.897,"e":19.148},{"w":"hundred","s":19.148,"e":19.585},{"w":"fifteen","s":19.585,"e":20.023},{"w":"million.","s":20.023,"e":20.589}]},{"id":"l07","start":20.749,"end":24.707,"words":[{"w":"And","s":20.749,"e":20.926},{"w":"you","s":20.926,"e":21.104},{"w":"finally","s":21.104,"e":21.599},{"w":"become","s":21.599,"e":22.077},{"w":"a","s":22.077,"e":22.217},{"w":"billionaire","s":22.217,"e":22.909},{"w":"at","s":22.909,"e":23.068},{"w":"thirty-one.","s":23.068,"e":23.71},{"w":"Almost","s":23.71,"e":24.065},{"w":"thirty-two.","s":24.065,"e":24.707}]},{"id":"l08","start":24.867,"end":30.143,"words":[{"w":"That's","s":24.867,"e":25.146},{"w":"the","s":25.146,"e":25.376},{"w":"gap","s":25.376,"e":25.606},{"w":"between","s":25.606,"e":26.091},{"w":"a","s":26.091,"e":26.274},{"w":"million","s":26.274,"e":26.758},{"w":"and","s":26.758,"e":26.989},{"w":"a","s":26.989,"e":27.171},{"w":"billion.","s":27.171,"e":27.799},{"w":"Twelve","s":27.799,"e":28.26},{"w":"days,","s":28.26,"e":28.57},{"w":"versus","s":28.57,"e":29.03},{"w":"thirty-two","s":29.03,"e":29.722},{"w":"years.","s":29.722,"e":30.143}]},{"id":"l09","start":30.303,"end":36.574,"words":[{"w":"And","s":30.303,"e":30.499},{"w":"a","s":30.499,"e":30.655},{"w":"trillion?","s":30.655,"e":31.21},{"w":"You'd","s":31.21,"e":31.427},{"w":"have","s":31.427,"e":31.779},{"w":"to","s":31.779,"e":31.955},{"w":"have","s":31.955,"e":32.307},{"w":"started","s":32.307,"e":32.72},{"w":"thirty-one","s":32.72,"e":33.309},{"w":"thousand","s":33.309,"e":33.743},{"w":"years","s":33.743,"e":33.98},{"w":"ago.","s":33.98,"e":34.434},{"w":"In","s":34.434,"e":34.61},{"w":"the","s":34.61,"e":34.806},{"w":"middle","s":34.806,"e":35.199},{"w":"of","s":35.199,"e":35.375},{"w":"the","s":35.375,"e":35.571},{"w":"last","s":35.571,"e":35.788},{"w":"ice","s":35.788,"e":36.12},{"w":"age.","s":36.12,"e":36.574}]},{"id":"l10","start":36.734,"end":43.322,"words":[{"w":"So","s":36.734,"e":36.923},{"w":"next","s":36.923,"e":37.156},{"w":"time","s":37.156,"e":37.535},{"w":"you","s":37.535,"e":37.747},{"w":"hear","s":37.747,"e":37.98},{"w":"million","s":37.98,"e":38.424},{"w":"or","s":38.424,"e":38.614},{"w":"billion,","s":38.614,"e":39.109},{"w":"remember.","s":39.109,"e":39.853},{"w":"One","s":39.853,"e":40.21},{"w":"is","s":40.21,"e":40.399},{"w":"twelve","s":40.399,"e":40.822},{"w":"days.","s":40.822,"e":41.186},{"w":"The","s":41.186,"e":41.398},{"w":"other","s":41.398,"e":41.799},{"w":"is","s":41.799,"e":41.988},{"w":"almost","s":41.988,"e":42.411},{"w":"half","s":42.411,"e":42.644},{"w":"a","s":42.644,"e":42.812},{"w":"life.","s":42.812,"e":43.322}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, attrs, parent) => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        parent.appendChild(e);
+        return e;
+      };
+      // money stacks: n bills high, drawn upward from the origin
+      function stack(g, n, cols, extra) {
+        const w = 150;
+        for (let c = 0; c < cols; c++) {
+          const x = (c - (cols - 1) / 2) * (w + 14) - w / 2;
+          for (let i = 0; i < n; i++) {
+            mk("rect", { x, y: -(i + 1) * 16, width: w, height: 14, rx: 3, fill: i % 2 ? "#2fae6a" : "#39d98a", stroke: "#1d6b41", "stroke-width": 1.5 }, g);
+          }
+        }
+        if (extra) extra(g);
+      }
+      function cake(g, candles) {
+        mk("rect", { x: -170, y: -150, width: 340, height: 150, rx: 18, fill: "#f2b8c6", stroke: "#1b1b1b", "stroke-width": 5 }, g);
+        mk("rect", { x: -170, y: -150, width: 340, height: 34, rx: 14, fill: "#fff4f6" }, g);
+        for (let i = 0; i < candles; i++) {
+          const x = -150 + (i * 300) / Math.max(1, candles - 1);
+          mk("rect", { x: x - 4, y: -200, width: 8, height: 50, fill: i % 2 ? "#35d0ff" : "#ffd23f" }, g);
+          mk("ellipse", { cx: x, cy: -210, rx: 6, ry: 10, fill: "#ff9a4a" }, g);
+        }
+      }
+      stack(document.getElementById("v-m1"), 6, 1);
+      stack(document.getElementById("v-m2"), 18, 2);
+      cake(document.getElementById("v-m3"), 1);
+      cake(document.getElementById("v-m4"), 10);
+      const m5 = document.getElementById("v-m5");
+      stack(m5, 26, 4);
+
+
+      const tl = gsap.timeline({ paused: true });
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1: on screen from frame 0; the counter really adds $1 per second
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
+      const cnt = { v: 0 };
+      tl.fromTo(cnt, { v: 0 }, { v: S("l03"), duration: S("l03"), ease: "none", onUpdate: () => (document.getElementById("v-count").textContent = Math.floor(cnt.v).toLocaleString("en-US")) }, 0);
+      pop("#v-goal", W("l01", "billionaire"));
+      pop("#v-guess", W("l02", "Not"), { y: 10, scale: 1 });
+
+      // B2: milestone climb (each new step arrives from too close, the old one shrinks away)
+      beat("v-b2", S("l03"), S("l08"));
+      const MS = [
+        [1, S("l03")],
+        [2, S("l04")],
+        [3, S("l05")],
+        [4, S("l06")],
+        [5, W("l07", "billionaire")],
+      ];
+      MS.forEach(([n, t], i) => {
+        tl.fromTo("#v-m" + n, { opacity: 0, scale: 2.2, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.65, ease: "power3.out" }, t - 0.1);
+        tl.fromTo("#v-h" + n, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+        tl.fromTo("#v-c" + n, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t + 0.25);
+        if (i < MS.length - 1) {
+          const tn = MS[i + 1][1];
+          tl.to("#v-m" + n, { opacity: 0, scale: 0.35, svgOrigin: "0 0", duration: 0.5, ease: "power3.in" }, tn - 0.2);
+          tl.to(["#v-h" + n, "#v-c" + n], { opacity: 0, duration: 0.2 }, tn - 0.15);
+        }
+      });
+
+      // B3: million vs billion bars
+      beat("v-b3", S("l08"), S("l09"));
+      tl.fromTo("#v-bb", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power2.inOut" }, W("l08", "versus"));
+
+      // B4: a trillion, back to the ice age
+      beat("v-b4", S("l09"), S("l10"));
+      tl.fromTo("#v-tline", { attr: { x2: 960 } }, { attr: { x2: 120 }, duration: 1.4, ease: "power2.inOut" }, W("l09", "started"));
+      tl.to("#v-snow", { opacity: 1, duration: 0.4 }, W("l09", "ice"));
+      tl.fromTo("#v-ice", { opacity: 0 }, { opacity: 1, duration: 0.3 }, W("l09", "ice"));
+
+      // B5: takeaway (holds)
+      beat("v-b5", S("l10"), null);
+      pop("#v-life", W("l10", "other"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

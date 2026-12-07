@@ -1,0 +1,34 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This steel giant weighs thousands of tons. How can it float, and dive?"
+    },
+    { "id": "l02", "text": "Build it from solid steel, and it sinks like a stone." },
+    { "id": "l03", "text": "So make it hollow. It floats, but now it can't dive." },
+    {
+      "id": "l04",
+      "text": "So add tanks along the hull. Open the vents: water rushes in, and it dives. Blow in compressed air: the water is pushed out, and it rises."
+    },
+    { "id": "l05", "text": "You just invented the submarine." }
+  ],
+  "keys": [
+    "thousands",
+    "tons.",
+    "dive?",
+    "solid",
+    "stone.",
+    "hollow.",
+    "can't",
+    "tanks",
+    "water",
+    "dives.",
+    "compressed",
+    "rises.",
+    "submarine."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

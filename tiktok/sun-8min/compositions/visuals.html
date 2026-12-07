@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 hook, visible from frame 0 -->
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 440px; line-height: 1.1">
+        <div style="font-size: 74px">IF THE <span class="yellow">SUN</span></div>
+        <div style="font-size: 74px" class="red">VANISHED…</div>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 790)"><g id="v-sun1">
+          <circle r="110" fill="#ffb020" opacity="0.25" />
+          <circle r="80" fill="#ffd23f" stroke="#ff9a1a" stroke-width="6" />
+        </g></g>
+        <circle id="v-ghost1" cx="540" cy="790" r="80" fill="none" stroke="#555" stroke-width="5" stroke-dasharray="14 12" opacity="0" />
+      </svg>
+      <div id="v-8" class="center big" style="top: 930px; font-size: 54px; opacity: 0"><span class="grey">you'd notice in</span> <span class="cyan">8 min</span></div>
+    </div>
+
+    <!-- B2 the light trip -->
+    <div id="v-b2" class="beat">
+      <div class="center big" style="top: 520px; font-size: 40px"><span class="grey">Sun → Earth</span> <span class="yellow">150,000,000 km</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="200" y1="800" x2="920" y2="800" stroke="#2a2a2a" stroke-width="6" stroke-dasharray="10 12" />
+        <line id="v-beam" x1="200" y1="800" x2="200" y2="800" stroke="#ffd23f" stroke-width="8" stroke-linecap="round" />
+        <circle cx="160" cy="800" r="90" fill="#ffb020" opacity="0.2" />
+        <circle cx="160" cy="800" r="66" fill="#ffd23f" stroke="#ff9a1a" stroke-width="6" />
+        <circle cx="930" cy="800" r="24" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="4" />
+        <path d="M918,792 q8,-10 16,-2 q6,8 -4,14 z" fill="#39d98a" />
+      </svg>
+      <div class="center big" style="top: 900px; font-size: 120px"><span id="v-timer" class="cyan">0:00</span></div>
+      <div class="center mono grey" style="top: 1050px; font-size: 32px">at the speed of light</div>
+      <div class="src" style="top: 1120px">NASA · Smithsonian (light ≈ 8 min 20 s on average)</div>
+    </div>
+
+    <!-- B3 the Sun is gone, light still arriving, Earth still circling -->
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="540" cy="800" r="270" fill="none" stroke="#2a2a2a" stroke-width="4" />
+        <circle cx="540" cy="800" r="66" fill="none" stroke="#666" stroke-width="5" stroke-dasharray="14 12" />
+        <circle id="v-ring" cx="540" cy="800" r="70" fill="none" stroke="#ffd23f" stroke-width="10" opacity="0.8" />
+        <g transform="translate(540 800)"><g id="v-orbit">
+          <circle cx="270" cy="0" r="24" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="4" />
+        </g></g>
+      </svg>
+      <div class="center mono grey" style="top: 470px; font-size: 34px">Sun: <span class="red">gone</span> · light: still on its way</div>
+      <div id="v-grav" class="center big" style="top: 1110px; font-size: 40px; opacity: 0"><span class="cyan">gravity</span> <span class="grey">also travels at</span><br />the speed of light</div>
+    </div>
+
+    <!-- B4 takeaway -->
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="540" cy="720" r="110" fill="#ffb020" opacity="0.2" />
+        <circle cx="540" cy="720" r="80" fill="#ffd23f" stroke="#ff9a1a" stroke-width="6" />
+      </svg>
+      <div class="center big" style="top: 880px; font-size: 48px">the Sun you see is</div>
+      <div id="v-old" class="center big cyan" style="top: 950px; font-size: 96px; opacity: 0">8 min old</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":28.272,"lines":[{"id":"l01","start":0.25,"end":4.716,"words":[{"w":"If","s":0.25,"e":0.428},{"w":"the","s":0.428,"e":0.627},{"w":"Sun","s":0.627,"e":0.825},{"w":"vanished","s":0.825,"e":1.401},{"w":"right","s":1.401,"e":1.641},{"w":"now,","s":1.641,"e":1.887},{"w":"you","s":1.887,"e":2.086},{"w":"wouldn't","s":2.086,"e":2.367},{"w":"notice.","s":2.367,"e":3.024},{"w":"Not","s":3.024,"e":3.223},{"w":"for","s":3.223,"e":3.422},{"w":"eight","s":3.422,"e":3.662},{"w":"whole","s":3.662,"e":4.038},{"w":"minutes.","s":4.038,"e":4.716}]},{"id":"l02","start":4.877,"end":7.027,"words":[{"w":"Because","s":4.877,"e":5.393},{"w":"sunlight","s":5.393,"e":5.802},{"w":"needs","s":5.802,"e":6.025},{"w":"time","s":6.025,"e":6.357},{"w":"to","s":6.357,"e":6.523},{"w":"reach","s":6.523,"e":6.746},{"w":"us.","s":6.746,"e":7.027}]},{"id":"l03","start":7.187,"end":14.225,"words":[{"w":"It","s":7.187,"e":7.37},{"w":"travels","s":7.37,"e":7.801},{"w":"a","s":7.801,"e":7.963},{"w":"hundred","s":7.963,"e":8.394},{"w":"fifty","s":8.394,"e":8.782},{"w":"million","s":8.782,"e":9.213},{"w":"kilometers,","s":9.213,"e":10.039},{"w":"at","s":10.039,"e":10.222},{"w":"the","s":10.222,"e":10.427},{"w":"speed","s":10.427,"e":10.674},{"w":"of","s":10.674,"e":10.857},{"w":"light.","s":10.857,"e":11.232},{"w":"That","s":11.232,"e":11.457},{"w":"takes","s":11.457,"e":11.846},{"w":"about","s":11.846,"e":12.234},{"w":"eight","s":12.234,"e":12.481},{"w":"minutes","s":12.481,"e":13.053},{"w":"and","s":13.053,"e":13.257},{"w":"twenty","s":13.257,"e":13.667},{"w":"seconds.","s":13.667,"e":14.225}]},{"id":"l04","start":14.385,"end":22.255,"words":[{"w":"So","s":14.385,"e":14.579},{"w":"for","s":14.579,"e":14.796},{"w":"eight","s":14.796,"e":15.059},{"w":"minutes,","s":15.059,"e":15.718},{"w":"you'd","s":15.718,"e":15.957},{"w":"still","s":15.957,"e":16.219},{"w":"see","s":16.219,"e":16.436},{"w":"it","s":16.436,"e":16.631},{"w":"shining.","s":16.631,"e":17.223},{"w":"And","s":17.223,"e":17.44},{"w":"Earth","s":17.44,"e":17.702},{"w":"would","s":17.702,"e":17.964},{"w":"keep","s":17.964,"e":18.204},{"w":"circling","s":18.204,"e":18.683},{"w":"it,","s":18.683,"e":18.93},{"w":"because","s":18.93,"e":19.537},{"w":"gravity","s":19.537,"e":20.143},{"w":"also","s":20.143,"e":20.533},{"w":"travels","s":20.533,"e":20.99},{"w":"at","s":20.99,"e":21.184},{"w":"the","s":21.184,"e":21.401},{"w":"speed","s":21.401,"e":21.664},{"w":"of","s":21.664,"e":21.858},{"w":"light.","s":21.858,"e":22.255}]},{"id":"l05","start":22.415,"end":27.512,"words":[{"w":"Which","s":22.415,"e":22.656},{"w":"means","s":22.656,"e":22.896},{"w":"the","s":22.896,"e":23.095},{"w":"Sun","s":23.095,"e":23.294},{"w":"you're","s":23.294,"e":23.672},{"w":"looking","s":23.672,"e":24.091},{"w":"at","s":24.091,"e":24.27},{"w":"right","s":24.27,"e":24.51},{"w":"now?","s":24.51,"e":24.833},{"w":"You're","s":24.833,"e":25.211},{"w":"seeing","s":25.211,"e":25.472},{"w":"it","s":25.472,"e":25.651},{"w":"as","s":25.651,"e":25.829},{"w":"it","s":25.829,"e":26.008},{"w":"was,","s":26.008,"e":26.255},{"w":"eight","s":26.255,"e":26.496},{"w":"minutes","s":26.496,"e":27.052},{"w":"ago.","s":27.052,"e":27.512}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+
+      const tl = gsap.timeline({ paused: true });
+      ["v-b1", "v-b2", "v-b3", "v-b4"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1 hook: on screen from frame 0; the Sun blinks out on "vanished"
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      tl.to("#v-sun1", { scale: 0, opacity: 0, svgOrigin: "0 0", duration: 0.35, ease: "power3.in" }, W("l01", "vanished"));
+      tl.to("#v-ghost1", { opacity: 1, duration: 0.3 }, W("l01", "vanished") + 0.3);
+      pop("#v-8", W("l01", "eight"));
+
+      // B2 the light trip: the beam crosses while the clock runs to 8:20
+      beat("v-b2", S("l02"), S("l04"));
+      const t0 = W("l03", "travels"), t1 = W("l03", "twenty");
+      tl.to("#v-beam", { attr: { x2: 905 }, duration: t1 - t0, ease: "none" }, t0);
+      const clk = { s: 0 };
+      tl.fromTo(clk, { s: 0 }, { s: 500, duration: t1 - t0, ease: "none", onUpdate: () => {
+        const s = Math.floor(clk.s);
+        document.getElementById("v-timer").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+      } }, t0);
+
+      // B3 the Sun is gone, the last light ring still travels, Earth keeps circling
+      beat("v-b3", S("l04"), S("l05"));
+      const d3 = S("l05") - S("l04");
+      tl.fromTo("#v-ring", { attr: { r: 70 }, opacity: 0.9 }, { attr: { r: 300 }, opacity: 0.2, duration: d3, ease: "none" }, S("l04"));
+      tl.fromTo("#v-orbit", { rotation: 0, svgOrigin: "0 0" }, { rotation: -120, svgOrigin: "0 0", duration: d3, ease: "none" }, S("l04"));
+      pop("#v-grav", W("l04", "gravity"));
+
+      // B4 takeaway
+      beat("v-b4", S("l05"), null);
+      pop("#v-old", W("l05", "eight"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,299 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-bg" class="beat" style="background: radial-gradient(ellipse at 50% 45%, #4a2228 0%, #2a1216 55%, #0e0607 100%)"></div>
+
+    <!-- close-up of the mouth, then one continuous camera move: mouth -> throat -> esophagus -> stomach -->
+    <div id="v-w" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <defs>
+  <radialGradient id="an-lung" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#f6c2c0" /><stop offset="0.7" stop-color="#e29a9e" /><stop offset="1" stop-color="#c06c78" /></radialGradient>
+  <pattern id="an-alv" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.6" fill="#b25f6c" opacity="0.35" /><circle cx="11" cy="10" r="2" fill="#fbe0de" opacity="0.4" /></pattern>
+  <radialGradient id="an-heart" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#d9474e" /><stop offset="0.65" stop-color="#a5222f" /><stop offset="1" stop-color="#6c0f1b" /></radialGradient>
+  <radialGradient id="an-liver" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#a8473a" /><stop offset="0.6" stop-color="#7c2a20" /><stop offset="1" stop-color="#561811" /></radialGradient>
+  <radialGradient id="an-stom" cx="60%" cy="35%" r="75%"><stop offset="0" stop-color="#f3bfb3" /><stop offset="0.7" stop-color="#df978c" /><stop offset="1" stop-color="#b96a62" /></radialGradient>
+  <linearGradient id="an-dia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c25563" /><stop offset="1" stop-color="#8e2f3e" /></linearGradient>
+  <pattern id="an-panc" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="4" fill="#d9a85c" opacity="0.6" /></pattern>
+</defs>
+        <g id="v-cam"><g id="v-zoom">
+          <!-- the body, frontal cut: lungs, heart, diaphragm, liver, intestines -->
+          <path d="M470,1050 Q330,1068 232,1108 Q170,1140 176,1240 L200,1700 Q215,1900 250,2150 Q270,2400 300,2640 L840,2640 Q870,2400 890,2150 Q925,1900 940,1700 L964,1240 Q970,1140 908,1108 Q810,1068 650,1050 Z" fill="#e9b98f" stroke="#2a1016" stroke-width="6" /><path d="M300,1150 Q570,1100 840,1150 L870,1650 Q880,2000 850,2300 L822,2600 L318,2600 L290,2300 Q260,2000 270,1650 Z" fill="#2b0f13" /><path d="M850,1700 Q904,1712 908,1792 Q902,1862 858,1872 Q882,1790 850,1700 Z" fill="#5a1a3c" stroke="#330a20" stroke-width="4" /><path d="M520,1180 Q470,1150 420,1190 Q330,1270 300,1420 Q285,1560 300,1640 Q380,1610 450,1620 Q510,1630 542,1600 L546,1300 Q546,1210 520,1180 Z" fill="url(#an-lung)" stroke="#8e3d4a" stroke-width="5" /><path d="M622,1180 Q672,1150 722,1190 Q812,1270 842,1420 Q857,1560 842,1640 Q772,1612 712,1626 Q700,1590 676,1572 Q640,1540 650,1490 Q662,1450 630,1430 L618,1300 Q615,1210 622,1180 Z" fill="url(#an-lung)" stroke="#8e3d4a" stroke-width="5" /><path d="M520,1180 Q470,1150 420,1190 Q330,1270 300,1420 Q285,1560 300,1640 Q380,1610 450,1620 Q510,1630 542,1600 L546,1300 Q546,1210 520,1180 Z" fill="url(#an-alv)" /><path d="M622,1180 Q672,1150 722,1190 Q812,1270 842,1420 Q857,1560 842,1640 Q772,1612 712,1626 Q700,1590 676,1572 Q640,1540 650,1490 Q662,1450 630,1430 L618,1300 Q615,1210 622,1180 Z" fill="url(#an-alv)" /><path d="M300,1420 Q420,1400 546,1432 M332,1296 Q430,1480 472,1626 M824,1320 Q728,1460 694,1624" fill="none" stroke="#8e3d4a" stroke-width="4" opacity="0.7" /><g fill="none" stroke="#f4d9d3" stroke-linecap="round" opacity="0.75"><path d="M600,1284 Q560,1310 505,1338" stroke-width="13" /><path d="M640,1284 Q680,1310 712,1338" stroke-width="13" /><path d="M505,1338 Q440,1360 380,1420 M505,1338 Q470,1420 420,1530 M505,1338 Q500,1450 480,1590 M440,1370 Q400,1330 370,1300" stroke-width="6" /><path d="M712,1338 Q770,1360 810,1420 M712,1338 Q760,1430 800,1540 M712,1338 Q720,1430 740,1580 M770,1370 Q790,1320 780,1280" stroke-width="6" /></g><path d="M644,1390 Q636,1282 596,1282 Q560,1284 562,1336" fill="none" stroke="#b8323d" stroke-width="34" stroke-linecap="round" /><path d="M606,1290 L604,1226 M624,1288 L630,1222 M640,1300 L656,1236" stroke="#b8323d" stroke-width="11" stroke-linecap="round" /><path d="M552,1228 L552,1424" stroke="#5e2440" stroke-width="28" stroke-linecap="round" /><path d="M672,1392 Q690,1330 730,1320" fill="none" stroke="#c46a6a" stroke-width="24" stroke-linecap="round" /><path d="M560,1430 Q562,1372 632,1376 Q712,1372 748,1432 Q792,1512 774,1580 Q758,1630 748,1652 Q700,1642 642,1612 Q578,1572 563,1512 Q553,1472 560,1430 Z" fill="url(#an-heart)" stroke="#4a0a12" stroke-width="5" /><path d="M612,1392 Q650,1480 730,1628" fill="none" stroke="#f0cf73" stroke-width="12" stroke-linecap="round" opacity="0.8" /><path d="M612,1392 Q650,1480 730,1628 M640,1470 Q690,1470 740,1500 M580,1460 Q590,1540 640,1600" fill="none" stroke="#e8505a" stroke-width="4" stroke-linecap="round" /><ellipse cx="610" cy="1430" rx="26" ry="16" fill="#ffffff" opacity="0.12" /><path d="M560,1180 C420,1146 300,1180 292,1276" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1180 C720,1146 840,1180 848,1276" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1244 C420,1210 300,1244 292,1340" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1244 C720,1210 840,1244 848,1340" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1308 C420,1274 300,1308 292,1404" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1308 C720,1274 840,1308 848,1404" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1372 C420,1338 300,1372 292,1468" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1372 C720,1338 840,1372 848,1468" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1436 C420,1402 300,1436 292,1532" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1436 C720,1402 840,1436 848,1532" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1500 C420,1466 300,1500 292,1596" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1500 C720,1466 840,1500 848,1596" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1564 C420,1530 300,1564 292,1660" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1564 C720,1530 840,1564 848,1660" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M560,1628 C420,1594 300,1628 292,1724" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><path d="M580,1628 C720,1594 840,1628 848,1724" fill="none" stroke="#f3e4d6" stroke-width="11" opacity="0.2" /><rect x="558" y="1160" width="24" height="400" rx="10" fill="#f3e4d6" opacity="0.16" /><path d="M268,1652 Q420,1580 570,1650 Q720,1580 872,1652 L872,1678 Q720,1608 570,1676 Q420,1608 268,1678 Z" fill="url(#an-dia)" stroke="#5e1a26" stroke-width="3" /><path d="M282,1680 Q420,1640 570,1676 Q640,1688 712,1700 Q660,1760 604,1802 Q520,1880 420,1902 Q330,1914 296,1862 Q270,1780 282,1680 Z" fill="url(#an-liver)" stroke="#3e0e09" stroke-width="5" /><path d="M560,1678 Q540,1760 522,1864" fill="none" stroke="#3e0e09" stroke-width="4" opacity="0.55" /><ellipse cx="400" cy="1730" rx="80" ry="24" fill="#ffffff" opacity="0.08" transform="rotate(-8 400 1730)" /><path d="M468,1880 Q500,1868 512,1904 Q508,1946 482,1942 Q458,1922 468,1880 Z" fill="#5f8c3c" stroke="#2f4a1c" stroke-width="3" /><path d="M560,2050 Q620,2030 700,2045 Q780,2060 850,2030 Q862,2052 842,2076 Q760,2092 690,2082 Q610,2076 566,2082 Z" fill="#e8c27a" stroke="#a8803a" stroke-width="3" /><path d="M560,2050 Q620,2030 700,2045 Q780,2060 850,2030 Q862,2052 842,2076 Q760,2092 690,2082 Q610,2076 566,2082 Z" fill="url(#an-panc)" /><path d="M552,2010 Q500,2020 495,2070 Q495,2130 560,2140 Q620,2145 640,2120" fill="none" stroke="#a8706a" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" /><path d="M552,2010 Q500,2020 495,2070 Q495,2130 560,2140 Q620,2145 640,2120" fill="none" stroke="#e3b0a0" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" /><path d="M552,2010 Q500,2020 495,2070 Q495,2130 560,2140 Q620,2145 640,2120" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" transform="translate(-6 -6)" /><ellipse cx="565" cy="2322" rx="200" ry="160" fill="#a85f66" /><path d="M640,2120 Q700,2170 690,2200 Q660,2230 600,2210 Q530,2185 470,2205 Q410,2230 430,2270 Q460,2300 540,2280 Q620,2260 700,2275 Q760,2290 740,2330 Q715,2365 640,2345 Q560,2325 490,2345 Q420,2365 435,2400 Q455,2435 540,2420 Q620,2405 680,2425 Q720,2440 700,2460 Q650,2480 560,2460 Q450,2440 380,2470 L345,2470" fill="none" stroke="#a0505c" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" /><path d="M640,2120 Q700,2170 690,2200 Q660,2230 600,2210 Q530,2185 470,2205 Q410,2230 430,2270 Q460,2300 540,2280 Q620,2260 700,2275 Q760,2290 740,2330 Q715,2365 640,2345 Q560,2325 490,2345 Q420,2365 435,2400 Q455,2435 540,2420 Q620,2405 680,2425 Q720,2440 700,2460 Q650,2480 560,2460 Q450,2440 380,2470 L345,2470" fill="none" stroke="#e7a4a4" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" /><path d="M640,2120 Q700,2170 690,2200 Q660,2230 600,2210 Q530,2185 470,2205 Q410,2230 430,2270 Q460,2300 540,2280 Q620,2260 700,2275 Q760,2290 740,2330 Q715,2365 640,2345 Q560,2325 490,2345 Q420,2365 435,2400 Q455,2435 540,2420 Q620,2405 680,2425 Q720,2440 700,2460 Q650,2480 560,2460 Q450,2440 380,2470 L345,2470" fill="none" stroke="#fbd6d6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" transform="translate(-7 -7)" /><path d="M340,2470 L340,2170 Q340,2120 390,2118 Q570,2150 760,2112 Q812,2105 812,2160 L812,2420 Q812,2480 740,2480 Q660,2470 620,2500 Q585,2530 585,2600" fill="none" stroke="#7c4630" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" /><path d="M340,2470 L340,2170 Q340,2120 390,2118 Q570,2150 760,2112 Q812,2105 812,2160 L812,2420 Q812,2480 740,2480 Q660,2470 620,2500 Q585,2530 585,2600" fill="none" stroke="#d29f7c" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" /><path d="M340,2470 L340,2170 Q340,2120 390,2118 Q570,2150 760,2112 Q812,2105 812,2160 L812,2420 Q812,2480 740,2480 Q660,2470 620,2500 Q585,2530 585,2600" fill="none" stroke="#a87554" stroke-width="54" stroke-dasharray="5 24" /><path d="M340,2470 L340,2170 Q340,2120 390,2118 Q570,2150 760,2112 Q812,2105 812,2160 L812,2420 Q812,2480 740,2480 Q660,2470 620,2500 Q585,2530 585,2600" fill="none" stroke="#f1caa8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" transform="translate(-10 -10)" /><path d="M336,2482 Q318,2522 344,2546" fill="none" stroke="#7c4630" stroke-width="18" stroke-linecap="round" /><path d="M336,2482 Q318,2522 344,2546" fill="none" stroke="#d29f7c" stroke-width="10" stroke-linecap="round" />
+          <rect x="470" y="940" width="160" height="140" fill="#e9b98f" />
+          <path d="M470,940 L470,1056 M630,940 L630,1056" stroke="#2a1016" stroke-width="5" />
+          <!-- head (side view, facing right), upper part -->
+          <path d="M370,800 C360,620 470,540 590,560 C700,580 760,650 768,740 L800,792 Q820,818 796,828 L780,832 Q800,840 802,860 Q804,874 790,877 L600,877 L600,980 L480,990 Q400,950 380,880 Q368,840 370,800 Z" fill="#f2c9a0" stroke="#2a1016" stroke-width="6" />
+          <path d="M760,874 L808,874 L808,912 L760,912 Z" fill="#3a0a12" />
+          <!-- lower jaw: lower lip, chin, lower teeth (opens and closes) -->
+          <g id="v-jaw">
+            <path d="M600,876 L790,877 Q808,881 806,897 Q803,912 784,914 Q792,940 772,962 Q740,992 660,996 L600,990 Z" fill="#f2c9a0" stroke="#2a1016" stroke-width="6" />
+            <path d="M786,880 Q804,884 802,898 Q800,908 786,910" fill="none" stroke="#d9887a" stroke-width="6" stroke-linecap="round" />
+            <rect x="756" y="868" width="16" height="12" rx="3" fill="#fff" stroke="#2a1016" stroke-width="2" />
+          </g>
+          <!-- airway and food way, cut open: nose, mouth, throat, windpipe, food pipe -->
+          <path d="M772,796 L620,790 Q585,792 568,815 Q548,850 548,900 L548,1110 L592,1110 L592,1000 L598,1000 L598,1110 L640,1110 L640,995 L622,965 L606,900 L772,900 L772,826 L622,826 L604,818 L772,818 Z" fill="#4a1019" />
+          <path d="M620,818 L772,818 L772,826 L622,826 Z" fill="#f2c9a0" />
+          <rect x="756" y="826" width="16" height="12" rx="3" fill="#fff" stroke="#2a1016" stroke-width="2" />
+          <!-- soft palate (seals the nose while swallowing) -->
+          <path id="v-soft" d="M624,824 Q596,834 582,866 Q578,880 590,878 Q600,852 626,840 Z" fill="#d9707f" stroke="#a8404f" stroke-width="3" />
+          <!-- tongue -->
+          <path id="v-tongue" d="M772,898 Q766,880 712,878 Q652,874 622,896 Q604,918 610,958 L630,972 Q656,930 700,914 L772,912 Z" fill="#e56b7e" stroke="#a8404f" stroke-width="4" />
+          <!-- epiglottis (flap over the windpipe) -->
+          <path id="v-epi" d="M632,990 Q610,970 604,936 Q600,926 608,930 Q622,962 640,982 Z" fill="#f0a0b0" stroke="#a8404f" stroke-width="3" />
+          <!-- windpipe: cartilage rings, splits into the lungs -->
+          <rect x="598" y="1008" width="42" height="280" fill="#c98f8f" />
+          <line x1="598" y1="1016" x2="640" y2="1016" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1038" x2="640" y2="1038" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1060" x2="640" y2="1060" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1082" x2="640" y2="1082" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1104" x2="640" y2="1104" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1126" x2="640" y2="1126" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1148" x2="640" y2="1148" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1170" x2="640" y2="1170" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1192" x2="640" y2="1192" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1214" x2="640" y2="1214" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1236" x2="640" y2="1236" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1258" x2="640" y2="1258" stroke="#f1e2da" stroke-width="8" /><line x1="598" y1="1280" x2="640" y2="1280" stroke="#f1e2da" stroke-width="8" />
+          <!-- food pipe (esophagus) down through the chest into the stomach -->
+          <path d="M548,1100 L548,1690 Q552,1742 604,1762 L632,1748 Q594,1722 592,1690 L592,1100 Z" fill="#b0606a" stroke="#f2a0a8" stroke-width="5" />
+          <path d="M552,1130 Q570,1140 588,1130" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1190 Q570,1200 588,1190" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1250 Q570,1260 588,1250" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1310 Q570,1320 588,1310" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1370 Q570,1380 588,1370" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1430 Q570,1440 588,1430" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1490 Q570,1500 588,1490" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1550 Q570,1560 588,1550" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1610 Q570,1620 588,1610" stroke="#8a3a48" stroke-width="4" fill="none" /><path d="M552,1670 Q570,1680 588,1670" stroke="#8a3a48" stroke-width="4" fill="none" />
+          <g id="v-lab" opacity="0" font-family="JetBrains Mono, monospace" font-size="30" font-weight="700" stroke="#2a1016" stroke-width="7" paint-order="stroke">
+            <text x="656" y="1190" fill="#7fb7d9">windpipe</text>
+            <text x="362" y="1190" fill="#f2a0a8">food pipe</text>
+          </g>
+          <!-- beanie and glasses of the presenter -->
+          <path d="M372,700 C380,560 520,500 640,540 C720,566 760,620 770,690 Q600,640 372,700 Z" fill="#17b3a3" stroke="#2a1016" stroke-width="6" />
+          <rect x="370" y="676" width="402" height="40" rx="18" fill="#128f84" stroke="#2a1016" stroke-width="5" transform="rotate(-4 570 696)" />
+          <circle cx="700" cy="756" r="30" fill="#fff" fill-opacity="0.25" stroke="#1b1b1b" stroke-width="7" />
+          <circle cx="707" cy="758" r="8" fill="#1b1b1b" />
+          <line x1="670" y1="754" x2="560" y2="740" stroke="#1b1b1b" stroke-width="6" />
+          <!-- stomach, cut open -->
+          <clipPath id="an-stin"><path d="M632,1748 Q652,1706 700,1703 Q790,1700 826,1770 Q862,1860 830,1946 Q792,2036 695,2046 Q628,2050 592,2016 Q632,2033 682,2029 Q752,2020 766,1946 Q776,1870 722,1815 Q682,1776 642,1762 Z" /></clipPath><path d="M600,1740 Q615,1690 690,1680 Q800,1670 850,1760 Q890,1860 850,1960 Q800,2060 690,2070 Q610,2075 565,2030 L545,2010 L560,1985 Q600,2010 660,2005 Q720,1995 735,1940 Q745,1880 700,1830 Q660,1790 625,1770 Z" fill="url(#an-stom)" stroke="#6e2b2b" stroke-width="6" /><path d="M632,1748 Q652,1706 700,1703 Q790,1700 826,1770 Q862,1860 830,1946 Q792,2036 695,2046 Q628,2050 592,2016 Q632,2033 682,2029 Q752,2020 766,1946 Q776,1870 722,1815 Q682,1776 642,1762 Z" fill="#8c3644" /><g fill="none" stroke="#c2606f" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M690,1724 Q760,1780 792,1880" /><path d="M672,1756 Q730,1820 752,1912" /><path d="M806,1770 Q836,1860 806,1960" /><path d="M720,1716 Q800,1740 818,1820" /><path d="M760,1990 Q720,2028 650,2034" /></g><g clip-path="url(#an-stin)"><path d="M560,1952 Q620,1940 680,1952 T800,1952 T920,1952 L920,2110 L560,2110 Z" fill="#c6f24e" opacity="0.72" /><circle class="v-bub" cx="700" cy="2022" r="8" fill="none" stroke="#efffc4" stroke-width="3" /><circle class="v-bub" cx="740" cy="2002" r="7" fill="none" stroke="#efffc4" stroke-width="3" /><circle class="v-bub" cx="784" cy="2030" r="9" fill="none" stroke="#efffc4" stroke-width="3" /><circle class="v-bub" cx="812" cy="1988" r="6" fill="none" stroke="#efffc4" stroke-width="3" /><circle class="v-bub" cx="652" cy="2032" r="6" fill="none" stroke="#efffc4" stroke-width="3" /><circle class="v-bub" cx="764" cy="1976" r="7" fill="none" stroke="#efffc4" stroke-width="3" /></g>
+          <!-- the gum's route in three legs: into the mouth, back over the tongue, down the pipe -->
+          <path id="v-gA" d="M872,884 Q840,882 806,884 Q770,884 714,862" fill="none" stroke="none" />
+          <path id="v-gB" d="M714,862 Q664,846 630,856 Q598,870 582,904" fill="none" stroke="none" />
+          <path id="v-gC" d="M582,904 L576,960 L570,1010 L570,1690 Q574,1740 618,1752 Q680,1765 740,1850 Q775,1920 780,1985" fill="none" stroke="none" />
+          <path id="v-gD" d="M780,1985 Q700,2030 600,2010 L552,2010 Q500,2020 495,2070 Q495,2130 560,2140 Q620,2145 640,2120 Q700,2170 690,2200 Q660,2230 600,2210 Q530,2185 470,2205 Q410,2230 430,2270 Q460,2300 540,2280 Q620,2260 700,2275 Q760,2290 740,2330 Q715,2365 640,2345 Q560,2325 490,2345 Q420,2365 435,2400 Q455,2435 540,2420 Q620,2405 680,2425 Q720,2440 700,2460 Q650,2480 560,2460 Q450,2440 380,2470 L345,2470 L340,2470 L340,2170 Q340,2120 390,2118 Q570,2150 760,2112 Q812,2105 812,2160 L812,2420 Q812,2480 740,2480 Q660,2470 620,2500 Q585,2530 585,2600" fill="none" stroke="none" />
+          <path id="v-gE" d="M585,2600 L585,2660 Q586,2740 585,2830" fill="none" stroke="none" />
+          <text id="v-wc" x="585" y="2930" font-size="150" text-anchor="middle" opacity="0">🚽</text>
+          <g id="v-ring" opacity="0"><path d="M-24,-12 Q-8,0 -24,12" stroke="#f2a0a8" stroke-width="7" fill="none" stroke-linecap="round" /><path d="M24,-12 Q8,0 24,12" stroke="#f2a0a8" stroke-width="7" fill="none" stroke-linecap="round" /></g>
+          <g id="v-gpos"><g id="v-gsz"><g id="v-g1"><circle r="16" fill="#ff7eb6" stroke="#b3336f" stroke-width="5" /><circle cx="-6" cy="-6" r="4" fill="#ffd0e6" opacity="0.85" /><path d="M-8,4 q4,3 8,0" stroke="#c94a85" stroke-width="4" fill="none" /></g></g></g>
+        </g></g>
+      </svg>
+      <div id="v-big" class="center big" style="top: 445px; font-size: 150px; line-height: 1; color: #ff7eb6; text-shadow: 0 6px 0 #2a1016, 0 0 30px #2a1016">GUM</div>
+      <div id="v-lock" class="mono" style="position: absolute; left: 600px; top: 1500px; width: 440px; font-size: 40px; font-weight: 700; line-height: 1.2; color: #9fd3f5; background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px; opacity: 0">🔒 a flap shuts<br />the windpipe</div>
+      <div id="v-q" class="center big" style="top: 445px; font-size: 84px; line-height: 1.05; opacity: 0">WHERE DOES<br /><span class="yellow">IT GO?</span></div>
+      <div id="v-acid" class="mono" style="position: absolute; left: 600px; top: 1170px; font-size: 34px; font-weight: 700; color: #c6f24e; background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px; opacity: 0">stomach acid</div>
+      <div id="v-sq" class="center mono" style="top: 1520px; font-size: 40px; font-weight: 700; text-shadow: 0 3px 0 #2a1016, 0 0 14px #2a1016; opacity: 0"><span style="background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px"><span style="color: #f2d6c8">your gut</span> <span style="color: #ff7eb6">squeezes it along</span></span></div>
+      <div id="v-days" class="center mono" style="top: 520px; font-size: 40px; font-weight: 700; color: #ffd23f; opacity: 0"><span style="background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px">⏱ ~1–2 days later</span></div>
+      <div id="v-out2" class="center big green" style="top: 1560px; font-size: 80px; text-shadow: 0 4px 0 #2a1016, 0 0 20px #2a1016; opacity: 0">out ✓</div>
+      <div id="v-cant" class="center big red" style="top: 1320px; font-size: 60px; text-shadow: 0 4px 0 #2a1016, 0 0 20px #2a1016; opacity: 0"><span style="background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px">✗ can't dissolve it</span></div>
+    </div>
+
+    <!-- ending: the myth -->
+    <div id="v-e" class="beat">
+      <div class="center big" style="top: 470px; font-size: 130px; line-height: 1">7 YEARS?</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line id="v-x1" x1="170" y1="470" x2="910" y2="610" stroke="#ff5a52" stroke-width="16" stroke-linecap="round" />
+      </svg>
+      <div id="v-myth" class="center big red" style="top: 640px; font-size: 56px; opacity: 0">myth</div>
+      <div id="v-lot" class="center mono grey" style="top: 730px; font-size: 32px; opacity: 0">just don't swallow a lot at once</div>
+      <div id="v-send" class="center big yellow" style="top: 820px; font-size: 48px; opacity: 0">📤 send to whoever told you</div>
+      <div class="src" style="top: 900px">Mayo Clinic · McGill Office for Science and Society</div>
+    </div>
+
+    <div id="v-steps" class="beat"><div id="v-st1" class="center mono yellow" style="top: 400px; font-size: 34px; letter-spacing: 4px; opacity: 0"><span style="background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px">STEP 1 / 3</span></div><div id="v-st2" class="center mono yellow" style="top: 400px; font-size: 34px; letter-spacing: 4px; opacity: 0"><span style="background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px">STEP 2 / 3</span></div><div id="v-st3" class="center mono yellow" style="top: 400px; font-size: 34px; letter-spacing: 4px; opacity: 0"><span style="background: rgba(20, 6, 8, 0.85); padding: 6px 22px; border-radius: 18px">STEP 3 / 3</span></div></div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":25.024,"lines":[{"id":"l01","start":0.05,"end":3.184,"words":[{"w":"You","s":0.05,"e":0.233},{"w":"just","s":0.233,"e":0.435},{"w":"swallowed","s":0.435,"e":0.983},{"w":"your","s":0.983,"e":1.185},{"w":"gum.","s":1.185,"e":1.482},{"w":"Here's","s":1.482,"e":1.828},{"w":"where","s":1.828,"e":2.175},{"w":"it","s":2.175,"e":2.339},{"w":"actually","s":2.339,"e":2.869},{"w":"goes.","s":2.869,"e":3.184}]},{"id":"l02","start":3.344,"end":8.231,"words":[{"w":"First,","s":3.344,"e":3.666},{"w":"it","s":3.666,"e":3.865},{"w":"slides","s":3.865,"e":4.309},{"w":"down","s":4.309,"e":4.554},{"w":"into","s":4.554,"e":4.953},{"w":"your","s":4.953,"e":5.198},{"w":"stomach.","s":5.198,"e":5.803},{"w":"But","s":5.803,"e":6.025},{"w":"your","s":6.025,"e":6.27},{"w":"stomach","s":6.27,"e":6.737},{"w":"acid","s":6.737,"e":7.136},{"w":"can't","s":7.136,"e":7.381},{"w":"break","s":7.381,"e":7.649},{"w":"it","s":7.649,"e":7.848},{"w":"down.","s":7.848,"e":8.231}]},{"id":"l03","start":8.391,"end":13.641,"words":[{"w":"So","s":8.391,"e":8.587},{"w":"it","s":8.587,"e":8.783},{"w":"just","s":8.783,"e":9.024},{"w":"keeps","s":9.024,"e":9.288},{"w":"moving.","s":9.288,"e":9.862},{"w":"Your","s":9.862,"e":10.103},{"w":"gut","s":10.103,"e":10.322},{"w":"squeezes","s":10.322,"e":10.805},{"w":"it","s":10.805,"e":11.001},{"w":"along,","s":11.001,"e":11.468},{"w":"all","s":11.468,"e":11.687},{"w":"the","s":11.687,"e":11.906},{"w":"way","s":11.906,"e":12.125},{"w":"through","s":12.125,"e":12.434},{"w":"your","s":12.434,"e":12.675},{"w":"intestines.","s":12.675,"e":13.641}]},{"id":"l04","start":13.801,"end":16.79,"words":[{"w":"And","s":13.801,"e":13.983},{"w":"a","s":13.983,"e":14.128},{"w":"day","s":14.128,"e":14.31},{"w":"or","s":14.31,"e":14.474},{"w":"two","s":14.474,"e":14.656},{"w":"later,","s":14.656,"e":15.047},{"w":"you","s":15.047,"e":15.229},{"w":"take","s":15.229,"e":15.556},{"w":"a","s":15.556,"e":15.701},{"w":"big","s":15.701,"e":15.884},{"w":"shit,","s":15.884,"e":16.129},{"w":"and","s":16.129,"e":16.311},{"w":"it's","s":16.311,"e":16.494},{"w":"out.","s":16.494,"e":16.79}]},{"id":"l05","start":16.95,"end":24.264,"words":[{"w":"So","s":16.95,"e":17.158},{"w":"no,","s":17.158,"e":17.423},{"w":"it","s":17.423,"e":17.632},{"w":"doesn't","s":17.632,"e":17.937},{"w":"stay","s":17.937,"e":18.194},{"w":"in","s":18.194,"e":18.403},{"w":"you","s":18.403,"e":18.636},{"w":"for","s":18.636,"e":18.869},{"w":"seven","s":18.869,"e":19.31},{"w":"years.","s":19.31,"e":19.736},{"w":"Just","s":19.736,"e":19.993},{"w":"don't","s":19.993,"e":20.25},{"w":"swallow","s":20.25,"e":20.74},{"w":"a","s":20.74,"e":20.924},{"w":"lot","s":20.924,"e":21.157},{"w":"at","s":21.157,"e":21.366},{"w":"once.","s":21.366,"e":21.928},{"w":"Send","s":21.928,"e":22.185},{"w":"this","s":22.185,"e":22.442},{"w":"to","s":22.442,"e":22.65},{"w":"whoever","s":22.65,"e":23.14},{"w":"told","s":23.14,"e":23.397},{"w":"you","s":23.397,"e":23.63},{"w":"it","s":23.63,"e":23.839},{"w":"would.","s":23.839,"e":24.264}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-bg", "v-w", "v-e", "v-steps"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // close-up on the mouth from frame 0: the gum comes in between the lips
+      tl.set(["#v-bg", "#v-w", "#v-steps"], { opacity: 1 }, 0);
+      // zoom: k=1 close-up on the mouth, k=0 whole head (plain matrix, no transform-origin drift)
+      const zm = { k: 1 };
+      const zoom = () => {
+        const s = 1 + 1.2 * zm.k, cx = 690 - 150 * zm.k, cy = 900 + 160 * zm.k;
+        document.getElementById("v-zoom").setAttribute("transform", "translate(" + cx.toFixed(2) + " " + cy.toFixed(2) + ") scale(" + s.toFixed(4) + ") translate(-690 -900)");
+      };
+      zoom();
+      tl.set("#v-cam", { y: 120 }, 0);
+      tl.fromTo("#v-big", { scale: 1.12 }, { scale: 1, duration: 0.4, ease: "back.out(2.2)" }, 0);
+      tl.to("#v-big", { opacity: 0, duration: 0.12 }, W("l01", "Here's") - 0.2);
+
+      // the gum moves along three legs: gp.p 0-1 into the mouth, 1-2 back over the tongue, 2-3 down the pipe
+      const gp = { p: 0 };
+      const legs = ["v-gA", "v-gB", "v-gC", "v-gD", "v-gE"];
+      const at = (p) => {
+        const i = Math.min(4, Math.floor(p));
+        const path = document.getElementById(legs[i]);
+        return path.getPointAtLength(Math.max(0, Math.min(1, p - i)) * path.getTotalLength());
+      };
+      const place = () => {
+        const pt = at(gp.p);
+        document.getElementById("v-gpos").setAttribute("transform", "translate(" + pt.x.toFixed(1) + " " + pt.y.toFixed(1) + ")");
+        const r = at(Math.max(2, Math.min(2.99, gp.p - 0.035)));
+        document.getElementById("v-ring").setAttribute("transform", "translate(" + r.x.toFixed(1) + " " + r.y.toFixed(1) + ")");
+      };
+      place();
+      // 1. mouth open, gum slides in onto the tongue, jaw closes
+      tl.set(["#v-jaw", "#v-tongue"], { rotation: 9, svgOrigin: "600 880" }, 0);
+      tl.fromTo(gp, { p: 0 }, { p: 1, duration: 0.42, ease: "power2.out", onUpdate: place, immediateRender: false }, 0.02);
+      tl.to(["#v-jaw", "#v-tongue"], { rotation: 0, svgOrigin: "600 880", duration: 0.2, ease: "power2.inOut" }, 0.42);
+      // 2. swallow: tongue presses up and back, soft palate seals the nose, epiglottis folds over the windpipe
+      const sw = 0.66;
+      tl.to("#v-tongue", { y: -10, duration: 0.18, ease: "power2.out" }, sw);
+      tl.to("#v-soft", { rotation: 38, svgOrigin: "624 830", duration: 0.18, ease: "power2.out" }, sw);
+      tl.to("#v-epi", { rotation: -85, svgOrigin: "634 988", duration: 0.2, ease: "power2.out" }, sw + 0.12);
+      fade("#v-lock", sw + 0.15);
+      tl.to(gp, { p: 2, duration: 0.42, ease: "power2.in", onUpdate: place }, sw + 0.04);
+      tl.fromTo("#v-g1", { scaleX: 1, scaleY: 1 }, { scaleX: 0.8, scaleY: 1.2, svgOrigin: "0 0", duration: 0.14, yoyo: true, repeat: 1 }, sw + 0.3);
+      tl.to(gp, { p: 2.105, duration: 0.3, ease: "power1.out", onUpdate: place }, sw + 0.46);
+      // everything opens again once the gum is in the food pipe
+      tl.to("#v-tongue", { y: 0, duration: 0.25 }, sw + 0.6);
+      tl.to("#v-soft", { rotation: 0, svgOrigin: "624 830", duration: 0.25 }, sw + 0.7);
+      tl.to("#v-epi", { rotation: 0, svgOrigin: "634 988", duration: 0.25 }, sw + 0.8);
+      tl.to("#v-lock", { opacity: 0, duration: 0.2 }, 1.3);
+      // 3. pull back from the close-up to the whole head, label the two pipes
+      tl.fromTo(zm, { k: 1 }, { k: 0, duration: 0.75, ease: "power2.inOut", onUpdate: zoom, immediateRender: false }, 1.3);
+      tl.to("#v-gsz", { scale: 1.5, svgOrigin: "0 0", duration: 0.75, ease: "power2.inOut" }, 1.3);
+      tl.to("#v-lab", { opacity: 1, duration: 0.3 }, 1.9);
+      pop("#v-q", 1.95);
+      tl.to("#v-q", { opacity: 0, duration: 0.2 }, S("l02") - 0.25);
+      tl.to("#v-lab", { opacity: 0, duration: 0.25 }, S("l02") + 0.2);
+
+      // 4. a squeezing wave pushes it down the food pipe while the camera follows
+      const go = S("l02") - 0.05, land = W("l02", "stomach") + 0.2;
+      tl.to("#v-ring", { opacity: 1, duration: 0.15 }, go);
+      tl.to(gp, { p: 2.86, duration: land - go - 0.4, ease: "power1.inOut", onUpdate: place }, go);
+      tl.to("#v-ring", { opacity: 0, duration: 0.2 }, land - 0.7);
+      tl.to(gp, { p: 3, duration: 0.4, ease: "power2.in", onUpdate: place }, land - 0.4);
+      tl.fromTo("#v-cam", { y: 120 }, { y: -900, duration: land - go, ease: "power2.inOut", immediateRender: false }, go);
+      tl.fromTo("#v-g1", { scale: 1 }, { scale: 1.25, svgOrigin: "0 0", duration: 0.2, yoyo: true, repeat: 1, immediateRender: false }, land);
+
+      const ST = [S("l02"), S("l03"), S("l04"), S("l05")];
+      for (let i = 1; i <= 3; i++) {
+        tl.fromTo("#v-st" + i, { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.3 }, ST[i - 1]);
+        tl.to("#v-st" + i, { opacity: 0, duration: 0.2 }, ST[i] - 0.2);
+      }
+
+      // STEP 1: in the stomach, acid bubbles attack, it stays whole
+      tl.fromTo(".v-bub", { y: 0, opacity: 0.9 }, { y: -50, opacity: 0, duration: 0.9, stagger: 0.12, repeat: 2 }, W("l02", "acid") - 0.3);
+      fade("#v-acid", W("l02", "acid") - 0.3);
+      tl.fromTo("#v-g1", { scale: 1 }, { scale: 1.12, svgOrigin: "0 0", duration: 0.25, yoyo: true, repeat: 3, immediateRender: false }, W("l02", "can't"));
+      pop("#v-cant", W("l02", "can't"));
+      
+
+      // STEP 2: out of the stomach, through the small intestine coils, into the large intestine
+      tl.to("#v-cam", { y: -1180, duration: 1.2, ease: "power2.inOut" }, S("l03"));
+      tl.to("#v-gsz", { scale: 1.1, svgOrigin: "0 0", duration: 0.4 }, S("l03"));
+      tl.to(["#v-acid", "#v-cant"], { opacity: 0, duration: 0.2 }, S("l03"));
+      tl.to(gp, { p: 3.97, duration: S("l04") - S("l03") - 0.35, ease: "power1.inOut", onUpdate: place }, S("l03") + 0.15);
+      fade("#v-sq", W("l03", "squeezes"));
+      tl.to("#v-sq", { opacity: 0, duration: 0.2 }, S("l04") - 0.1);
+
+      // STEP 3: a day or two later it reaches the end and leaves the body
+      tl.to("#v-cam", { y: -1440, duration: 1.0, ease: "power2.inOut" }, S("l04"));
+      pop("#v-days", W("l04", "day"));
+      tl.to("#v-wc", { opacity: 1, duration: 0.3 }, W("l04", "take") - 0.2);
+      tl.to(gp, { p: 4, duration: 0.3, ease: "power1.in", onUpdate: place }, W("l04", "shit,") - 0.3);
+      tl.to(gp, { p: 5, duration: 0.45, ease: "power2.in", onUpdate: place }, W("l04", "shit,"));
+      tl.fromTo("#v-g1", { scaleX: 1, scaleY: 1 }, { scaleX: 1.35, scaleY: 0.7, svgOrigin: "0 0", duration: 0.12, yoyo: true, repeat: 1, immediateRender: false }, W("l04", "shit,") + 0.45);
+      tl.to("#v-days", { opacity: 0, duration: 0.2 }, W("l04", "shit,") + 0.3);
+      pop("#v-out2", W("l04", "shit,") + 0.42);
+      tl.to("#v-w", { opacity: 0, duration: 0.25 }, S("l05") + 0.1);
+
+      // ending: 7 years? crossed out (presenter steps in)
+      beat("v-e", S("l05"), null);
+      tl.fromTo("#v-x1", { attr: { x2: 170, y2: 470 } }, { attr: { x2: 910, y2: 610 }, duration: 0.35, ease: "power2.out" }, W("l05", "seven") + 0.3);
+      tl.set("#v-x1", { opacity: 0 }, 0);
+      tl.set("#v-x1", { opacity: 1 }, W("l05", "seven") + 0.3);
+      pop("#v-myth", W("l05", "years") + 0.2);
+      fade("#v-lot", W("l05", "Just"));
+      pop("#v-send", W("l05", "Send"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

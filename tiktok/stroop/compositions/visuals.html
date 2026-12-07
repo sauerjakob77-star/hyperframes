@@ -1,0 +1,231 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .label {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 540px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+    }
+    .grid {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      display: grid;
+      justify-items: center;
+      align-items: center;
+      font-family: "Inter", sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+    .r {
+      color: #ff4d4d;
+    }
+    .g {
+      color: #39d98a;
+    }
+    .b {
+      color: #3aa0ff;
+    }
+    .y {
+      color: #ffd23f;
+    }
+    .p {
+      color: #b48cff;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 hook -->
+    <div id="v-b1" class="beat">
+      <div class="label">say the <span style="color: #fff">COLOR</span> · not the word</div>
+      <div class="center g" style="top: 700px; font-family: Inter; font-weight: 800; font-size: 210px; line-height: 1">RED</div>
+    </div>
+
+    <!-- B2 round 1: congruent -->
+    <div id="v-b2" class="beat">
+      <div class="label">ROUND <span style="color: #fff">1</span> · say the color</div>
+      <div id="v-g1" class="grid" style="top: 620px; grid-template-columns: 1fr; row-gap: 6px; font-size: 84px; line-height: 1.05">
+        <span class="r">RED</span><span class="b">BLUE</span><span class="g">GREEN</span><span class="y">YELLOW</span><span class="p">PURPLE</span>
+      </div>
+    </div>
+
+    <!-- B3 round 2: incongruent -->
+    <div id="v-b3" class="beat">
+      <div class="label">ROUND <span style="color: #fff">2</span> · colors only</div>
+      <div id="v-g2" class="grid" style="top: 640px; grid-template-columns: 1fr 1fr; row-gap: 44px; font-size: 88px; line-height: 1">
+        <span class="b">RED</span><span class="y">GREEN</span>
+        <span class="r">BLUE</span><span class="p">YELLOW</span>
+        <span class="g">PURPLE</span><span class="r">GREEN</span>
+      </div>
+    </div>
+
+    <!-- B4 round 3: faster, more words -->
+    <div id="v-b4" class="beat">
+      <div class="label">ROUND <span style="color: #fff">3</span> · faster</div>
+      <div id="v-count" class="center" style="top: 700px; height: 260px">
+        <span id="v-c3" class="big" style="position: absolute; left: 0; right: 0; font-size: 220px; opacity: 0">3</span>
+        <span id="v-c2" class="big" style="position: absolute; left: 0; right: 0; font-size: 220px; opacity: 0">2</span>
+        <span id="v-c1" class="big" style="position: absolute; left: 0; right: 0; font-size: 220px; opacity: 0">1</span>
+      </div>
+      <div id="v-g3" class="grid" style="top: 630px; grid-template-columns: 1fr 1fr 1fr; row-gap: 46px; font-size: 70px; line-height: 1; opacity: 0">
+        <span class="y">BLUE</span><span class="r">PURPLE</span><span class="g">RED</span>
+        <span class="p">GREEN</span><span class="b">YELLOW</span><span class="y">RED</span>
+        <span class="r">GREEN</span><span class="g">BLUE</span><span class="b">PURPLE</span>
+      </div>
+    </div>
+
+    <!-- B5 harder than it should be -->
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 690px; font-size: 220px; line-height: 1">?</div>
+    </div>
+
+    <!-- B6 reading vs naming -->
+    <div id="v-b6" class="beat">
+      <div class="mono" style="position: absolute; left: 120px; top: 580px; font-size: 36px">READING <span class="grey">· automatic</span></div>
+      <div style="position: absolute; left: 120px; right: 120px; top: 640px; height: 56px; border-radius: 28px; background: #151515; overflow: hidden">
+        <div id="v-read" style="height: 100%; width: 100%; background: #3aa0ff; transform-origin: left center; transform: scaleX(0)"></div>
+      </div>
+      <div class="mono" style="position: absolute; left: 120px; top: 760px; font-size: 36px">NAMING THE COLOR <span class="grey">· slower</span></div>
+      <div style="position: absolute; left: 120px; right: 120px; top: 820px; height: 56px; border-radius: 28px; background: #151515; overflow: hidden">
+        <div id="v-name" style="height: 100%; width: 100%; background: #ffd23f; transform-origin: left center; transform: scaleX(0)"></div>
+      </div>
+      <div id="v-fight" class="center big" style="top: 960px; font-size: 64px; opacity: 0"><span class="r">conflict</span> <span class="grey">→ you slow down</span></div>
+    </div>
+
+    <!-- B7 the name -->
+    <div id="v-b7" class="beat">
+      <div class="center mono grey" style="top: 600px; font-size: 38px">the</div>
+      <div class="center big" style="top: 660px; font-size: 120px">Stroop effect</div>
+      <div id="v-year" class="center mono" style="top: 830px; font-size: 44px; opacity: 0">J. R. Stroop · <span class="y">1935</span></div>
+    </div>
+
+    <!-- B8 still used today -->
+    <div id="v-b8" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 790)">
+          <g id="v-target">
+            <circle r="170" fill="none" stroke="#ff4d4d" stroke-width="18" />
+            <circle r="110" fill="none" stroke="#fff" stroke-width="18" />
+            <circle r="50" fill="#ff4d4d" />
+          </g>
+        </g>
+      </svg>
+      <div id="v-use" class="center mono" style="top: 1010px; font-size: 40px; opacity: 0"><span class="grey">used to measure</span> focus &amp; attention</div>
+      <div class="src">Stroop (1935), Journal of Experimental Psychology · APA</div>
+    </div>
+
+    <!-- B9 comment your score -->
+    <div id="v-b9" class="beat">
+      <div class="center mono grey" style="top: 600px; font-size: 40px">your round 3 score?</div>
+      <div id="v-score" class="center big" style="top: 680px; font-size: 180px; line-height: 1">?<span class="grey">/9</span></div>
+      <div id="v-cmt" class="center mono" style="top: 920px; font-size: 40px; opacity: 0">💬 <span class="y">comment it</span></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":49.035,"lines":[{"id":"l01","start":0.25,"end":2.915,"words":[{"w":"Say","s":0.25,"e":0.475},{"w":"the","s":0.475,"e":0.699},{"w":"color","s":0.699,"e":1.125},{"w":"out","s":1.125,"e":1.35},{"w":"loud.","s":1.35,"e":1.738},{"w":"Not","s":1.738,"e":1.962},{"w":"the","s":1.962,"e":2.187},{"w":"word.","s":2.187,"e":2.574},{"w":"Go.","s":2.574,"e":2.915}]},{"id":"l02","start":4.075,"end":6.131,"words":[{"w":"Easy,","s":4.075,"e":4.421},{"w":"right?","s":4.421,"e":4.731},{"w":"Round","s":4.731,"e":4.936},{"w":"one.","s":4.936,"e":5.329},{"w":"Read","s":5.329,"e":5.516},{"w":"each","s":5.516,"e":5.704},{"w":"color.","s":5.704,"e":6.131}]},{"id":"l03","start":9.291,"end":12.332,"words":[{"w":"Round","s":9.291,"e":9.548},{"w":"two.","s":9.548,"e":9.894},{"w":"Colors","s":9.894,"e":10.32},{"w":"only.","s":10.32,"e":10.834},{"w":"Ignore","s":10.834,"e":11.407},{"w":"the","s":11.407,"e":11.62},{"w":"words.","s":11.62,"e":12.009},{"w":"Go.","s":12.009,"e":12.332}]},{"id":"l04","start":16.692,"end":19.34,"words":[{"w":"Round","s":16.692,"e":16.963},{"w":"three.","s":16.963,"e":17.373},{"w":"Faster.","s":17.373,"e":17.962},{"w":"Three,","s":17.962,"e":18.287},{"w":"two,","s":18.287,"e":18.565},{"w":"one,","s":18.565,"e":18.999},{"w":"go.","s":18.999,"e":19.34}]},{"id":"l05","start":23.7,"end":25.048,"words":[{"w":"Harder","s":23.7,"e":24.026},{"w":"than","s":24.026,"e":24.205},{"w":"it","s":24.205,"e":24.352},{"w":"should","s":24.352,"e":24.565},{"w":"be,","s":24.565,"e":24.751},{"w":"right?","s":24.751,"e":25.048}]},{"id":"l06","start":25.208,"end":28.485,"words":[{"w":"That's","s":25.208,"e":25.438},{"w":"because","s":25.438,"e":25.969},{"w":"reading","s":25.969,"e":26.368},{"w":"is","s":26.368,"e":26.539},{"w":"automatic.","s":26.539,"e":27.358},{"w":"You","s":27.358,"e":27.548},{"w":"can't","s":27.548,"e":27.758},{"w":"switch","s":27.758,"e":28.007},{"w":"it","s":28.007,"e":28.177},{"w":"off.","s":28.177,"e":28.485}]},{"id":"l07","start":28.645,"end":33.278,"words":[{"w":"Your","s":28.645,"e":28.876},{"w":"brain","s":28.876,"e":29.129},{"w":"reads","s":29.129,"e":29.381},{"w":"the","s":29.381,"e":29.59},{"w":"word","s":29.59,"e":29.821},{"w":"before","s":29.821,"e":30.384},{"w":"it","s":30.384,"e":30.572},{"w":"names","s":30.572,"e":30.969},{"w":"the","s":30.969,"e":31.178},{"w":"color.","s":31.178,"e":31.705},{"w":"So","s":31.705,"e":31.892},{"w":"it","s":31.892,"e":32.08},{"w":"has","s":32.08,"e":32.289},{"w":"to","s":32.289,"e":32.477},{"w":"fight","s":32.477,"e":32.729},{"w":"itself.","s":32.729,"e":33.278}]},{"id":"l08","start":33.438,"end":38.54,"words":[{"w":"This","s":33.438,"e":33.712},{"w":"is","s":33.712,"e":33.935},{"w":"called","s":33.935,"e":34.432},{"w":"the","s":34.432,"e":34.681},{"w":"Stroop","s":34.681,"e":35.007},{"w":"effect,","s":35.007,"e":35.564},{"w":"published","s":35.564,"e":36.311},{"w":"by","s":36.311,"e":36.534},{"w":"John","s":36.534,"e":36.808},{"w":"Ridley","s":36.808,"e":37.305},{"w":"Stroop","s":37.305,"e":37.631},{"w":"in","s":37.631,"e":37.854},{"w":"1935.","s":37.854,"e":38.54}]},{"id":"l09","start":38.7,"end":42.557,"words":[{"w":"Psychologists","s":38.7,"e":39.492},{"w":"still","s":39.492,"e":39.725},{"w":"use","s":39.725,"e":40.05},{"w":"it","s":40.05,"e":40.223},{"w":"today","s":40.223,"e":40.589},{"w":"to","s":40.589,"e":40.762},{"w":"measure","s":40.762,"e":41.301},{"w":"focus","s":41.301,"e":41.666},{"w":"and","s":41.666,"e":41.859},{"w":"attention.","s":41.859,"e":42.557}]},{"id":"l10","start":42.717,"end":48.275,"words":[{"w":"If","s":42.717,"e":42.946},{"w":"round","s":42.946,"e":43.253},{"w":"three","s":43.253,"e":43.56},{"w":"got","s":43.56,"e":43.815},{"w":"you,","s":43.815,"e":44.131},{"w":"your","s":44.131,"e":44.412},{"w":"brain","s":44.412,"e":44.719},{"w":"is","s":44.719,"e":44.947},{"w":"just","s":44.947,"e":45.228},{"w":"doing","s":45.228,"e":45.536},{"w":"its","s":45.536,"e":45.79},{"w":"job.","s":45.79,"e":46.203},{"w":"Comment","s":46.203,"e":46.738},{"w":"your","s":46.738,"e":47.019},{"w":"round","s":47.019,"e":47.327},{"w":"three","s":47.327,"e":47.634},{"w":"score.","s":47.634,"e":48.275}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7", "v-b8", "v-b9"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1 hook (static word)
+      beat("v-b1", 0, S("l02"));
+
+      // B2 round 1 — words appear once, then stay still
+      beat("v-b2", S("l02"), S("l03"));
+      tl.fromTo("#v-g1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, W("l02", "Round"));
+
+      // B3 round 2
+      beat("v-b3", S("l03"), S("l04"));
+      tl.fromTo("#v-g2", { opacity: 0 }, { opacity: 1, duration: 0.2 }, W("l03", "Go"));
+
+      // B4 round 3: countdown, then the grid
+      beat("v-b4", S("l04"), S("l05"));
+      const cd = [["#v-c3", W("l04", "Three")], ["#v-c2", W("l04", "two")], ["#v-c1", W("l04", "one")]];
+      cd.forEach(([sel, t], i) => {
+        tl.fromTo(sel, { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out" }, t);
+        tl.to(sel, { opacity: 0, duration: 0.12 }, (i < 2 ? cd[i + 1][1] : W("l04", "go")) - 0.08);
+      });
+      tl.fromTo("#v-g3", { opacity: 0 }, { opacity: 1, duration: 0.15 }, W("l04", "go"));
+
+      // B5
+      beat("v-b5", S("l05"), S("l06"));
+
+      // B6 reading wins the race
+      beat("v-b6", S("l06"), S("l08"));
+      tl.fromTo("#v-read", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power2.out" }, W("l06", "reading"));
+      tl.fromTo("#v-name", { scaleX: 0 }, { scaleX: 1, duration: 1.8, ease: "power1.inOut" }, W("l07", "names"));
+      pop("#v-fight", W("l07", "fight"));
+
+      // B7
+      beat("v-b7", S("l08"), S("l09"));
+      pop("#v-year", W("l08", "published"));
+
+      // B8
+      beat("v-b8", S("l09"), S("l10"));
+      tl.fromTo("#v-target", { scale: 0.5, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(2)" }, S("l09"));
+      pop("#v-use", W("l09", "measure"));
+
+      // B9 (holds to the end)
+      beat("v-b9", S("l10"), null);
+      pop("#v-cmt", W("l10", "Comment"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

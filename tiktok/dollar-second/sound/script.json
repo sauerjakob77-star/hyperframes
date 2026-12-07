@@ -1,0 +1,83 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "What if someone gave you one dollar every second, from the day you were born? Day and night. When would you be a billionaire?"
+    },
+    {
+      "id": "l02",
+      "text": "Most people guess a few years. Not even close."
+    },
+    {
+      "id": "l03",
+      "text": "After one day, you have eighty-six thousand dollars."
+    },
+    {
+      "id": "l04",
+      "text": "After twelve days, you're a millionaire."
+    },
+    {
+      "id": "l05",
+      "text": "After one year, thirty-one million."
+    },
+    {
+      "id": "l06",
+      "text": "On your tenth birthday, three hundred fifteen million."
+    },
+    {
+      "id": "l07",
+      "text": "And you finally become a billionaire at thirty-one. Almost thirty-two."
+    },
+    {
+      "id": "l08",
+      "text": "That's the gap between a million and a billion. Twelve days, versus thirty-two years."
+    },
+    {
+      "id": "l09",
+      "text": "And a trillion? You'd have to have started thirty-one thousand years ago. In the middle of the last ice age."
+    },
+    {
+      "id": "l10",
+      "text": "So next time you hear million or billion, remember. One is twelve days. The other is almost half a life."
+    }
+  ],
+  "keys": [
+    "what",
+    "dollar",
+    "second,",
+    "billionaire?",
+    "close.",
+    "eighty-six",
+    "twelve",
+    "millionaire.",
+    "thirty-one",
+    "million.",
+    "tenth",
+    "billionaire",
+    "thirty-two.",
+    "gap",
+    "trillion?",
+    "thousand",
+    "ice",
+    "twelve",
+    "half"
+  ],
+  "poses": [
+    ["l01", "What", "point"],
+    ["l01", "When", "think"],
+    ["l02", "Not", "stop"],
+    ["l03", "After", "present"],
+    ["l04", "After", "count"],
+    ["l05", "After", "present"],
+    ["l06", "On", "point"],
+    ["l07", "billionaire", "thumbs"],
+    ["l08", "That's", "present"],
+    ["l09", "And", "think"],
+    ["l09", "In", "shrug"],
+    ["l10", "So", "present"],
+    ["l10", "almost", "point"]
+  ]
+}

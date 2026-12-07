@@ -1,0 +1,37 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "Every giant ship hides something underwater. What is it?" },
+    {
+      "id": "l02",
+      "text": "Pushing this wave eats fuel. So make the bow razor sharp. The wave is still there."
+    },
+    {
+      "id": "l03",
+      "text": "So add a bigger engine. Now the wave just grows, and so does the fuel bill."
+    },
+    {
+      "id": "l04",
+      "text": "The secret: a round nose below the water. Its own wave cancels the bow wave."
+    },
+    { "id": "l05", "text": "You just invented the bulbous bow." }
+  ],
+  "keys": [
+    "hides",
+    "underwater.",
+    "What",
+    "fuel.",
+    "sharp.",
+    "still",
+    "bigger",
+    "grows,",
+    "fuel",
+    "secret:",
+    "round",
+    "cancels",
+    "bow."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

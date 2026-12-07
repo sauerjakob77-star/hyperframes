@@ -1,0 +1,42 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This bolt is five times hotter than the Sun's surface. Why doesn't this house burn?"
+    },
+    {
+      "id": "l02",
+      "text": "With no protection, it blasts through the roof, and the wood catches fire."
+    },
+    {
+      "id": "l03",
+      "text": "So put a metal rod on top. But with no way down, the bolt jumps into the house."
+    },
+    {
+      "id": "l04",
+      "text": "So run a thick copper cable from the rod, down the wall, into the ground. The current takes the easy path, around the house, into the earth."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the lightning rod."
+    }
+  ],
+  "keys": [
+    "five",
+    "hotter",
+    "burn?",
+    "roof,",
+    "fire.",
+    "rod",
+    "jumps",
+    "copper",
+    "ground.",
+    "easy",
+    "earth.",
+    "rod."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

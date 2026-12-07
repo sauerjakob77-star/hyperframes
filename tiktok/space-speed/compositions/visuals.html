@@ -1,0 +1,195 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 440px; line-height: 1.1">
+        <div style="font-size: 60px" class="grey">YOU'RE NOT</div>
+        <div style="font-size: 84px">SITTING STILL</div>
+      </div>
+      <div class="center big" style="top: 720px; font-size: 120px"><span id="v-spd" class="cyan">600,000</span></div>
+      <div class="center mono grey" style="top: 880px; font-size: 40px">km/h · right now</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line id="v-streak1" x1="140" y1="1000" x2="940" y2="1000" stroke="#35d0ff" stroke-width="6" stroke-linecap="round" opacity="0.6" />
+        <line id="v-streak2" x1="240" y1="1040" x2="840" y2="1040" stroke="#35d0ff" stroke-width="4" stroke-linecap="round" opacity="0.35" />
+      </svg>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <div class="hud" id="v-h1" style="top: 500px"><span class="mono grey" style="font-size: 34px">Earth spins · km/h</span><span class="big cyan" style="float: right; font-size: 52px">≤ 1,670</span></div>
+      <div class="hud" id="v-h2" style="top: 500px"><span class="mono grey" style="font-size: 34px">Earth → Sun · km/h</span><span class="big cyan" style="float: right; font-size: 52px">107,000</span></div>
+      <div class="hud" id="v-h3" style="top: 500px"><span class="mono grey" style="font-size: 34px">Sun → galaxy · km/h</span><span class="big yellow" style="float: right; font-size: 52px">720,000+</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 860)">
+          <g id="v-m1" opacity="0">
+            <g id="v-globe"><circle r="150" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="6" />
+              <path d="M-90,-60 q40,-40 80,-10 q20,30 -20,50 q-50,10 -60,-40 z" fill="#39d98a" />
+              <path d="M30,20 q50,-20 80,20 q-10,50 -60,50 q-30,-30 -20,-70 z" fill="#39d98a" />
+              <path d="M10,-120 q30,0 40,20 q-20,15 -40,-20 z" fill="#39d98a" /></g>
+            <path d="M-200,-40 A210,70 0 0 0 200,-40" fill="none" stroke="#ffd23f" stroke-width="7" stroke-linecap="round" />
+            <polygon points="200,-40 178,-62 214,-70" fill="#ffd23f" />
+          </g>
+          <g id="v-m2" opacity="0">
+            <circle r="230" fill="none" stroke="#333" stroke-width="4" />
+            <circle r="80" fill="#ffd23f" stroke="#ff9a1a" stroke-width="6" />
+            <g id="v-orb"><circle cx="230" cy="0" r="26" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="4" /></g>
+          </g>
+          <g id="v-m3" opacity="0"><g transform="scale(1.7)">
+            <g id="v-gal"><circle cx="30" cy="0" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="37" cy="7" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="37" cy="17" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="28" cy="27" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="11" cy="36" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-13" cy="41" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-42" cy="40" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="-72" cy="33" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-96" cy="19" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-111" cy="-1" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="-112" cy="-23" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-98" cy="-46" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-68" cy="-66" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="-24" cy="-80" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="29" cy="-84" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="84" cy="-78" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="135" cy="-60" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="173" cy="-33" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="192" cy="2" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="188" cy="40" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="158" cy="76" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="106" cy="105" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="35" cy="124" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-46" cy="128" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-128" cy="116" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="-199" cy="88" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-30" cy="0" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-37" cy="-7" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="-37" cy="-17" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-28" cy="-27" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-11" cy="-36" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="13" cy="-41" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="42" cy="-40" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="72" cy="-33" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="96" cy="-19" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="111" cy="1" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="112" cy="23" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="98" cy="46" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="68" cy="66" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="24" cy="80" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="-29" cy="84" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-84" cy="78" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-135" cy="60" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="-173" cy="33" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-192" cy="-2" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-188" cy="-40" r="4" fill="#cfe0ff" opacity="0.8" /><circle cx="-158" cy="-76" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="-106" cy="-105" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="-35" cy="-124" r="4" fill="#9ab6ff" opacity="0.8" /><circle cx="46" cy="-128" r="3" fill="#cfe0ff" opacity="0.8" /><circle cx="128" cy="-116" r="3" fill="#9ab6ff" opacity="0.8" /><circle cx="199" cy="-88" r="4" fill="#cfe0ff" opacity="0.8" /><circle r="26" fill="#fff4cc" opacity="0.9" /><circle r="46" fill="#fff4cc" opacity="0.2" /></g>
+            <g id="v-sunpt"><circle cx="0" cy="-120" r="11" fill="#ffd23f" /><text x="22" y="-112" font-family="JetBrains Mono" font-size="28" fill="#ffd23f">you</text></g></g>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <div style="position: absolute; left: 110px; right: 110px; top: 560px">
+        <div class="mono" style="font-size: 36px">rifle bullet <span class="grey" style="float: right">≈ 3,600 km/h</span></div>
+        <div style="margin-top: 14px; height: 70px; background: #151515; border-radius: 16px; overflow: hidden"><div style="width: 0.5%; min-width: 8px; height: 100%; background: #8a8a8a"></div></div>
+        <div class="mono" style="font-size: 36px; margin-top: 80px"><span class="cyan">you</span> <span class="yellow" style="float: right">≈ 720,000 km/h</span></div>
+        <div style="margin-top: 14px; height: 70px; background: #151515; border-radius: 16px; overflow: hidden"><div id="v-by" style="width: 100%; height: 100%; background: #35d0ff; transform-origin: left center"></div></div>
+      </div>
+      <div id="v-200" class="center big red" style="top: 1000px; font-size: 80px; opacity: 0">~200×</div>
+      <div class="src" style="top: 1130px">speeds: Space.com · Universe Today · Astronomy</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="center big" style="top: 620px; font-size: 120px"><span class="cyan">720,000+</span></div>
+      <div class="center mono grey" style="top: 780px; font-size: 40px">km/h</div>
+      <div id="v-feel" class="center big" style="top: 880px; font-size: 60px; opacity: 0">and you felt <span class="red">nothing</span></div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":25.695,"lines":[{"id":"l01","start":0.25,"end":7.019,"words":[{"w":"You","s":0.25,"e":0.46},{"w":"think","s":0.46,"e":0.712},{"w":"you're","s":0.712,"e":1.11},{"w":"sitting","s":1.11,"e":1.55},{"w":"still.","s":1.55,"e":1.933},{"w":"Right","s":1.933,"e":2.186},{"w":"now,","s":2.186,"e":2.446},{"w":"you're","s":2.446,"e":2.844},{"w":"flying","s":2.844,"e":3.118},{"w":"through","s":3.118,"e":3.414},{"w":"space","s":3.414,"e":3.812},{"w":"at","s":3.812,"e":3.999},{"w":"over","s":3.999,"e":4.375},{"w":"seven","s":4.375,"e":4.772},{"w":"hundred","s":4.772,"e":5.213},{"w":"thousand","s":5.213,"e":5.676},{"w":"kilometers","s":5.676,"e":6.47},{"w":"an","s":6.47,"e":6.658},{"w":"hour.","s":6.658,"e":7.019}]},{"id":"l02","start":7.179,"end":11.168,"words":[{"w":"First,","s":7.179,"e":7.521},{"w":"Earth","s":7.521,"e":7.806},{"w":"spins.","s":7.806,"e":8.238},{"w":"Up","s":8.238,"e":8.449},{"w":"to","s":8.449,"e":8.661},{"w":"sixteen","s":8.661,"e":9.157},{"w":"hundred","s":9.157,"e":9.654},{"w":"kilometers","s":9.654,"e":10.549},{"w":"an","s":10.549,"e":10.761},{"w":"hour.","s":10.761,"e":11.168}]},{"id":"l03","start":11.328,"end":15.924,"words":[{"w":"Then","s":11.328,"e":11.564},{"w":"Earth","s":11.564,"e":11.823},{"w":"circles","s":11.823,"e":12.274},{"w":"the","s":12.274,"e":12.488},{"w":"Sun.","s":12.488,"e":12.835},{"w":"A","s":12.835,"e":13.005},{"w":"hundred","s":13.005,"e":13.456},{"w":"and","s":13.456,"e":13.67},{"w":"seven","s":13.67,"e":14.077},{"w":"thousand","s":14.077,"e":14.549},{"w":"kilometers","s":14.549,"e":15.362},{"w":"an","s":15.362,"e":15.554},{"w":"hour.","s":15.554,"e":15.924}]},{"id":"l04","start":16.084,"end":20.217,"words":[{"w":"And","s":16.084,"e":16.292},{"w":"the","s":16.292,"e":16.501},{"w":"Sun","s":16.501,"e":16.709},{"w":"races","s":16.709,"e":17.105},{"w":"around","s":17.105,"e":17.521},{"w":"our","s":17.521,"e":17.73},{"w":"galaxy.","s":17.73,"e":18.42},{"w":"Over","s":18.42,"e":18.794},{"w":"seven","s":18.794,"e":19.189},{"w":"hundred","s":19.189,"e":19.628},{"w":"thousand.","s":19.628,"e":20.217}]},{"id":"l05","start":20.377,"end":23.513,"words":[{"w":"That's","s":20.377,"e":20.606},{"w":"about","s":20.606,"e":20.967},{"w":"two","s":20.967,"e":21.156},{"w":"hundred","s":21.156,"e":21.556},{"w":"times","s":21.556,"e":21.916},{"w":"faster","s":21.916,"e":22.296},{"w":"than","s":22.296,"e":22.505},{"w":"a","s":22.505,"e":22.656},{"w":"rifle","s":22.656,"e":23.016},{"w":"bullet.","s":23.016,"e":23.513}]},{"id":"l06","start":23.673,"end":24.935,"words":[{"w":"And","s":23.673,"e":23.855},{"w":"you","s":23.855,"e":24.037},{"w":"didn't","s":24.037,"e":24.257},{"w":"feel","s":24.257,"e":24.458},{"w":"a","s":24.458,"e":24.602},{"w":"thing.","s":24.602,"e":24.935}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b2", "v-b3", "v-b4"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // B1 hook: on screen from frame 0, the speed counter is already racing
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      const sp = { v: 0 };
+      tl.fromTo(sp, { v: 600000 }, { v: 720000, duration: W("l01", "seven"), ease: "power2.out", onUpdate: () => (document.getElementById("v-spd").textContent = Math.round(sp.v / 1000) * 1000 >= 720000 ? "720,000+" : Math.round(sp.v).toLocaleString("en-US")) }, 0);
+      tl.fromTo(["#v-streak1", "#v-streak2"], { x: 400, scaleX: 0.3 }, { x: -400, scaleX: 1, duration: 0.6, ease: "none", repeat: Math.floor(S("l02") / 0.6) }, 0);
+
+      // B2: zoom out stage by stage
+      beat("v-b2", S("l02"), S("l05"));
+      const MS = [[1, S("l02")], [2, S("l03")], [3, S("l04")]];
+      MS.forEach(([n, t], i) => {
+        tl.fromTo("#v-m" + n, { opacity: 0, scale: 2.4, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.65, ease: "power3.out" }, t - 0.1);
+        tl.fromTo("#v-h" + n, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3 }, t + 0.2);
+        if (i < MS.length - 1) {
+          const tn = MS[i + 1][1];
+          tl.to("#v-m" + n, { opacity: 0, scale: 0.3, svgOrigin: "0 0", duration: 0.5, ease: "power3.in" }, tn - 0.2);
+          tl.to("#v-h" + n, { opacity: 0, duration: 0.2 }, tn - 0.15);
+        }
+      });
+      tl.fromTo("#v-globe", { x: 0 }, { x: 0, rotation: 30, svgOrigin: "0 0", duration: S("l03") - S("l02"), ease: "none" }, S("l02"));
+      tl.fromTo("#v-orb", { rotation: 0, svgOrigin: "0 0" }, { rotation: -150, svgOrigin: "0 0", duration: S("l04") - S("l03"), ease: "none" }, S("l03"));
+      tl.fromTo("#v-gal", { rotation: 0, svgOrigin: "0 0" }, { rotation: 40, svgOrigin: "0 0", duration: S("l05") - S("l04"), ease: "none" }, S("l04"));
+      tl.fromTo("#v-sunpt", { rotation: 0, svgOrigin: "0 0" }, { rotation: 40, svgOrigin: "0 0", duration: S("l05") - S("l04"), ease: "none" }, S("l04"));
+
+      // B3: bullet vs you
+      beat("v-b3", S("l05"), S("l06"));
+      tl.fromTo("#v-by", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.out" }, S("l05") + 0.3);
+      pop("#v-200", W("l05", "two"));
+
+      // B4: and you didn't feel a thing (holds)
+      beat("v-b4", S("l06"), null);
+      pop("#v-feel", W("l06", "feel"));
+
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

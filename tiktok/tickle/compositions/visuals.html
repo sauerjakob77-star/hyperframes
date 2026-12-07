@@ -1,0 +1,341 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1140px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .meter {
+      position: absolute;
+      left: 140px;
+      right: 140px;
+    }
+    .meter .lbl {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #9a9a9a;
+      margin-bottom: 10px;
+    }
+    .meter .lbl b {
+      float: right;
+      color: #fff;
+    }
+    .meter .track {
+      height: 44px;
+      border-radius: 22px;
+      background: #1a1a1a;
+      border: 3px solid #2c2c2c;
+      overflow: hidden;
+    }
+    .meter .fill {
+      height: 100%;
+      width: 100%;
+      transform-origin: left center;
+      transform: scaleX(0);
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <g id="v-brain">
+          <ellipse cx="-62" cy="0" rx="92" ry="78" fill="#ff9fb4" stroke="#1b1b1b" stroke-width="6" />
+          <ellipse cx="62" cy="0" rx="92" ry="78" fill="#ff9fb4" stroke="#1b1b1b" stroke-width="6" />
+          <path d="M0 -70 L0 70" stroke="#1b1b1b" stroke-width="6" />
+          <path d="M-120 -20 Q-90 -50 -60 -20 Q-30 10 -40 40 M-110 30 Q-80 10 -70 50 M120 -20 Q90 -50 60 -20 Q30 10 40 40 M110 30 Q80 10 70 50" fill="none" stroke="#d96a83" stroke-width="6" stroke-linecap="round" />
+        </g>
+        <g id="v-hand">
+          <ellipse cx="0" cy="0" rx="62" ry="54" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="6" />
+          <rect x="-58" y="-120" width="26" height="90" rx="13" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" />
+          <rect x="-26" y="-138" width="26" height="104" rx="13" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" />
+          <rect x="6" y="-132" width="26" height="98" rx="13" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" />
+          <rect x="36" y="-108" width="24" height="80" rx="12" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" />
+          <rect x="-100" y="-30" width="64" height="26" rx="13" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="5" transform="rotate(-30 -68 -17)" />
+        </g>
+      </defs>
+    </svg>
+
+    <!-- B1 try tickling yourself -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 820)">
+          <g id="v-wiggle">
+            <rect x="-34" y="0" width="68" height="260" rx="34" fill="#ffcf4a" stroke="#1b1b1b" stroke-width="6" />
+            <use href="#v-hand" />
+          </g>
+        </g>
+        <g transform="translate(250 930)"><g id="v-tease"><rect x="-12" y="-110" width="24" height="110" rx="12" fill="#9aa3b5" /><g transform="translate(0 -110)"><rect x="0" y="-12" width="120" height="24" rx="12" fill="#9aa3b5" /><circle cx="128" cy="0" r="20" fill="#ffd23f" /></g><rect x="-50" y="0" width="100" height="26" rx="8" fill="#5a6274" /><text y="70" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#ffd23f">WHY?</text></g></g>
+        <g transform="translate(820 600)"><g id="v-block"><use href="#v-brain" transform="scale(0.55)" /><g transform="translate(0 70)"><rect x="-110" y="-26" width="220" height="52" rx="14" fill="#ff5a52" /><text y="14" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" fill="#fff">BLOCKED</text></g></g></g>
+      </svg>
+      <div id="v-title" class="center" style="top: 500px; font-family: 'JetBrains Mono', monospace; font-weight: 700; line-height: 1.05"><div class="yellow" style="font-size: 68px">YOU CAN'T</div><div style="font-size: 68px">TICKLE YOURSELF</div></div>
+      <div id="v-m1" class="meter" style="top: 1060px">
+        <div class="lbl">TICKLE <b id="v-m1v">0 %</b></div>
+        <div class="track"><div class="fill" style="background: #ff5a52; transform: scaleX(0.03)"></div></div>
+      </div>
+    </div>
+
+    <!-- B2 prediction cancels the touch -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 640)"><use href="#v-brain" transform="scale(0.7)" /></g>
+        <path id="v-wp" fill="none" stroke="#35d0ff" stroke-width="8" stroke-linecap="round" />
+        <path id="v-wt" fill="none" stroke="#ffd23f" stroke-width="8" stroke-linecap="round" />
+        <path id="v-w0" d="M300 1060 L960 1060" fill="none" stroke="#39d98a" stroke-width="10" stroke-linecap="round" />
+      </svg>
+      <div id="v-lp" class="mono cyan" style="position: absolute; left: 100px; top: 790px; font-size: 32px; width: 190px">predicted</div>
+      <div id="v-lt" class="mono yellow" style="position: absolute; left: 100px; top: 910px; font-size: 32px; width: 190px">felt</div>
+      <div id="v-l0" class="mono green" style="position: absolute; left: 100px; top: 1030px; font-size: 32px; width: 190px">felt − predicted</div>
+      <div id="v-zero" class="center big green" style="top: 1110px; font-size: 52px">= 0 → no tickle</div>
+    </div>
+
+    <!-- B3 someone else's hand -->
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 650)"><use href="#v-brain" transform="scale(0.6)" /></g>
+        <g transform="translate(540 650)"><g id="v-q"><circle cx="0" cy="0" r="48" fill="#000" stroke="#ff5a52" stroke-width="6" /><text y="18" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="54" fill="#ff5a52">?</text></g></g>
+      </svg>
+      <div class="meter" style="top: 820px">
+        <div class="lbl">YOUR HAND <b class="green">≈ 0 %</b></div>
+        <div class="track"><div class="fill" style="background: #39d98a; transform: scaleX(0.05)"></div></div>
+      </div>
+      <div id="v-m3" class="meter" style="top: 960px">
+        <div class="lbl">SOMEONE ELSE <b class="red">100 %</b></div>
+        <div class="track"><div id="v-m3f" class="fill" style="background: #ff5a52"></div></div>
+      </div>
+    </div>
+
+    <!-- B4 the robot experiment -->
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <!-- your hand on a joystick -->
+        <rect x="140" y="800" width="180" height="40" rx="12" fill="#3a4152" stroke="#6b7488" stroke-width="4" />
+        <g transform="translate(230 800)"><g id="v-stick"><rect x="-10" y="-130" width="20" height="130" rx="10" fill="#9aa3b5" /><circle cx="0" cy="-140" r="26" fill="#ff5a52" /></g></g>
+        <g transform="translate(230 650) scale(0.6)"><use href="#v-hand" /></g>
+        <!-- cable -->
+        <path d="M320 820 C420 900 560 900 640 780" fill="none" stroke="#666" stroke-width="6" stroke-dasharray="14 10" />
+        <!-- robot arm -->
+        <rect x="610" y="780" width="70" height="60" rx="10" fill="#3a4152" stroke="#6b7488" stroke-width="4" />
+        <g transform="translate(645 790)"><g id="v-robot"><rect x="-12" y="-150" width="24" height="150" rx="12" fill="#9aa3b5" /><g transform="translate(0 -150)"><rect x="0" y="-12" width="140" height="24" rx="12" fill="#9aa3b5" /><circle cx="150" cy="0" r="22" fill="#ffd23f" /></g></g></g>
+        <!-- palm being tickled -->
+        <g transform="translate(860 700) rotate(180) scale(0.55)"><use href="#v-hand" /></g>
+      </svg>
+      <div class="mono grey" style="position: absolute; left: 120px; top: 500px; font-size: 32px">you move →</div>
+      <div class="mono grey" style="position: absolute; right: 120px; top: 500px; font-size: 32px; text-align: right">robot tickles</div>
+      <div id="v-delay" class="center mono" style="top: 900px; font-size: 40px"><span class="grey">delay:</span> <span id="v-dl0" class="cyan">0 s</span><span id="v-dl1" class="yellow" style="opacity: 0; margin-left: -60px">+ a fraction of a second</span></div>
+      <div class="meter" style="top: 990px">
+        <div class="lbl">TICKLE <b style="position: relative"><span id="v-m4v">low</span><span id="v-m4h" class="red" style="position: absolute; right: 0; top: 0; white-space: nowrap; opacity: 0">more ticklish</span></b></div>
+        <div class="track"><div id="v-m4f" class="fill" style="background: #ff5a52"></div></div>
+      </div>
+      <div class="src">Blakemore, Wolpert &amp; Frith, UCL (1998–1999)</div>
+    </div>
+
+    <!-- B5 mismatch -->
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <path id="v-mp" fill="none" stroke="#35d0ff" stroke-width="8" stroke-linecap="round" />
+        <path id="v-mt" fill="none" stroke="#ffd23f" stroke-width="8" stroke-linecap="round" />
+        <path id="v-md" fill="none" stroke="#ff5a52" stroke-width="10" stroke-linecap="round" />
+      </svg>
+      <div class="mono cyan" style="position: absolute; left: 100px; top: 590px; font-size: 32px">predicted</div>
+      <div class="mono yellow" style="position: absolute; left: 100px; top: 730px; font-size: 32px">felt (late)</div>
+      <div class="mono red" style="position: absolute; left: 100px; top: 870px; font-size: 32px">mismatch</div>
+      <div id="v-else" class="center big" style="top: 1060px; font-size: 48px"><span class="grey">brain:</span> <span class="red">"someone else!"</span></div>
+    </div>
+
+    <!-- B6 me vs. not me: a bug on the arm -->
+    <div id="v-b6" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="80" y="790" width="920" height="110" rx="55" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="6" />
+        <g transform="translate(160 780)">
+          <g id="v-bug">
+            <path d="M-26 -10 L-50 -34 M0 -14 L0 -44 M26 -10 L50 -34 M-26 10 L-50 30 M26 10 L50 30" stroke="#1b1b1b" stroke-width="6" stroke-linecap="round" />
+            <ellipse cx="0" cy="0" rx="40" ry="26" fill="#2a2a2a" />
+            <circle cx="40" cy="-4" r="16" fill="#2a2a2a" />
+            <circle cx="46" cy="-8" r="4" fill="#fff" />
+          </g>
+        </g>
+      </svg>
+      <div id="v-me" class="mono" style="position: absolute; left: 120px; top: 600px; font-size: 44px; opacity: 0"><span class="green">ME</span> <span class="grey">→ ignore</span></div>
+      <div id="v-notme" class="mono" style="position: absolute; left: 120px; top: 980px; font-size: 44px; opacity: 0"><span class="red">NOT ME</span> <span class="grey">→ react!</span></div>
+    </div>
+
+    <!-- B7 it always knows it's you -->
+    <div id="v-b7" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 700)"><use href="#v-brain" /></g>
+      </svg>
+      <div id="v-you" class="center big" style="top: 880px; font-size: 64px; opacity: 0"><span class="green">✓</span> "it's you"</div>
+      <div id="v-b7m" class="meter" style="top: 1010px">
+        <div class="lbl">TICKLE <b class="green">0 %</b></div>
+        <div class="track"><div class="fill" style="background: #39d98a; transform: scaleX(0.02)"></div></div>
+      </div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":56.656,"lines":[{"id":"l01","start":0.25,"end":5.155,"words":[{"w":"You","s":0.25,"e":0.479},{"w":"can","s":0.479,"e":0.707},{"w":"never","s":0.707,"e":1.141},{"w":"tickle","s":1.141,"e":1.598},{"w":"yourself.","s":1.598,"e":2.245},{"w":"Scientists","s":2.245,"e":2.797},{"w":"even","s":2.797,"e":3.207},{"w":"built","s":3.207,"e":3.483},{"w":"a","s":3.483,"e":3.665},{"w":"robot","s":3.665,"e":4.098},{"w":"to","s":4.098,"e":4.303},{"w":"find","s":4.303,"e":4.556},{"w":"out","s":4.556,"e":4.784},{"w":"why.","s":4.784,"e":5.155}]},{"id":"l02","start":5.315,"end":8.98,"words":[{"w":"Try","s":5.315,"e":5.519},{"w":"it.","s":5.519,"e":5.829},{"w":"Nothing,","s":5.829,"e":6.309},{"w":"right?","s":6.309,"e":6.682},{"w":"Your","s":6.682,"e":6.908},{"w":"brain","s":6.908,"e":7.154},{"w":"is","s":7.154,"e":7.338},{"w":"blocking","s":7.338,"e":7.789},{"w":"it.","s":7.789,"e":8.099},{"w":"On","s":8.099,"e":8.282},{"w":"purpose.","s":8.282,"e":8.98}]},{"id":"l03","start":9.14,"end":12.804,"words":[{"w":"Every","s":9.14,"e":9.627},{"w":"time","s":9.627,"e":9.965},{"w":"you","s":9.965,"e":10.153},{"w":"move,","s":10.153,"e":10.537},{"w":"your","s":10.537,"e":10.744},{"w":"brain","s":10.744,"e":10.972},{"w":"predicts","s":10.972,"e":11.387},{"w":"what","s":11.387,"e":11.595},{"w":"you're","s":11.595,"e":11.953},{"w":"about","s":11.953,"e":12.31},{"w":"to","s":12.31,"e":12.479},{"w":"feel.","s":12.479,"e":12.804}]},{"id":"l04","start":12.964,"end":17.327,"words":[{"w":"And","s":12.964,"e":13.172},{"w":"when","s":13.172,"e":13.401},{"w":"the","s":13.401,"e":13.609},{"w":"touch","s":13.609,"e":13.861},{"w":"arrives","s":13.861,"e":14.442},{"w":"exactly","s":14.442,"e":15.023},{"w":"as","s":15.023,"e":15.21},{"w":"predicted,","s":15.21,"e":15.884},{"w":"it","s":15.884,"e":16.071},{"w":"turns","s":16.071,"e":16.322},{"w":"the","s":16.322,"e":16.53},{"w":"feeling","s":16.53,"e":16.968},{"w":"down.","s":16.968,"e":17.327}]},{"id":"l05","start":17.487,"end":20.629,"words":[{"w":"Prediction","s":17.487,"e":18.144},{"w":"in,","s":18.144,"e":18.385},{"w":"touch","s":18.385,"e":18.641},{"w":"in,","s":18.641,"e":18.882},{"w":"they","s":18.882,"e":19.116},{"w":"cancel","s":19.116,"e":19.54},{"w":"out.","s":19.54,"e":19.883},{"w":"No","s":19.883,"e":20.073},{"w":"tickle.","s":20.073,"e":20.628}]},{"id":"l06","start":20.789,"end":26.305,"words":[{"w":"But","s":20.789,"e":21.022},{"w":"someone","s":21.022,"e":21.676},{"w":"else's","s":21.676,"e":22.119},{"w":"hand?","s":22.119,"e":22.522},{"w":"Your","s":22.522,"e":22.78},{"w":"brain","s":22.78,"e":23.063},{"w":"can't","s":23.063,"e":23.321},{"w":"predict","s":23.321,"e":23.813},{"w":"it.","s":23.813,"e":24.167},{"w":"So","s":24.167,"e":24.377},{"w":"the","s":24.377,"e":24.611},{"w":"signal","s":24.611,"e":25.079},{"w":"hits","s":25.079,"e":25.337},{"w":"at","s":25.337,"e":25.546},{"w":"full","s":25.546,"e":25.805},{"w":"strength.","s":25.805,"e":26.305}]},{"id":"l07","start":26.465,"end":33.119,"words":[{"w":"Scientists","s":26.465,"e":27.015},{"w":"in","s":27.015,"e":27.22},{"w":"London","s":27.22,"e":27.676},{"w":"tested","s":27.676,"e":28.132},{"w":"this","s":28.132,"e":28.384},{"w":"with","s":28.384,"e":28.636},{"w":"a","s":28.636,"e":28.817},{"w":"robot.","s":28.817,"e":29.391},{"w":"You","s":29.391,"e":29.619},{"w":"move","s":29.619,"e":30.028},{"w":"one","s":30.028,"e":30.413},{"w":"arm,","s":30.413,"e":30.697},{"w":"a","s":30.697,"e":30.877},{"w":"second","s":30.877,"e":31.334},{"w":"robot","s":31.334,"e":31.766},{"w":"arm","s":31.766,"e":31.994},{"w":"tickles","s":31.994,"e":32.474},{"w":"your","s":32.474,"e":32.726},{"w":"palm.","s":32.726,"e":33.119}]},{"id":"l08","start":33.279,"end":39.356,"words":[{"w":"With","s":33.279,"e":33.506},{"w":"no","s":33.506,"e":33.69},{"w":"delay,","s":33.69,"e":34.129},{"w":"it","s":34.129,"e":34.313},{"w":"barely","s":34.313,"e":34.866},{"w":"tickles.","s":34.866,"e":35.425},{"w":"Add","s":35.425,"e":35.631},{"w":"a","s":35.631,"e":35.794},{"w":"delay","s":35.794,"e":36.183},{"w":"of","s":36.183,"e":36.367},{"w":"a","s":36.367,"e":36.53},{"w":"fraction","s":36.53,"e":36.984},{"w":"of","s":36.984,"e":37.168},{"w":"a","s":37.168,"e":37.331},{"w":"second,","s":37.331,"e":37.791},{"w":"and","s":37.791,"e":37.996},{"w":"it","s":37.996,"e":38.181},{"w":"gets","s":38.181,"e":38.407},{"w":"more","s":38.407,"e":38.775},{"w":"ticklish.","s":38.775,"e":39.356}]},{"id":"l09","start":39.516,"end":43.867,"words":[{"w":"The","s":39.516,"e":39.713},{"w":"prediction","s":39.713,"e":40.323},{"w":"no","s":40.323,"e":40.499},{"w":"longer","s":40.499,"e":40.892},{"w":"matches.","s":40.892,"e":41.427},{"w":"So","s":41.427,"e":41.603},{"w":"your","s":41.603,"e":41.82},{"w":"brain","s":41.82,"e":42.058},{"w":"treats","s":42.058,"e":42.315},{"w":"it","s":42.315,"e":42.491},{"w":"like","s":42.491,"e":42.844},{"w":"someone","s":42.844,"e":43.393},{"w":"else.","s":43.393,"e":43.867}]},{"id":"l10","start":44.027,"end":50.009,"words":[{"w":"Scientists","s":44.027,"e":44.571},{"w":"think","s":44.571,"e":44.844},{"w":"this","s":44.844,"e":45.093},{"w":"is","s":45.093,"e":45.295},{"w":"why","s":45.295,"e":45.521},{"w":"it","s":45.521,"e":45.723},{"w":"exists.","s":45.723,"e":46.314},{"w":"Your","s":46.314,"e":46.563},{"w":"brain","s":46.563,"e":46.835},{"w":"has","s":46.835,"e":47.061},{"w":"to","s":47.061,"e":47.263},{"w":"tell","s":47.263,"e":47.512},{"w":"apart","s":47.512,"e":47.94},{"w":"you,","s":47.94,"e":48.22},{"w":"from","s":48.22,"e":48.469},{"w":"something","s":48.469,"e":49.146},{"w":"touching","s":49.146,"e":49.644},{"w":"you.","s":49.644,"e":50.009}]},{"id":"l11","start":50.169,"end":51.895,"words":[{"w":"Like","s":50.169,"e":50.498},{"w":"a","s":50.498,"e":50.644},{"w":"bug","s":50.644,"e":50.827},{"w":"crawling","s":50.827,"e":51.232},{"w":"up","s":51.232,"e":51.396},{"w":"your","s":51.396,"e":51.598},{"w":"arm.","s":51.598,"e":51.895}]},{"id":"l12","start":52.055,"end":55.896,"words":[{"w":"So","s":52.055,"e":52.243},{"w":"you","s":52.243,"e":52.452},{"w":"can't","s":52.452,"e":52.682},{"w":"tickle","s":52.682,"e":53.1},{"w":"yourself,","s":53.1,"e":53.612},{"w":"because","s":53.612,"e":54.195},{"w":"your","s":54.195,"e":54.426},{"w":"brain","s":54.426,"e":54.678},{"w":"always","s":54.678,"e":55.096},{"w":"knows","s":55.096,"e":55.348},{"w":"it's","s":55.348,"e":55.557},{"w":"you.","s":55.557,"e":55.896}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+
+      // ---------- wave paths (static)
+      function wave(x0, x1, y, amp, cycles, phase) {
+        let d = "";
+        for (let i = 0; i <= 120; i++) {
+          const f = i / 120;
+          const x = x0 + (x1 - x0) * f;
+          const yy = y - Math.sin(f * cycles * 2 * Math.PI + phase) * amp * Math.sin(Math.PI * f);
+          d += (i ? " L" : "M") + x.toFixed(1) + " " + yy.toFixed(1);
+        }
+        return d;
+      }
+      document.getElementById("v-wp").setAttribute("d", wave(300, 960, 820, 45, 3, 0));
+      document.getElementById("v-wt").setAttribute("d", wave(300, 960, 940, 45, 3, 0));
+      document.getElementById("v-mp").setAttribute("d", wave(300, 960, 620, 45, 3, 0));
+      document.getElementById("v-mt").setAttribute("d", wave(300, 960, 760, 45, 3, -1.6));
+      // difference wave (felt − predicted)
+      let dd = "";
+      for (let i = 0; i <= 120; i++) {
+        const f = i / 120;
+        const env = Math.sin(Math.PI * f);
+        const v = (Math.sin(f * 6 * Math.PI - 1.6) - Math.sin(f * 6 * Math.PI)) * 45 * env;
+        dd += (i ? " L" : "M") + (300 + 660 * f).toFixed(1) + " " + (900 - v * 0.8).toFixed(1);
+      }
+      document.getElementById("v-md").setAttribute("d", dd);
+
+      // ---------- beats
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+      const draw = (sel, t, dur) => {
+        const el = document.querySelector(sel);
+        const len = el.getTotalLength();
+        tl.fromTo(sel, { attr: { "stroke-dasharray": len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur, ease: "power2.inOut" }, t);
+      };
+
+      // B1: the hand wiggles during the try-it pause, then BLOCKED
+      // visible from the very first frame (frame 0 = the feed thumbnail)
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
+      const wigStart = W("l02", "Try");
+      const wigEnd = W("l02", "Your");
+      pop("#v-tease", W("l01", "robot"), { transformOrigin: "50% 50%" });
+      tl.fromTo("#v-title", { scale: 1.08, opacity: 1 }, { scale: 1, duration: 0.5, ease: "power2.out" }, 0);
+      tl.to("#v-title", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, W("l02", "Try") - 0.1);
+      tl.fromTo("#v-tease", { rotation: -6, svgOrigin: "0 0" }, { rotation: 6, svgOrigin: "0 0", duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, W("l01", "robot") + 0.45);
+      tl.fromTo("#v-wiggle", { x: -18, rotation: -4, svgOrigin: "0 260" }, { x: 18, rotation: 4, svgOrigin: "0 260", duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.floor((wigEnd - wigStart) / 0.18) - 1) }, wigStart);
+      pop("#v-block", W("l02", "blocking"), { transformOrigin: "50% 50%" });
+
+      // B2: prediction and touch match → difference is flat
+      beat("v-b2", S("l03"), S("l06"));
+      tl.set(["#v-wp", "#v-wt", "#v-w0"], { opacity: 0 }, 0);
+      tl.set(["#v-lp", "#v-lt", "#v-l0", "#v-zero"], { opacity: 0 }, 0);
+      tl.to(["#v-wp", "#v-lp"], { opacity: 1, duration: 0.2 }, W("l03", "predicts"));
+      draw("#v-wp", W("l03", "predicts"), 0.8);
+      tl.to(["#v-wt", "#v-lt"], { opacity: 1, duration: 0.2 }, W("l04", "touch"));
+      draw("#v-wt", W("l04", "touch"), 0.8);
+      tl.to(["#v-w0", "#v-l0"], { opacity: 1, duration: 0.2 }, W("l05", "cancel"));
+      draw("#v-w0", W("l05", "cancel"), 0.5);
+      pop("#v-zero", W("l05", "No"));
+
+      // B3: someone else's hand
+      beat("v-b3", S("l06"), S("l07"));
+      pop("#v-q", W("l06", "can't"), { transformOrigin: "50% 50%" });
+      tl.fromTo("#v-m3f", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, W("l06", "full"));
+
+      // B4: robot experiment
+      beat("v-b4", S("l07"), S("l09"));
+      tl.fromTo("#v-stick", { rotation: -14, svgOrigin: "0 0" }, { rotation: 14, svgOrigin: "0 0", duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 9 }, W("l07", "You"));
+      tl.fromTo("#v-robot", { rotation: -8, svgOrigin: "0 0" }, { rotation: 8, svgOrigin: "0 0", duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 5 }, W("l07", "You") + 0.05);
+      tl.fromTo("#v-robot", { rotation: -8, svgOrigin: "0 0" }, { rotation: 8, svgOrigin: "0 0", duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, W("l08", "Add") + 0.3);
+      tl.fromTo("#v-m4f", { scaleX: 0 }, { scaleX: 0.15, duration: 0.5, ease: "power2.out" }, W("l08", "With"));
+      tl.to("#v-dl0", { opacity: 0, duration: 0.2 }, W("l08", "Add"));
+      tl.to("#v-dl1", { opacity: 1, duration: 0.3 }, W("l08", "Add") + 0.1);
+      tl.to("#v-m4f", { scaleX: 0.75, duration: 0.8, ease: "power2.out" }, W("l08", "more"));
+      tl.to("#v-m4v", { opacity: 0, duration: 0.15 }, W("l08", "more"));
+      tl.to("#v-m4h", { opacity: 1, duration: 0.25 }, W("l08", "more") + 0.1);
+
+      // B5: mismatch
+      beat("v-b5", S("l09"), S("l10"));
+      draw("#v-mp", S("l09") + 0.1, 0.6);
+      draw("#v-mt", S("l09") + 0.3, 0.6);
+      draw("#v-md", W("l09", "matches") - 0.1, 0.7);
+      pop("#v-else", W("l09", "So"));
+
+      // B6: me vs. not me, with a bug crawling up the arm
+      beat("v-b6", S("l10"), S("l12"));
+      pop("#v-me", W("l10", "tell"), { y: 10, scale: 1 });
+      pop("#v-notme", W("l10", "something"), { y: 10, scale: 1 });
+      tl.fromTo("#v-bug", { x: 0 }, { x: 760, duration: S("l12") - S("l11"), ease: "none" }, S("l11"));
+
+      // B7 (holds to the end)
+      beat("v-b7", S("l12"), null);
+      pop("#v-you", W("l12", "knows"));
+
+      // end card in the silent tail (the meter steps aside)
+      tl.to("#v-b7m", { opacity: 0, duration: 0.25 }, TIMING.duration);
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

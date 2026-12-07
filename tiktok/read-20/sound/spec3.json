@@ -1,0 +1,8 @@
+{
+  "sounds": [
+    { "name": "bookplace", "want": "a book put down on a table", "sound": "book/place", "seed": 0 },
+    { "name": "pageturn", "want": "a page turned", "sound": "page/turn", "seed": 0 },
+    { "name": "ping", "want": "a gentle two-note call", "sound": "notify/pair", "seed": 0 },
+    { "name": "ping2", "want": "one clear ringing note", "sound": "notify/single", "seed": 0 }
+  ]
+}

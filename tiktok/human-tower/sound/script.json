@@ -1,0 +1,67 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Thirty Moons. That's how high you'd reach if you stacked every human on Earth, head to toe."
+    },
+    {
+      "id": "l02",
+      "text": "Let's build it. One person: about one and a half meters, counting kids."
+    },
+    {
+      "id": "l03",
+      "text": "A thousand people: taller than the tallest building in the world."
+    },
+    {
+      "id": "l04",
+      "text": "Ten thousand: higher than Mount Everest."
+    },
+    {
+      "id": "l05",
+      "text": "A hundred thousand: you're in space."
+    },
+    {
+      "id": "l06",
+      "text": "About two hundred sixty million people, and you touch the Moon."
+    },
+    {
+      "id": "l07",
+      "text": "But there are over eight billion of us. Enough to go to the Moon and back, fifteen times."
+    },
+    {
+      "id": "l08",
+      "text": "All of humanity. One tower. Thirty Moons high."
+    }
+  ],
+  "keys": [
+    "thirty",
+    "moons.",
+    "high",
+    "stacked",
+    "every",
+    "one",
+    "thousand",
+    "building",
+    "everest.",
+    "space.",
+    "sixty",
+    "moon.",
+    "eight",
+    "fifteen",
+    "thirty"
+  ],
+  "poses": [
+    ["l01", "Thirty", "point"],
+    ["l02", "Let's", "present"],
+    ["l03", "A", "count"],
+    ["l04", "Ten", "point"],
+    ["l05", "A", "thumbs"],
+    ["l06", "About", "present"],
+    ["l07", "But", "stop"],
+    ["l07", "Enough", "count"],
+    ["l08", "All", "present"]
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Fifty million. That's how many new red blood cells your body makes before this video ends."
+    },
+    {
+      "id": "l02",
+      "text": "Watch the counter. That's about two million, every single second."
+    },
+    {
+      "id": "l03",
+      "text": "They're made inside your bones. In the soft marrow, mostly in your hips, spine and ribs."
+    },
+    {
+      "id": "l04",
+      "text": "Each one lives about four months, and races around your whole body in about a minute."
+    },
+    {
+      "id": "l05",
+      "text": "Then it wears out, and gets recycled, mostly in your spleen and liver."
+    },
+    {
+      "id": "l06",
+      "text": "So you're never quite the same. Every second, two million tiny pieces of you are brand new."
+    }
+  ],
+  "keys": [
+    "end",
+    "fifty",
+    "million",
+    "counter.",
+    "two",
+    "bones.",
+    "marrow,",
+    "four",
+    "minute.",
+    "recycled,",
+    "spleen",
+    "brand",
+    "new."
+  ],
+  "poses": [
+    ["l01", "Fifty", "point"],
+    ["l02", "Watch", "point"],
+    ["l02", "That's", "count"],
+    ["l03", "They're", "present"],
+    ["l04", "Each", "count"],
+    ["l05", "Then", "present"],
+    ["l06", "So", "think"],
+    ["l06", "Every", "point"],
+    ["l06", "brand", "thumbs"]
+  ]
+}

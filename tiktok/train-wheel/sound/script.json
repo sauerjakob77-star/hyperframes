@@ -1,0 +1,53 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "A train has no steering wheel. So how does it turn?"
+    },
+    {
+      "id": "l02",
+      "text": "Let's build one. Put two wheels on one solid axle. On a straight track, it rolls fine."
+    },
+    {
+      "id": "l03",
+      "text": "But in a curve, the outer rail is longer. Both wheels spin together, so they skid and screech."
+    },
+    {
+      "id": "l04",
+      "text": "So add a rim on each wheel. Now it can't fall off. But the rim grinds along the rail."
+    },
+    {
+      "id": "l05",
+      "text": "So make the wheels cones. In a curve, the axle slides out. The outer wheel rolls on a bigger circle, and it turns by itself."
+    },
+    {
+      "id": "l06",
+      "text": "You just invented the train wheel. Follow for videos like this every day."
+    }
+  ],
+  "keys": [
+    "steering",
+    "turn?",
+    "axle.",
+    "fine.",
+    "longer.",
+    "skid",
+    "screech.",
+    "rim",
+    "off.",
+    "grinds",
+    "cones.",
+    "slides",
+    "bigger",
+    "itself.",
+    "wheel.",
+    "Follow"
+  ],
+  "poses": [
+    ["l06", "You", "point"],
+    ["l06", "Follow", "thumbs"]
+  ]
+}
