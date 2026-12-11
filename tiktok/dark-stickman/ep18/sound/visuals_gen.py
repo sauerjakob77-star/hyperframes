@@ -1,9 +1,8 @@
 """Dark Stickman 18 "The Climb" (stacked split: top / bottom), 24 s, almost no words.
 Top, OVERTHINKER: stands at the foot of the wall, touches the first hold, checks a map, shakes his head, sits; night falls.
-Bottom, DOER: falling on frame 0; climbs and falls again and again (FALLS n, time-lapse), then climbs the whole wall
+Bottom, DOER: falling on frame 0; slips and falls three times, each time higher (FALLS n), then climbs the whole wall
   in one go with a dyno, mantles onto the summit at sunrise and plants a flag (SUMMIT 1).
-Ends on Oliver Goldsmith (The Citizen of the World, 1762): "Our greatest glory is not in never falling,
-  but in rising every time we fall."
+Ends on the user's line: "FALL = WIN. YOU ONLY HAVE TO STAND UP."
 Run: python3 visuals_gen.py"""
 import os
 from common import HEAD, JS_PRE, JS_POST
@@ -164,9 +163,9 @@ js = r'''
       };
 
       // ---------------- the DOER's attempts (time-lapse in the middle) ----------------
-      const NF = 14, L0 = 4.4, L1 = 10.0, CSPD = 0.55;
+      const NF = 3, L0 = 100, L1 = 101, CSPD = 0.45, CHS = [3, 5, 7]; // three real-time attempts, no time-lapse
       const CH = [], FS = [], SS = [], LE = [];
-      (() => { let s = 0.05 - CSPD * 3; for (let i = 0; i < NF; i++) { const c = Math.min(11.5, 3 + 0.65 * i); CH[i] = c; SS[i] = s; FS[i] = s + CSPD * c; LE[i] = FS[i] + 0.7 + 0.1 * c; s = LE[i] + 0.3; } })();
+      (() => { let s = 0.05 - CSPD * 3; for (let i = 0; i < NF; i++) { const c = CHS[i]; CH[i] = c; SS[i] = s; FS[i] = s + CSPD * c; LE[i] = FS[i] + 0.7 + 0.1 * c; s = LE[i] + 0.3; } })();
       const UEND = LE[NF - 1] + 0.3, LS = (UEND - L0) / (L1 - L0);
       const tau = (t) => (t < L0 ? t : t < L1 ? L0 + LS * (t - L0) : UEND + (t - L1));
       const falls = (t) => { const u = tau(t); let n = 0; for (let i = 0; i < NF; i++) if (u >= FS[i]) n++; return n; };
@@ -250,11 +249,30 @@ js = r'''
         });
       };
 
+      // ---------------- his excuses, in speech bubbles ----------------
+      const EXCUSES = [[0.9, "IT'S TOO HIGH."], [3.0, "I CAN'T REACH IT."], [5.5, "WHAT IF I FALL?"], [7.7, "I NEED A BETTER PLAN."], [11.7, "MAYBE TOMORROW."], [13.9, "HE'S JUST LUCKY."]];
+      const bubble = (t) => {
+        const sit = sstep(prog(t, 10.6, 1.0)), headH = lerp(241, 158, sit), hx = OX * PS, hy = FLOOR_TOP - PS * headH;
+        for (const [t0, s] of EXCUSES) {
+          const d = t - t0; if (d < 0 || d > 1.6) continue;
+          const k = d < 0.18 ? bko(d / 0.18) : 1, a = 1 - prog(d, 1.35, 0.25);
+          g.save(); g.globalAlpha = a; g.font = "800 28px " + FONT; g.letterSpacing = "1px";
+          const w = g.measureText(s).width + 36, h = 56, cx = clamp(hx + 20, w / 2 + 30, 1050 - w / 2), cy = hy - 92;
+          g.translate(hx, hy - 40); g.scale(k, k); g.translate(-hx, -(hy - 40));
+          g.fillStyle = "#ffffff"; g.shadowColor = "rgba(255,255,255,0.5)"; g.shadowBlur = 14;
+          g.beginPath(); g.roundRect(cx - w / 2, cy - h / 2, w, h, 18); g.fill();
+          g.beginPath(); g.moveTo(hx - 6, cy + h / 2 - 2); g.lineTo(hx + 22, cy + h / 2 - 2); g.lineTo(hx + 2, hy - 46); g.closePath(); g.fill();
+          g.shadowBlur = 0; g.fillStyle = "#0b0d12"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(s, cx, cy + 1);
+          g.restore();
+        }
+      };
+
       // ---------------- one frame ----------------
       const scene = (t) => {
         T_ = t;
         overthinker(t);
         const P = doer(t);
+        bubble(t);
         const la = 1 - prog(t, 19.6, 0.3), lb = la * (1 - eio(prog(t, 16.4, 0.4)));
         const lapse = t > L0 && t < L1, hm = Math.round(clamp((P.hip[1] - HIP0) / (SUMH - HIP0 + 10), 0, 1) * 30);
         txt("HEIGHT  0 M", 40, TOPY + 44, 30, RED, { al: "left", ls: 3, a: lb });
@@ -265,9 +283,9 @@ js = r'''
         g.save(); g.globalAlpha = la; g.fillStyle = "rgba(255,255,255,0.35)"; g.fillRect(140, 1130, 800, 2); g.restore();
         txt("OVERTHINKER", MID, 1106, 22, "#d9dbe0", { ls: 6, a: la }); txt("DOER", MID, 1156, 22, "#d9dbe0", { ls: 6, a: la });
         if (t > 16.9 && t < 19.6) txt(tw("HE PLANNED.", 16.9), MID, 400, 36, "#ffffff", { ls: 4, box: "rgba(0,0,0,0.75)" });
-        if (t > 17.7 && t < 19.6) txt(tw("HE FELL 14 TIMES.", 17.7), MID, 1240, 36, "#ffffff", { ls: 4, box: "rgba(0,0,0,0.75)" });
+        if (t > 17.7 && t < 19.6) txt(tw("HE FELL 3 TIMES.", 17.7), MID, 1240, 36, "#ffffff", { ls: 4, box: "rgba(0,0,0,0.75)" });
         const lesson = (s, t0, y, col, size) => txt(s, MID, y, size || 30, col || "#ffffff", { a: eo(prog(t, t0, 0.4)), ls: 2, glow: col ? 12 : 0, box: "rgba(0,0,0,0.8)" });
-        if (t > 19.8) { lesson("OUR GREATEST GLORY IS NOT IN NEVER FALLING,", 19.8, 1096, null, 27); lesson("BUT IN RISING EVERY TIME WE FALL.", 20.1, 1150, GOLD, 32); txt("— OLIVER GOLDSMITH, 1762", MID, 1200, 18, GREY, { ls: 4, a: eo(prog(t, 20.6, 0.4)) }); }
+        if (t > 19.8) { lesson("FALL = WIN.", 19.8, 1086, null, 56); lesson("YOU ONLY HAVE TO STAND UP.", 20.2, 1166, GOLD, 40); }
       };
 
       const renderAt = (t) => {

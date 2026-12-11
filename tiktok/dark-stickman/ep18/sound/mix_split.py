@@ -28,11 +28,11 @@ def place(n, t0, gain, cut=None, fi=0.0, fo=0.05, length=None, at_onset=False, p
     mix[i:j] += x[: j - i] * 10 ** (gain / 20) * pg
 PL, PR = -0.6, 0.6
 # ---- ep18 The Climb: top = overthinker at the foot of the wall (left), bottom = doer on the wall (right) ----
-NF, L0, L1, CSPD = 14, 4.4, 10.0, 0.55
+NF, L0, L1, CSPD = 3, 100, 101, 0.45
 CH, FS, SS, LE = [], [], [], []
 s = 0.05 - CSPD * 3
 for i in range(NF):
-    c = min(11.5, 3 + 0.65 * i); CH.append(c); SS.append(s); FS.append(s + CSPD * c); LE.append(FS[-1] + 0.7 + 0.1 * c); s = LE[-1] + 0.3
+    c = [3, 5, 7][i]; CH.append(c); SS.append(s); FS.append(s + CSPD * c); LE.append(FS[-1] + 0.7 + 0.1 * c); s = LE[-1] + 0.3
 UEND = LE[-1] + 0.3; LS = (UEND - L0) / (L1 - L0)
 real = lambda u: u if u < L0 else L0 + (u - L0) / LS
 place("wind", 0.0, 2, fi=0.5, fo=2.0)
@@ -66,6 +66,7 @@ place("flag", 15.9, -16, pan=PR); place("flag", 16.9, -20, pan=PR)
 place("grab", 3.2, -28, pan=PL)
 for k in range(11): place("tick", 16.9 + k / 22, -32, at_onset=True, pan=PL)
 for k in range(17): place("tick", 17.7 + k / 22, -32, at_onset=True, pan=PR)
+for t0 in [0.9, 3.0, 5.5, 7.7, 11.7, 13.9]: place("pop", t0, -22, at_onset=True, pan=PL)   # his excuse bubbles
 place("gong", 19.8, -26, fo=2.0)
 sf.write(out, mix, SR, subtype="FLOAT")
 print("peak", round(20 * np.log10(np.abs(mix).max()), 1))
