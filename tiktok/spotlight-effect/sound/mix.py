@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Builds assets/bed.wav = music (Mixkit "UK" by Arulo, trap) + earshot SFX, ducked under the voice.
+"""Builds assets/bed.wav = music (Mixkit "Vampires in the City" by Michael Ramir C., dark film score)
++ earshot SFX, ducked under the voice.
 
-Music starts at 14.58 s into the track so its second drop (track 61.9 s) lands on "Stop" (video 47.32 s).
+Music starts at 3.93 s into the track: its first build (track 12.8 s) lands on the pan at 8.88 s and its
+full entry (track 25.55 s) on the SPOTLIGHT EFFECT title (video 21.62 s). The quieter intro is lifted
+INTRO_LIFT_DB so the hook still has a bed.
+Usage: mix.py [music.mp3 offset out.wav]  (defaults: assets/music-src.mp3, 3.93, assets/bed.wav)
 The music sits MUSIC_DB under the voice and dips DUCK_DB more while the voice speaks.
 Each effect's peak lands one frame after its picture."""
-import subprocess, numpy as np
+import subprocess, sys, numpy as np
 from pathlib import Path
 
 HERE = Path(__file__).parent
 A = HERE.parent / "assets"
 SR, DUR, FRAME = 48000, 61.0, 1 / 30
-MUSIC_OFFSET = 14.58
+MUSIC_SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else A / "music-src.mp3"
+MUSIC_OFFSET = float(sys.argv[2]) if len(sys.argv) > 2 else 3.93
+OUT = Path(sys.argv[3]) if len(sys.argv) > 3 else A / "bed.wav"
+INTRO_LIFT_DB = 5.0 if len(sys.argv) <= 1 else 0.0   # lift before the full entry at 21.62 s
 MUSIC_DB = -8.0      # music loudness relative to the voice, before ducking
 DUCK_DB = 4.0        # extra dip while the voice is speaking
 SFX_DB = -13.0       # effects base level (each cue adds its own gain)
@@ -34,8 +41,11 @@ vo_st = np.repeat(vo[:, None], 2, axis=1)
 L_vo = lufs(vo_st)
 
 # ---------------- music
-mus = load(A / "music-src.mp3", mono=False, ss=MUSIC_OFFSET, t=DUR)
+mus = load(MUSIC_SRC, mono=False, ss=MUSIC_OFFSET, t=DUR)
 mus = np.pad(mus, ((0, max(0, N - len(mus))), (0, 0)))[:N]
+tt = np.arange(N) / SR
+lift = 10 ** (INTRO_LIFT_DB * np.clip((21.62 - tt) / 0.4, 0, 1) / 20)
+mus *= lift[:, None]
 mus *= 10 ** ((L_vo + MUSIC_DB - lufs(mus)) / 20)
 # voice envelope -> ducking gain (attack 80 ms, release 350 ms)
 hop = 480
@@ -112,5 +122,5 @@ pk = np.max(np.abs(mix))
 lim = 0.89 / pk if pk > 0.89 else 1.0
 bed *= lim
 print(f"voice {L_vo:.1f} LUFS | music {lufs(mus):.1f} | bed {lufs(bed):.1f} | full mix {lufs(mix * lim):.1f} LUFS, peak {20*np.log10(np.max(np.abs(mix*lim))):.1f} dBFS (vo scaled {lim:.2f} at render: set data-volume)")
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s16le", str(A / "bed.wav")],
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "pcm_s16le", str(OUT)],
                input=bed.astype(np.float32).tobytes(), check=True)
