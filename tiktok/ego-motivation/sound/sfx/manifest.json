@@ -1,0 +1,365 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "pop_1",
+   "file": "pop_1.wav",
+   "files": [
+    "pop_1.wav"
+   ],
+   "sound": "ui_pop/soft",
+   "dur_s": 0.179,
+   "lufs_max": -21.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pop_2",
+   "file": "pop_2.wav",
+   "files": [
+    "pop_2.wav"
+   ],
+   "sound": "ui_pop/soft",
+   "dur_s": 0.18,
+   "lufs_max": -21.8,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pop_3",
+   "file": "pop_3.wav",
+   "files": [
+    "pop_3.wav"
+   ],
+   "sound": "ui_pop/soft",
+   "dur_s": 0.171,
+   "lufs_max": -21.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pop2_1",
+   "file": "pop2_1.wav",
+   "files": [
+    "pop2_1.wav"
+   ],
+   "sound": "ui_pop/boop",
+   "dur_s": 0.213,
+   "lufs_max": -21.4,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pop2_2",
+   "file": "pop2_2.wav",
+   "files": [
+    "pop2_2.wav"
+   ],
+   "sound": "ui_pop/boop",
+   "dur_s": 0.189,
+   "lufs_max": -21.4,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "thud",
+   "file": "thud.wav",
+   "files": [
+    "thud.wav"
+   ],
+   "sound": "hit/drop",
+   "dur_s": 0.244,
+   "lufs_max": -22.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "punch",
+   "file": "punch.wav",
+   "files": [
+    "punch.wav"
+   ],
+   "sound": "impact/suck",
+   "dur_s": 0.906,
+   "lufs_max": -21.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "whoosh_1",
+   "file": "whoosh_1.wav",
+   "files": [
+    "whoosh_1.wav"
+   ],
+   "sound": "swoosh/in",
+   "dur_s": 1.109,
+   "lufs_max": -14.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 4,
+    "recording": "recording 2 of 4"
+   }
+  },
+  {
+   "name": "whoosh_2",
+   "file": "whoosh_2.wav",
+   "files": [
+    "whoosh_2.wav"
+   ],
+   "sound": "swoosh/in",
+   "dur_s": 0.416,
+   "lufs_max": -19.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 4,
+    "recording": "recording 1 of 4"
+   }
+  },
+  {
+   "name": "tick_1",
+   "file": "tick_1.wav",
+   "files": [
+    "tick_1.wav"
+   ],
+   "sound": "tick/soft",
+   "dur_s": 0.042,
+   "lufs_max": -20.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 4,
+    "recording": "recording 1 of 4"
+   }
+  },
+  {
+   "name": "tick_2",
+   "file": "tick_2.wav",
+   "files": [
+    "tick_2.wav"
+   ],
+   "sound": "tick/soft",
+   "dur_s": 0.042,
+   "lufs_max": -19.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 4,
+    "recording": "recording 2 of 4"
+   }
+  },
+  {
+   "name": "tick_3",
+   "file": "tick_3.wav",
+   "files": [
+    "tick_3.wav"
+   ],
+   "sound": "tick/soft",
+   "dur_s": 0.042,
+   "lufs_max": -22.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 4,
+    "recording": "recording 3 of 4"
+   }
+  },
+  {
+   "name": "lock",
+   "file": "lock.wav",
+   "files": [
+    "lock.wav"
+   ],
+   "sound": "click/cursor",
+   "dur_s": 1.937,
+   "lufs_max": -19.7,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "box",
+   "file": "box.wav",
+   "files": [
+    "box.wav"
+   ],
+   "sound": "hit/drop",
+   "dur_s": 0.233,
+   "lufs_max": -21.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "page_1",
+   "file": "page_1.wav",
+   "files": [
+    "page_1.wav"
+   ],
+   "sound": "page/turn",
+   "dur_s": 1.112,
+   "lufs_max": -18.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "page_2",
+   "file": "page_2.wav",
+   "files": [
+    "page_2.wav"
+   ],
+   "sound": "page/turn",
+   "dur_s": 0.967,
+   "lufs_max": -14.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 3,
+    "recording": "recording 3 of 3"
+   }
+  },
+  {
+   "name": "cushion",
+   "file": "cushion.wav",
+   "files": [
+    "cushion.wav"
+   ],
+   "sound": "sofa/sit",
+   "dur_s": 3.515,
+   "lufs_max": -16.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "clink",
+   "file": "clink.wav",
+   "files": [
+    "clink.wav"
+   ],
+   "sound": "fall/air",
+   "dur_s": 1.743,
+   "lufs_max": -14.9,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 5,
+    "recording": "recording 2 of 5"
+   }
+  },
+  {
+   "name": "step",
+   "file": "step.wav",
+   "files": [
+    "step.wav"
+   ],
+   "sound": "step/concrete",
+   "dur_s": 0.957,
+   "lufs_max": -17.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 5,
+    "recording": "recording 1 of 5"
+   }
+  },
+  {
+   "name": "dumbbell",
+   "file": "dumbbell.wav",
+   "files": [
+    "dumbbell.wav"
+   ],
+   "sound": "dumbbell/place",
+   "dur_s": 0.779,
+   "lufs_max": -18.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "marker",
+   "file": "marker.wav",
+   "files": [
+    "marker.wav"
+   ],
+   "sound": "marker/whiteboard",
+   "dur_s": 3.992,
+   "lufs_max": -16.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "chime",
+   "file": "chime.wav",
+   "files": [
+    "chime.wav"
+   ],
+   "sound": "mallet/marimba",
+   "dur_s": 0.618,
+   "lufs_max": -20.5,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "glass",
+   "file": "glass.wav",
+   "files": [
+    "glass.wav"
+   ],
+   "sound": "plate/set",
+   "dur_s": 0.709,
+   "lufs_max": -16.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  }
+ ]
+}

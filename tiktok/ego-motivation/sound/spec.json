@@ -1,0 +1,77 @@
+{
+ "sounds": [
+  {
+   "name": "pop",
+   "want": "a soft rounded pop when a badge lands",
+   "sound": "ui_pop/soft",
+   "n": 3
+  },
+  {
+   "name": "pop2",
+   "want": "a soft pop",
+   "sound": "ui_pop/boop",
+   "n": 2
+  },
+  {
+   "name": "thud",
+   "want": "a heavy low thump when a box lands on the floor"
+  },
+  {
+   "name": "punch",
+   "want": "a soft punch impact"
+  },
+  {
+   "name": "whoosh",
+   "want": "a short swoosh when a card flips",
+   "n": 2
+  },
+  {
+   "name": "tick",
+   "want": "a soft tick when a line of text appears",
+   "n": 3
+  },
+  {
+   "name": "lock",
+   "want": "a padlock clicking shut",
+   "sound": "click/cursor"
+  },
+  {
+   "name": "box",
+   "want": "a cardboard box dropped on the floor"
+  },
+  {
+   "name": "page",
+   "want": "a paper page turning",
+   "n": 2
+  },
+  {
+   "name": "cushion",
+   "want": "someone sitting down on a sofa cushion"
+  },
+  {
+   "name": "clink",
+   "want": "a small metal object dropped on a hard floor"
+  },
+  {
+   "name": "step",
+   "want": "a footstep on concrete"
+  },
+  {
+   "name": "dumbbell",
+   "want": "a dumbbell dropped on the floor"
+  },
+  {
+   "name": "marker",
+   "want": "a marker pen strike through on paper"
+  },
+  {
+   "name": "chime",
+   "want": "a soft marimba chime for the final word",
+   "voice": "marimba"
+  },
+  {
+   "name": "glass",
+   "want": "a wooden object set down on a table"
+  }
+ ]
+}
