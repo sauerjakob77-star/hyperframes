@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
-"""Builds assets/bed.wav = music (Mixkit "Vampires in the City" by Michael Ramir C., dark film score)
+"""Builds assets/bed.wav = music (Mixkit "Sci-Fi Score" by Arulo, dark electronic pulse)
 + earshot SFX, ducked under the voice.
 
-Music starts at 3.93 s into the track: its first build (track 12.8 s) lands on the pan at 8.88 s and its
-full entry (track 25.55 s) on the SPOTLIGHT EFFECT title (video 21.62 s). The quieter intro is lifted
-INTRO_LIFT_DB so the hook still has a bed.
-Usage: mix.py [music.mp3 offset out.wav]  (defaults: assets/music-src.mp3, 3.93, assets/bed.wav)
+Music starts at 13.9 s into the track, where its steady full section begins, so the hook has a bed from frame 0.
+Usage: mix.py [music.mp3 offset out.wav]  (defaults: assets/music-src.mp3, 13.9, assets/bed.wav)
 The music sits MUSIC_DB under the voice and dips DUCK_DB more while the voice speaks.
 Each effect's peak lands one frame after its picture."""
 import subprocess, sys, numpy as np
@@ -15,9 +13,9 @@ HERE = Path(__file__).parent
 A = HERE.parent / "assets"
 SR, DUR, FRAME = 48000, 61.0, 1 / 30
 MUSIC_SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else A / "music-src.mp3"
-MUSIC_OFFSET = float(sys.argv[2]) if len(sys.argv) > 2 else 3.93
+MUSIC_OFFSET = float(sys.argv[2]) if len(sys.argv) > 2 else 13.9
 OUT = Path(sys.argv[3]) if len(sys.argv) > 3 else A / "bed.wav"
-INTRO_LIFT_DB = 5.0 if len(sys.argv) <= 1 else 0.0   # lift before the full entry at 21.62 s
+INTRO_LIFT_DB = 0.0   # optional lift before 21.62 s, for tracks with a quiet intro
 MUSIC_DB = -8.0      # music loudness relative to the voice, before ducking
 DUCK_DB = 4.0        # extra dip while the voice is speaking
 SFX_DB = -13.0       # effects base level (each cue adds its own gain)
