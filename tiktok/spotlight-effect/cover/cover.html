@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+@font-face{font-family:SM;src:url(spacemono-700.woff2);font-weight:700}
+@font-face{font-family:AB;src:url(archivo.woff2)}
+@font-face{font-family:IN;src:url(inter-900.woff2);font-weight:900}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#09090a;font-family:SM,monospace;color:#fff}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:38px 38px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.lbl{position:absolute;left:0;right:0;text-align:center;font-size:30px;letter-spacing:.32em;color:#9a9a9a}
+.dash{position:absolute;left:510px;width:60px;height:4px;background:#f4c95d;border-radius:2px}
+.h{position:absolute;left:0;right:0;text-align:center;font-size:76px;letter-spacing:.06em;line-height:1}
+.gold{color:#f4c95d;text-shadow:0 0 24px rgba(244,201,93,.5)}
+.panel{position:absolute;left:110px;width:860px;border-radius:26px;overflow:hidden;background:#111113;border:2px solid rgba(255,255,255,.12)}
+.beam{position:absolute;top:0;width:360px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.tag{position:absolute;font-size:28px;letter-spacing:.22em;color:#bdbdbd}
+.g{stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#logo{position:absolute;left:0;right:0;top:1062px;display:flex;flex-direction:column;align-items:center;opacity:.55}
+#quick{font-size:26px;letter-spacing:.55em;color:#bdbdbd;margin-left:.55em}
+#why{display:flex;align-items:flex-end;gap:4px;font-family:AB;font-size:92px;line-height:.9;color:#d8d8d8}
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="dots"></div>
+  <div class="lbl" style="top:262px">WHICH ONE ARE YOU?</div>
+  <div class="dash" style="top:312px"></div>
+  <div class="h" style="top:350px">YOU FELT WATCHED.</div>
+  <div class="h gold" style="top:446px">NOBODY NOTICED.</div>
+  <div class="panel" style="top:580px;height:470px">
+    <div class="beam" style="left:220.0px;width:420px;background:linear-gradient(180deg,rgba(255,255,255,0.24),rgba(255,255,255,0) 88%)"></div>
+    <div class="tag" style="left:34px;top:30px">IN YOUR HEAD</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <g style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))">
+        <path class="g" stroke-width="5" d="M30 420 H830"/><g transform="translate(90 120) scale(1)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="12" cy="4" r="10" fill="#fff"/></g><g transform="translate(780 110) scale(1)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="-12" cy="6" r="10" fill="#fff"/></g><g transform="translate(110 300) scale(0.9)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="12" cy="-2" r="10" fill="#fff"/></g><g transform="translate(760 290) scale(0.9)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="-12" cy="-2" r="10" fill="#fff"/></g><g transform="translate(200 190) scale(0.7)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="10" cy="4" r="10" fill="#fff"/></g><g transform="translate(680 200) scale(0.7)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="-10" cy="4" r="10" fill="#fff"/></g><g transform="translate(250 90) scale(0.6)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="8" cy="6" r="10" fill="#fff"/></g><g transform="translate(620 80) scale(0.6)"><path class="g" stroke-width="5" d="M-38 0 Q0 -30 38 0 Q0 30 -38 0Z"/><circle cx="-8" cy="6" r="10" fill="#fff"/></g><g transform="translate(430 420) scale(1.0)"><g class="g" stroke-width="12" stroke="#fff">
+      <polyline opacity=".75" points="0,-90 -34,-50 -26,-2"/>
+      <line x1="0" y1="-90" x2="0" y2="-195"/>
+      <polyline points="0,-90 34,-48 40,0"/>
+      <polyline opacity=".75" points="0,-180 -36,-130 -10,-112"/>
+      <polyline points="0,-180 44,-140 76,-158"/></g>
+      <circle cx="0" cy="-232" r="30" fill="#fff"/><path d="M66 -176 L96 -170 L90 -136 L70 -140Z" fill="#fff" transform="rotate(38 80 -156)"/>
+      <path d="M-14 -150 c8 -14 26 -10 22 6 c10 6 4 22 -8 16 c-4 12 -20 8 -18 -4 c-12 -2 -8 -18 4 -18z" fill="#7a5a3a"/>
+      <circle cx="104" cy="-120" r="6" fill="#fff" opacity=".7"/><circle cx="112" cy="-80" r="5" fill="#fff" opacity=".6"/>
+      <ellipse cx="92" cy="-2" rx="44" ry="8" fill="#fff" opacity=".35"/></g>
+      </g></svg>
+    <div class="tag" style="right:34px;top:430px;font-size:24px;color:#8d8d8d">EYES ON YOU: 247</div>
+  </div>
+  <div class="panel" style="top:1210px;height:470px">
+    <div class="beam" style="left:25.0px;width:170px;background:linear-gradient(180deg,rgba(255,255,255,0.12),rgba(255,255,255,0) 88%)"></div><div class="beam" style="left:185.0px;width:170px;background:linear-gradient(180deg,rgba(255,255,255,0.12),rgba(255,255,255,0) 88%)"></div><div class="beam" style="left:505.0px;width:170px;background:linear-gradient(180deg,rgba(255,255,255,0.12),rgba(255,255,255,0) 88%)"></div><div class="beam" style="left:665.0px;width:170px;background:linear-gradient(180deg,rgba(255,255,255,0.12),rgba(255,255,255,0) 88%)"></div><div class="beam" style="left:310.0px;width:240px;background:linear-gradient(180deg,rgba(244,201,93,0.2),rgba(244,201,93,0) 88%)"></div>
+    <div class="tag gold" style="right:34px;top:30px">IN REALITY</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <g style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))">
+        <path class="g" stroke-width="5" d="M30 420 H830"/><g transform="translate(100 420) scale(0.62)" opacity=".8"><g class="g" stroke-width="12">
+      <polyline points="0,-90 -28,0"/><polyline points="0,-90 28,0"/><line x1="0" y1="-90" x2="0" y2="-190"/>
+      <polyline points="0,-178 30,-140 48,-158"/><polyline points="0,-178 -26,-136 40,-150"/></g>
+      <rect x="36" y="-178" width="22" height="32" rx="4" fill="#fff" transform="rotate(20 47 -162)"/>
+      <circle cx="10" cy="-226" r="28" fill="#fff" transform="rotate(25 0 -190)"/></g><g transform="translate(260 420) scale(0.62)" opacity=".8"><g class="g" stroke-width="12">
+      <polyline points="0,-90 -28,0"/><polyline points="0,-90 28,0"/><line x1="0" y1="-90" x2="0" y2="-190"/>
+      <polyline points="0,-178 30,-140 48,-158"/><polyline points="0,-178 -26,-136 40,-150"/></g>
+      <rect x="36" y="-178" width="22" height="32" rx="4" fill="#fff" transform="rotate(20 47 -162)"/>
+      <circle cx="10" cy="-226" r="28" fill="#fff" transform="rotate(25 0 -190)"/></g><g transform="translate(580 420) scale(0.62)" opacity=".8"><g class="g" stroke-width="12">
+      <polyline points="0,-90 -28,0"/><polyline points="0,-90 28,0"/><line x1="0" y1="-90" x2="0" y2="-190"/>
+      <polyline points="0,-178 30,-140 48,-158"/><polyline points="0,-178 -26,-136 40,-150"/></g>
+      <rect x="36" y="-178" width="22" height="32" rx="4" fill="#fff" transform="rotate(20 47 -162)"/>
+      <circle cx="10" cy="-226" r="28" fill="#fff" transform="rotate(25 0 -190)"/></g><g transform="translate(740 420) scale(0.62)" opacity=".8"><g class="g" stroke-width="12">
+      <polyline points="0,-90 -28,0"/><polyline points="0,-90 28,0"/><line x1="0" y1="-90" x2="0" y2="-190"/>
+      <polyline points="0,-178 30,-140 48,-158"/><polyline points="0,-178 -26,-136 40,-150"/></g>
+      <rect x="36" y="-178" width="22" height="32" rx="4" fill="#fff" transform="rotate(20 47 -162)"/>
+      <circle cx="10" cy="-226" r="28" fill="#fff" transform="rotate(25 0 -190)"/></g></g>
+      <g style="filter:drop-shadow(0 0 8px rgba(244,201,93,1)) drop-shadow(0 0 26px rgba(244,201,93,.6))"><g transform="translate(430 420) scale(0.9)"><g class="g" stroke-width="12" stroke="#ffe7a8">
+      <polyline opacity=".75" points="0,-90 -34,-50 -26,-2"/>
+      <line x1="0" y1="-90" x2="0" y2="-195"/>
+      <polyline points="0,-90 34,-48 40,0"/>
+      <polyline opacity=".75" points="0,-180 -36,-130 -10,-112"/>
+      <polyline points="0,-180 44,-140 76,-158"/></g>
+      <circle cx="0" cy="-232" r="30" fill="#ffe7a8"/><path d="M66 -176 L96 -170 L90 -136 L70 -140Z" fill="#ffe7a8" transform="rotate(38 80 -156)"/>
+      <path d="M-14 -150 c8 -14 26 -10 22 6 c10 6 4 22 -8 16 c-4 12 -20 8 -18 -4 c-12 -2 -8 -18 4 -18z" fill="#7a5a3a"/>
+      <circle cx="104" cy="-120" r="6" fill="#ffe7a8" opacity=".7"/><circle cx="112" cy="-80" r="5" fill="#ffe7a8" opacity=".6"/>
+      <ellipse cx="92" cy="-2" rx="44" ry="8" fill="#ffe7a8" opacity=".35"/></g></g>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">EYES ON YOU: 0</div>
+  </div>
+  <div id="logo">
+    <div id="quick">QUICK</div>
+    <div id="why">WH<svg width="76" height="84" viewBox="0 0 86 94" style="margin-bottom:2px"><g stroke="#d8d8d8" stroke-width="17" stroke-linecap="round" fill="none"><path d="M10 9 L43 50 L76 9 M43 50 V86"/></g><circle cx="43" cy="22" r="12" fill="#d8d8d8"/></svg></div>
+  </div>
+  <div id="vig"></div>
+</div>
+</body>
+</html>
