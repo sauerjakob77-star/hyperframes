@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+@font-face{font-family:SM;src:url(spacemono-700.woff2);font-weight:700}
+@font-face{font-family:AB;src:url(archivo.woff2)}
+@font-face{font-family:IN;src:url(inter-900.woff2);font-weight:900}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#09090a;font-family:SM,monospace;color:#fff}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:38px 38px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.lbl{position:absolute;left:0;right:0;text-align:center;font-size:30px;letter-spacing:.32em;color:#9a9a9a}
+.dash{position:absolute;left:510px;width:60px;height:4px;background:#f4c95d;border-radius:2px}
+.h{position:absolute;left:0;right:0;text-align:center;font-size:76px;letter-spacing:.06em;line-height:1}
+.gold{color:#f4c95d;text-shadow:0 0 24px rgba(244,201,93,.5)}
+.panel{position:absolute;left:110px;width:860px;border-radius:26px;overflow:hidden;background:#111113;border:2px solid rgba(255,255,255,.12)}
+.beam{position:absolute;top:0;width:360px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.tag{position:absolute;font-size:28px;letter-spacing:.22em;color:#bdbdbd}
+.g{stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#logo{position:absolute;left:0;right:0;top:1062px;display:flex;flex-direction:column;align-items:center;opacity:.55}
+#quick{font-size:26px;letter-spacing:.55em;color:#bdbdbd;margin-left:.55em}
+#why{display:flex;align-items:flex-end;gap:4px;font-family:AB;font-size:92px;line-height:.9;color:#d8d8d8}
+.hud{position:absolute;font-size:24px;letter-spacing:.08em;color:#d6d6d6;border:2px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 14px;background:rgba(9,9,11,.6)}
+.hud b{color:#fff}
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="dots"></div>
+  <div class="lbl" style="top:262px">WHICH ONE ARE YOU?</div>
+  <div class="dash" style="top:312px"></div>
+  <div class="h" style="top:350px">YOU FELL.</div>
+  <div class="h gold" style="top:446px">RESPAWN.</div>
+
+  <div class="panel" style="top:580px;height:470px">
+    <div class="beam" style="left:420px"></div>
+    <div class="tag" style="left:34px;top:30px">STARTING OVER</div>
+    <div class="hud" style="right:30px;top:24px">LVL <b style="color:#ff4b4b">1</b></div>
+    <div style="position:absolute;left:50px;top:110px;width:380px;border:3px solid rgba(255,255,255,.85);border-radius:18px;background:#0b0b0d;padding:18px 0;text-align:center;box-shadow:0 0 22px rgba(255,255,255,.15)">
+      <div style="font-size:24px;letter-spacing:.12em;color:#fff">DELETE SAVE FILE?</div>
+      <div style="display:flex;gap:18px;justify-content:center;margin-top:16px;font-family:IN;font-weight:900;font-size:24px;letter-spacing:.14em">
+        <div style="background:#ff4b4b;color:#fff;border-radius:999px;padding:6px 22px;box-shadow:0 0 20px #ff4b4b">YES</div>
+        <div style="border:3px solid #555;color:#888;border-radius:999px;padding:4px 20px">NO</div></div></div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <g style="filter:drop-shadow(0 0 8px rgba(255,120,120,.9))">
+        <g class="g" stroke-width="12" stroke="#ffb3b3">
+          <polyline opacity=".72" points="600,320 584,370 578,418 596,418"/>
+          <polyline points="600,320 618,370 624,418 642,418"/>
+          <line x1="600" y1="320" x2="640" y2="200"/>
+          <polyline points="638,206 650,262 628,306"/><polyline opacity=".72" points="638,206 664,260 680,300"/>
+        </g>
+        <circle cx="654" cy="160" r="31" fill="#ff8a8a"/>
+      </g>
+      <text x="560" y="120" text-anchor="middle" font-family="IN" font-weight="900" font-size="40" fill="#ff6b6b" style="filter:drop-shadow(0 0 10px rgba(255,75,75,.8))">“I RUINED IT.”</text>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">"I'LL START OVER ON MONDAY."</div>
+  </div>
+
+  <div class="panel" style="top:1210px;height:470px">
+    <div class="beam" style="left:250px;background:linear-gradient(180deg,rgba(244,201,93,.22),rgba(244,201,93,0) 85%)"></div>
+    <div class="tag gold" style="right:34px;top:30px">RESPAWNING</div>
+    <div class="hud" style="left:30px;top:24px">ATTEMPT <b>05</b></div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H560 M680 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <path class="g" stroke-width="4" d="M560 420 V470 M680 420 V470" opacity=".7"/>
+      <g style="filter:drop-shadow(0 0 7px rgba(255,255,255,.8))"><line class="g" stroke-width="7" x1="250" y1="420" x2="250" y2="200"/><path d="M254 204 L350 234 L254 264Z" fill="#f4c95d" style="filter:drop-shadow(0 0 12px #f4c95d)"/></g>
+      <text x="300" y="186" text-anchor="middle" font-family="IN" font-weight="900" font-size="24" letter-spacing="3" fill="#f4c95d">CHECKPOINT</text>
+      <g style="filter:drop-shadow(0 0 8px rgba(244,201,93,1)) drop-shadow(0 0 26px rgba(244,201,93,.6))">
+        <g class="g" stroke-width="12" stroke="#ffe7a8">
+          <polyline opacity=".75" points="430,312 404,366 396,418 414,418"/>
+          <polyline points="430,312 456,366 464,418 482,418"/>
+          <line x1="430" y1="312" x2="430" y2="180"/>
+          <polyline points="430,186 382,128 360,70"/><polyline points="430,186 478,128 500,70"/>
+        </g>
+        <circle cx="430" cy="130" r="31" fill="#ffe7a8"/>
+      </g>
+      <text x="530" y="110" font-family="IN" font-weight="900" font-size="64" fill="#f4c95d" style="filter:drop-shadow(0 0 12px rgba(244,201,93,.9))">↻</text>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">SAME LEVEL. NEW ATTEMPT.</div>
+  </div>
+  <div id="logo">
+    <div id="quick">QUICK</div>
+    <div id="why">WH<svg width="76" height="84" viewBox="0 0 86 94" style="margin-bottom:2px"><g stroke="#d8d8d8" stroke-width="17" stroke-linecap="round" fill="none"><path d="M10 9 L43 50 L76 9 M43 50 V86"/></g><circle cx="43" cy="22" r="12" fill="#d8d8d8"/></svg></div>
+  </div>
+  <div id="vig"></div>
+</div>
+</body>
+</html>
