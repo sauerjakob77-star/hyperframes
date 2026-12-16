@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Time speeds up</title>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; background: #060607; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #060607; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="56.6" data-width="1080" data-height="1920">
+      <div id="backdrop" data-composition-id="backdrop" data-composition-src="compositions/backdrop.html" class="clip"
+        data-start="0" data-duration="56.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" class="clip"
+        data-start="0.0" data-duration="5.77" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" class="clip"
+        data-start="5.07" data-duration="5.14" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" class="clip"
+        data-start="9.51" data-duration="5.52" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:4"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" class="clip"
+        data-start="14.33" data-duration="5.42" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" class="clip"
+        data-start="19.05" data-duration="6.24" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:6"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" class="clip"
+        data-start="24.59" data-duration="11.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:7"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" class="clip"
+        data-start="35.09" data-duration="6.08" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:8"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" class="clip"
+        data-start="40.47" data-duration="5.3" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:9"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" class="clip"
+        data-start="45.07" data-duration="4.86" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:10"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" class="clip"
+        data-start="49.23" data-duration="7.37" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:11"></div>
+      <div id="hero" data-composition-id="hero" data-composition-src="compositions/hero.html" class="clip"
+        data-start="0" data-duration="56.6" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:40"></div>
+      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-duration="55.07" data-track-index="4" data-volume="1"></audio>
+      <audio id="bed" class="clip" src="assets/bed.wav" data-start="0" data-duration="56.6" data-track-index="5" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

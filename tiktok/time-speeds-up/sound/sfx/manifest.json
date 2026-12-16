@@ -1,0 +1,118 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "spill",
+   "file": "spill.wav",
+   "files": [
+    "spill.wav"
+   ],
+   "sound": "splash/plunge",
+   "dur_s": 0.672,
+   "lufs_max": -17.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "cafe",
+   "file": "cafe.wav",
+   "files": [
+    "cafe.wav"
+   ],
+   "sound": "cafe/busy",
+   "dur_s": 16.0,
+   "lufs_max": -30.0,
+   "loop": true,
+   "ok": true
+  },
+  {
+   "name": "shutter",
+   "file": "shutter.wav",
+   "files": [
+    "shutter.wav"
+   ],
+   "sound": "success/shutter",
+   "dur_s": 0.36,
+   "lufs_max": -15.2,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "pan_1",
+   "file": "pan_1.wav",
+   "files": [
+    "pan_1.wav"
+   ],
+   "sound": "whoosh/soft",
+   "dur_s": 0.39,
+   "lufs_max": -16.8,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "pan_2",
+   "file": "pan_2.wav",
+   "files": [
+    "pan_2.wav"
+   ],
+   "sound": "whoosh/soft",
+   "dur_s": 0.375,
+   "lufs_max": -19.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 3,
+    "recording": "recording 2 of 3"
+   }
+  },
+  {
+   "name": "pan_3",
+   "file": "pan_3.wav",
+   "files": [
+    "pan_3.wav"
+   ],
+   "sound": "whoosh/soft",
+   "dur_s": 0.413,
+   "lufs_max": -16.4,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 3,
+    "recording": "recording 3 of 3"
+   }
+  },
+  {
+   "name": "clock",
+   "file": "clock.wav",
+   "files": [
+    "clock.wav"
+   ],
+   "sound": "clock/mechanical",
+   "dur_s": 0.712,
+   "lufs_max": -16.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  }
+ ]
+}
