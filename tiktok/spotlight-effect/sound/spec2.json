@@ -1,0 +1,7 @@
+{"sounds":[
+{"name":"spill","want":"water splashing out of a glass onto a shirt"},
+{"name":"cafe","want":"a cafe ambience, 16 seconds"},
+{"name":"shutter","want":"a camera shutter","sound":"success/shutter"},
+{"name":"pan","want":"a soft short whoosh","sound":"whoosh/soft","n":3},
+{"name":"clock","want":"a clock ticking fast, 1 second"}
+]}
