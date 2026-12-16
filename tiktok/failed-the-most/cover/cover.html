@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+@font-face{font-family:SM;src:url(spacemono-700.woff2);font-weight:700}
+@font-face{font-family:AB;src:url(archivo.woff2)}
+@font-face{font-family:IN;src:url(inter-900.woff2);font-weight:900}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#09090a;font-family:SM,monospace;color:#fff}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:38px 38px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.lbl{position:absolute;left:0;right:0;text-align:center;font-size:30px;letter-spacing:.32em;color:#9a9a9a}
+.dash{position:absolute;left:510px;width:60px;height:4px;background:#f4c95d;border-radius:2px}
+.h{position:absolute;left:0;right:0;text-align:center;font-size:76px;letter-spacing:.06em;line-height:1}
+.gold{color:#f4c95d;text-shadow:0 0 24px rgba(244,201,93,.5)}
+.panel{position:absolute;left:110px;width:860px;border-radius:26px;overflow:hidden;background:#111113;border:2px solid rgba(255,255,255,.12)}
+.beam{position:absolute;top:0;width:360px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.tag{position:absolute;font-size:28px;letter-spacing:.22em;color:#bdbdbd}
+.g{stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#logo{position:absolute;left:0;right:0;top:1062px;display:flex;flex-direction:column;align-items:center;opacity:.55}
+#quick{font-size:26px;letter-spacing:.55em;color:#bdbdbd;margin-left:.55em}
+#why{display:flex;align-items:flex-end;gap:4px;font-family:AB;font-size:92px;line-height:.9;color:#d8d8d8}
+.hud{position:absolute;font-size:24px;letter-spacing:.08em;color:#d6d6d6;border:2px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 14px;background:rgba(9,9,11,.6)}
+.hud b{color:#fff}
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="dots"></div>
+  <div class="lbl" style="top:262px">WHICH ONE ARE YOU?</div>
+  <div class="dash" style="top:312px"></div>
+  <div class="h" style="top:350px">THEY LAUGHED.</div>
+  <div class="h gold" style="top:446px">HE KEPT GOING.</div>
+
+  <div class="panel" style="top:580px;height:470px">
+    <div class="tag" style="left:34px;top:30px">FAILED ONCE</div>
+    <div style="position:absolute;right:34px;top:24px;font-family:IN;font-weight:900;font-size:30px;letter-spacing:.14em;background:#ff4b4b;color:#fff;border-radius:999px;padding:6px 22px;box-shadow:0 0 20px #ff4b4b">STOPPED</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <g opacity="0.5"><circle cx="170" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M170 348.7 C134.4 348.7 130.4 406.8 122.5 420 H217.5 C209.6 406.8 205.6 348.7 170 348.7Z"/></g><g opacity="0.5"><circle cx="330" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M330 348.7 C294.4 348.7 290.4 406.8 282.5 420 H377.5 C369.6 406.8 365.6 348.7 330 348.7Z"/></g><g opacity="0.5"><circle cx="530" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M530 348.7 C494.4 348.7 490.4 406.8 482.5 420 H577.5 C569.6 406.8 565.6 348.7 530 348.7Z"/></g><g opacity="0.5"><circle cx="690" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M690 348.7 C654.4 348.7 650.4 406.8 642.5 420 H737.5 C729.6 406.8 725.6 348.7 690 348.7Z"/></g>
+      <g><rect x="126" y="240" width="88" height="48" rx="14" fill="#1b1b20" stroke="#fff" stroke-width="4"/><text x="170" y="274" text-anchor="middle" font-family="IN" font-weight="900" font-size="26" fill="#fff">HA</text></g><g><rect x="286" y="240" width="88" height="48" rx="14" fill="#1b1b20" stroke="#fff" stroke-width="4"/><text x="330" y="274" text-anchor="middle" font-family="IN" font-weight="900" font-size="26" fill="#fff">HA</text></g><g><rect x="486" y="240" width="88" height="48" rx="14" fill="#1b1b20" stroke="#fff" stroke-width="4"/><text x="530" y="274" text-anchor="middle" font-family="IN" font-weight="900" font-size="26" fill="#fff">HA</text></g><g><rect x="646" y="240" width="88" height="48" rx="14" fill="#1b1b20" stroke="#fff" stroke-width="4"/><text x="690" y="274" text-anchor="middle" font-family="IN" font-weight="900" font-size="26" fill="#fff">HA</text></g>
+      <text x="430" y="200" text-anchor="middle" font-family="IN" font-weight="900" font-size="96" fill="#fff" opacity=".85">1</text>
+      <text x="430" y="92" text-anchor="middle" font-family="SM" font-weight="700" font-size="24" letter-spacing="6" fill="#9a9a9a">FAILS</text>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">"TOLD YOU IT WOULDN'T WORK."</div>
+  </div>
+
+  <div class="panel" style="top:1210px;height:470px">
+    <div class="beam" style="left:250px;background:linear-gradient(180deg,rgba(244,201,93,.22),rgba(244,201,93,0) 85%)"></div>
+    <div class="tag gold" style="right:34px;top:30px">FAILED 50 TIMES</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <path d="M66 116 L94 144 M94 116 L66 144" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M116 166 L144 194 M144 166 L116 194" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M56 226 L84 254 M84 226 L56 254" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M136 266 L164 294 M164 266 L136 294" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M86 316 L114 344 M114 316 L86 344" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M176 106 L204 134 M204 106 L176 134" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/><path d="M186 216 L214 244 M214 216 L186 244" stroke="#ff4b4b" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+      <g style="filter:drop-shadow(0 0 8px rgba(244,201,93,1)) drop-shadow(0 0 26px rgba(244,201,93,.6))">
+        <g class="g" stroke-width="12" stroke="#ffe7a8">
+          <polyline opacity=".75" points="430,300 392,356 360,410 376,418"/>
+          <polyline points="430,300 462,360 494,412 512,418"/>
+          <line x1="430" y1="300" x2="446" y2="176"/>
+          <polyline points="444,190 404,236 384,276"/><polyline opacity=".75" points="444,190 486,232 518,214"/>
+        </g>
+        <circle cx="450" cy="134" r="31" fill="#ffe7a8"/>
+      </g>
+      <g transform="translate(660 210)"><rect x="-120" y="-80" width="240" height="160" rx="20" fill="#0b0b0d" stroke="#f4c95d" stroke-width="4" style="filter:drop-shadow(0 0 14px rgba(244,201,93,.6))"/>
+        <text x="0" y="-36" text-anchor="middle" font-family="SM" font-weight="700" font-size="22" letter-spacing="5" fill="#f4c95d">FAILS</text>
+        <text x="0" y="48" text-anchor="middle" font-family="IN" font-weight="900" font-size="88" fill="#f4c95d" style="filter:drop-shadow(0 0 12px rgba(244,201,93,.9))">50</text></g>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">STILL GOING.</div>
+  </div>
+  <div id="logo">
+    <div id="quick">QUICK</div>
+    <div id="why">WH<svg width="76" height="84" viewBox="0 0 86 94" style="margin-bottom:2px"><g stroke="#d8d8d8" stroke-width="17" stroke-linecap="round" fill="none"><path d="M10 9 L43 50 L76 9 M43 50 V86"/></g><circle cx="43" cy="22" r="12" fill="#d8d8d8"/></svg></div>
+  </div>
+  <div id="vig"></div>
+</div>
+</body>
+</html>
