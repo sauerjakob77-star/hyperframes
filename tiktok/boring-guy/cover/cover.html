@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+@font-face{font-family:SM;src:url(spacemono-700.woff2);font-weight:700}
+@font-face{font-family:AB;src:url(archivo.woff2)}
+@font-face{font-family:IN;src:url(inter-900.woff2);font-weight:900}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#09090a;font-family:SM,monospace;color:#fff}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:38px 38px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.lbl{position:absolute;left:0;right:0;text-align:center;font-size:30px;letter-spacing:.32em;color:#9a9a9a}
+.dash{position:absolute;left:510px;width:60px;height:4px;background:#f4c95d;border-radius:2px}
+.h{position:absolute;left:0;right:0;text-align:center;font-size:76px;letter-spacing:.06em;line-height:1}
+.gold{color:#f4c95d;text-shadow:0 0 24px rgba(244,201,93,.5)}
+.panel{position:absolute;left:110px;width:860px;border-radius:26px;overflow:hidden;background:#111113;border:2px solid rgba(255,255,255,.12)}
+.beam{position:absolute;top:0;width:360px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.tag{position:absolute;font-size:28px;letter-spacing:.22em;color:#bdbdbd}
+.g{stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#logo{position:absolute;left:0;right:0;top:1062px;display:flex;flex-direction:column;align-items:center;opacity:.55}
+#quick{font-size:26px;letter-spacing:.55em;color:#bdbdbd;margin-left:.55em}
+#why{display:flex;align-items:flex-end;gap:4px;font-family:AB;font-size:92px;line-height:.9;color:#d8d8d8}
+.hud{position:absolute;font-size:24px;letter-spacing:.08em;color:#d6d6d6;border:2px solid rgba(255,255,255,.35);border-radius:10px;padding:6px 14px;background:rgba(9,9,11,.6)}
+.hud b{color:#fff}
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="dots"></div>
+  <div class="lbl" style="top:262px">THE MOST BORING GUY YOU KNOW</div>
+  <div class="dash" style="top:312px"></div>
+  <div class="h" style="top:350px">THEY LOOK RICH.</div>
+  <div class="h gold" style="top:446px">HE IS RICH.</div>
+
+  <div class="panel" style="top:580px;height:470px">
+    <div class="tag" style="left:34px;top:30px">EVERYONE ELSE</div>
+    <div style="position:absolute;right:34px;top:24px;font-family:IN;font-weight:900;font-size:30px;letter-spacing:.06em;background:#ff4b4b;color:#fff;border-radius:999px;padding:6px 22px;box-shadow:0 0 20px #ff4b4b">-$489 / MO</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <g opacity="0.85"><circle cx="140" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M140 348.7 C104.4 348.7 100.4 406.8 92.5 420 H187.5 C179.6 406.8 175.6 348.7 140 348.7Z"/></g><g opacity="0.85"><circle cx="300" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M300 348.7 C264.4 348.7 260.4 406.8 252.5 420 H347.5 C339.6 406.8 335.6 348.7 300 348.7Z"/></g><g opacity="0.85"><circle cx="560" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M560 348.7 C524.4 348.7 520.4 406.8 512.5 420 H607.5 C599.6 406.8 595.6 348.7 560 348.7Z"/></g><g opacity="0.85"><circle cx="720" cy="327.6" r="17.6" fill="#fff"/><path fill="#fff" d="M720 348.7 C684.4 348.7 680.4 406.8 672.5 420 H767.5 C759.6 406.8 755.6 348.7 720 348.7Z"/></g>
+      <g transform="translate(430 130)"><rect x="-180" y="-26" width="360" height="52" rx="26" fill="#f2f2f2"/><text x="-150" y="9" text-anchor="start" font-family="SM" font-weight="700" font-size="22" letter-spacing="3" fill="#0b0b0d">NEW CAR</text><text x="150" y="9" text-anchor="end" font-family="SM" font-weight="700" font-size="22" fill="#0b0b0d">342</text><path transform="translate(92 0) scale(.9)" d="M0 8 C-14 -2 -14 -12 -7 -12 C-3 -12 0 -9 0 -6 C0 -9 3 -12 7 -12 C14 -12 14 -2 0 8Z" fill="#ff4b4b"/></g><g transform="translate(430 200)"><rect x="-180" y="-26" width="360" height="52" rx="26" fill="#f2f2f2"/><text x="-150" y="9" text-anchor="start" font-family="SM" font-weight="700" font-size="22" letter-spacing="3" fill="#0b0b0d">NEW PHONE</text><text x="150" y="9" text-anchor="end" font-family="SM" font-weight="700" font-size="22" fill="#0b0b0d">128</text><path transform="translate(92 0) scale(.9)" d="M0 8 C-14 -2 -14 -12 -7 -12 C-3 -12 0 -9 0 -6 C0 -9 3 -12 7 -12 C14 -12 14 -2 0 8Z" fill="#ff4b4b"/></g>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">PAYMENTS. LIKES. NO SAVINGS.</div>
+  </div>
+
+  <div class="panel" style="top:1210px;height:470px">
+    <div class="beam" style="left:150px;background:linear-gradient(180deg,rgba(244,201,93,.22),rgba(244,201,93,0) 85%)"></div>
+    <div class="tag" style="left:34px;top:30px;color:#f4c95d">HIM</div><div class="tag" style="right:34px;top:30px;color:#f4c95d">SAME CAR. 10 YEARS.</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <g opacity="1"><rect x="102" y="352" width="15" height="68" fill="#555"/><path d="M110 270 L149 338 H71Z M110 300 L158 368 H62Z" fill="#555"/></g><g opacity="1"><rect x="190" y="334" width="19" height="86" fill="#555"/><path d="M200 230 L249 316 H151Z M200 268 L261 354 H139Z" fill="#555"/></g>
+      <g style="filter:drop-shadow(0 0 14px rgba(244,201,93,.9))"><g opacity="1"><rect x="704" y="272" width="33" height="148" fill="#f4c95d"/><path d="M720 90 L806 238 H634Z M720 156 L826 304 H614Z" fill="#f4c95d"/></g></g>
+      <g style="filter:drop-shadow(0 0 8px rgba(244,201,93,1)) drop-shadow(0 0 26px rgba(244,201,93,.6))">
+        <g class="g" stroke-width="12" stroke="#ffe7a8">
+          <polyline points="330,300 312,360 300,418"/><polyline points="330,300 352,360 366,418"/>
+          <line x1="330" y1="300" x2="334" y2="184"/>
+          <polyline points="334,196 306,240 322,282"/><polyline points="334,196 362,240 346,282"/>
+        </g><circle cx="336" cy="146" r="31" fill="#ffe7a8"/></g>
+      <g transform="translate(560 150)"><rect x="-140" y="-62" width="280" height="124" rx="18" fill="#0b0b0d" stroke="#f4c95d" stroke-width="4" style="filter:drop-shadow(0 0 14px rgba(244,201,93,.6))"/>
+        <text x="0" y="-22" text-anchor="middle" font-family="SM" font-weight="700" font-size="20" letter-spacing="4" fill="#f4c95d">INTEREST</text>
+        <text x="0" y="36" text-anchor="middle" font-family="IN" font-weight="900" font-size="50" fill="#f4c95d">+$1,240</text></g>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">0 POSTS. NOBODY NOTICED.</div>
+  </div>
+  <div id="logo">
+    <div id="quick">QUICK</div>
+    <div id="why">WH<svg width="76" height="84" viewBox="0 0 86 94" style="margin-bottom:2px"><g stroke="#d8d8d8" stroke-width="17" stroke-linecap="round" fill="none"><path d="M10 9 L43 50 L76 9 M43 50 V86"/></g><circle cx="43" cy="22" r="12" fill="#d8d8d8"/></svg></div>
+  </div>
+  <div id="vig"></div>
+</div>
+</body>
+</html>
