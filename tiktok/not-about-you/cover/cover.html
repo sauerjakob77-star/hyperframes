@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+@font-face{font-family:SM;src:url(spacemono-700.woff2);font-weight:700}
+@font-face{font-family:AB;src:url(archivo.woff2)}
+@font-face{font-family:IN;src:url(inter-900.woff2);font-weight:900}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#09090a;font-family:SM,monospace;color:#fff}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:38px 38px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.lbl{position:absolute;left:0;right:0;text-align:center;font-size:30px;letter-spacing:.32em;color:#9a9a9a}
+.dash{position:absolute;left:510px;width:60px;height:4px;background:#f4c95d;border-radius:2px}
+.h{position:absolute;left:0;right:0;text-align:center;font-size:76px;letter-spacing:.06em;line-height:1}
+.gold{color:#f4c95d;text-shadow:0 0 24px rgba(244,201,93,.5)}
+.panel{position:absolute;left:110px;width:860px;border-radius:26px;overflow:hidden;background:#111113;border:2px solid rgba(255,255,255,.12)}
+.beam{position:absolute;top:0;width:360px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.tag{position:absolute;font-size:28px;letter-spacing:.22em;color:#bdbdbd}
+.g{stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#logo{position:absolute;left:0;right:0;top:1062px;display:flex;flex-direction:column;align-items:center;opacity:.55}
+#quick{font-size:26px;letter-spacing:.55em;color:#bdbdbd;margin-left:.55em}
+#why{display:flex;align-items:flex-end;gap:4px;font-family:AB;font-size:92px;line-height:.9;color:#d8d8d8}
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="dots"></div>
+  <div class="lbl" style="top:262px">WHICH ONE ARE YOU?</div>
+  <div class="dash" style="top:312px"></div>
+  <div class="h" style="top:350px">THEY SPILLED.</div>
+  <div class="h gold" style="top:446px">IT'S NOT YOU.</div>
+  <div class="panel" style="top:580px;height:470px">
+    <div class="beam" style="left:300px"></div>
+    <div class="tag" style="left:34px;top:30px">TAKING IT PERSONALLY</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <g style="filter:drop-shadow(0 0 8px rgba(255,255,255,.6))"><circle cx="170" cy="226.8" r="36.800000000000004" fill="#fff"/><path fill="#fff" d="M170 270.96000000000004 C95.48 270.96000000000004 87.2 392.4 70.64 420 H269.36 C252.8 392.4 244.51999999999998 270.96000000000004 170 270.96000000000004Z"/></g>
+      <g transform="rotate(-24 330 300)" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.8))"><path d="M308 262 H352 L346 330 H314Z" fill="#8a5a2b" stroke="#fff" stroke-width="5"/><path d="M302 262 H358" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g><circle cx="384" cy="244" r="7" fill="#a8703a"/><circle cx="410" cy="232" r="9" fill="#a8703a"/><circle cx="436" cy="238" r="6" fill="#a8703a"/>
+      <g style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))">
+        <path class="g" stroke-width="6" transform="translate(-40 -30)" d="M100 150 l40 -36 l14 30 l40 -44 l14 36 l44 -30 l2 40 l46 -6 l-26 36 l34 26 l-46 8 l14 40 l-44 -18 l-16 40 l-26 -36 l-40 24 l4 -42 l-46 -8 l34 -26z"/>
+        <text x="172" y="144" text-anchor="middle" font-family="IN" font-weight="900" font-size="46" fill="#fff">#@!</text>
+        <g class="g" stroke-width="12">
+          <polyline opacity=".72" points="480,316 452,366 444,418 462,418"/>
+          <polyline points="480,316 508,366 516,418 534,418"/>
+          <line x1="480" y1="316" x2="486" y2="186"/>
+          <polyline points="486,192 440,150 470,104"/><polyline opacity=".72" points="486,192 536,148 510,104"/>
+        </g>
+        <circle cx="490" cy="132" r="31" fill="#fff"/>
+        <ellipse cx="500" cy="248" rx="24" ry="32" fill="#8a5a2b"/>
+        <circle cx="575" cy="70" r="10" fill="#fff"/><circle cx="610" cy="40" r="15" fill="#fff"/>
+      </g>
+      <text x="690" y="60" text-anchor="middle" font-family="IN" font-weight="900" font-size="40" fill="#fff" opacity=".9">×27</text>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">"WHAT DID I DO WRONG?"</div>
+  </div>
+  <div class="panel" style="top:1210px;height:470px">
+    <div class="beam" style="left:250px;background:linear-gradient(180deg,rgba(244,201,93,.22),rgba(244,201,93,0) 85%)"></div>
+    <div class="tag gold" style="right:34px;top:30px">LETTING IT GO</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <g style="filter:drop-shadow(0 0 8px rgba(255,255,255,.6))"><circle cx="730" cy="226.8" r="36.800000000000004" fill="#fff"/><path fill="#fff" d="M730 270.96000000000004 C655.48 270.96000000000004 647.2 392.4 630.64 420 H829.36 C812.8 392.4 804.52 270.96000000000004 730 270.96000000000004Z"/></g><g><path d="M677.5 135.0 a21.0 21.0 0 0 1 12.0 -37.5 a28.5 28.5 0 0 1 49.5 -12.0 a24.0 24.0 0 0 1 42.0 19.5 a18.0 18.0 0 0 1 -4.5 30.0z" fill="#2a2a30" stroke="#fff" stroke-width="5" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.7))"/><path d="M733.0 138.0 l-13.5 25.5 h12.0 l-7.5 22.5 l22.5 -31.5 h-12.0 l7.5 -16.5z" fill="#f4c95d"/></g>
+      <g transform="translate(600 370) rotate(14)" style="filter:drop-shadow(0 0 8px rgba(255,255,255,.9))"><rect x="-95" y="-50" width="190" height="100" rx="10" fill="#1b1b20" stroke="#fff" stroke-width="6"/>
+        <text x="0" y="10" text-anchor="middle" font-family="IN" font-weight="900" font-size="28" letter-spacing="2" fill="#fff">NOT YOURS</text></g>
+      <g style="filter:drop-shadow(0 0 8px rgba(244,201,93,1)) drop-shadow(0 0 26px rgba(244,201,93,.6))">
+        <g class="g" stroke-width="12" stroke="#ffe7a8">
+          <polyline opacity=".75" points="430,312 404,366 396,418 414,418"/>
+          <polyline points="430,312 456,366 464,418 482,418"/>
+          <line x1="430" y1="312" x2="430" y2="180"/>
+          <polyline points="430,186 382,128 360,70"/><polyline points="430,186 478,128 500,70"/>
+        </g>
+        <circle cx="430" cy="130" r="31" fill="#ffe7a8"/>
+      </g>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">WEIGHT YOU CARRY: 0 KG</div>
+  </div>
+  <div id="logo">
+    <div id="quick">QUICK</div>
+    <div id="why">WH<svg width="76" height="84" viewBox="0 0 86 94" style="margin-bottom:2px"><g stroke="#d8d8d8" stroke-width="17" stroke-linecap="round" fill="none"><path d="M10 9 L43 50 L76 9 M43 50 V86"/></g><circle cx="43" cy="22" r="12" fill="#d8d8d8"/></svg></div>
+  </div>
+  <div id="vig"></div>
+</div>
+</body>
+</html>
