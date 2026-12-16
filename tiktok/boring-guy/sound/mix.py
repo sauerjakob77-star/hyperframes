@@ -28,7 +28,7 @@ BEAT = 0.513         # the track's beat (117 bpm)
 
 # arrangement: (time, gain dB, muffle 0..1). Linear between keys.
 ARR = [
-    (0.0, -7, 1.0), (2.7, -7, 1.0), (2.85, -40, 1.0), (3.18, -40, 1.0), (3.22, 1, 0.0),
+    (0.0, 0, 1.0), (2.7, 0, 1.0), (2.85, -40, 1.0), (3.18, -40, 1.0), (3.22, 1, 0.0),
     (4.4, 0, 0.0), (5.0, -2, 0.85), (9.3, -2, 0.85), (10.1, 0, 0.0),
     (13.7, 0, 0.0), (13.85, -40, 0.0), (14.22, -40, 0.0), (14.26, 0, 0.0),
     (18.4, 0, 0.0), (18.8, -15, 0.9), (21.45, -15, 0.9), (21.6, 0, 0.0),
@@ -77,9 +77,11 @@ duck = np.interp(np.arange(N), np.arange(len(g)) * hop, 10 ** (-DUCK_DB * g / 20
 mus *= duck[:, None]
 
 # ---------------- effects: few, and on the turns
-CUES = [(t, "sub", -3) for t in HEARTS] + [(t + 0.2, "thud", -10) for t in HEARTS] + [
+HOOK = [t for t in HEARTS if t < 3]          # the hook's heartbeats are pushed hardest (user: louder drum/bass at the start)
+CUES = [(t, "sub", 7 if t in HOOK else -3) for t in HEARTS] + [(t + 0.2, "thud", 1 if t in HOOK else -10) for t in HEARTS] + [
+    (t, "bassdrum", -1) for t in HOOK] + [
     (0.35, "tick_2", -8),                                                    # MOST BORING
-    (3.22, "bassdrum", 0), (3.22, "boom", -4), (3.26, "sparkle", -8),       # RICHEST: the beat drops in
+    (3.22, "bassdrum", 8), (3.22, "boom", 3), (3.22, "sub", 6), (3.26, "sparkle", -8),       # RICHEST: the beat drops in
 ] + [(4.4 + k * BEAT * 2, f"tick_{1 + k % 3}", -12) for k in range(5)] + [  # the years crawl by
     (9.4, "swellair", -10),                                                  # the filter opens
     (11.0, "pop2_1", -6), (11.8, "pop2_2", -6), (12.64, "pop2_1", -6), (11.15, "sparkle", -14), (11.95, "sparkle", -14),
