@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+@font-face{font-family:SM;src:url(spacemono-700.woff2);font-weight:700}
+@font-face{font-family:AB;src:url(archivo.woff2)}
+@font-face{font-family:IN;src:url(inter-900.woff2);font-weight:900}
+html,body{margin:0}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#09090a;font-family:SM,monospace;color:#fff}
+#dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.6px,transparent 1.8px);background-size:38px 38px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.7) 100%)}
+.lbl{position:absolute;left:0;right:0;text-align:center;font-size:30px;letter-spacing:.32em;color:#9a9a9a}
+.dash{position:absolute;left:510px;width:60px;height:4px;background:#f4c95d;border-radius:2px}
+.h{position:absolute;left:0;right:0;text-align:center;font-size:76px;letter-spacing:.06em;line-height:1}
+.gold{color:#f4c95d;text-shadow:0 0 24px rgba(244,201,93,.5)}
+.panel{position:absolute;left:110px;width:860px;border-radius:26px;overflow:hidden;background:#111113;border:2px solid rgba(255,255,255,.12)}
+.beam{position:absolute;top:0;width:360px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.tag{position:absolute;font-size:28px;letter-spacing:.22em;color:#bdbdbd}
+.g{stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#logo{position:absolute;left:0;right:0;top:1062px;display:flex;flex-direction:column;align-items:center;opacity:.55}
+#quick{font-size:26px;letter-spacing:.55em;color:#bdbdbd;margin-left:.55em}
+#why{display:flex;align-items:flex-end;gap:4px;font-family:AB;font-size:92px;line-height:.9;color:#d8d8d8}
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="dots"></div>
+
+  <div class="lbl" style="top:262px">WHICH ONE ARE YOU?</div>
+  <div class="dash" style="top:312px"></div>
+  <div class="h" style="top:350px">ONE WAITED.</div>
+  <div class="h gold" style="top:446px">ONE STARTED.</div>
+
+  <!-- panel 1: waits for motivation inside the ego dome -->
+  <div class="panel" style="top:580px;height:470px">
+    <div class="beam" style="left:130px"></div>
+    <div class="tag" style="left:34px;top:30px">WAITING FOR MOTIVATION</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <g style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))">
+        <path class="g" stroke-width="5" d="M30 420 H830"/>
+        <path class="g" stroke-width="6" d="M110 420 A200 200 0 0 1 510 420"/>
+        <path d="M110 420 A200 200 0 0 1 510 420 Z" fill="rgba(255,255,255,.06)"/>
+        <!-- sitting figure, lazy lean back, waiting -->
+        <g class="g" stroke-width="12">
+          <polyline opacity=".72" points="270,404 340,384 392,412 410,412"/>
+          <polyline opacity=".72" points="250,290 220,350 206,404"/>
+          <line x1="270" y1="404" x2="250" y2="290"/>
+          <polyline points="270,404 362,402 450,410 466,410"/>
+          <polyline points="250,290 298,346 352,350"/>
+        </g>
+        <circle cx="252" cy="246" r="31" fill="#fff"/>
+        <!-- hourglass -->
+        <g class="g" stroke-width="7" transform="translate(640 230)">
+          <path d="M0 0 H100 M0 170 H100 M12 2 C12 70 88 70 88 85 C88 100 12 110 12 168 M88 2 C88 70 12 70 12 85 C12 100 88 110 88 168"/>
+        </g>
+        <path d="M660 262 H720 L690 300 Z" fill="#fff" opacity=".85"/>
+        <path d="M656 394 H724 L690 360 Z" fill="#fff" opacity=".85"/>
+      </g>
+      <text x="310" y="198" text-anchor="middle" font-family="IN" font-weight="900" font-size="30" letter-spacing="6" fill="#fff" opacity=".9">EGO</text>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">DAY 47: STILL "NOT IN THE MOOD"</div>
+  </div>
+
+  <!-- panel 2: started messy, momentum curve, glowing gold -->
+  <div class="panel" style="top:1210px;height:470px">
+    <div class="beam" style="left:470px;background:linear-gradient(180deg,rgba(244,201,93,.22),rgba(244,201,93,0) 85%)"></div>
+    <div class="tag gold" style="right:34px;top:30px">STARTED MESSY</div>
+    <svg width="860" height="470" viewBox="0 0 860 470" style="position:absolute;left:0;top:0">
+      <path class="g" stroke-width="5" d="M30 420 H830" style="filter:drop-shadow(0 0 7px rgba(255,255,255,.9))"/>
+      <path class="g" stroke-width="8" style="filter:drop-shadow(0 0 9px rgba(255,255,255,.9))"
+        d="M60 418 C 380 416 560 400 650 330 C 720 275 760 190 790 95"/>
+      <circle cx="790" cy="95" r="15" fill="#fff" style="filter:drop-shadow(0 0 16px #fff)"/>
+      <!-- running figure -->
+      <g style="filter:drop-shadow(0 0 8px rgba(244,201,93,1)) drop-shadow(0 0 26px rgba(244,201,93,.6))">
+        <g class="g" stroke-width="12" stroke="#ffe7a8">
+          <polyline opacity=".75" points="470,330 418,372 366,348 352,358"/>
+          <polyline opacity=".75" points="500,212 456,262 430,226"/>
+          <line x1="470" y1="330" x2="500" y2="212"/>
+          <polyline points="470,330 536,364 524,420 544,420"/>
+          <polyline points="500,212 552,252 588,214"/>
+        </g>
+        <circle cx="512" cy="170" r="31" fill="#ffe7a8"/>
+      </g>
+      <!-- messy first footprint -->
+      <path fill="#fff" opacity=".85" d="M300 418 c-10 -14 6 -18 14 -10 c2 -16 18 -12 16 2 c14 -8 22 6 10 12 c14 4 6 16 -6 10 c0 12 -16 12 -16 0 c-12 6 -24 -4 -18 -14z"/>
+    </svg>
+    <div class="tag" style="left:34px;top:430px;font-size:24px;color:#8d8d8d">ACTION → MOMENTUM → DRIVE</div>
+  </div>
+
+  <div id="logo">
+    <div id="quick">QUICK</div>
+    <div id="why">WH<svg width="76" height="84" viewBox="0 0 86 94" style="margin-bottom:2px"><g stroke="#d8d8d8" stroke-width="17" stroke-linecap="round" fill="none"><path d="M10 9 L43 50 L76 9 M43 50 V86"/></g><circle cx="43" cy="22" r="12" fill="#d8d8d8"/></svg></div>
+  </div>
+  <div id="vig"></div>
+</div>
+</body>
+</html>
