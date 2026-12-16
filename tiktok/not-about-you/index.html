@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>It's not about you</title>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; background: #060607; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #060607; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="60.0" data-width="1080" data-height="1920">
+      <div id="backdrop" data-composition-id="backdrop" data-composition-src="compositions/backdrop.html" class="clip"
+        data-start="0" data-duration="60.0" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" class="clip"
+        data-start="0.0" data-duration="4.41" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" class="clip"
+        data-start="3.71" data-duration="6.36" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:3"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" class="clip"
+        data-start="9.37" data-duration="4.62" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:4"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" class="clip"
+        data-start="13.29" data-duration="6.1" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" class="clip"
+        data-start="18.69" data-duration="8.14" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:6"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" class="clip"
+        data-start="26.13" data-duration="11.22" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:7"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" class="clip"
+        data-start="36.65" data-duration="6.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:8"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" class="clip"
+        data-start="42.05" data-duration="6.08" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:9"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" class="clip"
+        data-start="47.43" data-duration="6.18" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:10"></div>
+      <div id="s11" data-composition-id="s11" data-composition-src="compositions/s11.html" class="clip"
+        data-start="52.91" data-duration="7.09" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:11"></div>
+      <div id="hero" data-composition-id="hero" data-composition-src="compositions/hero.html" class="clip"
+        data-start="0" data-duration="60.0" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:40"></div>
+      <audio id="vo" class="clip" src="assets/vo.mp3" data-start="0" data-duration="58.51" data-track-index="4" data-volume="1"></audio>
+      <audio id="bed" class="clip" src="assets/bed.wav" data-start="0" data-duration="60.0" data-track-index="5" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

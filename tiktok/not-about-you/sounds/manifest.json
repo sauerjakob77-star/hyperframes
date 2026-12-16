@@ -1,0 +1,62 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "steam",
+   "file": "steam.wav",
+   "files": [
+    "steam.wav"
+   ],
+   "sound": "steam_engine/chuff",
+   "dur_s": 3.693,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 2,
+    "recording": "recording 1 of 2"
+   }
+  },
+  {
+   "name": "shimmer",
+   "file": "shimmer.wav",
+   "files": [
+    "shimmer.wav"
+   ],
+   "sound": "magic/cast",
+   "dur_s": 1.703,
+   "lufs_max": -14.0,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "rumble",
+   "file": "rumble.wav",
+   "files": [
+    "rumble.wav"
+   ],
+   "sound": "thunder/distant",
+   "dur_s": 1.996,
+   "lufs_max": -15.9,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "zap",
+   "file": "zap.wav",
+   "files": [
+    "zap.wav"
+   ],
+   "sound": "laser/pulse",
+   "dur_s": 1.089,
+   "lufs_max": -14.9,
+   "loop": false,
+   "ok": true
+  }
+ ]
+}
