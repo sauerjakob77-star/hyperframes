@@ -26,7 +26,7 @@ BEAT = 0.513         # the track's beat (117 bpm)
 
 # arrangement: (time, gain dB, muffle 0..1). Linear between keys.
 ARR = [
-    (0.0, -3, 1.0), (2.8, -3, 1.0), (2.95, -40, 1.0), (3.24, -40, 1.0), (3.28, 1, 0.0),       # hook -> WIN drops in
+    (0.0, 0, 1.0), (2.8, 0, 1.0), (2.95, -40, 1.0), (3.24, -40, 1.0), (3.28, 1, 0.0),       # hook -> WIN drops in
     (9.6, 0, 0.0), (10.0, -16, 0.9), (10.95, -16, 0.9), (11.05, -40, 0.9), (11.2, -40, 0.9),  # nobody noticed -> stillness
     (11.24, 0, 0.0),                                                                          # 10 YEARS LATER
     (15.2, 0, 0.0), (15.32, -40, 0.0), (15.6, -40, 0.0), (15.64, 1, 0.0),                     # luck. ... BUT
@@ -78,11 +78,11 @@ mus *= duck[:, None]
 
 # ---------------- effects: few, and on the turns
 HOOK = [t for t in HEARTS if t < 3]          # the hook's heartbeats are pushed hardest (user: louder drum/bass at the start)
-CUES = [(t, "sub", 4 if t in HOOK else -3) for t in HEARTS] + [(t + 0.2, "thud", -2 if t in HOOK else -10) for t in HEARTS] + [
-    (t, "bassdrum", -4) for t in HOOK] + [
-    (0.12, "hit", 0),                                                       # FAILS card at frame 0
+CUES = [(t, "sub", 7 if t in HOOK else -3) for t in HEARTS] + [(t + 0.2, "thud", 1 if t in HOOK else -10) for t in HEARTS] + [
+    (t, "bassdrum", -1) for t in HOOK] + [
+    (0.12, "hit", 3),                                                       # FAILS card at frame 0
     (0.45, "tick_2", -10), (0.95, "tick_1", -10), (1.45, "tick_3", -10),
-    (3.28, "bassdrum", 5), (3.28, "boom", 0), (3.28, "sub", 3), (3.32, "sparkle", -8),       # WIN: the beat drops in
+    (3.28, "bassdrum", 8), (3.28, "boom", 3), (3.28, "sub", 6), (3.32, "sparkle", -8),       # WIN: the beat drops in
     (4.05, "pop_1", -6), (5.2, "error", -4), (5.45, "laugh", -6),           # business 1: everyone laughed
     (6.46, "pop_2", -6), (7.5, "error", -4), (7.55, "power_down", -8),      # business 2: dead in a month
     (8.62, "pop_3", -8),                                                     # business 3 ... nobody noticed (silence)
