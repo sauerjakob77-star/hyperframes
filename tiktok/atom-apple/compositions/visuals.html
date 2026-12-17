@@ -1,0 +1,310 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1140px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1110px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 32px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <radialGradient id="v-apple" cx="38%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#ff7a6a" />
+          <stop offset="1" stop-color="#b8231c" />
+        </radialGradient>
+        <radialGradient id="v-earth" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#5fb7ff" />
+          <stop offset="1" stop-color="#1b4f9c" />
+        </radialGradient>
+        <radialGradient id="v-cloud" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#35d0ff" stop-opacity="0.45" />
+          <stop offset="1" stop-color="#35d0ff" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="v-rbc" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#8e1a1a" />
+          <stop offset="0.55" stop-color="#c62a2a" />
+          <stop offset="1" stop-color="#e5463e" />
+        </radialGradient>
+        <g id="v-applesym">
+          <path d="M0 -70 C40 -100 100 -70 100 -10 C100 60 50 100 0 85 C-50 100 -100 60 -100 -10 C-100 -70 -40 -100 0 -70 Z" fill="url(#v-apple)" />
+          <path d="M0 -70 C4 -96 10 -110 18 -118" stroke="#5a3a1a" stroke-width="8" fill="none" stroke-linecap="round" />
+          <path d="M14 -100 C40 -128 70 -112 72 -100 C48 -88 26 -92 14 -100 Z" fill="#4caf50" />
+        </g>
+      </defs>
+    </svg>
+
+    <!-- B1 hook: an apple and a question -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 840)"><g id="v-apple0"><use href="#v-applesym" transform="scale(1.6)" /></g></g>
+      </svg>
+      <div id="v-q" class="center big" style="top: 1090px; font-size: 56px; opacity: 0">atom <span class="grey">=</span> <span class="red">?</span></div>
+    </div>
+
+    <!-- B2 zoom-in milestones -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 840)">
+          <!-- hair -->
+          <g id="v-m1" opacity="0">
+            <rect x="-600" y="-90" width="1200" height="180" fill="#5a3a22" />
+            <g class="v-scales"></g>
+            <rect x="-600" y="-90" width="1200" height="18" fill="#7a5436" opacity="0.6" />
+          </g>
+          <!-- red blood cell -->
+          <g id="v-m2" opacity="0">
+            <ellipse rx="230" ry="230" fill="url(#v-rbc)" />
+            <ellipse rx="230" ry="230" fill="none" stroke="#ff7066" stroke-width="10" />
+          </g>
+          <!-- virus -->
+          <g id="v-m3" opacity="0">
+            <g class="v-spikes"></g>
+            <circle r="170" fill="#7e57c2" />
+            <circle r="170" fill="none" stroke="#b39ddb" stroke-width="8" />
+            <circle cx="-50" cy="-50" r="40" fill="#9575cd" opacity="0.6" />
+          </g>
+          <!-- DNA -->
+          <g id="v-m4" opacity="0">
+            <g class="v-helix"></g>
+          </g>
+          <!-- atom -->
+          <g id="v-m5" opacity="0">
+            <circle r="260" fill="url(#v-cloud)" />
+            <ellipse rx="230" ry="80" fill="none" stroke="#35d0ff" stroke-width="5" />
+            <ellipse rx="230" ry="80" fill="none" stroke="#35d0ff" stroke-width="5" transform="rotate(60)" />
+            <ellipse rx="230" ry="80" fill="none" stroke="#35d0ff" stroke-width="5" transform="rotate(-60)" />
+            <circle r="26" fill="#ffd23f" />
+            <circle cx="230" cy="0" r="12" fill="#fff" />
+            <circle cx="-115" cy="-199" r="12" fill="#fff" />
+            <circle cx="-115" cy="199" r="12" fill="#fff" />
+          </g>
+        </g>
+      </svg>
+      <div class="hud" id="v-h1"><span class="mono grey" style="font-size: 34px">SIZE</span><span class="big cyan" style="float: right; font-size: 54px">≈ 0.07 mm</span></div>
+      <div class="hud" id="v-h2"><span class="mono grey" style="font-size: 34px">SIZE</span><span class="big cyan" style="float: right; font-size: 54px">≈ 7.5 µm</span></div>
+      <div class="hud" id="v-h3"><span class="mono grey" style="font-size: 34px">SIZE</span><span class="big cyan" style="float: right; font-size: 54px">≈ 100 nm</span></div>
+      <div class="hud" id="v-h4"><span class="mono grey" style="font-size: 34px">SIZE</span><span class="big cyan" style="float: right; font-size: 54px">≈ 2 nm</span></div>
+      <div class="hud" id="v-h5"><span class="mono grey" style="font-size: 34px">SIZE</span><span class="big yellow" style="float: right; font-size: 54px">≈ 0.1 nm</span></div>
+      <div class="cmp" id="v-c1">one human hair</div>
+      <div class="cmp" id="v-c2">red blood cell · ~10 across a hair</div>
+      <div class="cmp" id="v-c3">flu virus · 75× smaller</div>
+      <div class="cmp" id="v-c4">DNA double helix · 50× smaller</div>
+      <div class="cmp" id="v-c5"><span class="yellow">one atom</span> · 20× smaller</div>
+    </div>
+
+    <!-- B3 Feynman's trick: apple -> Earth -->
+    <div id="v-b3" class="beat">
+      <div class="center mono grey" style="top: 470px; font-size: 32px">Richard Feynman's trick</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 850)">
+          <circle id="v-earthbig" r="270" fill="url(#v-earth)" opacity="0" />
+          <g id="v-appleGrow"><use href="#v-applesym" /></g>
+        </g>
+      </svg>
+      <div id="v-eqE" class="center big" style="top: 1110px; font-size: 48px; opacity: 0">apple <span class="grey">→</span> <span class="cyan">Earth-sized</span></div>
+    </div>
+
+    <!-- B4 atoms the size of apples -->
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-atomgrid"></g>
+      </svg>
+      <div class="center big" style="top: 1030px; font-size: 48px">atom <span class="grey">≈</span> <span class="red">apple</span></div>
+      <div class="src">Feynman Lectures on Physics, Vol. I, ch. 1 · a rough, order-of-magnitude picture</div>
+    </div>
+
+    <!-- B5 an atom is mostly empty -->
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 800)">
+          <circle r="235" fill="url(#v-cloud)" />
+          <circle r="235" fill="none" stroke="#35d0ff" stroke-width="4" stroke-dasharray="14 12" />
+          <circle id="v-core" r="3" fill="#ffd23f" />
+          <circle id="v-coreRing" r="40" fill="none" stroke="#ffd23f" stroke-width="4" opacity="0" />
+        </g>
+      </svg>
+      <div id="v-empty" class="center big" style="top: 1060px; font-size: 52px; opacity: 0"><span class="grey">almost</span> <span class="cyan">empty</span></div>
+      <div id="v-core1e5" class="center mono" style="top: 1130px; font-size: 32px; opacity: 0"><span class="yellow">core</span> <span class="grey">≈ 100,000× smaller</span></div>
+    </div>
+
+    <!-- B6 ending -->
+    <div id="v-b6" class="beat">
+      <div class="center big" style="top: 700px; font-size: 80px; line-height: 1.2">mostly<br /><span class="cyan">nothing</span></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":52.669,"lines":[{"id":"l01","start":0.25,"end":4.492,"words":[{"w":"How","s":0.25,"e":0.476},{"w":"small","s":0.476,"e":0.749},{"w":"is","s":0.749,"e":0.952},{"w":"an","s":0.952,"e":1.155},{"w":"atom?","s":1.155,"e":1.7},{"w":"Your","s":1.7,"e":1.95},{"w":"brain","s":1.95,"e":2.223},{"w":"can't","s":2.223,"e":2.473},{"w":"picture","s":2.473,"e":3.104},{"w":"it.","s":3.104,"e":3.447},{"w":"So","s":3.447,"e":3.65},{"w":"let's","s":3.65,"e":3.9},{"w":"zoom","s":3.9,"e":4.149},{"w":"in.","s":4.149,"e":4.492}]},{"id":"l02","start":4.652,"end":8.827,"words":[{"w":"This","s":4.652,"e":4.867},{"w":"is","s":4.867,"e":5.042},{"w":"one","s":5.042,"e":5.372},{"w":"human","s":5.372,"e":5.741},{"w":"hair.","s":5.741,"e":6.078},{"w":"About","s":6.078,"e":6.447},{"w":"seven","s":6.447,"e":6.817},{"w":"hundredths","s":6.817,"e":7.288},{"w":"of","s":7.288,"e":7.463},{"w":"a","s":7.463,"e":7.617},{"w":"millimeter","s":7.617,"e":8.357},{"w":"wide.","s":8.357,"e":8.827}]},{"id":"l03","start":8.987,"end":13.949,"words":[{"w":"Zoom","s":8.987,"e":9.249},{"w":"in","s":9.249,"e":9.461},{"w":"ten","s":9.461,"e":9.699},{"w":"times:","s":9.699,"e":10.148},{"w":"a","s":10.148,"e":10.336},{"w":"red","s":10.336,"e":10.573},{"w":"blood","s":10.573,"e":10.859},{"w":"cell.","s":10.859,"e":11.268},{"w":"About","s":11.268,"e":11.717},{"w":"ten","s":11.717,"e":11.955},{"w":"of","s":11.955,"e":12.167},{"w":"them","s":12.167,"e":12.429},{"w":"fit","s":12.429,"e":12.666},{"w":"across","s":12.666,"e":13.14},{"w":"one","s":13.14,"e":13.54},{"w":"hair.","s":13.54,"e":13.949}]},{"id":"l04","start":14.109,"end":18.776,"words":[{"w":"Seventy-five","s":14.109,"e":15.077},{"w":"times","s":15.077,"e":15.478},{"w":"smaller:","s":15.478,"e":15.922},{"w":"a","s":15.922,"e":16.089},{"w":"flu","s":16.089,"e":16.3},{"w":"virus.","s":16.3,"e":16.832},{"w":"About","s":16.832,"e":17.232},{"w":"a","s":17.232,"e":17.4},{"w":"hundred","s":17.4,"e":17.844},{"w":"nanometers.","s":17.844,"e":18.776}]},{"id":"l05","start":18.936,"end":24.137,"words":[{"w":"Fifty","s":18.936,"e":19.363},{"w":"times","s":19.363,"e":19.79},{"w":"smaller:","s":19.79,"e":20.263},{"w":"the","s":20.263,"e":20.488},{"w":"DNA","s":20.488,"e":21.001},{"w":"inside","s":21.001,"e":21.606},{"w":"your","s":21.606,"e":21.855},{"w":"cells.","s":21.855,"e":22.266},{"w":"Just","s":22.266,"e":22.515},{"w":"two","s":22.515,"e":22.74},{"w":"nanometers","s":22.74,"e":23.594},{"w":"wide.","s":23.594,"e":24.137}]},{"id":"l06","start":24.297,"end":29.138,"words":[{"w":"And","s":24.297,"e":24.505},{"w":"twenty","s":24.505,"e":24.92},{"w":"times","s":24.92,"e":25.314},{"w":"smaller","s":25.314,"e":25.751},{"w":"still:","s":25.751,"e":26.001},{"w":"a","s":26.001,"e":26.166},{"w":"single","s":26.166,"e":26.581},{"w":"atom.","s":26.581,"e":27.083},{"w":"About","s":27.083,"e":27.476},{"w":"a","s":27.476,"e":27.641},{"w":"tenth","s":27.641,"e":27.892},{"w":"of","s":27.892,"e":28.078},{"w":"a","s":28.078,"e":28.243},{"w":"nanometer.","s":28.243,"e":29.138}]},{"id":"l07","start":29.298,"end":33.336,"words":[{"w":"Still","s":29.298,"e":29.536},{"w":"can't","s":29.536,"e":29.754},{"w":"picture","s":29.754,"e":30.306},{"w":"it?","s":30.306,"e":30.605},{"w":"Here's","s":30.605,"e":30.98},{"w":"a","s":30.98,"e":31.136},{"w":"trick","s":31.136,"e":31.375},{"w":"from","s":31.375,"e":31.593},{"w":"the","s":31.593,"e":31.79},{"w":"physicist","s":31.79,"e":32.383},{"w":"Richard","s":32.383,"e":32.798},{"w":"Feynman.","s":32.798,"e":33.336}]},{"id":"l08","start":33.496,"end":36.26,"words":[{"w":"Blow","s":33.496,"e":33.722},{"w":"this","s":33.722,"e":33.947},{"w":"apple","s":33.947,"e":34.335},{"w":"up","s":34.335,"e":34.518},{"w":"until","s":34.518,"e":34.906},{"w":"it's","s":34.906,"e":35.111},{"w":"as","s":35.111,"e":35.294},{"w":"big","s":35.294,"e":35.499},{"w":"as","s":35.499,"e":35.682},{"w":"the","s":35.682,"e":35.887},{"w":"Earth.","s":35.887,"e":36.26}]},{"id":"l09","start":36.42,"end":40.912,"words":[{"w":"Now","s":36.42,"e":36.608},{"w":"every","s":36.608,"e":37.092},{"w":"atom","s":37.092,"e":37.428},{"w":"inside","s":37.428,"e":37.933},{"w":"it","s":37.933,"e":38.101},{"w":"would","s":38.101,"e":38.327},{"w":"be","s":38.327,"e":38.495},{"w":"roughly","s":38.495,"e":38.889},{"w":"the","s":38.889,"e":39.077},{"w":"size","s":39.077,"e":39.413},{"w":"of","s":39.413,"e":39.581},{"w":"the","s":39.581,"e":39.768},{"w":"original","s":39.768,"e":40.44},{"w":"apple.","s":40.44,"e":40.912}]},{"id":"l10","start":41.072,"end":49.328,"words":[{"w":"And","s":41.072,"e":41.283},{"w":"the","s":41.283,"e":41.495},{"w":"weirdest","s":41.495,"e":41.962},{"w":"part?","s":41.962,"e":42.326},{"w":"An","s":42.326,"e":42.516},{"w":"atom","s":42.516,"e":42.895},{"w":"is","s":42.895,"e":43.085},{"w":"almost","s":43.085,"e":43.508},{"w":"completely","s":43.508,"e":44.31},{"w":"empty.","s":44.31,"e":44.842},{"w":"Its","s":44.842,"e":45.054},{"w":"core","s":45.054,"e":45.433},{"w":"is","s":45.433,"e":45.623},{"w":"about","s":45.623,"e":46.024},{"w":"a","s":46.024,"e":46.192},{"w":"hundred","s":46.192,"e":46.636},{"w":"thousand","s":46.636,"e":47.103},{"w":"times","s":47.103,"e":47.504},{"w":"smaller","s":47.504,"e":47.949},{"w":"than","s":47.949,"e":48.183},{"w":"the","s":48.183,"e":48.394},{"w":"atom","s":48.394,"e":48.773},{"w":"itself.","s":48.773,"e":49.328}]},{"id":"l11","start":49.488,"end":51.909,"words":[{"w":"So","s":49.488,"e":49.661},{"w":"everything","s":49.661,"e":50.395},{"w":"you","s":50.395,"e":50.588},{"w":"touch","s":50.588,"e":50.822},{"w":"is","s":50.822,"e":50.995},{"w":"mostly","s":50.995,"e":51.382},{"w":"nothing.","s":51.382,"e":51.909}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, attrs, parent) => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        parent.appendChild(e);
+        return e;
+      };
+      const tl = gsap.timeline({ paused: true });
+
+      // ---------- static drawing
+      const sc = document.querySelector("#v-m1 .v-scales");
+      for (let i = 0; i < 14; i++) mk("path", { d: `M${-600 + i * 90} -90 Q${-560 + i * 90} 0 ${-600 + i * 90} 90`, fill: "none", stroke: "#3e2716", "stroke-width": 6 }, sc);
+      const sp = document.querySelector("#v-m3 .v-spikes");
+      for (let i = 0; i < 24; i++) {
+        const a = (i / 24) * Math.PI * 2;
+        mk("line", { x1: Math.cos(a) * 160, y1: Math.sin(a) * 160, x2: Math.cos(a) * 215, y2: Math.sin(a) * 215, stroke: "#b39ddb", "stroke-width": 8, "stroke-linecap": "round" }, sp);
+        mk("circle", { cx: Math.cos(a) * 218, cy: Math.sin(a) * 218, r: 12, fill: "#ffd23f" }, sp);
+      }
+      const hx = document.querySelector("#v-m4 .v-helix");
+      let d1 = "";
+      let d2 = "";
+      for (let i = 0; i <= 120; i++) {
+        const y = -240 + i * 4;
+        const x = Math.sin(i * 0.105) * 120;
+        d1 += (i ? " L" : "M") + x.toFixed(1) + " " + y;
+        d2 += (i ? " L" : "M") + (-x).toFixed(1) + " " + y;
+        if (i % 6 === 3) mk("line", { x1: x, y1: y, x2: -x, y2: y, stroke: i % 12 === 3 ? "#ffd23f" : "#39d98a", "stroke-width": 8 }, hx);
+      }
+      mk("path", { d: d1, fill: "none", stroke: "#35d0ff", "stroke-width": 14, "stroke-linecap": "round" }, hx);
+      mk("path", { d: d2, fill: "none", stroke: "#ff5a52", "stroke-width": 14, "stroke-linecap": "round" }, hx);
+      // grid of small "atoms" drawn as apples
+      const grid = document.getElementById("v-atomgrid");
+      for (let r = 0; r < 4; r++) {
+        for (let c = 0; c < 5; c++) {
+          const g = mk("g", { transform: `translate(${200 + c * 170} ${620 + r * 95})` }, grid);
+          const inner = mk("g", { class: "v-mini" }, g);
+          mk("use", { href: "#v-applesym", transform: "scale(0.42)" }, inner);
+        }
+      }
+
+      // ---------- beats
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1 hook
+      beat("v-b1", 0, S("l02"));
+      pop("#v-apple0", 0.1, { transformOrigin: "50% 50%" });
+      pop("#v-q", W("l01", "atom"));
+      tl.to("#v-apple0", { scale: 4, opacity: 0, transformOrigin: "50% 50%", duration: 0.6, ease: "power3.in" }, W("l01", "zoom") - 0.1);
+
+      // B2 zoom-in: each milestone grows in from tiny, the previous one blows past the camera
+      beat("v-b2", S("l02"), S("l07"));
+      const MS = [
+        [1, S("l02")],
+        [2, S("l03")],
+        [3, S("l04")],
+        [4, S("l05")],
+        [5, S("l06")],
+      ];
+      MS.forEach(([n, t], i) => {
+        tl.fromTo("#v-m" + n, { opacity: 0, scale: 0.12, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.75, ease: "power3.out" }, t - 0.1);
+        tl.fromTo("#v-h" + n, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+        tl.fromTo("#v-c" + n, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t + 0.25);
+        if (i < MS.length - 1) {
+          const tn = MS[i + 1][1];
+          tl.to("#v-m" + n, { opacity: 0, scale: 4, svgOrigin: "0 0", duration: 0.6, ease: "power3.in" }, tn - 0.25);
+          tl.to(["#v-h" + n, "#v-c" + n], { opacity: 0, duration: 0.2 }, tn - 0.15);
+        }
+      });
+      tl.fromTo("#v-m5", { rotation: 0, svgOrigin: "0 0" }, { rotation: 40, svgOrigin: "0 0", duration: S("l07") - S("l06"), ease: "none" }, S("l06"));
+
+      // B3 Feynman: apple grows to Earth size
+      beat("v-b3", S("l07"), S("l09"));
+      pop("#v-appleGrow", W("l07", "trick"), { transformOrigin: "50% 50%" });
+      tl.to("#v-appleGrow", { scale: 2.6, svgOrigin: "0 0", duration: 1.6, ease: "power2.inOut" }, W("l08", "Blow"));
+      tl.to("#v-earthbig", { opacity: 0.55, duration: 0.6 }, W("l08", "Earth") - 0.2);
+      pop("#v-eqE", W("l08", "Earth"));
+
+      // B4 atoms ≈ apples
+      beat("v-b4", S("l09"), S("l10"));
+      tl.fromTo("#v-atomgrid .v-mini", { opacity: 0, scale: 0.3, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.05, ease: "back.out(2)" }, W("l09", "atom"));
+
+      // B5 mostly empty
+      beat("v-b5", S("l10"), S("l11"));
+      pop("#v-empty", W("l10", "empty"));
+      tl.fromTo("#v-coreRing", { opacity: 0, scale: 2.5, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.5, ease: "back.out(2)" }, W("l10", "core"));
+      pop("#v-core1e5", W("l10", "thousand"));
+
+      // B6 ending (holds)
+      beat("v-b6", S("l11"), null);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

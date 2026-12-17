@@ -1,0 +1,89 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Your heart will beat about three billion times in your life. And during this video, it'll beat about fifty more."
+    },
+    {
+      "id": "l02",
+      "text": "And the number you've already used? It's bigger than you think."
+    },
+    {
+      "id": "l03",
+      "text": "Every minute: about seventy beats."
+    },
+    {
+      "id": "l04",
+      "text": "Every day: around a hundred thousand. Without a single break."
+    },
+    {
+      "id": "l05",
+      "text": "Every year: about thirty-seven million."
+    },
+    {
+      "id": "l05b",
+      "text": "That's more than one beat for every second you've been alive."
+    },
+    {
+      "id": "l06",
+      "text": "By age ten, you've passed three hundred sixty million."
+    },
+    {
+      "id": "l07",
+      "text": "By twenty: over seven hundred million."
+    },
+    {
+      "id": "l08",
+      "text": "By forty: almost one and a half billion."
+    },
+    {
+      "id": "l09",
+      "text": "And by eighty: about three billion beats."
+    },
+    {
+      "id": "l10",
+      "text": "That's an average, not a limit. Every heart is different."
+    },
+    {
+      "id": "l11",
+      "text": "But right now, while you watch this, it's doing it again. And again. And again."
+    }
+  ],
+  "keys": [
+    "three",
+    "billion",
+    "fifty",
+    "bigger",
+    "seventy",
+    "hundred",
+    "break.",
+    "thirty-seven",
+    "ten,",
+    "twenty:",
+    "forty:",
+    "eighty:",
+    "average,",
+    "limit.",
+    "again.",
+    "second"
+  ],
+  "poses": [
+    ["l01", "Your", "point"],
+    ["l01", "And", "present"],
+    ["l02", "And", "think"],
+    ["l03", "Every", "count"],
+    ["l04", "Every", "present"],
+    ["l05b", "That's", "shrug"],
+    ["l05", "Every", "point"],
+    ["l06", "By", "present"],
+    ["l07", "By", "point"],
+    ["l08", "By", "count"],
+    ["l09", "And", "thumbs"],
+    ["l10", "That's", "stop"],
+    ["l11", "But", "present"],
+    ["l11", "again", "thumbs", 1]
+  ]
+}

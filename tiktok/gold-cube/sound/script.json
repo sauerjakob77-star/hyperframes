@@ -1,0 +1,55 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "One cube. All the gold humans have ever mined, in all of history, fits inside it. About twenty-two meters wide."
+    },
+    {
+      "id": "l02",
+      "text": "That's every coin, every ring, and every gold bar in every bank vault on Earth."
+    },
+    {
+      "id": "l03",
+      "text": "Over two hundred twenty thousand tons. But gold is so dense, it's only about as tall as a seven-story building."
+    },
+    {
+      "id": "l04",
+      "text": "Or about four and a half Olympic swimming pools."
+    },
+    {
+      "id": "l05",
+      "text": "And where did it come from? Much of it was forged when dead stars smashed into each other, long before Earth existed."
+    },
+    {
+      "id": "l06",
+      "text": "So that gold ring? It's partly made of star debris."
+    }
+  ],
+  "keys": [
+    "gold",
+    "history,",
+    "one",
+    "twenty-two",
+    "coin,",
+    "ring,",
+    "vault",
+    "two",
+    "dense,",
+    "seven-story",
+    "four",
+    "stars",
+    "debris."
+  ],
+  "poses": [
+    ["l01", "One", "point"],
+    ["l02", "That's", "present"],
+    ["l03", "Over", "count"],
+    ["l04", "Or", "present"],
+    ["l05", "And", "think"],
+    ["l05", "Much", "point"],
+    ["l06", "So", "thumbs"]
+  ]
+}

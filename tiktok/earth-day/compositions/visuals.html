@@ -1,0 +1,179 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div id="v-sub" class="center mono grey" style="top: 410px; font-size: 36px">your whole life, if Earth's history = 1 day</div>
+      <div id="v-big" class="center big cyan" style="top: 455px; font-size: 150px; line-height: 1">0.0015 s</div>
+    </div>
+
+    <div id="v-dial" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="540" cy="880" r="250" fill="#0d0d0d" stroke="#333" stroke-width="6" />
+        <line x1="540.0" y1="644.0" x2="540.0" y2="630.0" stroke="#555" stroke-width="5" /><line x1="601.1" y1="652.0" x2="604.7" y2="638.5" stroke="#555" stroke-width="3" /><line x1="658.0" y1="675.6" x2="665.0" y2="663.5" stroke="#555" stroke-width="3" /><line x1="706.9" y1="713.1" x2="716.8" y2="703.2" stroke="#555" stroke-width="3" /><line x1="744.4" y1="762.0" x2="756.5" y2="755.0" stroke="#555" stroke-width="3" /><line x1="768.0" y1="818.9" x2="781.5" y2="815.3" stroke="#555" stroke-width="3" /><line x1="776.0" y1="880.0" x2="790.0" y2="880.0" stroke="#555" stroke-width="5" /><line x1="768.0" y1="941.1" x2="781.5" y2="944.7" stroke="#555" stroke-width="3" /><line x1="744.4" y1="998.0" x2="756.5" y2="1005.0" stroke="#555" stroke-width="3" /><line x1="706.9" y1="1046.9" x2="716.8" y2="1056.8" stroke="#555" stroke-width="3" /><line x1="658.0" y1="1084.4" x2="665.0" y2="1096.5" stroke="#555" stroke-width="3" /><line x1="601.1" y1="1108.0" x2="604.7" y2="1121.5" stroke="#555" stroke-width="3" /><line x1="540.0" y1="1116.0" x2="540.0" y2="1130.0" stroke="#555" stroke-width="5" /><line x1="478.9" y1="1108.0" x2="475.3" y2="1121.5" stroke="#555" stroke-width="3" /><line x1="422.0" y1="1084.4" x2="415.0" y2="1096.5" stroke="#555" stroke-width="3" /><line x1="373.1" y1="1046.9" x2="363.2" y2="1056.8" stroke="#555" stroke-width="3" /><line x1="335.6" y1="998.0" x2="323.5" y2="1005.0" stroke="#555" stroke-width="3" /><line x1="312.0" y1="941.1" x2="298.5" y2="944.7" stroke="#555" stroke-width="3" /><line x1="304.0" y1="880.0" x2="290.0" y2="880.0" stroke="#555" stroke-width="5" /><line x1="312.0" y1="818.9" x2="298.5" y2="815.3" stroke="#555" stroke-width="3" /><line x1="335.6" y1="762.0" x2="323.5" y2="755.0" stroke="#555" stroke-width="3" /><line x1="373.1" y1="713.1" x2="363.2" y2="703.2" stroke="#555" stroke-width="3" /><line x1="422.0" y1="675.6" x2="415.0" y2="663.5" stroke="#555" stroke-width="3" /><line x1="478.9" y1="652.0" x2="475.3" y2="638.5" stroke="#555" stroke-width="3" />
+        <path id="v-amicro" d="M772.1,746.0 A268,268 0 1 1 455.9,625.6" fill="none" stroke="#39d98a" stroke-width="12" opacity="0" />
+        <path id="v-adino" d="M455.9,625.6 A268,268 0 0 1 515.5,613.1" fill="none" stroke="#ff9a4a" stroke-width="16" opacity="0" />
+        <circle id="v-life" cx="772.1" cy="746.0" r="14" fill="#39d98a" opacity="0" />
+        <text id="v-lifet" x="798" y="737" font-family="JetBrains Mono" font-size="28" fill="#39d98a" opacity="0">first life</text>
+        <text id="v-dinot" x="570" y="694" font-family="JetBrains Mono" font-size="28" fill="#ff9a4a" opacity="0">dinosaurs</text>
+        <g transform="translate(540 880)"><g id="v-hand"><line x1="0" y1="20" x2="0" y2="-220" stroke="#ffd23f" stroke-width="8" stroke-linecap="round" /></g><circle r="14" fill="#ffd23f" /></g>
+        <text x="540" y="1186" text-anchor="middle" font-family="JetBrains Mono" font-size="26" fill="#777">midnight = today</text>
+      </svg>
+    </div>
+
+    <div id="v-hud" class="beat">
+      <div class="center big cyan" style="top: 440px; font-size: 96px"><span id="v-clk">00:00:00</span></div>
+      <div class="center mono grey" style="top: 560px; font-size: 30px">1 second ≈ 52,500 years</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="center mono grey" style="top: 620px; font-size: 34px">zoom: the last minute</div>
+      <div style="position: absolute; left: 110px; right: 110px; top: 700px; height: 80px; background: #151515; border-radius: 14px; overflow: hidden">
+        <div id="v-hum" style="position: absolute; right: 0; top: 0; bottom: 0; width: 10%; background: #ff5a52"></div>
+      </div>
+      <div class="mono grey" style="position: absolute; left: 110px; top: 800px; font-size: 28px">23:59:00</div>
+      <div class="mono red" style="position: absolute; right: 110px; top: 800px; font-size: 28px">humans: last 6 s</div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <div class="center mono grey" style="top: 620px; font-size: 34px">zoom: the very last second</div>
+      <div style="position: absolute; left: 110px; right: 110px; top: 700px; height: 80px; background: #151515; border-radius: 14px; overflow: hidden">
+        <div id="v-wr" style="position: absolute; right: 0; top: 0; bottom: 0; width: 10%; background: #ffd23f"></div>
+        <div id="v-you" style="position: absolute; right: 0; top: 0; bottom: 0; width: 4px; background: #35d0ff; opacity: 0"></div>
+      </div>
+      <div class="mono yellow" style="position: absolute; right: 110px; top: 800px; font-size: 28px">written history: 0.1 s</div>
+      <div id="v-youl" class="center big cyan" style="top: 880px; font-size: 58px; opacity: 0">your life: 0.0015 s</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":30.843,"lines":[{"id":"l01","start":0.25,"end":4.968,"words":[{"w":"One","s":0.25,"e":0.549},{"w":"and","s":0.549,"e":0.726},{"w":"a","s":0.726,"e":0.866},{"w":"half","s":0.866,"e":1.062},{"w":"milliseconds.","s":1.062,"e":1.88},{"w":"That's","s":1.88,"e":2.093},{"w":"your","s":2.093,"e":2.288},{"w":"whole","s":2.288,"e":2.624},{"w":"life,","s":2.624,"e":2.984},{"w":"if","s":2.984,"e":3.143},{"w":"Earth's","s":3.143,"e":3.375},{"w":"history","s":3.375,"e":3.869},{"w":"were","s":3.869,"e":4.186},{"w":"a","s":4.186,"e":4.327},{"w":"single","s":4.327,"e":4.681},{"w":"day.","s":4.681,"e":4.968}]},{"id":"l02","start":5.128,"end":7.89,"words":[{"w":"Let's","s":5.128,"e":5.406},{"w":"run","s":5.406,"e":5.658},{"w":"the","s":5.658,"e":5.909},{"w":"clock.","s":5.909,"e":6.37},{"w":"Midnight:","s":6.37,"e":6.926},{"w":"Earth","s":6.926,"e":7.23},{"w":"is","s":7.23,"e":7.456},{"w":"born.","s":7.456,"e":7.89}]},{"id":"l03","start":8.05,"end":11.323,"words":[{"w":"Around","s":8.05,"e":8.463},{"w":"four","s":8.463,"e":8.69},{"w":"in","s":8.69,"e":8.875},{"w":"the","s":8.875,"e":9.082},{"w":"morning,","s":9.082,"e":9.565},{"w":"the","s":9.565,"e":9.772},{"w":"first","s":9.772,"e":10.021},{"w":"tiny","s":10.021,"e":10.391},{"w":"life","s":10.391,"e":10.761},{"w":"appears.","s":10.761,"e":11.323}]},{"id":"l04","start":11.483,"end":14.784,"words":[{"w":"Then,","s":11.483,"e":11.775},{"w":"for","s":11.775,"e":11.992},{"w":"most","s":11.992,"e":12.231},{"w":"of","s":12.231,"e":12.426},{"w":"the","s":12.426,"e":12.643},{"w":"day,","s":12.643,"e":12.913},{"w":"almost","s":12.913,"e":13.347},{"w":"nothing","s":13.347,"e":13.804},{"w":"but","s":13.804,"e":14.021},{"w":"microbes.","s":14.021,"e":14.784}]},{"id":"l05","start":14.944,"end":20.199,"words":[{"w":"Dinosaurs","s":14.944,"e":15.546},{"w":"show","s":15.546,"e":15.767},{"w":"up","s":15.767,"e":15.947},{"w":"at","s":15.947,"e":16.127},{"w":"ten","s":16.127,"e":16.327},{"w":"forty-seven","s":16.327,"e":17.088},{"w":"at","s":17.088,"e":17.267},{"w":"night.","s":17.267,"e":17.634},{"w":"And","s":17.634,"e":17.834},{"w":"they're","s":17.834,"e":18.235},{"w":"gone","s":18.235,"e":18.595},{"w":"by","s":18.595,"e":18.774},{"w":"eleven","s":18.774,"e":19.314},{"w":"thirty-nine.","s":19.314,"e":20.199}]},{"id":"l06","start":20.359,"end":22.45,"words":[{"w":"Humans?","s":20.359,"e":20.846},{"w":"Six","s":20.846,"e":21.032},{"w":"seconds","s":21.032,"e":21.423},{"w":"before","s":21.423,"e":21.924},{"w":"midnight.","s":21.924,"e":22.45}]},{"id":"l07","start":22.61,"end":25.874,"words":[{"w":"All","s":22.61,"e":22.798},{"w":"of","s":22.798,"e":22.967},{"w":"written","s":22.967,"e":23.364},{"w":"history","s":23.364,"e":23.891},{"w":"fits","s":23.891,"e":24.099},{"w":"into","s":24.099,"e":24.437},{"w":"the","s":24.437,"e":24.625},{"w":"last","s":24.625,"e":24.833},{"w":"tenth","s":24.833,"e":25.061},{"w":"of","s":25.061,"e":25.23},{"w":"a","s":25.23,"e":25.38},{"w":"second.","s":25.38,"e":25.874}]},{"id":"l08","start":26.034,"end":30.083,"words":[{"w":"And","s":26.034,"e":26.218},{"w":"your","s":26.218,"e":26.42},{"w":"whole","s":26.42,"e":26.769},{"w":"life?","s":26.769,"e":27.213},{"w":"One","s":27.213,"e":27.523},{"w":"and","s":27.523,"e":27.707},{"w":"a","s":27.707,"e":27.853},{"w":"half","s":27.853,"e":28.055},{"w":"milliseconds.","s":28.055,"e":28.905},{"w":"Too","s":28.905,"e":29.088},{"w":"fast","s":29.088,"e":29.291},{"w":"to","s":29.291,"e":29.456},{"w":"even","s":29.456,"e":29.786},{"w":"see.","s":29.786,"e":30.083}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-dial", "v-hud", "v-b4", "v-b5"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // hook + dial on frame 0
+      tl.set(["#v-b1", "#v-dial"], { opacity: 1 }, 0);
+      tl.fromTo("#v-big", { scale: 1.15 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, 0);
+      tl.fromTo("#v-sub", { y: -20, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      beat("v-hud", S("l02"), S("l07"));
+
+      // clock: hours (0..24) drives the hand and the digital readout
+      const ck = { h: 0 };
+      const show = () => {
+        const sec = Math.min(86399.99, ck.h * 3600);
+        const H = Math.floor(sec / 3600), M = Math.floor((sec % 3600) / 60), Sx = Math.floor(sec % 60);
+        document.getElementById("v-clk").textContent = String(H).padStart(2, "0") + ":" + String(M).padStart(2, "0") + ":" + String(Sx).padStart(2, "0");
+        document.getElementById("v-hand").setAttribute("transform", "rotate(" + ((ck.h / 24) * 360).toFixed(2) + ")");
+      };
+      tl.fromTo(ck, { h: 0 }, { h: 4, duration: S("l04") - S("l03"), ease: "power1.inOut", onUpdate: show }, S("l03") - 0.6);
+      tl.to(ck, { h: 22.78, duration: S("l05") - S("l04") + 0.3, ease: "power1.inOut", onUpdate: show }, S("l04"));
+      tl.to(ck, { h: 23.65, duration: W("l05", "gone") - W("l05", "Dinosaurs") - 0.2, ease: "none", onUpdate: show }, W("l05", "Dinosaurs") + 0.3);
+      tl.to(ck, { h: 23.99833, duration: 0.9, ease: "power2.inOut", onUpdate: show }, S("l06"));
+      fade("#v-life", S("l03") + 0.6); fade("#v-lifet", S("l03") + 0.7);
+      tl.to("#v-amicro", { opacity: 0.8, duration: 0.5 }, S("l04") + 0.4);
+      tl.to("#v-adino", { opacity: 1, duration: 0.3 }, W("l05", "Dinosaurs")); fade("#v-dinot", W("l05", "Dinosaurs"));
+
+      // zooms into the last minute and the last second
+      tl.to("#v-dial", { opacity: 0, duration: 0.25 }, S("l06") + 0.1);
+      beat("v-b4", S("l06") + 0.2, S("l07"));
+      tl.fromTo("#v-hum", { scaleX: 0, transformOrigin: "right center" }, { scaleX: 1, duration: 0.5 }, W("l06", "Six"));
+      beat("v-b5", S("l07"), null);
+      tl.fromTo("#v-wr", { scaleX: 0, transformOrigin: "right center" }, { scaleX: 1, duration: 0.5 }, S("l07") + 0.4);
+      tl.fromTo("#v-you", { opacity: 0 }, { opacity: 1, duration: 0.2, yoyo: true, repeat: 5 }, W("l08", "One"));
+      pop("#v-youl", W("l08", "One"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

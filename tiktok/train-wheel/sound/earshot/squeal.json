@@ -1,0 +1,8 @@
+{
+  "name": "wheel_squeal",
+  "says": "a steel train wheel squealing on the rail in a curve",
+  "layers": [
+    { "sound": "tyres/screech", "pitch": 7, "highpass": 900, "gain": 0 },
+    { "sound": "tyres/screech", "seed": 1, "pitch": 10, "highpass": 1500, "at": 0.25, "gain": -5 }
+  ]
+}

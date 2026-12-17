@@ -1,0 +1,193 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div id="v-sub" class="center mono grey" style="top: 420px; font-size: 38px">all the gold ever mined fits in</div>
+      <div id="v-big" class="center big yellow" style="top: 465px; font-size: 170px; line-height: 1">1 CUBE</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-c1"><polygon points="366.0,830.0 540,930 540,1130 366.0,1030.0" fill="#d4a017" stroke="#5a4300" stroke-width="4" /><polygon points="540,930 714.0,830.0 714.0,1030.0 540,1130" fill="#b8860b" stroke="#5a4300" stroke-width="4" /><polygon points="540,930 714.0,830.0 540,730.0 366.0,830.0" fill="#ffd54a" stroke="#5a4300" stroke-width="4" /></g>
+        <g transform="translate(540 860)"><g id="v-ic0" opacity="0"><circle r="34" fill="#ffd54a" stroke="#5a4300" stroke-width="4" /><text y="12" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" fill="#5a4300">$</text></g><g id="v-ic1" opacity="0"><circle r="30" fill="none" stroke="#ffd54a" stroke-width="12" /><polygon points="-12,-36 12,-36 0,-54" fill="#9ad8ff" /></g><g id="v-ic2" opacity="0"><polygon points="-50,20 -32,-20 32,-20 50,20" fill="#ffd54a" stroke="#5a4300" stroke-width="4" /></g></g>
+      </svg>
+      <div id="v-22" class="center big" style="top: 1150px; font-size: 44px; opacity: 0"><span class="yellow">≈ 22 m</span> <span class="grey">wide</span></div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <div class="hud" style="top: 470px; opacity: 1"><span class="mono grey" style="font-size: 32px">all gold ever mined</span><span id="v-t" class="big yellow" style="float: right; font-size: 52px">0 t</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-c2"><polygon points="171.2,760.0 380,880 380,1120 171.2,1000.0" fill="#d4a017" stroke="#5a4300" stroke-width="4" /><polygon points="380,880 588.8,760.0 588.8,1000.0 380,1120" fill="#b8860b" stroke="#5a4300" stroke-width="4" /><polygon points="380,880 588.8,760.0 380,640.0 171.2,760.0" fill="#ffd54a" stroke="#5a4300" stroke-width="4" /></g>
+        <g id="v-bld" opacity="0"><rect x="680" y="882" width="190" height="238" fill="#2a2f3a" stroke="#556" stroke-width="3" /><rect x="690" y="1094" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="1094" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="1094" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="690" y="1060" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="1060" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="1060" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="690" y="1026" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="1026" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="1026" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="690" y="992" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="992" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="992" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="690" y="958" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="958" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="958" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="690" y="924" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="924" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="924" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="690" y="890" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="747" y="890" width="49" height="18" fill="#ffd23f" opacity="0.35" /><rect x="803" y="890" width="49" height="18" fill="#ffd23f" opacity="0.35" /></g>
+        <line x1="120" y1="1120" x2="960" y2="1120" stroke="#444" stroke-width="4" />
+      </svg>
+      <div id="v-7" class="mono grey" style="position: absolute; left: 600px; width: 360px; text-align: center; top: 1140px; font-size: 28px; opacity: 0">7 floors ≈ 22 m</div>
+      <div class="src" style="top: 1200px">World Gold Council · ~224,000 t · density 19.3 t/m³</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-pool0" opacity="0"><rect x="150" y="620" width="380" height="120" rx="12" fill="#2a8fbd" stroke="#9ad8ff" stroke-width="4" /><line x1="150" y1="640" x2="530" y2="640" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="660" x2="530" y2="660" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="680" x2="530" y2="680" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="700" x2="530" y2="700" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="720" x2="530" y2="720" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /></g><g id="v-pool1" opacity="0"><rect x="550" y="620" width="380" height="120" rx="12" fill="#2a8fbd" stroke="#9ad8ff" stroke-width="4" /><line x1="550" y1="640" x2="930" y2="640" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="660" x2="930" y2="660" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="680" x2="930" y2="680" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="700" x2="930" y2="700" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="720" x2="930" y2="720" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /></g><g id="v-pool2" opacity="0"><rect x="150" y="770" width="380" height="120" rx="12" fill="#2a8fbd" stroke="#9ad8ff" stroke-width="4" /><line x1="150" y1="790" x2="530" y2="790" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="810" x2="530" y2="810" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="830" x2="530" y2="830" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="850" x2="530" y2="850" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="870" x2="530" y2="870" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /></g><g id="v-pool3" opacity="0"><rect x="550" y="770" width="380" height="120" rx="12" fill="#2a8fbd" stroke="#9ad8ff" stroke-width="4" /><line x1="550" y1="790" x2="930" y2="790" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="810" x2="930" y2="810" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="830" x2="930" y2="830" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="850" x2="930" y2="850" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="550" y1="870" x2="930" y2="870" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /></g><g id="v-pool4" opacity="0"><rect x="150" y="920" width="230" height="120" rx="12" fill="#2a8fbd" stroke="#9ad8ff" stroke-width="4" /><line x1="150" y1="940" x2="380" y2="940" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="960" x2="380" y2="960" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="980" x2="380" y2="980" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="1000" x2="380" y2="1000" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /><line x1="150" y1="1020" x2="380" y2="1020" stroke="#9ad8ff" stroke-width="2" opacity="0.4" /></g>
+      </svg>
+      <div class="center big" style="top: 1110px; font-size: 52px"><span class="cyan">≈ 4.6</span> <span class="grey">Olympic pools</span></div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-s1"><circle cx="300" cy="880" r="40" fill="#cfe0ff" /><circle cx="300" cy="880" r="70" fill="#cfe0ff" opacity="0.2" /></g>
+        <g id="v-s2"><circle cx="780" cy="880" r="40" fill="#cfe0ff" /><circle cx="780" cy="880" r="70" fill="#cfe0ff" opacity="0.2" /></g>
+        <circle id="v-flash" cx="540" cy="880" r="30" fill="#fff4cc" opacity="0" />
+        <g transform="translate(540 880)"><circle id="v-au0" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au1" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au2" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au3" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au4" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au5" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au6" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au7" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au8" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au9" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au10" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au11" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au12" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au13" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au14" r="10" fill="#ffd54a" opacity="0" /><circle id="v-au15" r="10" fill="#ffd54a" opacity="0" /></g>
+      </svg>
+      <div class="center mono grey" style="top: 520px; font-size: 36px">dead stars collide → <span class="yellow">gold</span></div>
+    </div>
+
+    <div id="v-b6" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 730)"><g id="v-ring"><circle r="110" fill="none" stroke="#ffd54a" stroke-width="34" /><circle r="110" fill="none" stroke="#5a4300" stroke-width="3" opacity="0.5" />
+        <polygon points="-34,-130 34,-130 0,-180" fill="#9ad8ff" stroke="#1b1b1b" stroke-width="3" /></g></g>
+      </svg>
+      <div id="v-deb" class="center big yellow" style="top: 890px; font-size: 52px; opacity: 0">partly star debris ✨</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":33.562,"lines":[{"id":"l01","start":0.25,"end":7.581,"words":[{"w":"One","s":0.25,"e":0.6},{"w":"cube.","s":0.6,"e":1.1},{"w":"All","s":1.1,"e":1.307},{"w":"the","s":1.307,"e":1.515},{"w":"gold","s":1.515,"e":1.743},{"w":"humans","s":1.743,"e":2.158},{"w":"have","s":2.158,"e":2.529},{"w":"ever","s":2.529,"e":2.901},{"w":"mined,","s":2.901,"e":3.344},{"w":"in","s":3.344,"e":3.53},{"w":"all","s":3.53,"e":3.737},{"w":"of","s":3.737,"e":3.923},{"w":"history,","s":3.923,"e":4.551},{"w":"fits","s":4.551,"e":4.78},{"w":"inside","s":4.78,"e":5.337},{"w":"it.","s":5.337,"e":5.652},{"w":"About","s":5.652,"e":6.045},{"w":"twenty-two","s":6.045,"e":6.666},{"w":"meters","s":6.666,"e":7.081},{"w":"wide.","s":7.081,"e":7.581}]},{"id":"l02","start":7.741,"end":12.618,"words":[{"w":"That's","s":7.741,"e":7.994},{"w":"every","s":7.994,"e":8.536},{"w":"coin,","s":8.536,"e":8.818},{"w":"every","s":8.818,"e":9.359},{"w":"ring,","s":9.359,"e":9.641},{"w":"and","s":9.641,"e":9.851},{"w":"every","s":9.851,"e":10.393},{"w":"gold","s":10.393,"e":10.624},{"w":"bar","s":10.624,"e":10.834},{"w":"in","s":10.834,"e":11.021},{"w":"every","s":11.021,"e":11.563},{"w":"bank","s":11.563,"e":11.795},{"w":"vault","s":11.795,"e":12.047},{"w":"on","s":12.047,"e":12.235},{"w":"Earth.","s":12.235,"e":12.618}]},{"id":"l03","start":12.778,"end":19.991,"words":[{"w":"Over","s":12.778,"e":13.184},{"w":"two","s":13.184,"e":13.41},{"w":"hundred","s":13.41,"e":13.887},{"w":"twenty","s":13.887,"e":14.339},{"w":"thousand","s":14.339,"e":14.839},{"w":"tons.","s":14.839,"e":15.229},{"w":"But","s":15.229,"e":15.456},{"w":"gold","s":15.456,"e":15.705},{"w":"is","s":15.705,"e":15.908},{"w":"so","s":15.908,"e":16.111},{"w":"dense,","s":16.111,"e":16.595},{"w":"it's","s":16.595,"e":16.822},{"w":"only","s":16.822,"e":17.227},{"w":"about","s":17.227,"e":17.657},{"w":"as","s":17.657,"e":17.86},{"w":"tall","s":17.86,"e":18.109},{"w":"as","s":18.109,"e":18.312},{"w":"a","s":18.312,"e":18.492},{"w":"seven-story","s":18.492,"e":19.35},{"w":"building.","s":19.35,"e":19.991}]},{"id":"l04","start":20.151,"end":22.511,"words":[{"w":"Or","s":20.151,"e":20.306},{"w":"about","s":20.306,"e":20.635},{"w":"four","s":20.635,"e":20.826},{"w":"and","s":20.826,"e":20.999},{"w":"a","s":20.999,"e":21.137},{"w":"half","s":21.137,"e":21.328},{"w":"Olympic","s":21.328,"e":21.812},{"w":"swimming","s":21.812,"e":22.195},{"w":"pools.","s":22.195,"e":22.511}]},{"id":"l05","start":22.671,"end":29.42,"words":[{"w":"And","s":22.671,"e":22.875},{"w":"where","s":22.875,"e":23.261},{"w":"did","s":23.261,"e":23.464},{"w":"it","s":23.464,"e":23.646},{"w":"come","s":23.646,"e":24.011},{"w":"from?","s":24.011,"e":24.362},{"w":"Much","s":24.362,"e":24.586},{"w":"of","s":24.586,"e":24.769},{"w":"it","s":24.769,"e":24.951},{"w":"was","s":24.951,"e":25.155},{"w":"forged","s":25.155,"e":25.561},{"w":"when","s":25.561,"e":25.786},{"w":"dead","s":25.786,"e":26.01},{"w":"stars","s":26.01,"e":26.256},{"w":"smashed","s":26.256,"e":26.684},{"w":"into","s":26.684,"e":27.049},{"w":"each","s":27.049,"e":27.273},{"w":"other,","s":27.273,"e":27.708},{"w":"long","s":27.708,"e":27.932},{"w":"before","s":27.932,"e":28.48},{"w":"Earth","s":28.48,"e":28.725},{"w":"existed.","s":28.725,"e":29.42}]},{"id":"l06","start":29.58,"end":32.802,"words":[{"w":"So","s":29.58,"e":29.783},{"w":"that","s":29.783,"e":30.032},{"w":"gold","s":30.032,"e":30.282},{"w":"ring?","s":30.282,"e":30.672},{"w":"It's","s":30.672,"e":30.898},{"w":"partly","s":30.898,"e":31.351},{"w":"made","s":31.351,"e":31.757},{"w":"of","s":31.757,"e":31.96},{"w":"star","s":31.96,"e":32.209},{"w":"debris.","s":32.209,"e":32.802}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b3", "v-b4", "v-b5", "v-b6"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // hook: cube on frame 0
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.fromTo("#v-big", { scale: 1.15 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, 0);
+      tl.fromTo("#v-sub", { y: -20, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+      tl.fromTo("#v-c1", { y: -90 }, { y: 0, duration: 0.6, ease: "bounce.out" }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
+      pop("#v-22", W("l01", "twenty"));
+      // coins, rings and bars drop into the cube
+      [0, 1, 2].forEach((k) => {
+        const t = W("l02", ["coin", "ring", "bar"][k]);
+        tl.fromTo("#v-ic" + k, { y: -260, opacity: 0, scale: 2 }, { y: 0, opacity: 1, scale: 1.3, duration: 0.5, ease: "power2.in" }, t);
+        tl.to("#v-ic" + k, { opacity: 0, duration: 0.15 }, t + 0.5);
+      });
+      tl.fromTo("#v-c1", { scale: 1, svgOrigin: "540 1130" }, { scale: 1.04, svgOrigin: "540 1130", duration: 0.15, yoyo: true, repeat: 5 }, W("l02", "coin") + 0.5);
+
+      // tonnage + building comparison
+      beat("v-b3", S("l03"), S("l04"));
+      const g = { v: 0 };
+      tl.fromTo(g, { v: 0 }, { v: 224000, duration: 1.4, ease: "power2.out", onUpdate: () => (document.getElementById("v-t").textContent = Math.round(g.v / 1000) * 1000 >= 224000 ? "224,000 t" : Math.round(g.v).toLocaleString("en-US") + " t") }, S("l03") + 0.2);
+      tl.fromTo("#v-bld", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5 }, W("l03", "seven"));
+      fade("#v-7", W("l03", "seven"));
+
+      // pools
+      beat("v-b4", S("l04"), S("l05"));
+      for (let k = 0; k < 5; k++) tl.fromTo("#v-pool" + k, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, S("l04") + 0.2 + k * 0.2);
+
+      // dead stars collide
+      beat("v-b5", S("l05"), S("l06"));
+      const hit = W("l05", "smashed");
+      tl.fromTo("#v-s1", { x: 0 }, { x: 240, duration: hit - S("l05"), ease: "power2.in" }, S("l05"));
+      tl.fromTo("#v-s2", { x: 0 }, { x: -240, duration: hit - S("l05"), ease: "power2.in" }, S("l05"));
+      tl.to(["#v-s1", "#v-s2"], { opacity: 0, duration: 0.1 }, hit);
+      tl.fromTo("#v-flash", { opacity: 1, attr: { r: 30 } }, { opacity: 0, attr: { r: 300 }, duration: 0.9, ease: "power2.out", immediateRender: false }, hit);
+      for (let k = 0; k < 16; k++) {
+        const a = (k / 16) * Math.PI * 2;
+        tl.fromTo("#v-au" + k, { x: 0, y: 0, opacity: 0 }, { x: Math.cos(a) * 280, y: Math.sin(a) * 200, opacity: 1, duration: 1.2, ease: "power3.out", immediateRender: false }, hit + 0.1);
+      }
+
+      // the ring (holds)
+      beat("v-b6", S("l06"), null);
+      tl.fromTo("#v-ring", { rotation: -20, svgOrigin: "0 0" }, { rotation: 0, svgOrigin: "0 0", duration: 0.8, ease: "back.out(2)" }, S("l06"));
+      pop("#v-deb", W("l06", "star"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

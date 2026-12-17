@@ -1,0 +1,94 @@
+{
+  "sounds": [
+    {
+      "name": "long",
+      "want": "a long deep whoosh that builds and passes",
+      "sound": "whoosh/long",
+      "seed": 0
+    },
+    {
+      "name": "swin",
+      "want": "a deep heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "good",
+      "want": "a rising major arpeggio",
+      "sound": "success/triad",
+      "seed": 0
+    },
+    {
+      "name": "bad",
+      "want": "a short low double buzz",
+      "sound": "ui/error_buzz",
+      "seed": 0
+    },
+    {
+      "name": "swoosh",
+      "want": "a whoosh arriving",
+      "sound": "swoosh/in",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    },
+    {
+      "name": "slam",
+      "want": "impact/slam",
+      "sound": "impact/slam",
+      "seed": 0
+    },
+    {
+      "name": "heli",
+      "want": "helicopter/rotor",
+      "sound": "helicopter/rotor",
+      "seed": 0
+    },
+    {
+      "name": "wind",
+      "want": "wind/open",
+      "sound": "wind/open",
+      "seed": 0
+    },
+    {
+      "name": "beep",
+      "want": "warning/pulse",
+      "sound": "warning/pulse",
+      "seed": 0
+    },
+    {
+      "name": "pdown",
+      "want": "power_down/fall",
+      "sound": "power_down/fall",
+      "seed": 0
+    },
+    {
+      "name": "spin",
+      "want": "whoosh/spin",
+      "sound": "whoosh/spin",
+      "seed": 0
+    },
+    {
+      "name": "pup",
+      "want": "power_up/rise",
+      "sound": "power_up/rise",
+      "seed": 0
+    },
+    {
+      "name": "clang",
+      "want": "brake_drum/hit",
+      "sound": "brake_drum/hit",
+      "seed": 0
+    }
+  ]
+}

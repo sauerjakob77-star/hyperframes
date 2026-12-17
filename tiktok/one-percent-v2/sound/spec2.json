@@ -1,0 +1,10 @@
+{
+  "sounds": [
+    { "name": "laughs", "want": "a small group laughing", "sound": "laugh/crowd", "seed": 0 },
+    { "name": "laugh1", "want": "a person laughing", "sound": "laugh/person", "seed": 0 },
+    { "name": "toss", "want": "a stick swung through the air", "sound": "whoosh/stick", "seed": 0 },
+    { "name": "thud", "want": "landing on a dirt road", "sound": "land/dirt", "seed": 0 },
+    { "name": "widehit", "want": "a wide low impact", "sound": "boom/wide", "seed": 0 },
+    { "name": "glow", "want": "a soft rising magical shimmer", "sound": "heal/glow", "seed": 0 }
+  ]
+}

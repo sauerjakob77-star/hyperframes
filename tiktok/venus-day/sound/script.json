@@ -1,0 +1,61 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "On Venus, a whole year passes before the planet spins around even once."
+    },
+    {
+      "id": "l02",
+      "text": "One trip around the Sun: two hundred twenty-five Earth days."
+    },
+    {
+      "id": "l03",
+      "text": "One full spin: two hundred forty-three Earth days."
+    },
+    {
+      "id": "l04",
+      "text": "So a Venus day, one full spin, is longer than its year."
+    },
+    {
+      "id": "l05",
+      "text": "And it gets weirder. Venus spins backwards. The Sun rises in the west and sets in the east."
+    },
+    {
+      "id": "l06",
+      "text": "Because of that, sunrise to sunrise takes about a hundred seventeen days. Two sunrises a year."
+    },
+    {
+      "id": "l07",
+      "text": "The slowest-spinning planet in our solar system. And it spins the wrong way."
+    }
+  ],
+  "keys": [
+    "venus,",
+    "year",
+    "once.",
+    "sun:",
+    "twenty-five",
+    "spin:",
+    "forty-three",
+    "longer",
+    "backwards.",
+    "west",
+    "seventeen",
+    "two",
+    "wrong"
+  ],
+  "poses": [
+    ["l01", "On", "point"],
+    ["l02", "One", "count"],
+    ["l03", "One", "count"],
+    ["l04", "So", "present"],
+    ["l05", "And", "think"],
+    ["l05", "The", "point"],
+    ["l06", "Because", "present"],
+    ["l07", "The", "shrug"],
+    ["l07", "And", "point"]
+  ]
+}

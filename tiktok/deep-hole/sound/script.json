@@ -1,0 +1,84 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Humans have walked on the Moon. But we've never dug deeper than twelve kilometers."
+    },
+    { "id": "l02", "text": "This is the deepest hole ever drilled. Let's go down." },
+    { "id": "l03", "text": "Three hundred thirty meters: the Eiffel Tower, upside down." },
+    { "id": "l04", "text": "Eight hundred twenty-eight: the tallest building on Earth." },
+    { "id": "l05", "text": "Eight point eight kilometers: Mount Everest, upside down." },
+    { "id": "l06", "text": "Eleven kilometers: the deepest point of the ocean." },
+    {
+      "id": "l07",
+      "text": "And here, at twelve point two six kilometers: the Kola Superdeep Borehole. Drilled by the Soviet Union, starting in 1970.",
+      "say": "And here, at twelve point two six kilometers: the Kola Superdeep Borehole. Drilled by the Soviet Union, starting in nineteen seventy."
+    },
+    {
+      "id": "l08",
+      "text": "It took almost twenty years. And the hole is only about as wide as a dinner plate."
+    },
+    { "id": "l09", "text": "So why did they stop?" },
+    {
+      "id": "l10",
+      "text": "Heat. Down there it was a hundred eighty degrees Celsius. Almost twice what they expected."
+    },
+    {
+      "id": "l11",
+      "text": "The rock started to behave like soft plastic, and kept flowing back into the hole."
+    },
+    { "id": "l12", "text": "Then the Soviet Union collapsed, and the money ran out." },
+    {
+      "id": "l13",
+      "text": "And here's the crazy part. Compared to the whole Earth, that's only two tenths of a percent of the way to the center."
+    },
+    {
+      "id": "l14",
+      "text": "We made it to the Moon. But the ground beneath your feet is still almost completely unexplored."
+    }
+  ],
+  "keys": [
+    "moon.",
+    "twelve",
+    "deepest",
+    "down.",
+    "eiffel",
+    "tallest",
+    "everest,",
+    "ocean.",
+    "kola",
+    "1970.",
+    "twenty",
+    "dinner",
+    "stop?",
+    "heat.",
+    "hundred",
+    "twice",
+    "plastic,",
+    "collapsed,",
+    "money",
+    "crazy",
+    "percent",
+    "unexplored."
+  ],
+  "poses": [
+    ["l01", "But", "point"],
+    ["l02", "Let's", "point"],
+    ["l03", "Three", "present"],
+    ["l04", "Eight", "count"],
+    ["l05", "Eight", "point"],
+    ["l06", "Eleven", "present"],
+    ["l07", "Kola", "point"],
+    ["l08", "It", "present"],
+    ["l09", "So", "think"],
+    ["l10", "Heat", "stop"],
+    ["l11", "The", "present"],
+    ["l12", "Then", "shrug"],
+    ["l13", "And", "point"],
+    ["l14", "We", "present"],
+    ["l14", "unexplored", "thumbs"]
+  ]
+}

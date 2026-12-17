@@ -1,0 +1,753 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #f6e7d4;
+      font-family: "Inter", sans-serif;
+    }
+    #c-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .c-pill {
+      position: absolute;
+      left: 50%;
+      top: 300px;
+      width: 0;
+      height: 0;
+    }
+    .c-pill-inner {
+      position: absolute;
+      left: 0;
+      top: 0;
+      transform: translate(-50%, 0);
+    }
+    .c-pill-box {
+      background: #111;
+      color: #fff;
+      font-weight: 700;
+      font-size: 62px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      padding: 24px 38px 26px;
+      border-radius: 30px;
+      white-space: nowrap;
+    }
+    .c-bubble {
+      position: absolute;
+      width: 0;
+      height: 0;
+    }
+    .c-bubble-box {
+      position: absolute;
+      left: 0;
+      top: 0;
+      background: #fff;
+      color: #1d1d1f;
+      border: 6px solid #2b2b2b;
+      border-radius: 34px;
+      font-weight: 700;
+      white-space: pre-line;
+      text-align: center;
+      line-height: 1.08;
+      transform: translate(-50%, -100%);
+    }
+    .c-bubble-box::after {
+      content: "";
+      position: absolute;
+      left: 26%;
+      bottom: -30px;
+      width: 34px;
+      height: 34px;
+      background: #fff;
+      border-right: 6px solid #2b2b2b;
+      border-bottom: 6px solid #2b2b2b;
+      transform: skewX(28deg) rotate(45deg);
+      transform-origin: center;
+    }
+    #c-bubble-boss {
+      left: 735px;
+      top: 640px;
+    }
+    #c-bubble-boss .c-bubble-box {
+      font-size: 44px;
+      padding: 18px 30px;
+      width: max-content;
+    }
+    #c-bubble-friend {
+      left: 700px;
+      top: 572px;
+    }
+    #c-bubble-friend .c-bubble-box {
+      font-size: 50px;
+      padding: 14px 28px;
+      width: max-content;
+      background: #ffe34d;
+    }
+    #c-bubble-friend .c-bubble-box::after {
+      background: #ffe34d;
+    }
+  </style>
+
+  <div
+    id="root"
+    data-composition-id="couch"
+    data-width="1080"
+    data-height="1920"
+    data-layout-allow-overlap
+    data-composition-variables='[{"id":"pillBoss","type":"string","label":"Title 1","default":"When my boss calls"},{"id":"pillFriend","type":"string","label":"Title 2","default":"When my bestie calls"},{"id":"bubbleBoss","type":"string","label":"Boss reply","default":"How can I\nhelp you?"},{"id":"bubbleFriend","type":"string","label":"Bestie reply","default":"WHAT DO\nYOU WANT?!"}]'
+  >
+    <svg id="c-svg" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="c-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ff9e6b" />
+          <stop offset="1" stop-color="#ffd9a0" />
+        </linearGradient>
+        <radialGradient id="c-glow">
+          <stop offset="0" stop-color="#fff" stop-opacity="0.9" />
+          <stop offset="1" stop-color="#fff" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+
+      <!-- ===== ROOM ===== -->
+      <rect x="0" y="0" width="1080" height="1920" fill="#f6e7d4" />
+      <g opacity="0.35" stroke="#ead2b6" stroke-width="18">
+        <line x1="60" y1="0" x2="60" y2="1360" />
+        <line x1="180" y1="0" x2="180" y2="1360" />
+        <line x1="300" y1="0" x2="300" y2="1360" />
+        <line x1="420" y1="0" x2="420" y2="1360" />
+        <line x1="540" y1="0" x2="540" y2="1360" />
+        <line x1="660" y1="0" x2="660" y2="1360" />
+        <line x1="780" y1="0" x2="780" y2="1360" />
+        <line x1="900" y1="0" x2="900" y2="1360" />
+        <line x1="1020" y1="0" x2="1020" y2="1360" />
+      </g>
+      <!-- window -->
+      <g>
+        <rect x="660" y="430" width="300" height="380" rx="10" fill="url(#c-sky)" />
+        <circle cx="880" cy="700" r="56" fill="#fff3c4" opacity="0.9" />
+        <path d="M660 760 Q740 720 820 755 T960 745 L960 810 L660 810 Z" fill="#e88a6a" opacity="0.7" />
+        <rect x="660" y="430" width="300" height="380" rx="10" fill="none" stroke="#fff8ee" stroke-width="22" />
+        <line x1="810" y1="430" x2="810" y2="810" stroke="#fff8ee" stroke-width="14" />
+        <line x1="660" y1="620" x2="960" y2="620" stroke="#fff8ee" stroke-width="14" />
+        <rect x="640" y="806" width="340" height="24" rx="8" fill="#fff8ee" />
+      </g>
+      <!-- picture frame -->
+      <g>
+        <rect x="140" y="470" width="210" height="170" rx="8" fill="#fffaf2" stroke="#3a2f28" stroke-width="12" />
+        <path d="M160 620 L215 545 L255 595 L285 560 L330 620 Z" fill="#7cc6b0" />
+        <circle cx="300" cy="520" r="18" fill="#ffb26b" />
+      </g>
+      <!-- floor -->
+      <rect x="0" y="1340" width="1080" height="580" fill="#c98b5a" />
+      <rect x="0" y="1330" width="1080" height="22" fill="#a96f43" />
+      <g stroke="#b77b4c" stroke-width="5">
+        <line x1="0" y1="1480" x2="1080" y2="1480" />
+        <line x1="0" y1="1630" x2="1080" y2="1630" />
+        <line x1="0" y1="1780" x2="1080" y2="1780" />
+      </g>
+      <ellipse cx="540" cy="1520" rx="470" ry="110" fill="#5fa79a" />
+      <ellipse cx="540" cy="1520" rx="420" ry="85" fill="none" stroke="#7fc2b5" stroke-width="10" />
+      <!-- plant -->
+      <g>
+        <path d="M985 1180 Q940 1040 1000 960" stroke="#3e8a5c" stroke-width="10" fill="none" />
+        <ellipse cx="955" cy="1060" rx="40" ry="18" fill="#4fae74" transform="rotate(-35 955 1060)" />
+        <ellipse cx="1030" cy="1010" rx="44" ry="18" fill="#4fae74" transform="rotate(30 1030 1010)" />
+        <ellipse cx="985" cy="955" rx="18" ry="40" fill="#5ec285" />
+        <path d="M945 1180 L1035 1180 L1020 1320 L960 1320 Z" fill="#e7b04b" stroke="#3a2f28" stroke-width="8" />
+      </g>
+
+      <!-- ===== SOFA ===== -->
+      <g stroke="#3a2f28" stroke-width="8">
+        <rect x="175" y="910" width="730" height="300" rx="60" fill="#e5734f" />
+        <rect x="160" y="1150" width="760" height="120" rx="34" fill="#f0825e" />
+        <rect x="185" y="1260" width="710" height="44" rx="16" fill="#c95c3c" />
+        <rect x="215" y="1300" width="28" height="44" rx="6" fill="#3a2f28" />
+        <rect x="837" y="1300" width="28" height="44" rx="6" fill="#3a2f28" />
+        <!-- armrests -->
+        <rect x="120" y="1030" width="120" height="250" rx="50" fill="#f0825e" />
+        <rect x="840" y="1030" width="120" height="250" rx="50" fill="#f0825e" />
+      </g>
+      <line x1="540" y1="1160" x2="540" y2="1262" stroke="#c95c3c" stroke-width="6" />
+
+      <!-- ===== PHONE ON ARMREST ===== -->
+      <g id="c-phone-wrap" transform="translate(185 990)">
+        <g id="c-phone">
+          <g id="c-ring" opacity="0">
+            <path d="M-62 -40 Q-82 0 -62 40" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+            <path d="M-84 -60 Q-112 0 -84 60" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+            <path d="M62 -40 Q82 0 62 40" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+            <path d="M84 -60 Q112 0 84 60" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+          </g>
+          <rect x="-34" y="-62" width="68" height="124" rx="14" fill="#232323" stroke="#2b2b2b" stroke-width="6" />
+          <rect x="-26" y="-52" width="52" height="104" rx="8" fill="#3b3b40" />
+          <g id="c-scr-boss" opacity="0">
+            <rect x="-26" y="-52" width="52" height="104" rx="8" fill="#1e2f52" />
+            <path d="M0 -30 L-8 -22 L-4 6 L0 12 L4 6 L8 -22 Z" fill="#e23b3b" />
+            <rect x="-8" y="-36" width="16" height="8" rx="2" fill="#e23b3b" />
+            <text data-layout-ignore x="0" y="36" text-anchor="middle" font-family="Inter" font-weight="700" font-size="15" fill="#fff">BOSS</text>
+          </g>
+          <g id="c-scr-bff" opacity="0">
+            <rect x="-26" y="-52" width="52" height="104" rx="8" fill="#ff5fa2" />
+            <path d="M0 4 C-22 -12 -14 -32 0 -20 C14 -32 22 -12 0 4 Z" fill="#fff" />
+            <text data-layout-ignore x="0" y="36" text-anchor="middle" font-family="Inter" font-weight="700" font-size="13" fill="#fff">BESTIE</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- ===== PIP ===== -->
+      <g id="c-pip">
+        <!-- legs -->
+        <g id="c-leg-l-wrap" transform="translate(490 1195)">
+          <g id="c-leg-l">
+            <rect x="-24" y="-10" width="48" height="125" rx="22" fill="#3d4b7a" stroke="#2b2b2b" stroke-width="6" />
+            <path d="M-34 108 Q-34 92 -10 92 L26 92 Q50 96 50 118 L50 128 L-34 128 Z" fill="#fff" stroke="#2b2b2b" stroke-width="6" />
+            <rect x="-34" y="122" width="84" height="12" rx="5" fill="#ff5fa2" stroke="#2b2b2b" stroke-width="5" />
+          </g>
+        </g>
+        <g id="c-leg-r-wrap" transform="translate(590 1195)">
+          <g id="c-leg-r">
+            <rect x="-24" y="-10" width="48" height="125" rx="22" fill="#3d4b7a" stroke="#2b2b2b" stroke-width="6" />
+            <path d="M-50 118 Q-50 96 -26 92 L10 92 Q34 92 34 108 L34 128 L-50 128 Z" fill="#fff" stroke="#2b2b2b" stroke-width="6" />
+            <rect x="-50" y="122" width="84" height="12" rx="5" fill="#ff5fa2" stroke="#2b2b2b" stroke-width="5" />
+          </g>
+        </g>
+        <!-- torso -->
+        <path
+          d="M425 975 Q540 945 655 975 Q700 990 705 1060 L715 1205 Q540 1230 365 1205 L375 1060 Q380 990 425 975 Z"
+          fill="#5ed3b3"
+          stroke="#2b2b2b"
+          stroke-width="7"
+        />
+        <path d="M465 1110 L615 1110 L630 1185 L450 1185 Z" fill="#4cbf9f" stroke="#2b2b2b" stroke-width="6" />
+        <line x1="515" y1="985" x2="510" y2="1060" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+        <line x1="565" y1="985" x2="570" y2="1060" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+
+        <!-- head -->
+        <g id="c-head-wrap" transform="translate(540 805)">
+          <g id="c-head">
+            <!-- antenna -->
+            <path
+              id="c-ant"
+              d="M0 -176 C6 -230 22 -270 34 -318 C38 -334 38 -340 36 -346"
+              fill="none"
+              stroke="#2b2b2b"
+              stroke-width="9"
+              stroke-linecap="round"
+            />
+            <g id="c-bulb" transform="translate(36 -346)">
+              <g id="c-bulb-spin">
+              <circle id="c-bulb-glow" r="52" fill="#ffd84d" opacity="0.35" />
+              <circle id="c-bulb-ball" r="24" fill="#ffd84d" stroke="#2b2b2b" stroke-width="6" />
+              <circle cx="-8" cy="-8" r="6" fill="#fff" opacity="0.8" />
+              <path
+                id="c-bulb-heart"
+                d="M0 26 C-50 -6 -36 -48 0 -24 C36 -48 50 -6 0 26 Z"
+                fill="#ff4f97"
+                stroke="#2b2b2b"
+                stroke-width="6"
+                opacity="0"
+              />
+              <g id="c-sparks" opacity="0" stroke="#ffcf2e" stroke-width="7" stroke-linecap="round" fill="none">
+                <path d="M30 -30 L44 -44 L40 -30 L58 -42" />
+                <path d="M-32 -28 L-46 -44 L-40 -28 L-60 -36" />
+                <path d="M36 18 L56 22 L44 30 L60 40" />
+              </g>
+              <g id="c-smoke" opacity="0">
+                <circle id="c-smoke-1" cx="46" cy="-14" r="18" fill="#8d8d95" />
+                <circle id="c-smoke-2" cx="84" cy="-34" r="24" fill="#a3a3ab" />
+                <circle id="c-smoke-3" cx="130" cy="-50" r="30" fill="#bdbdc4" />
+              </g>
+              </g>
+            </g>
+            <!-- hood -->
+            <circle r="186" fill="#5ed3b3" stroke="#2b2b2b" stroke-width="8" />
+            <!-- face -->
+            <circle id="c-face" r="150" fill="#ffdcbc" stroke="#2b2b2b" stroke-width="7" />
+            <!-- cheeks -->
+            <ellipse id="c-blush-l" cx="-92" cy="42" rx="28" ry="16" fill="#ff8fa8" opacity="0.45" />
+            <ellipse id="c-blush-r" cx="92" cy="42" rx="28" ry="16" fill="#ff8fa8" opacity="0.45" />
+
+            <!-- EYES -->
+            <g id="c-eyes-relaxed">
+              <g transform="translate(-52 -6)">
+                <ellipse rx="27" ry="26" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="0" cy="8" r="12" fill="#2b2b2b" />
+                <path d="M-30 4 A30 30 0 0 1 30 4 Z" fill="#ffdcbc" />
+                <line x1="-30" y1="4" x2="30" y2="4" stroke="#2b2b2b" stroke-width="6" stroke-linecap="round" />
+              </g>
+              <g transform="translate(52 -6)">
+                <ellipse rx="27" ry="26" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="0" cy="8" r="12" fill="#2b2b2b" />
+                <path d="M-30 4 A30 30 0 0 1 30 4 Z" fill="#ffdcbc" />
+                <line x1="-30" y1="4" x2="30" y2="4" stroke="#2b2b2b" stroke-width="6" stroke-linecap="round" />
+              </g>
+            </g>
+            <g id="c-eyes-closed" opacity="0">
+              <path d="M-78 0 Q-52 10 -26 0" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+              <path d="M26 0 Q52 10 78 0" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+            </g>
+            <g id="c-eyes-alert" opacity="0">
+              <g transform="translate(-52 -8)">
+                <circle r="36" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="-10" cy="2" r="13" fill="#2b2b2b" />
+              </g>
+              <g transform="translate(52 -8)">
+                <circle r="36" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="-10" cy="2" r="13" fill="#2b2b2b" />
+              </g>
+            </g>
+            <g id="c-eyes-angry" opacity="0">
+              <g transform="translate(-52 -4)">
+                <circle r="32" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="2" cy="8" r="11" fill="#2b2b2b" />
+                <path d="M-38 -40 L38 -40 L38 -2 L-38 -22 Z" fill="#ffdcbc" class="c-skin" />
+                <line x1="-38" y1="-22" x2="38" y2="-2" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round" />
+              </g>
+              <g transform="translate(52 -4)">
+                <circle r="32" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="-2" cy="8" r="11" fill="#2b2b2b" />
+                <path d="M-38 -40 L38 -40 L38 -22 L-38 -2 Z" fill="#ffdcbc" class="c-skin" />
+                <line x1="-38" y1="-2" x2="38" y2="-22" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round" />
+              </g>
+            </g>
+            <g id="c-eyes-happy" opacity="0">
+              <path d="M-80 4 Q-52 -30 -24 4" fill="none" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round" />
+              <path d="M24 4 Q52 -30 80 4" fill="none" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round" />
+            </g>
+            <g id="c-eyes-dead" opacity="0">
+              <line x1="-78" y1="-4" x2="-26" y2="-4" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+              <line x1="26" y1="-4" x2="78" y2="-4" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+              <path d="M-74 14 Q-52 24 -30 14" fill="none" stroke="#b98d78" stroke-width="5" stroke-linecap="round" />
+              <path d="M30 14 Q52 24 74 14" fill="none" stroke="#b98d78" stroke-width="5" stroke-linecap="round" />
+            </g>
+            <g id="c-eyes-star" opacity="0">
+              <g transform="translate(-54 -10)">
+                <circle r="42" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="0" cy="4" r="25" fill="#2b2b2b" />
+                <circle cx="-9" cy="-6" r="9" fill="#fff" />
+                <circle cx="9" cy="12" r="4" fill="#fff" />
+              </g>
+              <g transform="translate(54 -10)">
+                <circle r="42" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+                <circle cx="0" cy="4" r="25" fill="#2b2b2b" />
+                <circle cx="-9" cy="-6" r="9" fill="#fff" />
+                <circle cx="9" cy="12" r="4" fill="#fff" />
+              </g>
+            </g>
+
+            <!-- BROWS -->
+            <g id="c-brows-up" opacity="0">
+              <path d="M-84 -64 Q-56 -84 -28 -66" fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linecap="round" />
+              <path d="M28 -66 Q56 -84 84 -64" fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linecap="round" />
+            </g>
+            <g id="c-brows-angry" opacity="0">
+              <line x1="-90" y1="-66" x2="-26" y2="-40" stroke="#2b2b2b" stroke-width="12" stroke-linecap="round" />
+              <line x1="26" y1="-40" x2="90" y2="-66" stroke="#2b2b2b" stroke-width="12" stroke-linecap="round" />
+            </g>
+            <g id="c-brows-sad" opacity="0">
+              <line x1="-84" y1="-40" x2="-30" y2="-52" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round" />
+              <line x1="30" y1="-52" x2="84" y2="-40" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round" />
+            </g>
+
+            <!-- MOUTHS -->
+            <g transform="translate(0 66)">
+              <path id="c-m-chill" d="M-26 0 Q0 18 26 0" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" />
+              <g id="c-m-o" opacity="0">
+                <ellipse rx="14" ry="18" fill="#8a2b2b" stroke="#2b2b2b" stroke-width="6" />
+              </g>
+              <g id="c-m-grimace" opacity="0">
+                <rect x="-52" y="-20" width="104" height="40" rx="14" fill="#fff" stroke="#2b2b2b" stroke-width="6" />
+                <line x1="-52" y1="0" x2="52" y2="0" stroke="#2b2b2b" stroke-width="4" />
+                <line x1="-26" y1="-20" x2="-26" y2="20" stroke="#2b2b2b" stroke-width="4" />
+                <line x1="0" y1="-20" x2="0" y2="20" stroke="#2b2b2b" stroke-width="4" />
+                <line x1="26" y1="-20" x2="26" y2="20" stroke="#2b2b2b" stroke-width="4" />
+              </g>
+              <g id="c-m-sweet" opacity="0">
+                <path d="M-56 -10 Q0 56 56 -10 Z" fill="#8a2b2b" stroke="#2b2b2b" stroke-width="6" stroke-linejoin="round" />
+                <path d="M-48 -6 L48 -6 L42 4 L-42 4 Z" fill="#fff" />
+              </g>
+              <g id="c-m-talk" opacity="0">
+                <path d="M-50 -8 Q0 70 50 -8 Z" fill="#8a2b2b" stroke="#2b2b2b" stroke-width="6" stroke-linejoin="round" />
+                <ellipse cx="0" cy="28" rx="18" ry="9" fill="#ff7d93" />
+              </g>
+              <path id="c-m-flat" d="M-28 4 L28 4" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round" opacity="0" />
+              <g id="c-m-yell" opacity="0">
+                <path d="M-58 -16 Q0 -24 58 -16 Q48 74 0 78 Q-48 74 -58 -16 Z" fill="#8a2b2b" stroke="#2b2b2b" stroke-width="6" stroke-linejoin="round" />
+                <path d="M-46 -14 L46 -14 L40 0 L-40 0 Z" fill="#fff" />
+                <ellipse cx="0" cy="52" rx="28" ry="14" fill="#ff7d93" />
+              </g>
+            </g>
+
+            <!-- sweat drop -->
+            <path id="c-sweat" d="M126 -70 Q140 -44 126 -34 Q112 -44 126 -70 Z" fill="#7fd0ff" stroke="#2b2b2b" stroke-width="4" opacity="0" />
+          </g>
+        </g>
+
+        <!-- steam puffs -->
+        <g id="c-steam" opacity="0">
+          <g id="c-steam-l"><g transform="translate(370 700)">
+            <circle r="26" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+            <circle cx="-22" cy="-20" r="20" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+          </g></g>
+          <g id="c-steam-r"><g transform="translate(710 700)">
+            <circle r="26" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+            <circle cx="22" cy="-20" r="20" fill="#fff" stroke="#2b2b2b" stroke-width="5" />
+          </g></g>
+        </g>
+
+        <!-- left arm (screen-left): grabs the phone -->
+        <g id="c-arm-l-wrap" transform="translate(425 1000)">
+          <g id="c-arm-l">
+            <line x1="0" y1="0" x2="0" y2="105" stroke="#2b2b2b" stroke-width="40" stroke-linecap="round" />
+            <line x1="0" y1="0" x2="0" y2="105" stroke="#5ed3b3" stroke-width="28" stroke-linecap="round" />
+            <g id="c-fore-l-wrap" transform="translate(0 105)">
+              <g id="c-fore-l">
+                <line x1="0" y1="0" x2="0" y2="100" stroke="#2b2b2b" stroke-width="40" stroke-linecap="round" />
+                <line x1="0" y1="0" x2="0" y2="100" stroke="#5ed3b3" stroke-width="28" stroke-linecap="round" />
+                <g transform="translate(0 100)">
+                  <g id="c-hphone" opacity="0" transform="rotate(-20)">
+                    <rect x="-22" y="-58" width="44" height="80" rx="10" fill="#232323" stroke="#2b2b2b" stroke-width="5" />
+                    <rect id="c-hphone-boss" x="-16" y="-50" width="32" height="64" rx="6" fill="#1e2f52" />
+                    <rect id="c-hphone-bff" x="-16" y="-50" width="32" height="64" rx="6" fill="#ff5fa2" opacity="0" />
+                  </g>
+                  <circle r="25" fill="#ffdcbc" stroke="#2b2b2b" stroke-width="6" />
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <!-- right arm (screen-right): fist / cheer -->
+        <g id="c-arm-r-wrap" transform="translate(655 1000)">
+          <g id="c-arm-r">
+            <line x1="0" y1="0" x2="0" y2="105" stroke="#2b2b2b" stroke-width="40" stroke-linecap="round" />
+            <line x1="0" y1="0" x2="0" y2="105" stroke="#5ed3b3" stroke-width="28" stroke-linecap="round" />
+            <g id="c-fore-r-wrap" transform="translate(0 105)">
+              <g id="c-fore-r">
+                <line x1="0" y1="0" x2="0" y2="100" stroke="#2b2b2b" stroke-width="40" stroke-linecap="round" />
+                <line x1="0" y1="0" x2="0" y2="100" stroke="#5ed3b3" stroke-width="28" stroke-linecap="round" />
+                <circle cx="0" cy="100" r="25" fill="#ffdcbc" stroke="#2b2b2b" stroke-width="6" />
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- joy confetti -->
+      <g id="c-confetti" opacity="0">
+        <g class="c-heart"><path transform="translate(250 640) scale(0.9)" d="M0 26 C-50 -6 -36 -48 0 -24 C36 -48 50 -6 0 26 Z" fill="#ff4f97" stroke="#2b2b2b" stroke-width="5" /></g>
+        <g class="c-heart"><path transform="translate(860 960) scale(0.7)" d="M0 26 C-50 -6 -36 -48 0 -24 C36 -48 50 -6 0 26 Z" fill="#ff4f97" stroke="#2b2b2b" stroke-width="5" /></g>
+        <g class="c-heart"><path transform="translate(220 880) scale(0.6)" d="M0 26 C-50 -6 -36 -48 0 -24 C36 -48 50 -6 0 26 Z" fill="#ff8fc0" stroke="#2b2b2b" stroke-width="5" /></g>
+        <g class="c-star"><path transform="translate(860 560)" d="M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z" fill="#ffd84d" stroke="#2b2b2b" stroke-width="5" /></g>
+        <g class="c-star"><path transform="translate(170 760) scale(0.8)" d="M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z" fill="#ffd84d" stroke="#2b2b2b" stroke-width="5" /></g>
+        <g class="c-star"><path transform="translate(900 820) scale(0.6)" d="M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z" fill="#7fd0ff" stroke="#2b2b2b" stroke-width="5" /></g>
+      </g>
+    </svg>
+
+    <!-- speech bubbles -->
+    <div id="c-bubble-boss" class="c-bubble">
+      <div id="c-bubble-boss-box" class="c-bubble-box" data-var-text="bubbleBoss">How can I
+help you?</div>
+    </div>
+    <div id="c-bubble-friend" class="c-bubble">
+      <div id="c-bubble-friend-box" class="c-bubble-box" data-var-text="bubbleFriend">WHAT DO
+YOU WANT?!</div>
+    </div>
+
+    <!-- title pills -->
+    <div id="c-pill-boss" class="c-pill">
+      <div class="c-pill-inner">
+        <div id="c-pill-boss-box" class="c-pill-box" data-var-text="pillBoss">When my boss calls</div>
+      </div>
+    </div>
+    <div id="c-pill-friend" class="c-pill">
+      <div class="c-pill-inner">
+        <div id="c-pill-friend-box" class="c-pill-box" data-var-text="pillFriend">When my bestie calls</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const $ = (id) => "#c-" + id;
+
+      // ---------- seeded rng (deterministic jitter) ----------
+      let seed = 1337;
+      const rnd = () => {
+        seed = (seed + 0x6d2b79f5) | 0;
+        let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+
+      // ---------- face slots ----------
+      const SLOTS = {
+        eyes: ["relaxed", "closed", "alert", "angry", "happy", "dead", "star"].map((n) => $("eyes-" + n)),
+        brows: ["up", "angry", "sad"].map((n) => $("brows-" + n)),
+        mouth: ["chill", "o", "grimace", "sweet", "talk", "flat", "yell"].map((n) => $("m-" + n)),
+      };
+      // face(t, {eyes, brows, mouth}) — a short cross-fade, never a hard snap
+      function face(t, parts) {
+        Object.keys(parts).forEach((slot) => {
+          const pre = { eyes: "eyes-", brows: "brows-", mouth: "m-" }[slot];
+          const on = parts[slot] ? $(pre + parts[slot]) : null;
+          SLOTS[slot].forEach((sel) => {
+            tl.to(sel, { opacity: sel === on ? 1 : 0, duration: 0.06, ease: "none" }, t);
+          });
+        });
+      }
+      // a "take": anticipation squash -> stretch -> settle on the head
+      function take(t, amt) {
+        const a = amt || 1;
+        tl.to($("head"), { scaleY: 1 - 0.08 * a, scaleX: 1 + 0.06 * a, duration: 0.07, ease: "power2.in", svgOrigin: "0 150" }, t - 0.07);
+        tl.to($("head"), { scaleY: 1 + 0.07 * a, scaleX: 1 - 0.05 * a, duration: 0.09, ease: "power2.out", svgOrigin: "0 150" }, t);
+        tl.to($("head"), { scaleY: 1, scaleX: 1, duration: 0.25, ease: "back.out(3)", svgOrigin: "0 150" }, t + 0.09);
+      }
+      function shake(sel, t0, t1, amp, step, props, origin) {
+        let t = t0;
+        let s = 1;
+        while (t < t1) {
+          const k = amp * (0.6 + 0.4 * rnd());
+          const v = {};
+          props.forEach((p) => (v[p] = s * k * (p === "rotation" ? 1 : 1)));
+          tl.to(sel, Object.assign({ duration: step, ease: "sine.inOut" }, origin || {}, v), t);
+          s = -s;
+          t += step;
+        }
+        const z = {};
+        props.forEach((p) => (z[p] = 0));
+        tl.to(sel, Object.assign({ duration: 0.08, ease: "sine.out" }, origin || {}, z), t1);
+      }
+
+      // antenna states: path + tip position (bulb rides the tip)
+      const ANT = {
+        relaxed: { d: "M0 -176 C6 -230 22 -270 34 -318 C38 -334 38 -340 36 -346", x: 36, y: -346 },
+        alert: { d: "M0 -176 C0 -230 0 -270 0 -320 C0 -340 0 -352 0 -362", x: 0, y: -362 },
+        zig: { d: "M0 -176 C40 -210 -40 -240 0 -268 C40 -296 -40 -330 0 -356", x: 0, y: -356 },
+        droop: { d: "M0 -176 C8 -236 40 -276 80 -280 C104 -282 118 -266 122 -244", x: 122, y: -244 },
+        joy: { d: "M0 -176 C-6 -240 -10 -300 -6 -350 C-4 -370 -4 -380 -6 -390", x: -6, y: -390 },
+      };
+      function ant(t, state, dur, ease) {
+        const s = ANT[state];
+        const e = ease || "back.out(2.5)";
+        tl.to($("ant"), { attr: { d: s.d }, duration: dur, ease: e }, t);
+        tl.to($("bulb"), { x: s.x, y: s.y, duration: dur, ease: e }, t);
+      }
+      function bulbColor(t, c, glowOp) {
+        tl.to([$("bulb-ball"), $("bulb-glow")], { attr: { fill: c }, duration: 0.15 }, t);
+        tl.to($("bulb-glow"), { opacity: glowOp, duration: 0.15 }, t);
+      }
+
+      // arm poses: [upper rotation, forearm rotation] — rotation about the shoulder/elbow (local 0,0)
+      const ARM_L = { rest: [-5, -40], reach: [92, 0], ear: [126, 76], table: [88, 6] };
+      const ARM_R = { rest: [5, 40], fist: [-120, -50], up: [-150, -20] };
+      function armL(t, pose, dur, ease) {
+        const p = ARM_L[pose];
+        tl.to($("arm-l"), { rotation: p[0], svgOrigin: "0 0", duration: dur, ease: ease || "power3.inOut" }, t);
+        tl.to($("fore-l"), { rotation: p[1], svgOrigin: "0 0", duration: dur, ease: ease || "power3.inOut" }, t + 0.03);
+      }
+      function armR(t, pose, dur, ease) {
+        const p = ARM_R[pose];
+        tl.to($("arm-r"), { rotation: p[0], svgOrigin: "0 0", duration: dur, ease: ease || "power3.inOut" }, t);
+        tl.to($("fore-r"), { rotation: p[1], svgOrigin: "0 0", duration: dur, ease: ease || "power3.inOut" }, t + 0.04);
+      }
+
+      // ---------- initial state (frame 0 = last frame, for the loop) ----------
+      tl.set($("arm-l"), { rotation: ARM_L.rest[0], svgOrigin: "0 0" }, 0);
+      tl.set($("fore-l"), { rotation: ARM_L.rest[1], svgOrigin: "0 0" }, 0);
+      tl.set($("arm-r"), { rotation: ARM_R.rest[0], svgOrigin: "0 0" }, 0);
+      tl.set($("fore-r"), { rotation: ARM_R.rest[1], svgOrigin: "0 0" }, 0);
+      tl.set($("bulb"), { x: ANT.relaxed.x, y: ANT.relaxed.y }, 0);
+      tl.set($("head"), { rotation: 0, x: 0, y: 0, scaleX: 1, scaleY: 1, svgOrigin: "0 150" }, 0);
+      tl.set($("pip"), { y: 0, scaleY: 1, svgOrigin: "540 1330" }, 0);
+      tl.set([$("pill-friend"), $("bubble-boss"), $("bubble-friend")], { opacity: 0 }, 0);
+      tl.set($("pill-boss"), { opacity: 1, scale: 1 }, 0);
+
+      // ---------- 0.0 – 1.0  chill ----------
+      // idle breathing
+      tl.to($("pip"), { scaleY: 1.012, duration: 0.5, ease: "sine.inOut", svgOrigin: "540 1330" }, 0);
+      tl.to($("pip"), { scaleY: 1, duration: 0.45, ease: "sine.inOut", svgOrigin: "540 1330" }, 0.5);
+      face(0.55, { eyes: "closed" });
+      face(0.66, { eyes: "relaxed" });
+
+      // ---------- 1.0  BOSS rings ----------
+      tl.to($("scr-boss"), { opacity: 1, duration: 0.05 }, 1.0);
+      tl.to($("ring"), { opacity: 1, duration: 0.05 }, 1.0);
+      shake($("phone"), 1.0, 3.75, 7, 0.05, ["rotation"], { svgOrigin: "0 0" });
+      tl.to($("ring"), { scale: 1.15, duration: 0.2, repeat: 12, yoyo: true, ease: "sine.inOut", svgOrigin: "0 0" }, 1.0);
+
+      // glance -> alert
+      take(1.15, 1);
+      face(1.15, { eyes: "alert", brows: "up", mouth: "o" });
+      ant(1.15, "alert", 0.3);
+      bulbColor(1.15, "#ffa53a", 0.4);
+      tl.to($("head"), { rotation: -7, duration: 0.25, ease: "power2.out", svgOrigin: "0 150" }, 1.15);
+
+      // realisation -> ANGRY
+      take(1.6, 1.4);
+      face(1.6, { eyes: "angry", brows: "angry", mouth: "grimace" });
+      tl.to($("face"), { attr: { fill: "#ff9c86" }, duration: 0.35 }, 1.6);
+      tl.to(".c-skin", { attr: { fill: "#ff9c86" }, duration: 0.35 }, 1.6);
+      ant(1.6, "zig", 0.25);
+      bulbColor(1.6, "#ff3b30", 0.65);
+      tl.to($("head"), { rotation: 0, duration: 0.2, ease: "power2.out", svgOrigin: "0 150" }, 1.6);
+      // shaking fist
+      armR(1.75, "fist", 0.3, "back.out(1.6)");
+      shake($("fore-r-wrap"), 2.05, 3.35, 9, 0.07, ["rotation"], { svgOrigin: "0 105" });
+      shake($("head"), 1.7, 3.3, 5, 0.05, ["x"]);
+      shake($("ant"), 1.7, 3.6, 5, 0.04, ["x"]);
+      // steam
+      tl.set($("steam"), { opacity: 1 }, 1.8);
+      tl.fromTo($("steam-l"), { y: 0, scale: 0.4, opacity: 1 }, { y: -110, x: -40, scale: 1.2, opacity: 0, duration: 0.7, ease: "power1.out", svgOrigin: "370 700" }, 1.8);
+      tl.fromTo($("steam-r"), { y: 0, scale: 0.4, opacity: 1 }, { y: -110, x: 40, scale: 1.2, opacity: 0, duration: 0.7, ease: "power1.out", svgOrigin: "710 700" }, 2.05);
+      tl.fromTo($("steam-l"), { y: 0, x: 0, scale: 0.4, opacity: 1 }, { y: -110, x: -40, scale: 1.2, opacity: 0, duration: 0.7, ease: "power1.out", immediateRender: false, svgOrigin: "370 700" }, 2.55);
+      tl.fromTo($("steam-r"), { y: 0, x: 0, scale: 0.4, opacity: 1 }, { y: -110, x: 40, scale: 1.2, opacity: 0, duration: 0.7, ease: "power1.out", immediateRender: false, svgOrigin: "710 700" }, 2.8);
+
+      // deep breath (anticipation)
+      armR(3.3, "rest", 0.35);
+      face(3.35, { eyes: "closed", brows: "angry", mouth: "flat" });
+      tl.to($("pip"), { scaleY: 1.04, duration: 0.3, ease: "sine.out", svgOrigin: "540 1330" }, 3.3);
+      tl.to($("pip"), { scaleY: 1, duration: 0.2, ease: "sine.in", svgOrigin: "540 1330" }, 3.6);
+
+      // grab the phone
+      armL(3.55, "reach", 0.22, "power2.out");
+      tl.to($("ring"), { opacity: 0, duration: 0.05 }, 3.78);
+      tl.to($("phone"), { opacity: 0, duration: 0.02 }, 3.8);
+      tl.to($("hphone"), { opacity: 1, duration: 0.02 }, 3.8);
+      armL(3.82, "ear", 0.3, "power3.inOut");
+
+      // ---------- 4.1  SWEET phone voice (but the antenna can't lie) ----------
+      take(4.1, 1.2);
+      face(4.1, { eyes: "happy", brows: "up", mouth: "sweet" });
+      tl.to($("face"), { attr: { fill: "#ffdcbc" }, duration: 0.12 }, 4.1);
+      tl.to(".c-skin", { attr: { fill: "#ffdcbc" }, duration: 0.12 }, 4.1);
+      tl.to([$("blush-l"), $("blush-r")], { opacity: 0.85, duration: 0.15 }, 4.1);
+      tl.to($("head"), { rotation: 9, duration: 0.35, ease: "back.out(2)", svgOrigin: "0 150" }, 4.15);
+      tl.to($("head"), { rotation: 4, duration: 0.4, ease: "sine.inOut", svgOrigin: "0 150" }, 4.7);
+      tl.to($("head"), { rotation: 10, duration: 0.4, ease: "sine.inOut", svgOrigin: "0 150" }, 5.1);
+      // talk
+      face(4.45, { mouth: "talk" });
+      face(4.62, { mouth: "sweet" });
+      face(4.8, { mouth: "talk" });
+      face(5.0, { mouth: "sweet" });
+      face(5.2, { mouth: "talk" });
+      face(5.38, { mouth: "sweet" });
+      // the bulb keeps smoking red: sparks + smoke
+      tl.to($("sparks"), { opacity: 1, duration: 0.03 }, 4.3);
+      tl.to($("sparks"), { opacity: 0, duration: 0.03 }, 4.45);
+      tl.to($("sparks"), { opacity: 1, duration: 0.03 }, 4.85);
+      tl.to($("sparks"), { opacity: 0, duration: 0.03 }, 5.0);
+      tl.to($("sparks"), { opacity: 1, duration: 0.03 }, 5.3);
+      tl.to($("sparks"), { opacity: 0, duration: 0.03 }, 5.42);
+      tl.to($("smoke"), { opacity: 1, duration: 0.1 }, 4.3);
+      tl.fromTo($("smoke"), { y: 10, x: -10, scale: 0.6 }, { y: -12, x: 20, scale: 1.15, duration: 1.4, ease: "sine.out", svgOrigin: "0 0" }, 4.3);
+      tl.to($("smoke"), { opacity: 0, duration: 0.3 }, 5.4);
+      shake($("ant"), 4.2, 5.6, 4, 0.05, ["x"]);
+      // bubble
+      tl.fromTo($("bubble-boss"), { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2.5)", transformOrigin: "0 0" }, 4.3);
+      tl.to($("bubble-boss"), { opacity: 0, scale: 0.85, duration: 0.15, ease: "power2.in" }, 5.55);
+
+      // ---------- 5.6  hang up -> dead inside ----------
+      armL(5.6, "table", 0.28, "power2.inOut");
+      tl.to($("hphone"), { opacity: 0, duration: 0.02 }, 5.88);
+      tl.to($("phone"), { opacity: 1, duration: 0.02 }, 5.88);
+      tl.to($("scr-boss"), { opacity: 0, duration: 0.1 }, 5.9);
+      armL(5.92, "rest", 0.35, "power2.inOut");
+      face(5.7, { eyes: "dead", brows: "sad", mouth: "flat" });
+      tl.to([$("blush-l"), $("blush-r")], { opacity: 0.15, duration: 0.2 }, 5.7);
+      tl.to($("head"), { rotation: 0, y: 14, duration: 0.4, ease: "power2.out", svgOrigin: "0 150" }, 5.7);
+      ant(5.7, "droop", 0.5, "bounce.out");
+      bulbColor(5.7, "#9aa0a6", 0.0);
+      tl.to($("pip"), { scaleY: 0.97, duration: 0.4, ease: "power2.out", svgOrigin: "540 1330" }, 5.7);
+
+      // ---------- 6.05  title swap ----------
+      tl.to($("pill-boss"), { opacity: 0, scale: 0.85, duration: 0.14, ease: "power2.in" }, 6.0);
+      tl.fromTo($("pill-friend"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2.6)" }, 6.12);
+
+      // ---------- 6.35  BESTIE rings ----------
+      tl.to($("scr-bff"), { opacity: 1, duration: 0.05 }, 6.35);
+      tl.to($("ring"), { opacity: 1, duration: 0.05 }, 6.35);
+      shake($("phone"), 6.35, 6.85, 7, 0.05, ["rotation"], { svgOrigin: "0 0" });
+      face(6.45, { eyes: "relaxed" });
+      tl.to($("head"), { rotation: -6, duration: 0.15, svgOrigin: "0 150" }, 6.45);
+      // EXPLOSION OF JOY
+      take(6.65, 1.8);
+      face(6.65, { eyes: "star", brows: "up", mouth: "yell" });
+      tl.to([$("blush-l"), $("blush-r")], { opacity: 0.95, duration: 0.15 }, 6.65);
+      ant(6.65, "joy", 0.35, "back.out(4)");
+      bulbColor(6.65, "#ff4f97", 0.6);
+      tl.to($("bulb-ball"), { opacity: 0, duration: 0.08 }, 6.7);
+      tl.fromTo($("bulb-heart"), { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1.35, duration: 0.35, ease: "back.out(4)", svgOrigin: "0 0" }, 6.7);
+      tl.to($("head"), { rotation: 0, y: 0, duration: 0.2, svgOrigin: "0 150" }, 6.65);
+      // snatch phone
+      armL(6.68, "reach", 0.14, "power2.out");
+      tl.to($("ring"), { opacity: 0, duration: 0.03 }, 6.82);
+      tl.to($("phone"), { opacity: 0, duration: 0.02 }, 6.84);
+      tl.to($("hphone-bff"), { opacity: 1, duration: 0.01 }, 6.84);
+      tl.to($("hphone"), { opacity: 1, duration: 0.02 }, 6.84);
+      armL(6.86, "ear", 0.22, "power3.out");
+      armR(6.75, "up", 0.25, "back.out(2)");
+      // hops on the sofa
+      const hops = [
+        [6.9, 7.25],
+        [7.45, 7.8],
+        [8.0, 8.35],
+      ];
+      hops.forEach(([up, land], i) => {
+        tl.to($("pip"), { y: -95 + i * 15, scaleY: 1.06, duration: up === 6.9 ? 0.18 : 0.17, ease: "power2.out", svgOrigin: "540 1330" }, up);
+        tl.to($("pip"), { y: 0, scaleY: 0.92, duration: 0.15, ease: "power2.in", svgOrigin: "540 1330" }, land - 0.15);
+        tl.to($("pip"), { scaleY: 1, duration: 0.12, ease: "back.out(3)", svgOrigin: "540 1330" }, land);
+        tl.to([$("leg-l"), $("leg-r")], { rotation: -35, svgOrigin: "0 0", duration: 0.15, ease: "power2.out" }, up);
+        tl.to([$("leg-l"), $("leg-r")], { rotation: 0, svgOrigin: "0 0", duration: 0.15, ease: "power2.in" }, land - 0.15);
+        tl.to($("fore-r"), { rotation: -50, svgOrigin: "0 0", duration: 0.15, ease: "power2.out" }, up);
+        tl.to($("fore-r"), { rotation: 10, svgOrigin: "0 0", duration: 0.15, ease: "power2.in" }, land - 0.15);
+      });
+      shake($("bulb-spin"), 6.9, 8.4, 9, 0.06, ["rotation"], { svgOrigin: "0 0" });
+      // confetti
+      tl.to($("confetti"), { opacity: 1, duration: 0.1 }, 6.9);
+      tl.fromTo(".c-heart", { y: 40, opacity: 0 }, { y: -60, opacity: 1, duration: 0.6, stagger: 0.12, ease: "power2.out" }, 6.9);
+      tl.fromTo(".c-star", { rotation: -90, opacity: 0, transformOrigin: "50% 50%" }, { rotation: 0, opacity: 1, duration: 0.4, stagger: 0.1, ease: "back.out(3)", transformOrigin: "50% 50%" }, 7.0);
+      tl.to($("confetti"), { opacity: 0, duration: 0.4 }, 8.7);
+      // bubble
+      tl.fromTo($("bubble-friend"), { opacity: 0, scale: 0.4, rotation: -8 }, { opacity: 1, scale: 1, rotation: 4, duration: 0.3, ease: "back.out(3)", transformOrigin: "0 0" }, 6.95);
+      shake($("bubble-friend"), 7.25, 8.45, 3, 0.07, ["rotation"]);
+      tl.to($("bubble-friend"), { opacity: 0, scale: 0.85, duration: 0.15, ease: "power2.in" }, 8.55);
+      // chatting
+      face(8.5, { eyes: "happy", mouth: "talk" });
+      face(8.7, { mouth: "yell" });
+      face(8.9, { mouth: "talk" });
+      face(9.1, { mouth: "yell" });
+      face(9.3, { mouth: "talk" });
+      armR(8.45, "rest", 0.4);
+      tl.to($("head"), { rotation: 6, duration: 0.3, ease: "sine.inOut", svgOrigin: "0 150" }, 8.5);
+      tl.to($("head"), { rotation: -4, duration: 0.3, ease: "sine.inOut", svgOrigin: "0 150" }, 8.8);
+      tl.to($("head"), { rotation: 5, duration: 0.3, ease: "sine.inOut", svgOrigin: "0 150" }, 9.1);
+
+      // ---------- 9.5 – 11  back to chill (loop) ----------
+      armL(9.5, "table", 0.3, "power2.inOut");
+      tl.to($("hphone"), { opacity: 0, duration: 0.02 }, 9.8);
+      tl.to($("hphone-bff"), { opacity: 0, duration: 0.02 }, 9.82);
+      tl.to($("phone"), { opacity: 1, duration: 0.02 }, 9.8);
+      tl.to($("scr-bff"), { opacity: 0, duration: 0.25 }, 10.0);
+      armL(9.85, "rest", 0.4, "power2.inOut");
+      face(9.85, { eyes: "relaxed", brows: null, mouth: "chill" });
+      SLOTS.brows.forEach((s) => tl.to(s, { opacity: 0, duration: 0.08 }, 9.85));
+      tl.to([$("blush-l"), $("blush-r")], { opacity: 0.45, duration: 0.3 }, 9.85);
+      tl.to($("head"), { rotation: 0, y: 0, duration: 0.4, ease: "power2.inOut", svgOrigin: "0 150" }, 9.6);
+      tl.to($("bulb-heart"), { opacity: 0, scale: 0.4, duration: 0.2, svgOrigin: "0 0" }, 9.9);
+      tl.to($("bulb-ball"), { opacity: 1, duration: 0.15 }, 9.95);
+      bulbColor(9.95, "#ffd84d", 0.35);
+      ant(9.9, "relaxed", 0.5, "back.out(2)");
+      tl.to($("pill-friend"), { opacity: 0, scale: 0.85, duration: 0.14, ease: "power2.in" }, 10.45);
+      tl.fromTo($("pill-boss"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2.6)", immediateRender: false }, 10.6);
+      tl.to($("pip"), { scaleY: 1, duration: 0.3 }, 10.6);
+
+      window.__timelines["couch"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,522 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      padding: 14px 26px;
+      border: 3px solid #3a3a3a;
+      border-radius: 16px;
+      background: #111;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 44px;
+      color: #ddd;
+    }
+    .row {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+    }
+    .arrow {
+      font-size: 54px;
+      color: #666;
+    }
+    .bar-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      color: #9a9a9a;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .purple {
+      color: #b48cff;
+    }
+    .dim {
+      color: #444;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 two identical cables -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <defs>
+          <linearGradient id="v-metal" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#8d939b" />
+            <stop offset="0.5" stop-color="#e9edf2" />
+            <stop offset="1" stop-color="#8d939b" />
+          </linearGradient>
+          <linearGradient id="v-plug" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#2a2d33" />
+            <stop offset="0.5" stop-color="#4a4f58" />
+            <stop offset="1" stop-color="#2a2d33" />
+          </linearGradient>
+          <g id="v-cable">
+            <path d="M0 -700 C0 -500 0 -300 0 -120" stroke="#2f333a" stroke-width="34" fill="none" stroke-linecap="round" />
+            <rect x="-30" y="-150" width="60" height="70" rx="22" fill="#2f333a" />
+            <rect x="-48" y="-90" width="96" height="170" rx="26" fill="url(#v-plug)" stroke="#5a606a" stroke-width="3" />
+            <rect x="-34" y="80" width="68" height="56" rx="18" fill="url(#v-metal)" />
+            <rect x="-20" y="98" width="40" height="18" rx="9" fill="#2a2d33" />
+          </g>
+        </defs>
+        <g id="v-cab-a" transform="translate(380 760)"><g class="v-drop"><use href="#v-cable" /></g></g>
+        <g id="v-cab-b" transform="translate(700 760)"><g class="v-drop"><use href="#v-cable" /></g></g>
+        <g id="v-ring-a" opacity="0"><circle cx="380" cy="860" r="110" fill="none" stroke="#3aa0ff" stroke-width="5" stroke-dasharray="14 12" /></g>
+        <g id="v-ring-b" opacity="0"><circle cx="700" cy="860" r="110" fill="none" stroke="#3aa0ff" stroke-width="5" stroke-dasharray="14 12" /></g>
+        <text id="v-eq" x="540" y="885" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="80" fill="#fff" opacity="0">=</text>
+      </svg>
+      <div class="center mono" style="top: 1000px; font-size: 40px; color: #9a9a9a">
+        <span style="display: inline-block; width: 320px">CABLE A</span><span style="display: inline-block; width: 320px">CABLE B</span>
+      </div>
+    </div>
+
+    <!-- B2 the transfer race -->
+    <div id="v-b2" class="beat">
+      <div class="center mono" style="top: 560px; font-size: 40px; color: #9a9a9a">COPY: GAME · 50 GB</div>
+      <div style="position: absolute; left: 140px; right: 140px; top: 660px">
+        <div class="mono" style="font-size: 36px; color: #ddd; margin-bottom: 16px">CABLE A <span id="v-ta" class="green" style="float: right; opacity: 0">≈ 10 s</span></div>
+        <div style="height: 64px; border-radius: 32px; background: #1a1a1a; overflow: hidden; border: 3px solid #2c2c2c">
+          <div id="v-bar-a" style="height: 100%; width: 100%; background: linear-gradient(90deg, #1fb36f, #39d98a); transform-origin: left center; transform: scaleX(0)"></div>
+        </div>
+        <div class="mono" style="font-size: 36px; color: #ddd; margin: 70px 0 16px">CABLE B <span id="v-tb" class="red" style="float: right; opacity: 0">≈ 14 min</span></div>
+        <div style="height: 64px; border-radius: 32px; background: #1a1a1a; overflow: hidden; border: 3px solid #2c2c2c">
+          <div id="v-bar-b" style="height: 100%; width: 100%; background: linear-gradient(90deg, #c23a33, #ff5a52); transform-origin: left center; transform: scaleX(0)"></div>
+        </div>
+      </div>
+      <div class="src">Theoretical max: 40 Gbps vs 480 Mbps (50 GB = 400 Gbit)</div>
+    </div>
+
+    <!-- B3 USB-C is a shape -->
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect id="v-port" x="340" y="600" width="400" height="160" rx="80" fill="none" stroke="#fff" stroke-width="10" />
+        <rect x="420" y="660" width="240" height="40" rx="20" fill="#333" />
+      </svg>
+      <div class="center big" style="top: 820px; font-size: 76px">USB-C <span class="dim">=</span> <span class="cyan">SHAPE</span></div>
+      <div id="v-speedq" class="center big" style="top: 940px; font-size: 76px; opacity: 0">SPEED <span class="dim">=</span> <span class="red">?</span></div>
+    </div>
+
+    <!-- B4 USB 2.0 single lane -->
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="140" y="640" width="800" height="120" rx="60" fill="#151515" stroke="#2c2c2c" stroke-width="4" />
+        <line x1="190" y1="700" x2="890" y2="700" stroke="#2a4a5a" stroke-width="10" stroke-linecap="round" />
+        <g id="v-lane2"></g>
+      </svg>
+      <div class="center big" style="top: 520px; font-size: 64px">USB <span class="cyan">2.0</span></div>
+      <div class="center big" style="top: 800px; font-size: 120px"><span id="v-480">0</span><span style="font-size: 56px; color: #9a9a9a"> Mbps</span></div>
+      <div id="v-y2000" class="center" style="top: 990px; opacity: 0">
+        <span class="tag">since <span class="yellow">2000</span></span>
+      </div>
+    </div>
+
+    <!-- B5 the names got weird -->
+    <div id="v-b5" class="beat">
+      <div class="tag v-jumble" style="position: absolute; left: 160px; top: 600px">USB 3.0</div>
+      <div class="tag v-jumble" style="position: absolute; left: 560px; top: 640px">USB 3.1</div>
+      <div class="tag v-jumble" style="position: absolute; left: 240px; top: 800px">USB 3.2 Gen 1</div>
+      <div class="tag v-jumble" style="position: absolute; left: 470px; top: 930px">USB 3.2 Gen 2x2</div>
+      <div class="tag v-jumble" style="position: absolute; left: 140px; top: 1010px">SuperSpeed+</div>
+    </div>
+
+    <!-- B6 the renames -->
+    <div id="v-b6" class="beat">
+      <div class="center mono" style="top: 560px; font-size: 36px; color: #9a9a9a">RENAMED</div>
+      <div class="row" style="top: 680px">
+        <span id="v-r1a" class="tag">USB 3.0</span><span id="v-r1x" class="arrow">→</span><span id="v-r1b" class="tag">USB 3.2 <span class="cyan">Gen 1</span></span>
+      </div>
+      <div class="row" style="top: 860px">
+        <span id="v-r2a" class="tag">USB 3.1</span><span id="v-r2x" class="arrow">→</span><span id="v-r2b" class="tag">USB 3.2 <span class="cyan">Gen 2</span></span>
+      </div>
+    </div>
+
+    <!-- B7 decode "USB 3.2 Gen 2x2" -->
+    <div id="v-b7" class="beat">
+      <div class="center big" style="top: 600px; font-size: 104px; letter-spacing: -0.02em">
+        <span id="v-n-usb">USB</span> <span id="v-n-ver" class="purple">3.2</span>
+      </div>
+      <div class="center big" style="top: 760px; font-size: 104px; letter-spacing: -0.02em">
+        <span id="v-n-gen" class="cyan">Gen 2</span><span id="v-n-x2" class="yellow">x2</span>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line id="v-strike" x1="560" y1="668" x2="760" y2="668" stroke="#ff5a52" stroke-width="10" stroke-linecap="round" />
+      </svg>
+      <div id="v-lbl-ver" class="center mono" style="top: 720px; font-size: 32px; color: #b48cff; opacity: 0; padding-left: 280px">version: ignore</div>
+      <div id="v-lbl-gen" class="mono" style="position: absolute; left: 250px; top: 900px; font-size: 32px; color: #35d0ff; opacity: 0">↑ speed of ONE lane</div>
+      <div id="v-lbl-x2" class="mono" style="position: absolute; left: 640px; top: 960px; font-size: 32px; color: #ffd23f; opacity: 0">↑ lanes</div>
+    </div>
+
+    <!-- B8 lanes as a highway -->
+    <div id="v-b8" class="beat">
+      <div id="v-ln1" class="v-lanerow" style="position: absolute; left: 120px; right: 120px; top: 560px">
+        <div class="mono" style="font-size: 34px; color: #ddd">Gen 1 <span class="cyan" style="float: right">5 Gbps</span></div>
+        <svg width="840" height="70" style="display: block; margin-top: 10px"><rect width="840" height="70" rx="14" fill="#151515" /><g class="v-dots" data-lanes="1" data-speed="1"></g></svg>
+      </div>
+      <div id="v-ln2" class="v-lanerow" style="position: absolute; left: 120px; right: 120px; top: 730px">
+        <div class="mono" style="font-size: 34px; color: #ddd">Gen 2 <span class="cyan" style="float: right">10 Gbps</span></div>
+        <svg width="840" height="70" style="display: block; margin-top: 10px"><rect width="840" height="70" rx="14" fill="#151515" /><g class="v-dots" data-lanes="1" data-speed="2"></g></svg>
+      </div>
+      <div id="v-ln3" class="v-lanerow" style="position: absolute; left: 120px; right: 120px; top: 900px">
+        <div class="mono" style="font-size: 34px; color: #ddd">Gen 2<span class="yellow">x2</span> <span class="cyan" style="float: right">10 + 10</span></div>
+        <svg width="840" height="130" style="display: block; margin-top: 10px"><rect width="840" height="130" rx="14" fill="#151515" /><line x1="10" y1="65" x2="830" y2="65" stroke="#333" stroke-width="3" stroke-dasharray="20 16" /><g class="v-dots" data-lanes="2" data-speed="2"></g></svg>
+      </div>
+      <div id="v-eq20" class="center big" style="top: 1080px; font-size: 64px; opacity: 0">= <span class="cyan">20 Gbps</span></div>
+    </div>
+
+    <!-- B9 the ladder -->
+    <div id="v-b9" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="110" y1="1040" x2="970" y2="1040" stroke="#333" stroke-width="3" />
+        <g id="v-bars"></g>
+      </svg>
+      <div class="src">Max. data rates per USB-IF specifications</div>
+    </div>
+
+    <!-- B10 new names = the speed -->
+    <div id="v-b10" class="beat">
+      <div class="row" style="top: 560px; gap: 18px">
+        <span class="tag v-old" style="font-size: 32px">USB 3.2 Gen 2x2</span><span class="tag v-old" style="font-size: 32px">USB4 Gen 3x2</span>
+      </div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line id="v-oldx" x1="150" y1="600" x2="930" y2="600" stroke="#ff5a52" stroke-width="8" stroke-linecap="round" />
+      </svg>
+      <div class="row" style="top: 720px; gap: 22px">
+        <div class="v-badge" style="border: 5px solid #fff; border-radius: 22px; padding: 18px 26px; text-align: center">
+          <div class="mono" style="font-size: 28px; color: #9a9a9a">USB</div>
+          <div class="big" style="font-size: 54px">20<span style="font-size: 30px">Gbps</span></div>
+        </div>
+        <div id="v-b40" class="v-badge" style="border: 5px solid #35d0ff; border-radius: 22px; padding: 18px 26px; text-align: center">
+          <div class="mono" style="font-size: 28px; color: #9a9a9a">USB</div>
+          <div class="big cyan" style="font-size: 54px">40<span style="font-size: 30px">Gbps</span></div>
+        </div>
+        <div class="v-badge" style="border: 5px solid #fff; border-radius: 22px; padding: 18px 26px; text-align: center">
+          <div class="mono" style="font-size: 28px; color: #9a9a9a">USB</div>
+          <div class="big" style="font-size: 54px">80<span style="font-size: 30px">Gbps</span></div>
+        </div>
+      </div>
+      <div class="center mono" style="top: 1000px; font-size: 34px; color: #9a9a9a">new labels show the speed</div>
+    </div>
+
+    <!-- B11 quick test -->
+    <div id="v-b11" class="beat">
+      <div class="center big" style="top: 540px; font-size: 54px">QUICK <span class="yellow">TEST</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(360 820)"><g id="v-plug1">
+          <rect x="-90" y="-150" width="180" height="300" rx="46" fill="url(#v-plug)" stroke="#5a606a" stroke-width="4" />
+          <rect x="-62" y="150" width="124" height="90" rx="30" fill="url(#v-metal)" />
+          <text x="0" y="-40" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="40" fill="#35d0ff">40Gbps</text>
+          <text x="0" y="20" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="40" fill="#ffd23f">240W</text>
+        </g></g>
+        <g transform="translate(720 820)"><g id="v-plug2" opacity="0">
+          <rect x="-90" y="-150" width="180" height="300" rx="46" fill="url(#v-plug)" stroke="#5a606a" stroke-width="4" />
+          <rect x="-62" y="150" width="124" height="90" rx="30" fill="url(#v-metal)" />
+          <text x="0" y="0" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="90" fill="#ff5a52">?</text>
+        </g></g>
+      </svg>
+      <div id="v-assume" class="center big" style="top: 1090px; font-size: 52px; opacity: 0">assume <span class="red">480 Mbps</span></div>
+    </div>
+
+    <!-- B12 speed vs power -->
+    <div id="v-b12" class="beat">
+      <div style="position: absolute; left: 120px; width: 400px; top: 620px; text-align: center">
+        <div class="mono" style="font-size: 36px; color: #9a9a9a">SPEED</div>
+        <div class="big cyan" style="font-size: 120px">Gbps</div>
+      </div>
+      <div style="position: absolute; left: 540px; top: 610px; width: 4px; height: 300px; background: #333"></div>
+      <div style="position: absolute; left: 560px; width: 400px; top: 620px; text-align: center">
+        <div class="mono" style="font-size: 36px; color: #9a9a9a">POWER</div>
+        <div class="big yellow" style="font-size: 120px">W</div>
+      </div>
+    </div>
+
+    <!-- B13 watt ladder + e-marker -->
+    <div id="v-b13" class="beat">
+      <div id="v-w60" class="v-watt" style="position: absolute; left: 120px; right: 120px; top: 560px">
+        <div class="mono" style="font-size: 32px; color: #ddd">60 W <span style="color: #8a8a8a">· 20 V × 3 A · most cables</span></div>
+        <div style="margin-top: 10px; height: 50px; background: #1a1a1a; border-radius: 12px"><div class="v-wbar" style="width: 25%; height: 100%; background: #ffd23f; border-radius: 12px; transform-origin: left center"></div></div>
+      </div>
+      <div id="v-w100" class="v-watt" style="position: absolute; left: 120px; right: 120px; top: 700px">
+        <div class="mono" style="font-size: 32px; color: #ddd">100 W <span style="color: #8a8a8a">· 20 V × 5 A</span></div>
+        <div style="margin-top: 10px; height: 50px; background: #1a1a1a; border-radius: 12px"><div class="v-wbar" style="width: 41.7%; height: 100%; background: #ffd23f; border-radius: 12px; transform-origin: left center"></div></div>
+      </div>
+      <div id="v-w240" class="v-watt" style="position: absolute; left: 120px; right: 120px; top: 840px">
+        <div class="mono" style="font-size: 32px; color: #ddd">240 W <span style="color: #8a8a8a">· 48 V × 5 A</span></div>
+        <div style="margin-top: 10px; height: 50px; background: #1a1a1a; border-radius: 12px"><div class="v-wbar" style="width: 100%; height: 100%; background: #ffd23f; border-radius: 12px; transform-origin: left center"></div></div>
+      </div>
+      <div id="v-chip" class="center" style="top: 1000px; opacity: 0">
+        <span class="tag" style="border-color: #ffd23f"><span class="yellow">▣</span> e-marker chip needed for 100 W+</span>
+      </div>
+      <div class="src">USB Power Delivery: 60 W at 3 A; 100 W and 240 W need a 5 A e-marked cable</div>
+    </div>
+
+    <!-- B14 full power, slow data -->
+    <div id="v-b14" class="beat">
+      <div class="center mono" style="top: 580px; font-size: 36px; color: #9a9a9a">ONE CABLE</div>
+      <div class="center big" style="top: 670px; font-size: 96px"><span class="green">✓</span> <span class="yellow">240 W</span></div>
+      <div id="v-slow" class="center big" style="top: 820px; font-size: 96px; opacity: 0"><span class="red">✗</span> <span class="red">480 Mbps</span></div>
+    </div>
+
+    <!-- B15 checklist -->
+    <div id="v-b15" class="beat">
+      <div class="center mono" style="top: 560px; font-size: 38px; color: #9a9a9a">BEFORE YOU BUY</div>
+      <div id="v-c1" style="position: absolute; left: 140px; width: 380px; top: 660px; height: 300px; border: 5px solid #35d0ff; border-radius: 30px; text-align: center; opacity: 0">
+        <div class="big cyan" style="font-size: 110px; margin-top: 50px">Gbps</div>
+        <div class="big green" style="font-size: 70px">✓</div>
+      </div>
+      <div id="v-c2" style="position: absolute; left: 560px; width: 380px; top: 660px; height: 300px; border: 5px solid #ffd23f; border-radius: 30px; text-align: center; opacity: 0">
+        <div class="big yellow" style="font-size: 110px; margin-top: 50px">W</div>
+        <div class="big green" style="font-size: 70px">✓</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":97.419,"lines":[{"id":"l01","start":0.25,"end":4.461,"words":[{"w":"These","s":0.25,"e":0.649},{"w":"two","s":0.649,"e":0.859},{"w":"cables","s":0.859,"e":1.279},{"w":"look","s":1.279,"e":1.511},{"w":"exactly","s":1.511,"e":2.098},{"w":"the","s":2.098,"e":2.308},{"w":"same.","s":2.308,"e":2.816},{"w":"Same","s":2.816,"e":3.193},{"w":"plug.","s":3.193,"e":3.555},{"w":"Same","s":3.555,"e":3.932},{"w":"shape.","s":3.932,"e":4.461}]},{"id":"l02","start":4.601,"end":9.948,"words":[{"w":"But","s":4.601,"e":4.79},{"w":"one","s":4.79,"e":5.111},{"w":"copies","s":5.111,"e":5.49},{"w":"a","s":5.49,"e":5.64},{"w":"fifty","s":5.64,"e":6.0},{"w":"gigabyte","s":6.0,"e":6.679},{"w":"game","s":6.679,"e":7.019},{"w":"in","s":7.019,"e":7.189},{"w":"ten","s":7.189,"e":7.379},{"w":"seconds.","s":7.379,"e":7.895},{"w":"The","s":7.895,"e":8.085},{"w":"other","s":8.085,"e":8.444},{"w":"one?","s":8.444,"e":8.882},{"w":"Fourteen","s":8.882,"e":9.3},{"w":"minutes.","s":9.3,"e":9.948}]},{"id":"l03","start":10.088,"end":15.444,"words":[{"w":"Because","s":10.088,"e":10.685},{"w":"USB-C","s":10.685,"e":11.349},{"w":"is","s":11.349,"e":11.541},{"w":"only","s":11.541,"e":11.925},{"w":"the","s":11.925,"e":12.139},{"w":"shape","s":12.139,"e":12.544},{"w":"of","s":12.544,"e":12.736},{"w":"the","s":12.736,"e":12.95},{"w":"plug.","s":12.95,"e":13.319},{"w":"It","s":13.319,"e":13.511},{"w":"tells","s":13.511,"e":13.769},{"w":"you","s":13.769,"e":13.983},{"w":"nothing","s":13.983,"e":14.433},{"w":"about","s":14.433,"e":14.839},{"w":"the","s":14.839,"e":15.053},{"w":"speed.","s":15.053,"e":15.444}]},{"id":"l04","start":15.584,"end":23.266,"words":[{"w":"The","s":15.584,"e":15.832},{"w":"slow","s":15.832,"e":16.106},{"w":"one","s":16.106,"e":16.525},{"w":"is","s":16.525,"e":16.747},{"w":"still","s":16.747,"e":17.047},{"w":"running","s":17.047,"e":17.569},{"w":"USB","s":17.569,"e":18.133},{"w":"2.0.","s":18.133,"e":18.681},{"w":"Four","s":18.681,"e":18.954},{"w":"hundred","s":18.954,"e":19.476},{"w":"eighty","s":19.476,"e":19.972},{"w":"megabits.","s":19.972,"e":20.845},{"w":"Technology","s":20.845,"e":21.786},{"w":"from","s":21.786,"e":22.06},{"w":"the","s":22.06,"e":22.308},{"w":"year","s":22.308,"e":22.581},{"w":"2000.","s":22.581,"e":23.266}]},{"id":"l05","start":23.406,"end":24.86,"words":[{"w":"And","s":23.406,"e":23.592},{"w":"then","s":23.592,"e":23.797},{"w":"the","s":23.797,"e":23.982},{"w":"names","s":23.982,"e":24.335},{"w":"got","s":24.335,"e":24.52},{"w":"weird.","s":24.52,"e":24.86}]},{"id":"l06","start":25.0,"end":35.334,"words":[{"w":"USB","s":25.0,"e":25.82},{"w":"3.0","s":25.82,"e":26.391},{"w":"was","s":26.391,"e":26.751},{"w":"renamed","s":26.751,"e":27.757},{"w":"to","s":27.757,"e":28.08},{"w":"USB","s":28.08,"e":28.9},{"w":"3.2","s":28.9,"e":29.471},{"w":"Gen","s":29.471,"e":29.832},{"w":"1.","s":29.832,"e":30.527},{"w":"USB","s":30.527,"e":31.347},{"w":"3.1","s":31.347,"e":31.918},{"w":"became","s":31.918,"e":32.887},{"w":"USB","s":32.887,"e":33.707},{"w":"3.2","s":33.707,"e":34.278},{"w":"Gen","s":34.278,"e":34.639},{"w":"2.","s":34.639,"e":35.334}]},{"id":"l07","start":35.474,"end":40.848,"words":[{"w":"And","s":35.474,"e":35.728},{"w":"the","s":35.728,"e":35.981},{"w":"faster","s":35.981,"e":36.488},{"w":"one","s":36.488,"e":36.916},{"w":"is","s":36.916,"e":37.143},{"w":"called","s":37.143,"e":37.65},{"w":"USB","s":37.65,"e":38.226},{"w":"3.2","s":38.226,"e":38.628},{"w":"Gen","s":38.628,"e":38.882},{"w":"2","s":38.882,"e":39.214},{"w":"by","s":39.214,"e":39.441},{"w":"2.","s":39.441,"e":39.93},{"w":"Seriously.","s":39.93,"e":40.848}]},{"id":"l08","start":40.988,"end":46.201,"words":[{"w":"Here's","s":40.988,"e":41.429},{"w":"how","s":41.429,"e":41.661},{"w":"to","s":41.661,"e":41.87},{"w":"read","s":41.87,"e":42.127},{"w":"it.","s":42.127,"e":42.479},{"w":"Ignore","s":42.479,"e":43.105},{"w":"the","s":43.105,"e":43.338},{"w":"3.2.","s":43.338,"e":43.851},{"w":"The","s":43.851,"e":44.084},{"w":"Gen","s":44.084,"e":44.316},{"w":"is","s":44.316,"e":44.525},{"w":"the","s":44.525,"e":44.757},{"w":"speed","s":44.757,"e":45.038},{"w":"of","s":45.038,"e":45.247},{"w":"one","s":45.247,"e":45.64},{"w":"lane.","s":45.64,"e":46.201}]},{"id":"l09","start":46.341,"end":53.141,"words":[{"w":"Gen","s":46.341,"e":46.584},{"w":"1","s":46.584,"e":46.902},{"w":"is","s":46.902,"e":47.119},{"w":"five","s":47.119,"e":47.554},{"w":"gigabits.","s":47.554,"e":48.407},{"w":"Gen","s":48.407,"e":48.65},{"w":"2","s":48.65,"e":48.967},{"w":"is","s":48.967,"e":49.185},{"w":"ten.","s":49.185,"e":49.578},{"w":"And","s":49.578,"e":49.82},{"w":"by","s":49.82,"e":50.038},{"w":"2","s":50.038,"e":50.356},{"w":"means","s":50.356,"e":50.648},{"w":"two","s":50.648,"e":50.891},{"w":"lanes.","s":50.891,"e":51.502},{"w":"Two","s":51.502,"e":51.744},{"w":"times","s":51.744,"e":52.204},{"w":"ten,","s":52.204,"e":52.505},{"w":"twenty.","s":52.505,"e":53.141}]},{"id":"l10","start":53.281,"end":59.077,"words":[{"w":"USB4","s":53.281,"e":54.071},{"w":"doubles","s":54.071,"e":54.607},{"w":"that","s":54.607,"e":54.888},{"w":"to","s":54.888,"e":55.116},{"w":"forty.","s":55.116,"e":55.757},{"w":"And","s":55.757,"e":56.012},{"w":"USB4","s":56.012,"e":56.803},{"w":"version","s":56.803,"e":57.338},{"w":"2","s":57.338,"e":57.672},{"w":"goes","s":57.672,"e":57.953},{"w":"up","s":57.953,"e":58.181},{"w":"to","s":58.181,"e":58.41},{"w":"eighty.","s":58.41,"e":59.077}]},{"id":"l11","start":59.217,"end":67.677,"words":[{"w":"The","s":59.217,"e":59.461},{"w":"good","s":59.461,"e":59.73},{"w":"news?","s":59.73,"e":60.15},{"w":"The","s":60.15,"e":60.393},{"w":"USB","s":60.393,"e":60.948},{"w":"group","s":60.948,"e":61.242},{"w":"gave","s":61.242,"e":61.679},{"w":"up","s":61.679,"e":61.897},{"w":"on","s":61.897,"e":62.115},{"w":"these","s":62.115,"e":62.578},{"w":"names.","s":62.578,"e":63.191},{"w":"New","s":63.191,"e":63.434},{"w":"boxes","s":63.434,"e":63.896},{"w":"just","s":63.896,"e":64.165},{"w":"print","s":64.165,"e":64.459},{"w":"the","s":64.459,"e":64.703},{"w":"speed.","s":64.703,"e":65.148},{"w":"USB","s":65.148,"e":65.703},{"w":"40","s":65.703,"e":66.089},{"w":"gigabits","s":66.089,"e":66.795},{"w":"per","s":66.795,"e":67.038},{"w":"second.","s":67.038,"e":67.677}]},{"id":"l12","start":67.817,"end":74.765,"words":[{"w":"Quick","s":67.817,"e":68.099},{"w":"test.","s":68.099,"e":68.502},{"w":"Check","s":68.502,"e":68.784},{"w":"the","s":68.784,"e":69.018},{"w":"box","s":69.018,"e":69.252},{"w":"or","s":69.252,"e":69.461},{"w":"the","s":69.461,"e":69.695},{"w":"plug.","s":69.695,"e":70.098},{"w":"No","s":70.098,"e":70.308},{"w":"speed","s":70.308,"e":70.59},{"w":"printed?","s":70.59,"e":71.226},{"w":"Assume","s":71.226,"e":71.855},{"w":"the","s":71.855,"e":72.089},{"w":"slowest.","s":72.089,"e":72.726},{"w":"Four","s":72.726,"e":72.984},{"w":"hundred","s":72.984,"e":73.475},{"w":"eighty","s":73.475,"e":73.943},{"w":"megabits.","s":73.943,"e":74.765}]},{"id":"l13","start":74.905,"end":78.125,"words":[{"w":"But","s":74.905,"e":75.095},{"w":"careful.","s":75.095,"e":75.744},{"w":"Speed","s":75.744,"e":75.974},{"w":"and","s":75.974,"e":76.164},{"w":"power","s":76.164,"e":76.525},{"w":"are","s":76.525,"e":76.846},{"w":"two","s":76.846,"e":77.036},{"w":"different","s":77.036,"e":77.607},{"w":"numbers.","s":77.607,"e":78.125}]},{"id":"l14","start":78.265,"end":86.915,"words":[{"w":"Most","s":78.265,"e":78.521},{"w":"cables","s":78.521,"e":78.986},{"w":"top","s":78.986,"e":79.219},{"w":"out","s":79.219,"e":79.451},{"w":"at","s":79.451,"e":79.66},{"w":"sixty","s":79.66,"e":80.101},{"w":"watts.","s":80.101,"e":80.525},{"w":"For","s":80.525,"e":80.758},{"w":"a","s":80.758,"e":80.942},{"w":"hundred","s":80.942,"e":81.431},{"w":"or","s":81.431,"e":81.64},{"w":"two","s":81.64,"e":81.872},{"w":"hundred","s":81.872,"e":82.361},{"w":"forty","s":82.361,"e":82.802},{"w":"watts,","s":82.802,"e":83.139},{"w":"the","s":83.139,"e":83.371},{"w":"plug","s":83.371,"e":83.628},{"w":"needs","s":83.628,"e":83.909},{"w":"a","s":83.909,"e":84.093},{"w":"tiny","s":84.093,"e":84.51},{"w":"chip","s":84.51,"e":84.766},{"w":"inside,","s":84.766,"e":85.448},{"w":"called","s":85.448,"e":85.913},{"w":"an","s":85.913,"e":86.121},{"w":"e-marker.","s":86.121,"e":86.915}]},{"id":"l15","start":87.055,"end":93.241,"words":[{"w":"So","s":87.055,"e":87.259},{"w":"a","s":87.259,"e":87.44},{"w":"cable","s":87.44,"e":87.872},{"w":"can","s":87.872,"e":88.1},{"w":"charge","s":88.1,"e":88.556},{"w":"your","s":88.556,"e":88.808},{"w":"laptop","s":88.808,"e":89.264},{"w":"at","s":89.264,"e":89.468},{"w":"full","s":89.468,"e":89.72},{"w":"power","s":89.72,"e":90.152},{"w":"and","s":90.152,"e":90.38},{"w":"still","s":90.38,"e":90.655},{"w":"copy","s":90.655,"e":91.064},{"w":"files","s":91.064,"e":91.496},{"w":"like","s":91.496,"e":91.905},{"w":"it's","s":91.905,"e":92.133},{"w":"the","s":92.133,"e":92.361},{"w":"year","s":92.361,"e":92.612},{"w":"2000.","s":92.612,"e":93.241}]},{"id":"l16","start":93.381,"end":96.679,"words":[{"w":"Before","s":93.381,"e":93.942},{"w":"you","s":93.942,"e":94.15},{"w":"buy,","s":94.15,"e":94.409},{"w":"check","s":94.409,"e":94.66},{"w":"two","s":94.66,"e":94.869},{"w":"numbers.","s":94.869,"e":95.436},{"w":"Gigabits,","s":95.436,"e":96.09},{"w":"and","s":96.09,"e":96.299},{"w":"watts.","s":96.299,"e":96.679}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      // time of the n-th word in a line starting with prefix (0-based)
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      const IN = 0.4;
+      const OUT = 0.22;
+
+      // generated flow dots (decorative, not timed clips)
+      const NS = "http://www.w3.org/2000/svg";
+      function dotsInto(g, lanes, w, h, count) {
+        for (let l = 0; l < lanes; l++) {
+          for (let i = 0; i < count; i++) {
+            const c = document.createElementNS(NS, "rect");
+            c.setAttribute("x", (i * w) / count);
+            c.setAttribute("y", lanes === 1 ? h / 2 - 9 : (l === 0 ? h / 4 : (3 * h) / 4) - 9);
+            c.setAttribute("width", 46);
+            c.setAttribute("height", 18);
+            c.setAttribute("rx", 9);
+            c.setAttribute("fill", "#35d0ff");
+            g.appendChild(c);
+          }
+        }
+      }
+      document.querySelectorAll("#v-b8 .v-dots").forEach((g) => dotsInto(g, Number(g.dataset.lanes), 840, Number(g.dataset.lanes) === 2 ? 130 : 70, 7));
+      dotsInto(document.getElementById("v-lane2"), 1, 0, 0, 0);
+
+      // bar chart
+      const BARS = [
+        ["USB 2.0", 0.48, "#ff5a52"],
+        ["Gen 1", 5, "#35d0ff"],
+        ["Gen 2", 10, "#35d0ff"],
+        ["Gen 2x2", 20, "#35d0ff"],
+        ["USB4", 40, "#39d98a"],
+        ["USB4 v2", 80, "#b48cff"],
+      ];
+      const barsG = document.getElementById("v-bars");
+      BARS.forEach(([label, v, col], i) => {
+        const x = 130 + i * 140;
+        const h = Math.max(4, (v / 80) * 420);
+        const r = document.createElementNS(NS, "rect");
+        r.setAttribute("id", "v-bar" + i);
+        r.setAttribute("x", x);
+        r.setAttribute("y", 1040 - h);
+        r.setAttribute("width", 100);
+        r.setAttribute("height", h);
+        r.setAttribute("rx", 10);
+        r.setAttribute("fill", col);
+        barsG.appendChild(r);
+        const tv = document.createElementNS(NS, "text");
+        tv.setAttribute("id", "v-barv" + i);
+        tv.setAttribute("x", x + 50);
+        tv.setAttribute("y", 1040 - h - 16);
+        tv.setAttribute("text-anchor", "middle");
+        tv.setAttribute("font-family", "JetBrains Mono");
+        tv.setAttribute("font-weight", "700");
+        tv.setAttribute("font-size", "34");
+        tv.setAttribute("fill", "#fff");
+        tv.textContent = v < 1 ? "0.48" : String(v);
+        barsG.appendChild(tv);
+        const tl2 = document.createElementNS(NS, "text");
+        tl2.setAttribute("x", x + 50);
+        tl2.setAttribute("y", 1086);
+        tl2.setAttribute("text-anchor", "middle");
+        tl2.setAttribute("font-family", "JetBrains Mono");
+        tl2.setAttribute("font-size", "28");
+        tl2.setAttribute("fill", "#9a9a9a");
+        tl2.textContent = label;
+        barsG.appendChild(tl2);
+      });
+
+      // ---------- beat helper: eased entry, quick exit
+      const beats = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7", "v-b8", "v-b9", "v-b10", "v-b11", "v-b12", "v-b13", "v-b14", "v-b15"];
+      beats.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: IN, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: OUT, ease: "power2.in" }, t1 - OUT);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.4, ease: "back.out(2.2)" }, t);
+
+      // B1
+      beat("v-b1", 0, S("l02"));
+      tl.fromTo("#v-cab-a .v-drop", { y: -700 }, { y: 0, duration: 0.7, ease: "back.out(1.4)" }, 0.05);
+      tl.fromTo("#v-cab-b .v-drop", { y: -700 }, { y: 0, duration: 0.7, ease: "back.out(1.4)" }, 0.2);
+      tl.to(["#v-ring-a", "#v-ring-b"], { opacity: 1, duration: 0.25 }, W("l01", "plug"));
+      tl.fromTo(["#v-ring-a", "#v-ring-b"], { scale: 0.8, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, W("l01", "plug"));
+      pop("#v-eq", W("l01", "shape"));
+
+      // B2
+      beat("v-b2", S("l02"), S("l03"));
+      tl.fromTo("#v-bar-b", { scaleX: 0 }, { scaleX: 0.07, duration: S("l03") - S("l02"), ease: "none" }, S("l02") + 0.3);
+      tl.fromTo("#v-bar-a", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, W("l02", "ten") - 0.5);
+      pop("#v-ta", W("l02", "seconds"));
+      pop("#v-tb", W("l02", "Fourteen"));
+
+      // B3
+      beat("v-b3", S("l03"), S("l04"));
+      tl.fromTo("#v-port", { scale: 0.85, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.6, ease: "back.out(1.8)" }, S("l03"));
+      pop("#v-speedq", W("l03", "speed"));
+
+      // B4
+      beat("v-b4", S("l04"), S("l05"));
+      const cnt = { v: 0 };
+      tl.fromTo(cnt, { v: 0 }, { v: 480, duration: 0.9, ease: "power2.out", onUpdate: () => (document.getElementById("v-480").textContent = Math.round(cnt.v)) }, W("l04", "Four"));
+      pop("#v-y2000", W("l04", "Technology"));
+
+      // B5
+      beat("v-b5", S("l05"), S("l06"));
+      const ang = [-8, 6, -4, 9, -11];
+      document.querySelectorAll("#v-b5 .v-jumble").forEach((el, i) => {
+        tl.fromTo(el, { opacity: 0, y: -120, rotation: 0 }, { opacity: 1, y: 0, rotation: ang[i], duration: 0.55, ease: "back.out(1.6)" }, S("l05") + i * 0.12);
+      });
+
+      // B6
+      beat("v-b6", S("l06"), S("l07"));
+      pop("#v-r1a", W("l06", "USB", 0));
+      pop("#v-r1x", W("l06", "renamed"), { x: -20 });
+      pop("#v-r1b", W("l06", "USB", 1) + 0.2);
+      pop("#v-r2a", W("l06", "USB", 2));
+      pop("#v-r2x", W("l06", "became"), { x: -20 });
+      pop("#v-r2b", W("l06", "USB", 3) + 0.2);
+
+      // B7: decode the name (stays through l08)
+      beat("v-b7", S("l07"), S("l09"));
+      tl.fromTo("#v-strike", { opacity: 0, scaleX: 0, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.35, ease: "power2.out" }, W("l08", "Ignore"));
+      tl.to("#v-n-ver", { opacity: 0.35, duration: 0.3 }, W("l08", "Ignore"));
+      pop("#v-lbl-ver", W("l08", "Ignore") + 0.2);
+      tl.fromTo("#v-n-gen", { scale: 1 }, { scale: 1.12, duration: 0.25, yoyo: true, repeat: 1, ease: "sine.inOut", transformOrigin: "50% 50%" }, W("l08", "Gen"));
+      pop("#v-lbl-gen", W("l08", "Gen") + 0.1, { y: 20 });
+      tl.set("#v-n-gen", { display: "inline-block" }, 0);
+      tl.set("#v-n-x2", { display: "inline-block" }, 0);
+      tl.fromTo("#v-n-x2", { scale: 1 }, { scale: 1.2, duration: 0.25, yoyo: true, repeat: 1, ease: "sine.inOut", transformOrigin: "50% 50%" }, W("l08", "lane"));
+      pop("#v-lbl-x2", W("l08", "lane"), { y: 20 });
+
+      // B8 lanes
+      beat("v-b8", S("l09"), S("l10"));
+      pop("#v-ln1", W("l09", "Gen", 0), { y: 30, scale: 1 });
+      pop("#v-ln2", W("l09", "Gen", 1), { y: 30, scale: 1 });
+      pop("#v-ln3", W("l09", "by"), { y: 30, scale: 1 });
+      pop("#v-eq20", W("l09", "twenty"));
+      document.querySelectorAll("#v-b8 .v-dots").forEach((g) => {
+        const sp = Number(g.dataset.speed);
+        const dur = 2.4 / sp;
+        const span = S("l10") - S("l09");
+        tl.fromTo(g.children, { x: 0 }, { x: 120, duration: dur * 0.15, ease: "none", repeat: Math.max(0, Math.floor(span / (dur * 0.15)) - 1) }, S("l09"));
+      });
+
+      // B9 ladder: bars grow; 40 and 80 land on the words
+      beat("v-b9", S("l10"), S("l11"));
+      for (let i = 0; i < 4; i++) {
+        tl.fromTo("#v-bar" + i, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.5, ease: "power3.out" }, S("l10") + 0.1 + i * 0.12);
+        tl.fromTo("#v-barv" + i, { opacity: 0 }, { opacity: 1, duration: 0.2 }, S("l10") + 0.4 + i * 0.12);
+      }
+      tl.fromTo("#v-bar4", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.6, ease: "power3.out" }, W("l10", "forty") - 0.15);
+      tl.fromTo("#v-barv4", { opacity: 0 }, { opacity: 1, duration: 0.2 }, W("l10", "forty") + 0.3);
+      tl.fromTo("#v-bar5", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.7, ease: "power3.out" }, W("l10", "eighty") - 0.15);
+      tl.fromTo("#v-barv5", { opacity: 0 }, { opacity: 1, duration: 0.2 }, W("l10", "eighty") + 0.4);
+
+      // B10 new labels
+      beat("v-b10", S("l11"), S("l12"));
+      tl.fromTo("#v-oldx", { opacity: 0, scaleX: 0, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.4, ease: "power2.out" }, W("l11", "gave"));
+      tl.to("#v-b10 .v-old", { opacity: 0.35, duration: 0.3 }, W("l11", "gave"));
+      document.querySelectorAll("#v-b10 .v-badge").forEach((el, i) => pop(el, W("l11", "New") + i * 0.12, { y: 30 }));
+      tl.fromTo("#v-b40", { scale: 1 }, { scale: 1.15, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }, W("l11", "40"));
+
+      // B11 quick test
+      beat("v-b11", S("l12"), S("l13"));
+      pop("#v-plug1", W("l12", "Check"), { y: 40 });
+      pop("#v-plug2", W("l12", "No"), { y: 40 });
+      pop("#v-assume", W("l12", "Assume"));
+
+      // B12 speed vs power
+      beat("v-b12", S("l13"), S("l14"));
+
+      // B13 watts
+      beat("v-b13", S("l14"), S("l15"));
+      const wt = [W("l14", "sixty"), W("l14", "hundred", 0), W("l14", "two")];
+      ["#v-w60", "#v-w100", "#v-w240"].forEach((sel, i) => {
+        tl.fromTo(sel, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, wt[i] - 0.1);
+        tl.fromTo(sel + " .v-wbar", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, wt[i]);
+      });
+      pop("#v-chip", W("l14", "chip"));
+
+      // B14 full power, slow data
+      beat("v-b14", S("l15"), S("l16"));
+      pop("#v-slow", W("l15", "copy"));
+
+      // B15 checklist (holds to the end)
+      beat("v-b15", S("l16"), null);
+      pop("#v-c1", W("l16", "Gigabits"), { y: 30 });
+      pop("#v-c2", W("l16", "watts"), { y: 30 });
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

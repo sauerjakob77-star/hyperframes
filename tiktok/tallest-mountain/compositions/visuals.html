@@ -1,0 +1,178 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 420px; line-height: 1.12">
+        <div style="font-size: 56px">EVEREST ISN'T THE</div>
+        <div style="font-size: 64px" class="red">TALLEST MOUNTAIN</div>
+      </div>
+    </div>
+
+    <div id="v-scene" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect id="v-sea" x="60" y="957" width="960" height="243" fill="#123a6a" />
+        <line x1="60" y1="957" x2="1020" y2="957" stroke="#35d0ff" stroke-width="3" />
+        <text x="70" y="947" font-family="JetBrains Mono" font-size="22" fill="#35d0ff">sea level</text>
+        <polygon points="160,957 300,599 440,957" fill="#7d8a99" stroke="#1b1b1b" stroke-width="4" />
+        <polygon points="260,669 300,599 340,669" fill="#fff" />
+        <text x="300" y="997" text-anchor="middle" font-family="JetBrains Mono" font-size="26" fill="#ccc">Everest</text>
+        <polygon id="v-mk" points="560,1200 760,787 960,1200" fill="#8b5a3c" stroke="#1b1b1b" stroke-width="4" />
+        <rect x="60" y="957" width="960" height="243" fill="#123a6a" id="v-seacover" opacity="0.75" />
+        <text x="760" y="771" text-anchor="middle" font-family="JetBrains Mono" font-size="26" fill="#ccc">Mauna Kea</text>
+        <g id="v-arE" opacity="0"><line x1="110" y1="957" x2="110" y2="599" stroke="#ffd23f" stroke-width="6" /><polygon points="110,587 98,609 122,609" fill="#ffd23f" /></g>
+        <g id="v-arM" opacity="0"><line x1="990" y1="1200" x2="990" y2="787" stroke="#39d98a" stroke-width="6" /><polygon points="990,775 978,797 1002,797" fill="#39d98a" /></g>
+      </svg>
+      <div id="v-lE" class="big yellow" style="position: absolute; left: 70px; top: 519px; font-size: 44px; opacity: 0"><span id="v-nE">0</span> m</div>
+      <div id="v-lM" class="big green" style="position: absolute; right: 60px; top: 657px; font-size: 44px; text-align: right; opacity: 0"><span id="v-nM">0</span> m</div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <ellipse cx="540" cy="860" rx="300" ry="250" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="5" />
+        <line x1="240" y1="860" x2="840" y2="860" stroke="#fff" stroke-width="2" stroke-dasharray="8 8" opacity="0.6" />
+        <circle cx="540" cy="860" r="8" fill="#fff" />
+        <g id="v-lnE" opacity="0"><line x1="540" y1="860" x2="726" y2="664" stroke="#ffd23f" stroke-width="6" /><circle cx="726" cy="664" r="12" fill="#ffd23f" /></g>
+        <g id="v-lnC" opacity="0"><line x1="540" y1="860" x2="860" y2="860" stroke="#39d98a" stroke-width="8" /><circle cx="860" cy="860" r="14" fill="#39d98a" /></g>
+      </svg>
+      <div class="mono yellow" style="position: absolute; left: 650px; top: 600px; font-size: 28px">Everest</div>
+      <div id="v-cl" class="mono green" style="position: absolute; left: 740px; top: 760px; font-size: 28px; opacity: 0; background: rgba(0,0,0,0.85); padding: 6px 12px; border-radius: 10px">Chimborazo<br /><span class="grey" style="font-size: 24px">farthest from center</span></div>
+      <div class="center mono grey" style="top: 1150px; font-size: 26px">bulge exaggerated</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="mono" style="position: absolute; left: 110px; right: 110px; top: 560px; font-size: 36px; line-height: 2.1">
+        <div>🥇 above sea level <span class="yellow" style="float: right">Everest</span></div>
+        <div>🥇 base to peak <span class="green" style="float: right">Mauna Kea</span></div>
+        <div>🥇 from Earth's center <span class="cyan" style="float: right">Chimborazo</span></div>
+      </div>
+      <div class="src" style="top: 900px">USGS · Britannica · NOAA</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":33.55,"lines":[{"id":"l01","start":0.25,"end":4.728,"words":[{"w":"Everest","s":0.25,"e":0.786},{"w":"isn't","s":0.786,"e":0.997},{"w":"the","s":0.997,"e":1.189},{"w":"tallest","s":1.189,"e":1.593},{"w":"mountain","s":1.593,"e":2.016},{"w":"on","s":2.016,"e":2.188},{"w":"Earth.","s":2.188,"e":2.539},{"w":"You've","s":2.539,"e":2.903},{"w":"probably","s":2.903,"e":3.458},{"w":"learned","s":3.458,"e":3.862},{"w":"the","s":3.862,"e":4.054},{"w":"wrong","s":4.054,"e":4.285},{"w":"one.","s":4.285,"e":4.728}]},{"id":"l02","start":4.888,"end":10.027,"words":[{"w":"Everest","s":4.888,"e":5.442},{"w":"is","s":5.442,"e":5.62},{"w":"the","s":5.62,"e":5.818},{"w":"highest","s":5.818,"e":6.234},{"w":"above","s":6.234,"e":6.747},{"w":"sea","s":6.747,"e":6.945},{"w":"level.","s":6.945,"e":7.444},{"w":"Eight","s":7.444,"e":7.683},{"w":"thousand","s":7.683,"e":8.12},{"w":"eight","s":8.12,"e":8.36},{"w":"hundred","s":8.36,"e":8.776},{"w":"forty-nine","s":8.776,"e":9.507},{"w":"meters.","s":9.507,"e":10.027}]},{"id":"l03","start":10.187,"end":13.302,"words":[{"w":"But","s":10.187,"e":10.393},{"w":"Mauna","s":10.393,"e":10.784},{"w":"Kea,","s":10.784,"e":11.04},{"w":"in","s":11.04,"e":11.225},{"w":"Hawaii,","s":11.225,"e":11.687},{"w":"starts","s":11.687,"e":11.958},{"w":"deep","s":11.958,"e":12.185},{"w":"under","s":12.185,"e":12.576},{"w":"the","s":12.576,"e":12.782},{"w":"ocean.","s":12.782,"e":13.302}]},{"id":"l04","start":13.462,"end":20.543,"words":[{"w":"Measured","s":13.462,"e":14.052},{"w":"from","s":14.052,"e":14.276},{"w":"its","s":14.276,"e":14.48},{"w":"base","s":14.48,"e":14.845},{"w":"on","s":14.845,"e":15.028},{"w":"the","s":15.028,"e":15.232},{"w":"sea","s":15.232,"e":15.436},{"w":"floor,","s":15.436,"e":15.731},{"w":"it's","s":15.731,"e":15.934},{"w":"over","s":15.934,"e":16.3},{"w":"ten","s":16.3,"e":16.503},{"w":"thousand","s":16.503,"e":16.953},{"w":"meters","s":16.953,"e":17.36},{"w":"tall.","s":17.36,"e":17.712},{"w":"More","s":17.712,"e":18.077},{"w":"than","s":18.077,"e":18.302},{"w":"a","s":18.302,"e":18.463},{"w":"kilometer","s":18.463,"e":19.215},{"w":"taller","s":19.215,"e":19.623},{"w":"than","s":19.623,"e":19.847},{"w":"Everest.","s":19.847,"e":20.543}]},{"id":"l05","start":20.703,"end":29.001,"words":[{"w":"And","s":20.703,"e":20.924},{"w":"there's","s":20.924,"e":21.367},{"w":"a","s":21.367,"e":21.543},{"w":"third","s":21.543,"e":21.81},{"w":"winner.","s":21.81,"e":22.39},{"w":"Earth","s":22.39,"e":22.657},{"w":"bulges","s":22.657,"e":23.1},{"w":"at","s":23.1,"e":23.298},{"w":"the","s":23.298,"e":23.52},{"w":"equator,","s":23.52,"e":24.191},{"w":"so","s":24.191,"e":24.39},{"w":"the","s":24.39,"e":24.611},{"w":"peak","s":24.611,"e":24.856},{"w":"of","s":24.856,"e":25.054},{"w":"Chimborazo","s":25.054,"e":25.894},{"w":"in","s":25.894,"e":26.092},{"w":"Ecuador","s":26.092,"e":26.711},{"w":"is","s":26.711,"e":26.909},{"w":"the","s":26.909,"e":27.13},{"w":"point","s":27.13,"e":27.398},{"w":"farthest","s":27.398,"e":27.886},{"w":"from","s":27.886,"e":28.13},{"w":"Earth's","s":28.13,"e":28.421},{"w":"center.","s":28.421,"e":29.001}]},{"id":"l06","start":29.161,"end":32.79,"words":[{"w":"So","s":29.161,"e":29.339},{"w":"which","s":29.339,"e":29.579},{"w":"mountain","s":29.579,"e":30.018},{"w":"is","s":30.018,"e":30.197},{"w":"the","s":30.197,"e":30.396},{"w":"tallest?","s":30.396,"e":30.938},{"w":"It","s":30.938,"e":31.116},{"w":"depends","s":31.116,"e":31.535},{"w":"on","s":31.535,"e":31.713},{"w":"how","s":31.713,"e":31.912},{"w":"you","s":31.912,"e":32.111},{"w":"measure.","s":32.111,"e":32.79}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-scene", "v-b3", "v-b4"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // hook + scene on frame 0
+      tl.set(["#v-b1", "#v-scene"], { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+
+      // Everest from sea level
+      tl.fromTo("#v-arE", { opacity: 0, scaleY: 0, transformOrigin: "50% 100%" }, { opacity: 1, scaleY: 1, duration: 1, ease: "power2.out" }, S("l02") + 0.2);
+      const e = { v: 0 };
+      tl.fromTo(e, { v: 0 }, { v: 8849, duration: 1, ease: "power2.out", onUpdate: () => (document.getElementById("v-nE").textContent = Math.round(e.v).toLocaleString("en-US")) }, S("l02") + 0.2);
+      fade("#v-lE", S("l02") + 0.2);
+
+      // Mauna Kea: the sea turns see-through, measure from the sea floor
+      tl.to("#v-seacover", { opacity: 0.25, duration: 0.6 }, W("l03", "deep"));
+      tl.fromTo("#v-arM", { opacity: 0, scaleY: 0, transformOrigin: "50% 100%" }, { opacity: 1, scaleY: 1, duration: 1.4, ease: "power2.out" }, W("l04", "base"));
+      const m = { v: 0 };
+      tl.fromTo(m, { v: 0 }, { v: 10210, duration: 1.4, ease: "power2.out", onUpdate: () => (document.getElementById("v-nM").textContent = Math.round(m.v).toLocaleString("en-US")) }, W("l04", "base"));
+      fade("#v-lM", W("l04", "base"));
+      tl.to("#v-scene", { opacity: 0, duration: 0.25 }, S("l05") - 0.25);
+
+      // Chimborazo: farthest from the center
+      beat("v-b3", S("l05"), S("l06"));
+      fade("#v-lnE", W("l05", "bulges"));
+      fade("#v-lnC", W("l05", "chimborazo"));
+      fade("#v-cl", W("l05", "chimborazo"));
+
+      // three winners (holds)
+      beat("v-b4", S("l06"), null);
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

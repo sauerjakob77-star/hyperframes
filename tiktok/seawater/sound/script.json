@@ -1,0 +1,71 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You're stranded at sea. Nothing to drink but seawater. So you take a big sip. Here's what happens next."
+    },
+    {
+      "id": "l02",
+      "text": "First, it tastes like water. But it carries about three times more salt than your blood."
+    },
+    {
+      "id": "l03",
+      "text": "Then the salt reaches your blood, and starts pulling water out of your cells. They shrink."
+    },
+    {
+      "id": "l04",
+      "text": "Your kidneys jump in to flush the salt out. But they can only make urine that's less salty than seawater."
+    },
+    {
+      "id": "l05",
+      "text": "So to get rid of that one sip, they use up more water than you drank."
+    },
+    {
+      "id": "l06",
+      "text": "And that leaves you even thirstier than before."
+    },
+    {
+      "id": "l07",
+      "text": "So you drink again. And it gets worse. Until your body runs dry."
+    },
+    {
+      "id": "l08",
+      "text": "Seabirds can do it. They have a special salt gland. You don't. Send this to the friend who'd try it anyway."
+    }
+  ],
+  "keys": [
+    "stranded",
+    "seawater.",
+    "sip.",
+    "next.",
+    "first,",
+    "three",
+    "salt",
+    "blood,",
+    "shrink.",
+    "kidneys",
+    "less",
+    "more",
+    "thirstier",
+    "again.",
+    "worse.",
+    "dry.",
+    "seabirds",
+    "don't."
+  ],
+  "poses": [
+    ["l01", "You're", "present"],
+    ["l01", "Here's", "think"],
+    ["l02", "First", "count"],
+    ["l03", "Then", "point"],
+    ["l04", "Your", "present"],
+    ["l05", "So", "count"],
+    ["l06", "And", "shrug"],
+    ["l07", "So", "stop"],
+    ["l08", "Seabirds", "present"],
+    ["l08", "Send", "thumbs"]
+  ]
+}

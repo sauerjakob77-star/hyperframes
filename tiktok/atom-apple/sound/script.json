@@ -1,0 +1,73 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "How small is an atom? Your brain can't picture it. So let's zoom in." },
+    { "id": "l02", "text": "This is one human hair. About seven hundredths of a millimeter wide." },
+    {
+      "id": "l03",
+      "text": "Zoom in ten times: a red blood cell. About ten of them fit across one hair."
+    },
+    { "id": "l04", "text": "Seventy-five times smaller: a flu virus. About a hundred nanometers." },
+    {
+      "id": "l05",
+      "text": "Fifty times smaller: the DNA inside your cells. Just two nanometers wide.",
+      "say": "Fifty times smaller: the D N A inside your cells. Just two nanometers wide."
+    },
+    {
+      "id": "l06",
+      "text": "And twenty times smaller still: a single atom. About a tenth of a nanometer."
+    },
+    {
+      "id": "l07",
+      "text": "Still can't picture it? Here's a trick from the physicist Richard Feynman."
+    },
+    { "id": "l08", "text": "Blow this apple up until it's as big as the Earth." },
+    {
+      "id": "l09",
+      "text": "Now every atom inside it would be roughly the size of the original apple."
+    },
+    {
+      "id": "l10",
+      "text": "And the weirdest part? An atom is almost completely empty. Its core is about a hundred thousand times smaller than the atom itself."
+    },
+    { "id": "l11", "text": "So everything you touch is mostly nothing." }
+  ],
+  "keys": [
+    "atom?",
+    "zoom",
+    "hair.",
+    "ten",
+    "blood",
+    "seventy-five",
+    "virus.",
+    "fifty",
+    "dna",
+    "twenty",
+    "atom.",
+    "feynman.",
+    "apple",
+    "earth.",
+    "original",
+    "empty.",
+    "thousand",
+    "nothing."
+  ],
+  "poses": [
+    ["l01", "Your", "think"],
+    ["l01", "So", "point"],
+    ["l02", "This", "present"],
+    ["l03", "Zoom", "point"],
+    ["l04", "Seventy-five", "present"],
+    ["l05", "Fifty", "point"],
+    ["l06", "And", "count"],
+    ["l07", "Still", "think"],
+    ["l07", "Here's", "point"],
+    ["l08", "Blow", "present"],
+    ["l09", "Now", "point"],
+    ["l10", "And", "shrug"],
+    ["l10", "Its", "present"],
+    ["l11", "So", "thumbs"]
+  ]
+}

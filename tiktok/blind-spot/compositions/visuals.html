@@ -1,0 +1,234 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <!-- B1 a hole in your vision -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 820)">
+          <path d="M-300 0 Q0 -220 300 0 Q0 220 -300 0 Z" fill="#f4f1ea" stroke="#1b1b1b" stroke-width="8" />
+          <circle r="120" fill="#3a8fd8" />
+          <circle r="120" fill="none" stroke="#1b5e9c" stroke-width="10" />
+          <circle r="52" fill="#0a0a0a" />
+          <circle cx="-30" cy="-36" r="18" fill="#fff" opacity="0.9" />
+        </g>
+        <g transform="translate(830 640)"><g id="v-hole"><circle r="56" fill="#000" stroke="#ff5a52" stroke-width="6" stroke-dasharray="12 10" /><text y="14" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="40" fill="#ff5a52">?</text></g></g>
+      </svg>
+    </div>
+
+    <!-- B2 the test (static on purpose) -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(170 800)" stroke="#fff" stroke-width="12" stroke-linecap="round"><line x1="-40" y1="0" x2="40" y2="0" /><line x1="0" y1="-40" x2="0" y2="40" /></g>
+        <circle id="v-dot" cx="910" cy="800" r="36" fill="#ffd23f" />
+      </svg>
+      <div id="v-ins1" class="mono" style="position: absolute; left: 120px; top: 1000px; font-size: 34px"><span class="red">●</span> <span class="grey">left eye:</span> closed</div>
+      <div id="v-ins2" class="mono" style="position: absolute; left: 120px; top: 1056px; font-size: 34px; opacity: 0"><span class="green">●</span> <span class="grey">right eye:</span> stare at ✚</div>
+      <div id="v-ins3" class="mono" style="position: absolute; left: 120px; top: 1112px; font-size: 34px; opacity: 0"><span class="cyan">↕</span> <span class="grey">move phone</span> closer</div>
+    </div>
+
+    <!-- B3 inside the eye -->
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(500 820)">
+          <circle r="250" fill="#141418" stroke="#f4f1ea" stroke-width="8" />
+          <path d="M-238 -80 Q-300 0 -238 80" fill="none" stroke="#9ad3ff" stroke-width="8" />
+          <ellipse cx="-190" cy="0" rx="26" ry="70" fill="#9ad3ff" opacity="0.7" />
+          <path id="v-retina" d="M60 -244 A250 250 0 0 1 60 244" fill="none" stroke="#ff9a4a" stroke-width="16" />
+          <g id="v-rays" opacity="0">
+            <line x1="-420" y1="-60" x2="-190" y2="-40" stroke="#ffd23f" stroke-width="4" />
+            <line x1="-420" y1="60" x2="-190" y2="40" stroke="#ffd23f" stroke-width="4" />
+            <line x1="-190" y1="-40" x2="245" y2="30" stroke="#ffd23f" stroke-width="4" />
+            <line x1="-190" y1="40" x2="245" y2="-30" stroke="#ffd23f" stroke-width="4" />
+          </g>
+          <path d="M215 120 L400 230 L370 280 L190 170 Z" fill="#e8b58a" stroke="#1b1b1b" stroke-width="5" />
+          <g transform="translate(212 135)"><g id="v-disc"><circle r="34" fill="#ff5a52" stroke="#fff" stroke-width="5" /></g></g>
+        </g>
+      </svg>
+      <div id="v-nerve" class="mono" style="position: absolute; left: 600px; top: 1090px; font-size: 32px; opacity: 0"><span class="yellow">optic nerve</span></div>
+      <div id="v-none" class="center big" style="top: 1140px; font-size: 40px; opacity: 0"><span class="red">0</span> <span class="grey">light sensors here</span></div>
+    </div>
+
+    <!-- B4 two reasons -->
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-fields">
+          <ellipse cx="440" cy="820" rx="300" ry="230" fill="#35d0ff" opacity="0.22" stroke="#35d0ff" stroke-width="5" />
+          <ellipse cx="640" cy="820" rx="300" ry="230" fill="#ffd23f" opacity="0.22" stroke="#ffd23f" stroke-width="5" />
+          <circle id="v-bsL" cx="300" cy="840" r="30" fill="#000" stroke="#35d0ff" stroke-width="4" />
+          <circle id="v-bsR" cx="780" cy="840" r="30" fill="#000" stroke="#ffd23f" stroke-width="4" />
+        </g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 150px; top: 560px; font-size: 32px"><span class="cyan">left eye</span></div>
+      <div class="mono" style="position: absolute; right: 150px; top: 560px; font-size: 32px; text-align: right"><span class="yellow">right eye</span></div>
+      <div id="v-r1" class="center mono" style="top: 1080px; font-size: 36px; opacity: 0"><span class="green">1</span> the other eye covers it</div>
+      <div id="v-r2" class="center mono" style="top: 1136px; font-size: 36px; opacity: 0"><span class="green">2</span> the brain fills it in</div>
+    </div>
+
+    <!-- B5 the line test (static on purpose) -->
+    <div id="v-b5" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(170 800)" stroke="#fff" stroke-width="12" stroke-linecap="round"><line x1="-40" y1="0" x2="40" y2="0" /><line x1="0" y1="-40" x2="0" y2="40" /></g>
+        <line x1="640" y1="800" x2="868" y2="800" stroke="#ffd23f" stroke-width="16" stroke-linecap="round" />
+        <line x1="952" y1="800" x2="1080" y2="800" stroke="#ffd23f" stroke-width="16" stroke-linecap="round" />
+      </svg>
+      <div class="mono" style="position: absolute; left: 120px; top: 1000px; font-size: 34px"><span class="red">●</span> <span class="grey">left eye:</span> closed</div>
+      <div class="mono" style="position: absolute; left: 120px; top: 1056px; font-size: 34px"><span class="green">●</span> <span class="grey">right eye:</span> stare at ✚</div>
+      <div id="v-whole" class="mono" style="position: absolute; left: 120px; top: 1112px; font-size: 34px; opacity: 0"><span class="yellow">→</span> <span class="grey">the gap</span> closes</div>
+    </div>
+
+    <!-- B6 octopus vs human wiring -->
+    <div id="v-b6" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <!-- human: wires in front, they exit through a hole -->
+        <g transform="translate(300 860)">
+          <g id="v-hum">
+            <line x1="-200" y1="40" x2="200" y2="40" stroke="#ff9a4a" stroke-width="14" stroke-dasharray="26 8" />
+            <rect x="-14" y="30" width="28" height="22" fill="#000" />
+            <path d="M-170 10 Q-60 0 -10 20 L-10 160 M170 10 Q60 0 10 20 L10 160 M-110 10 Q-40 6 -4 30 M110 10 Q40 6 4 30" fill="none" stroke="#e8b58a" stroke-width="6" />
+            <circle cx="0" cy="40" r="26" fill="none" stroke="#ff5a52" stroke-width="5" />
+          </g>
+        </g>
+        <!-- octopus: wires behind, no hole -->
+        <g transform="translate(780 860)">
+          <g id="v-oct">
+            <line x1="-200" y1="40" x2="200" y2="40" stroke="#ff9a4a" stroke-width="14" stroke-dasharray="26 8" />
+            <path d="M-170 70 Q-60 80 -10 70 L-10 180 M170 70 Q60 80 10 70 L10 180 M-110 70 Q-40 74 -4 60 M110 70 Q40 74 4 60" fill="none" stroke="#e8b58a" stroke-width="6" />
+          </g>
+        </g>
+      </svg>
+      <div class="mono" style="position: absolute; left: 120px; width: 360px; top: 600px; text-align: center; font-size: 36px">human</div>
+      <div class="mono" style="position: absolute; left: 600px; width: 360px; top: 600px; text-align: center; font-size: 36px">octopus</div>
+      <div class="mono" style="position: absolute; left: 120px; width: 360px; top: 680px; text-align: center; font-size: 28px; color: #8a8a8a">light ↓</div>
+      <div class="mono" style="position: absolute; left: 600px; width: 360px; top: 680px; text-align: center; font-size: 28px; color: #8a8a8a">light ↓</div>
+      <div id="v-h-lbl" class="mono red" style="position: absolute; left: 120px; width: 360px; top: 1070px; text-align: center; font-size: 32px; opacity: 0">wires in front → hole</div>
+      <div id="v-o-lbl" class="mono green" style="position: absolute; left: 600px; width: 360px; top: 1070px; text-align: center; font-size: 32px; opacity: 0">wired behind → no hole</div>
+    </div>
+
+    <!-- B7 your brain makes it up -->
+    <div id="v-b7" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 800)">
+          <path d="M-300 0 Q0 -220 300 0 Q0 220 -300 0 Z" fill="#f4f1ea" stroke="#1b1b1b" stroke-width="8" />
+          <circle r="120" fill="#3a8fd8" />
+          <circle r="52" fill="#0a0a0a" />
+          <circle cx="-30" cy="-36" r="18" fill="#fff" opacity="0.9" />
+        </g>
+        <g transform="translate(830 620)"><g id="v-patch"><circle r="56" fill="#35d0ff" opacity="0.25" stroke="#35d0ff" stroke-width="5" stroke-dasharray="12 10" /><text y="12" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#35d0ff">fill</text></g></g>
+      </svg>
+      <div id="v-made" class="center big" style="top: 1060px; font-size: 52px; opacity: 0"><span class="grey">part of what you see is</span><br /><span class="cyan">made up</span></div>
+      <div class="src" style="top: 520px">Blind spot: where the optic nerve leaves the retina (optic disc)</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":51.861,"lines":[{"id":"l01","start":0.25,"end":3.257,"words":[{"w":"You","s":0.25,"e":0.432},{"w":"have","s":0.432,"e":0.757},{"w":"a","s":0.757,"e":0.902},{"w":"hole","s":0.902,"e":1.227},{"w":"in","s":1.227,"e":1.39},{"w":"your","s":1.39,"e":1.591},{"w":"vision.","s":1.591,"e":2.067},{"w":"Right","s":2.067,"e":2.286},{"w":"now.","s":2.286,"e":2.581},{"w":"Let's","s":2.581,"e":2.781},{"w":"find","s":2.781,"e":2.982},{"w":"it.","s":2.982,"e":3.257}]},{"id":"l02","start":3.417,"end":6.573,"words":[{"w":"Close","s":3.417,"e":3.791},{"w":"your","s":3.791,"e":4.009},{"w":"left","s":4.009,"e":4.227},{"w":"eye.","s":4.227,"e":4.546},{"w":"With","s":4.546,"e":4.764},{"w":"your","s":4.764,"e":4.982},{"w":"right","s":4.982,"e":5.22},{"w":"eye,","s":5.22,"e":5.465},{"w":"stare","s":5.465,"e":5.839},{"w":"at","s":5.839,"e":6.016},{"w":"the","s":6.016,"e":6.213},{"w":"cross.","s":6.213,"e":6.573}]},{"id":"l03","start":6.733,"end":11.086,"words":[{"w":"Now","s":6.733,"e":6.945},{"w":"slowly","s":6.945,"e":7.369},{"w":"bring","s":7.369,"e":7.624},{"w":"your","s":7.624,"e":7.858},{"w":"phone","s":7.858,"e":8.26},{"w":"closer","s":8.26,"e":8.683},{"w":"to","s":8.683,"e":8.873},{"w":"your","s":8.873,"e":9.107},{"w":"face.","s":9.107,"e":9.618},{"w":"Keep","s":9.618,"e":9.851},{"w":"staring","s":9.851,"e":10.297},{"w":"at","s":10.297,"e":10.487},{"w":"the","s":10.487,"e":10.699},{"w":"cross.","s":10.699,"e":11.086}]},{"id":"l04","start":11.246,"end":13.518,"words":[{"w":"At","s":11.246,"e":11.431},{"w":"some","s":11.431,"e":11.803},{"w":"point,","s":11.803,"e":12.103},{"w":"the","s":12.103,"e":12.31},{"w":"dot","s":12.31,"e":12.518},{"w":"just","s":12.518,"e":12.746},{"w":"disappears.","s":12.746,"e":13.518}]},{"id":"l05","start":16.278,"end":19.562,"words":[{"w":"That's","s":16.278,"e":16.536},{"w":"your","s":16.536,"e":16.772},{"w":"blind","s":16.772,"e":17.029},{"w":"spot.","s":17.029,"e":17.398},{"w":"Everyone","s":17.398,"e":18.163},{"w":"has","s":18.163,"e":18.377},{"w":"one,","s":18.377,"e":18.789},{"w":"in","s":18.789,"e":18.981},{"w":"each","s":18.981,"e":19.216},{"w":"eye.","s":19.216,"e":19.562}]},{"id":"l06","start":19.722,"end":24.255,"words":[{"w":"It's","s":19.722,"e":19.903},{"w":"where","s":19.903,"e":20.245},{"w":"the","s":20.245,"e":20.425},{"w":"optic","s":20.425,"e":20.767},{"w":"nerve","s":20.767,"e":21.109},{"w":"leaves","s":21.109,"e":21.47},{"w":"your","s":21.47,"e":21.669},{"w":"eye.","s":21.669,"e":21.961},{"w":"There","s":21.961,"e":22.303},{"w":"are","s":22.303,"e":22.607},{"w":"no","s":22.607,"e":22.769},{"w":"light","s":22.769,"e":22.987},{"w":"sensors","s":22.987,"e":23.366},{"w":"there.","s":23.366,"e":23.82},{"w":"None.","s":23.82,"e":24.255}]},{"id":"l07","start":24.415,"end":27.689,"words":[{"w":"So","s":24.415,"e":24.609},{"w":"why","s":24.609,"e":24.825},{"w":"don't","s":24.825,"e":25.064},{"w":"you","s":25.064,"e":25.28},{"w":"see","s":25.28,"e":25.497},{"w":"a","s":25.497,"e":25.668},{"w":"black","s":25.668,"e":25.929},{"w":"hole","s":25.929,"e":26.317},{"w":"all","s":26.317,"e":26.533},{"w":"day?","s":26.533,"e":26.884},{"w":"Two","s":26.884,"e":27.1},{"w":"reasons.","s":27.1,"e":27.689}]},{"id":"l08","start":27.849,"end":31.665,"words":[{"w":"Your","s":27.849,"e":28.089},{"w":"other","s":28.089,"e":28.502},{"w":"eye","s":28.502,"e":28.719},{"w":"covers","s":28.719,"e":29.154},{"w":"the","s":29.154,"e":29.371},{"w":"gap.","s":29.371,"e":29.723},{"w":"And","s":29.723,"e":29.941},{"w":"your","s":29.941,"e":30.181},{"w":"brain","s":30.181,"e":30.443},{"w":"simply","s":30.443,"e":30.878},{"w":"fills","s":30.878,"e":31.14},{"w":"it","s":31.14,"e":31.335},{"w":"in.","s":31.335,"e":31.665}]},{"id":"l09","start":31.825,"end":36.448,"words":[{"w":"Try","s":31.825,"e":32.038},{"w":"it","s":32.038,"e":32.228},{"w":"again,","s":32.228,"e":32.683},{"w":"with","s":32.683,"e":32.918},{"w":"a","s":32.918,"e":33.087},{"w":"line","s":33.087,"e":33.469},{"w":"through","s":33.469,"e":33.769},{"w":"the","s":33.769,"e":33.982},{"w":"gap.","s":33.982,"e":34.327},{"w":"Left","s":34.327,"e":34.562},{"w":"eye","s":34.562,"e":34.775},{"w":"closed,","s":34.775,"e":35.252},{"w":"stare","s":35.252,"e":35.655},{"w":"at","s":35.655,"e":35.846},{"w":"the","s":35.846,"e":36.059},{"w":"cross.","s":36.059,"e":36.448}]},{"id":"l10","start":36.608,"end":40.517,"words":[{"w":"The","s":36.608,"e":36.81},{"w":"broken","s":36.81,"e":37.214},{"w":"line","s":37.214,"e":37.576},{"w":"looks","s":37.576,"e":37.82},{"w":"whole.","s":37.82,"e":38.329},{"w":"Your","s":38.329,"e":38.552},{"w":"brain","s":38.552,"e":38.796},{"w":"invented","s":38.796,"e":39.381},{"w":"the","s":39.381,"e":39.583},{"w":"missing","s":39.583,"e":40.009},{"w":"piece.","s":40.009,"e":40.517}]},{"id":"l11","start":41.877,"end":47.236,"words":[{"w":"Fun","s":41.877,"e":42.12},{"w":"fact:","s":42.12,"e":42.389},{"w":"octopuses","s":42.389,"e":43.286},{"w":"don't","s":43.286,"e":43.554},{"w":"have","s":43.554,"e":43.99},{"w":"a","s":43.99,"e":44.183},{"w":"blind","s":44.183,"e":44.477},{"w":"spot.","s":44.477,"e":44.896},{"w":"Their","s":44.896,"e":45.19},{"w":"eyes","s":45.19,"e":45.458},{"w":"are","s":45.458,"e":45.869},{"w":"wired","s":45.869,"e":46.33},{"w":"from","s":46.33,"e":46.598},{"w":"behind.","s":46.598,"e":47.236}]},{"id":"l12","start":47.396,"end":51.101,"words":[{"w":"So","s":47.396,"e":47.602},{"w":"part","s":47.602,"e":47.856},{"w":"of","s":47.856,"e":48.062},{"w":"what","s":48.062,"e":48.316},{"w":"you","s":48.316,"e":48.546},{"w":"see,","s":48.546,"e":48.832},{"w":"right","s":48.832,"e":49.11},{"w":"now,","s":49.11,"e":49.395},{"w":"is","s":49.395,"e":49.602},{"w":"made","s":49.602,"e":50.014},{"w":"up","s":50.014,"e":50.22},{"w":"by","s":50.22,"e":50.427},{"w":"your","s":50.427,"e":50.681},{"w":"brain.","s":50.681,"e":51.101}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1
+      beat("v-b1", 0, S("l02"));
+      pop("#v-hole", W("l01", "hole"), { transformOrigin: "50% 50%" });
+
+      // B2 the test: no motion except the instructions arriving
+      beat("v-b2", S("l02"), S("l05"));
+      pop("#v-ins2", W("l02", "With"), { y: 10, scale: 1 });
+      pop("#v-ins3", W("l03", "Now"), { y: 10, scale: 1 });
+
+      // B3 inside the eye
+      beat("v-b3", S("l05"), S("l07"));
+      tl.fromTo("#v-rays", { opacity: 0 }, { opacity: 1, duration: 0.4 }, S("l05") + 0.3);
+      pop("#v-disc", W("l06", "optic"), { transformOrigin: "50% 50%", scale: 0.2 });
+      pop("#v-nerve", W("l06", "nerve"), { y: 10, scale: 1 });
+      pop("#v-none", W("l06", "None"));
+
+      // B4 two reasons
+      beat("v-b4", S("l07"), S("l09"));
+      pop("#v-r1", W("l08", "Your"), { y: 10, scale: 1 });
+      tl.to("#v-bsL", { attr: { fill: "#ffd23f" }, duration: 0.4 }, W("l08", "covers"));
+      tl.to("#v-bsR", { attr: { fill: "#35d0ff" }, duration: 0.4 }, W("l08", "covers") + 0.1);
+      pop("#v-r2", W("l08", "brain"), { y: 10, scale: 1 });
+
+      // B5 the line test (static)
+      beat("v-b5", S("l09"), S("l11"));
+      pop("#v-whole", W("l10", "The"), { y: 10, scale: 1 });
+
+      // B6 octopus
+      beat("v-b6", S("l11"), S("l12"));
+      pop("#v-h-lbl", W("l11", "blind"), { y: 10, scale: 1 });
+      pop("#v-o-lbl", W("l11", "Their"), { y: 10, scale: 1 });
+
+      // B7 (holds to the end)
+      beat("v-b7", S("l12"), null);
+      pop("#v-patch", W("l12", "made"), { transformOrigin: "50% 50%" });
+      pop("#v-made", W("l12", "made"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

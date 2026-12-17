@@ -1,0 +1,188 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <div id="v-b1" class="beat">
+      <div id="v-sub" class="center mono grey" style="top: 430px; font-size: 40px">you just breathed in</div>
+      <div id="v-big" class="center big" style="top: 480px; line-height: 1"><div class="yellow" style="font-size: 130px">CAESAR'S</div><div style="font-size: 88px; margin-top: 8px">LAST BREATH</div></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 900)"><ellipse cx="-41" cy="113" rx="26" ry="11" fill="#39d98a" transform="rotate(170 -41 113)" /><ellipse cx="-77" cy="92" rx="26" ry="11" fill="#39d98a" transform="rotate(190 -77 92)" /><ellipse cx="-104" cy="60" rx="26" ry="11" fill="#39d98a" transform="rotate(210 -104 60)" /><ellipse cx="-118" cy="21" rx="26" ry="11" fill="#39d98a" transform="rotate(230 -118 21)" /><ellipse cx="-118" cy="-21" rx="26" ry="11" fill="#39d98a" transform="rotate(250 -118 -21)" /><ellipse cx="-104" cy="-60" rx="26" ry="11" fill="#39d98a" transform="rotate(270 -104 -60)" /><ellipse cx="-77" cy="-92" rx="26" ry="11" fill="#39d98a" transform="rotate(290 -77 -92)" /><ellipse cx="41" cy="-113" rx="26" ry="11" fill="#39d98a" transform="rotate(-10 41 -113)" /><ellipse cx="77" cy="-92" rx="26" ry="11" fill="#39d98a" transform="rotate(10 77 -92)" /><ellipse cx="104" cy="-60" rx="26" ry="11" fill="#39d98a" transform="rotate(30 104 -60)" /><ellipse cx="118" cy="-21" rx="26" ry="11" fill="#39d98a" transform="rotate(50 118 -21)" /><ellipse cx="118" cy="21" rx="26" ry="11" fill="#39d98a" transform="rotate(70 118 21)" /><ellipse cx="104" cy="60" rx="26" ry="11" fill="#39d98a" transform="rotate(90 104 60)" /><ellipse cx="77" cy="92" rx="26" ry="11" fill="#39d98a" transform="rotate(110 77 92)" /><ellipse cx="41" cy="113" rx="26" ry="11" fill="#39d98a" transform="rotate(130 41 113)" />
+          <g id="v-mol"><circle r="34" fill="#35d0ff" opacity="0.25" /><circle r="16" fill="#35d0ff" /></g>
+        </g>
+      </svg>
+      <div id="v-next" class="center mono cyan" style="top: 1070px; font-size: 40px; opacity: 0">next breath: probably another one</div>
+    </div>
+
+    <div id="v-b2" class="beat">
+      <div class="center mono grey" style="top: 560px; font-size: 38px">molecules in ONE breath</div>
+      <div class="center big yellow" style="top: 650px; font-size: 40px"><span id="v-num">0</span></div>
+      <div class="center big cyan" style="top: 760px; font-size: 56px">≈ 10<sup style="font-size: 0.6em">22</sup></div>
+    </div>
+
+    <div id="v-b3" class="beat">
+      <div class="center big" style="top: 470px; font-size: 64px"><span class="yellow">44 BC</span> <span class="grey" style="font-size: 40px">his last breath</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 850)">
+          <circle r="190" fill="#2f7cf6" stroke="#1b1b1b" stroke-width="5" />
+          <path d="M-110,-70 q50,-50 100,-10 q20,40 -30,60 q-60,10 -70,-50 z" fill="#39d98a" />
+          <path d="M40,20 q60,-30 100,20 q-10,60 -70,60 q-40,-30 -30,-80 z" fill="#39d98a" />
+          <circle id="v-rome" cx="10" cy="-60" r="12" fill="#ffd23f" />
+          <g transform="translate(10 -60)"><circle id="v-sp0" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp1" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp2" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp3" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp4" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp5" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp6" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp7" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp8" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp9" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp10" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp11" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp12" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp13" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp14" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp15" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp16" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp17" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp18" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp19" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp20" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp21" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp22" cx="0" cy="0" r="8" fill="#cfd8e3" /><circle id="v-sp23" cx="0" cy="0" r="8" fill="#cfd8e3" /></g>
+        </g>
+      </svg>
+      <div id="v-world" class="center mono cyan" style="top: 1090px; font-size: 36px; opacity: 0">spread around the planet in a few years</div>
+    </div>
+
+    <div id="v-b4" class="beat">
+      <div class="mono" style="position: absolute; left: 110px; right: 110px; top: 520px; font-size: 38px; line-height: 2">
+        <div id="v-e1">his molecules in the air <span class="red" style="float: right">1 in 10<sup style="font-size: 0.6em">22</sup></span></div>
+        <div id="v-e2" style="opacity: 0">your breath <span class="yellow" style="float: right">× 10<sup style="font-size: 0.6em">22</sup></span></div>
+        <div style="border-top: 3px solid #444; margin-top: 10px"></div>
+      </div>
+      <div id="v-e3" class="center big" style="top: 760px; font-size: 96px; opacity: 0"><span class="cyan">≈ 1</span> <span class="grey" style="font-size: 44px">per breath</span></div>
+      <div class="src" style="top: 900px">average estimate · Sam Kean, “Caesar's Last Breath” · National Geographic</div>
+    </div>
+
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 560px; font-size: 64px">take a deep breath</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 800)"><g id="v-mol2"><circle r="34" fill="#35d0ff" opacity="0.25" /><circle r="16" fill="#35d0ff" /></g></g>
+      </svg>
+      <div id="v-hist" class="center big yellow" style="top: 870px; font-size: 56px; opacity: 0">+ a bit of history</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":35.215,"lines":[{"id":"l01","start":0.25,"end":3.861,"words":[{"w":"You","s":0.25,"e":0.453},{"w":"just","s":0.453,"e":0.676},{"w":"breathed","s":0.676,"e":1.123},{"w":"in","s":1.123,"e":1.305},{"w":"a","s":1.305,"e":1.465},{"w":"molecule","s":1.465,"e":2.192},{"w":"from","s":2.192,"e":2.415},{"w":"Julius","s":2.415,"e":2.82},{"w":"Caesar's","s":2.82,"e":3.246},{"w":"last","s":3.246,"e":3.47},{"w":"breath.","s":3.47,"e":3.861}]},{"id":"l02","start":4.021,"end":6.856,"words":[{"w":"And","s":4.021,"e":4.197},{"w":"with","s":4.197,"e":4.392},{"w":"your","s":4.392,"e":4.587},{"w":"next","s":4.587,"e":4.782},{"w":"breath,","s":4.782,"e":5.055},{"w":"you'll","s":5.055,"e":5.268},{"w":"probably","s":5.268,"e":5.779},{"w":"get","s":5.779,"e":5.956},{"w":"another","s":5.956,"e":6.449},{"w":"one.","s":6.449,"e":6.856}]},{"id":"l03","start":7.016,"end":12.056,"words":[{"w":"Here's","s":7.016,"e":7.464},{"w":"why.","s":7.464,"e":7.847},{"w":"One","s":7.847,"e":8.246},{"w":"breath","s":8.246,"e":8.555},{"w":"holds","s":8.555,"e":8.84},{"w":"about","s":8.84,"e":9.288},{"w":"ten","s":9.288,"e":9.524},{"w":"thousand","s":9.524,"e":10.045},{"w":"billion","s":10.045,"e":10.542},{"w":"billion","s":10.542,"e":11.038},{"w":"molecules.","s":11.038,"e":12.056}]},{"id":"l04","start":12.216,"end":17.336,"words":[{"w":"When","s":12.216,"e":12.459},{"w":"Caesar","s":12.459,"e":12.901},{"w":"died,","s":12.901,"e":13.197},{"w":"over","s":13.197,"e":13.593},{"w":"two","s":13.593,"e":13.814},{"w":"thousand","s":13.814,"e":14.301},{"w":"years","s":14.301,"e":14.567},{"w":"ago,","s":14.567,"e":14.993},{"w":"his","s":14.993,"e":15.214},{"w":"last","s":15.214,"e":15.457},{"w":"breath","s":15.457,"e":15.746},{"w":"escaped","s":15.746,"e":16.362},{"w":"into","s":16.362,"e":16.758},{"w":"the","s":16.758,"e":16.979},{"w":"air.","s":16.979,"e":17.336}]},{"id":"l05","start":17.496,"end":20.89,"words":[{"w":"Within","s":17.496,"e":17.872},{"w":"a","s":17.872,"e":18.021},{"w":"few","s":18.021,"e":18.209},{"w":"years,","s":18.209,"e":18.481},{"w":"the","s":18.481,"e":18.668},{"w":"wind","s":18.668,"e":18.876},{"w":"had","s":18.876,"e":19.064},{"w":"spread","s":19.064,"e":19.31},{"w":"it","s":19.31,"e":19.478},{"w":"around","s":19.478,"e":19.854},{"w":"the","s":19.854,"e":20.041},{"w":"whole","s":20.041,"e":20.398},{"w":"planet.","s":20.398,"e":20.89}]},{"id":"l06","start":21.05,"end":30.842,"words":[{"w":"It's","s":21.05,"e":21.261},{"w":"mixed","s":21.261,"e":21.661},{"w":"incredibly","s":21.661,"e":22.462},{"w":"thin.","s":22.462,"e":22.826},{"w":"But","s":22.826,"e":23.038},{"w":"your","s":23.038,"e":23.271},{"w":"breath","s":23.271,"e":23.547},{"w":"is","s":23.547,"e":23.736},{"w":"so","s":23.736,"e":23.926},{"w":"huge,","s":23.926,"e":24.355},{"w":"the","s":24.355,"e":24.566},{"w":"numbers","s":24.566,"e":25.011},{"w":"almost","s":25.011,"e":25.433},{"w":"cancel","s":25.433,"e":25.855},{"w":"out.","s":25.855,"e":26.197},{"w":"On","s":26.197,"e":26.387},{"w":"average,","s":26.387,"e":27.173},{"w":"about","s":27.173,"e":27.573},{"w":"one","s":27.573,"e":27.93},{"w":"of","s":27.93,"e":28.119},{"w":"his","s":28.119,"e":28.331},{"w":"molecules","s":28.331,"e":29.11},{"w":"in","s":29.11,"e":29.299},{"w":"every","s":29.299,"e":29.845},{"w":"breath","s":29.845,"e":30.122},{"w":"you","s":30.122,"e":30.333},{"w":"take.","s":30.333,"e":30.842}]},{"id":"l07","start":31.002,"end":34.455,"words":[{"w":"So","s":31.002,"e":31.177},{"w":"take","s":31.177,"e":31.526},{"w":"a","s":31.526,"e":31.681},{"w":"deep","s":31.681,"e":31.896},{"w":"breath.","s":31.896,"e":32.272},{"w":"A","s":32.272,"e":32.426},{"w":"little","s":32.426,"e":32.816},{"w":"bit","s":32.816,"e":33.011},{"w":"of","s":33.011,"e":33.185},{"w":"history","s":33.185,"e":33.729},{"w":"just","s":33.729,"e":33.944},{"w":"went","s":33.944,"e":34.159},{"w":"in.","s":34.159,"e":34.455}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // B1 hook on frame 0
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.fromTo("#v-big", { scale: 1.15 }, { scale: 1, duration: 0.45, ease: "back.out(2.2)" }, 0);
+      tl.fromTo("#v-sub", { y: -20, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l03") - 0.22);
+      tl.fromTo("#v-mol", { scale: 0.8, svgOrigin: "0 0" }, { scale: 1.25, svgOrigin: "0 0", duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
+      fade("#v-next", W("l02", "next"));
+
+      // B2 molecules in one breath
+      beat("v-b2", S("l03"), S("l04"));
+      const n = { d: 1 };
+      tl.fromTo(n, { d: 1 }, { d: 23, duration: 1.6, ease: "power1.in", onUpdate: () => {
+        const k = Math.floor(n.d);
+        document.getElementById("v-num").textContent = ("1" + "0".repeat(k - 1)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+      } }, W("l03", "ten"));
+
+      // B3 the breath spreads around the planet
+      beat("v-b3", S("l04"), S("l06"));
+      for (let k = 0; k < 24; k++) {
+        const a = (k / 24) * Math.PI * 2;
+        const r = 120 + (k % 4) * 45;
+        tl.fromTo("#v-sp" + k, { x: 0, y: 0, opacity: 0 }, { x: Math.cos(a) * r, y: Math.sin(a) * r * 0.9 + 60, opacity: 0.9, duration: 2.2, ease: "power2.out" }, S("l05") + (k % 6) * 0.05);
+      }
+      fade("#v-world", W("l05", "planet"));
+
+      // B4 the numbers cancel
+      beat("v-b4", S("l06"), S("l07"));
+      fade("#v-e2", W("l06", "breath"));
+      pop("#v-e3", W("l06", "average"));
+
+      // B5 takeaway
+      beat("v-b5", S("l07"), null);
+      tl.fromTo("#v-mol2", { y: -200, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: "power2.out" }, S("l07") + 0.2);
+      pop("#v-hist", W("l07", "history"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

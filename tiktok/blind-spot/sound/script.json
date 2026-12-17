@@ -1,0 +1,77 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "You have a hole in your vision. Right now. Let's find it." },
+    { "id": "l02", "text": "Close your left eye. With your right eye, stare at the cross." },
+    {
+      "id": "l03",
+      "text": "Now slowly bring your phone closer to your face. Keep staring at the cross."
+    },
+    { "id": "l04", "text": "At some point, the dot just disappears.", "pause": 2.6 },
+    { "id": "l05", "text": "That's your blind spot. Everyone has one, in each eye." },
+    {
+      "id": "l06",
+      "text": "It's where the optic nerve leaves your eye. There are no light sensors there. None."
+    },
+    { "id": "l07", "text": "So why don't you see a black hole all day? Two reasons." },
+    { "id": "l08", "text": "Your other eye covers the gap. And your brain simply fills it in." },
+    {
+      "id": "l09",
+      "text": "Try it again, with a line through the gap. Left eye closed, stare at the cross."
+    },
+    {
+      "id": "l10",
+      "text": "The broken line looks whole. Your brain invented the missing piece.",
+      "pause": 1.2
+    },
+    {
+      "id": "l11",
+      "text": "Fun fact: octopuses don't have a blind spot. Their eyes are wired from behind."
+    },
+    { "id": "l12", "text": "So part of what you see, right now, is made up by your brain." }
+  ],
+  "keys": [
+    "hole",
+    "find",
+    "left",
+    "cross.",
+    "closer",
+    "disappears.",
+    "blind",
+    "spot.",
+    "optic",
+    "none.",
+    "black",
+    "two",
+    "covers",
+    "fills",
+    "line",
+    "whole.",
+    "invented",
+    "octopuses",
+    "behind.",
+    "made",
+    "brain."
+  ],
+  "poses": [
+    ["l01", "Let's", "point"],
+    ["l02", "Close", "stop"],
+    ["l03", "Now", "present"],
+    ["l04", "At", "point"],
+    ["l05", "That's", "thumbs"],
+    ["l06", "It's", "present"],
+    ["l06", "None", "stop"],
+    ["l07", "So", "think"],
+    ["l07", "Two", "count"],
+    ["l08", "Your", "present"],
+    ["l08", "And", "point"],
+    ["l09", "Try", "present"],
+    ["l10", "The", "shrug"],
+    ["l11", "Fun", "point"],
+    ["l11", "Their", "present"],
+    ["l12", "So", "present"],
+    ["l12", "brain", "thumbs"]
+  ]
+}

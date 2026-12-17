@@ -1,0 +1,45 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    { "id": "l01", "text": "What happens if your elevator's cable snaps?" },
+    {
+      "id": "l02",
+      "text": "Let's build one. Hang a cabin on a rope. But if the rope snaps, it falls."
+    },
+    {
+      "id": "l03",
+      "text": "So put teeth on the walls, and hooks on the cabin. Now it can't fall. But it can't go down either."
+    },
+    {
+      "id": "l04",
+      "text": "So let the rope pull the hooks in. As long as the rope is tight, they stay out of the teeth."
+    },
+    {
+      "id": "l05",
+      "text": "Rope snaps? A spring shoves the hooks into the teeth, and the cabin stops."
+    },
+    {
+      "id": "l06",
+      "text": "You just invented the safety elevator. Follow for videos like this every day."
+    }
+  ],
+  "keys": [
+    "snaps?",
+    "falls.",
+    "teeth",
+    "hooks",
+    "can't",
+    "down",
+    "tight,",
+    "spring",
+    "stops.",
+    "safety",
+    "Follow"
+  ],
+  "poses": [
+    ["l06", "You", "point"],
+    ["l06", "Follow", "thumbs"]
+  ]
+}

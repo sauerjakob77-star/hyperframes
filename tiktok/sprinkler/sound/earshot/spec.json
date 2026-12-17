@@ -1,0 +1,112 @@
+{
+  "sounds": [
+    {
+      "name": "whoosh",
+      "want": "a burst of flame whooshing up",
+      "sound": "fire/whoosh",
+      "seed": 0
+    },
+    {
+      "name": "camp",
+      "want": "a crackling fire",
+      "sound": "fire/camp",
+      "seed": 0
+    },
+    {
+      "name": "large",
+      "want": "a large roaring fire",
+      "sound": "fire/large",
+      "seed": 0
+    },
+    {
+      "name": "hose",
+      "want": "a hose spraying",
+      "sound": "hose/spray",
+      "seed": 0
+    },
+    {
+      "name": "faucet",
+      "want": "water running",
+      "sound": "faucet/run",
+      "seed": 0
+    },
+    {
+      "name": "switch",
+      "want": "a light switch flipped",
+      "sound": "switch/wall",
+      "seed": 0
+    },
+    {
+      "name": "burst",
+      "want": "a glass bulb bursting",
+      "sound": "bulb/burst",
+      "seed": 0
+    },
+    {
+      "name": "glass",
+      "want": "glass breaking",
+      "sound": "glass/break",
+      "seed": 0
+    },
+    {
+      "name": "plink",
+      "want": "a water drop",
+      "sound": "water/drop",
+      "seed": 0
+    },
+    {
+      "name": "sizzle",
+      "want": "hot metal cooled in water",
+      "sound": "water/sizzle",
+      "seed": 0
+    },
+    {
+      "name": "splash",
+      "want": "something plunging into water",
+      "sound": "splash/plunge",
+      "seed": 0
+    },
+    {
+      "name": "swell",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/low",
+      "seed": 0
+    },
+    {
+      "name": "airy",
+      "want": "a breathy whoosh",
+      "sound": "whoosh/airy",
+      "seed": 0
+    },
+    {
+      "name": "tick",
+      "want": "a light tap on glass",
+      "sound": "tick/glass",
+      "seed": 0
+    },
+    {
+      "name": "owl",
+      "want": "an owl hooting",
+      "sound": "owl/hoot",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    },
+    {
+      "name": "heavy",
+      "want": "a heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    }
+  ]
+}

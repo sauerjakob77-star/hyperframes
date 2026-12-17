@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #f6e7d4;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        background: #f6e7d4;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="11"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div
+        id="couch"
+        data-composition-id="couch"
+        data-composition-src="compositions/couch.html"
+        data-start="0"
+        data-duration="11"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <!-- sound effects: synthesised by sound/make_sfx.py -->
+      <audio id="sfx-00-ring-boss" src="assets/sfx/ring-boss.wav" data-start="1.033" data-duration="2.75" data-track-index="1" data-volume="0.624"></audio>
+      <audio id="sfx-01-alert" src="assets/sfx/alert.wav" data-start="1.183" data-duration="0.3" data-track-index="2" data-volume="0.546"></audio>
+      <audio id="sfx-02-rage" src="assets/sfx/rage.wav" data-start="1.633" data-duration="0.75" data-track-index="2" data-volume="0.585"></audio>
+      <audio id="sfx-03-steam-a" src="assets/sfx/steam-a.wav" data-start="1.833" data-duration="0.65" data-track-index="3" data-volume="0.351"></audio>
+      <audio id="sfx-04-steam-b" src="assets/sfx/steam-b.wav" data-start="2.583" data-duration="0.65" data-track-index="2" data-volume="0.351"></audio>
+      <audio id="sfx-05-breath" src="assets/sfx/breath.wav" data-start="3.333" data-duration="0.36" data-track-index="2" data-volume="0.39"></audio>
+      <audio id="sfx-06-click" src="assets/sfx/click.wav" data-start="3.833" data-duration="0.12" data-track-index="1" data-volume="0.468"></audio>
+      <audio id="sfx-07-chime" src="assets/sfx/chime.wav" data-start="4.133" data-duration="0.95" data-track-index="1" data-volume="0.429"></audio>
+      <audio id="sfx-08-pop-a" src="assets/sfx/pop-a.wav" data-start="4.333" data-duration="0.09" data-track-index="2" data-volume="0.468"></audio>
+      <audio id="sfx-09-sparks" src="assets/sfx/sparks.wav" data-start="4.333" data-duration="0.18" data-track-index="3" data-volume="0.39"></audio>
+      <audio id="sfx-10-voice-boss" src="assets/sfx/voice-boss.wav" data-start="4.483" data-duration="1.05" data-track-index="2" data-volume="0.702"></audio>
+      <audio id="sfx-11-sparks" src="assets/sfx/sparks.wav" data-start="4.883" data-duration="0.18" data-track-index="3" data-volume="0.39"></audio>
+      <audio id="sfx-12-sparks" src="assets/sfx/sparks.wav" data-start="5.333" data-duration="0.18" data-track-index="1" data-volume="0.39"></audio>
+      <audio id="sfx-13-sad" src="assets/sfx/sad.wav" data-start="5.733" data-duration="0.95" data-track-index="1" data-volume="0.468"></audio>
+      <audio id="sfx-14-click" src="assets/sfx/click.wav" data-start="5.913" data-duration="0.12" data-track-index="2" data-volume="0.468"></audio>
+      <audio id="sfx-15-whoosh-a" src="assets/sfx/whoosh-a.wav" data-start="6.033" data-duration="0.32" data-track-index="2" data-volume="0.351"></audio>
+      <audio id="sfx-16-ring-bff" src="assets/sfx/ring-bff.wav" data-start="6.383" data-duration="0.6" data-track-index="2" data-volume="0.585"></audio>
+      <audio id="sfx-17-slide" src="assets/sfx/slide.wav" data-start="6.683" data-duration="0.32" data-track-index="1" data-volume="0.468"></audio>
+      <audio id="sfx-18-boing-a" src="assets/sfx/boing-a.wav" data-start="6.933" data-duration="0.34" data-track-index="3" data-volume="0.468"></audio>
+      <audio id="sfx-19-twinkle" src="assets/sfx/twinkle.wav" data-start="6.933" data-duration="0.9" data-track-index="4" data-volume="0.312"></audio>
+      <audio id="sfx-20-pop-b" src="assets/sfx/pop-b.wav" data-start="6.983" data-duration="0.09" data-track-index="2" data-volume="0.468"></audio>
+      <audio id="sfx-21-voice-bff" src="assets/sfx/voice-bff.wav" data-start="7.003" data-duration="0.74" data-track-index="1" data-volume="0.78"></audio>
+      <audio id="sfx-22-thump" src="assets/sfx/thump.wav" data-start="7.283" data-duration="0.2" data-track-index="2" data-volume="0.546"></audio>
+      <audio id="sfx-23-boing-b" src="assets/sfx/boing-b.wav" data-start="7.483" data-duration="0.34" data-track-index="3" data-volume="0.468"></audio>
+      <audio id="sfx-24-thump" src="assets/sfx/thump.wav" data-start="7.833" data-duration="0.2" data-track-index="1" data-volume="0.546"></audio>
+      <audio id="sfx-25-boing-c" src="assets/sfx/boing-c.wav" data-start="8.033" data-duration="0.34" data-track-index="1" data-volume="0.468"></audio>
+      <audio id="sfx-26-thump" src="assets/sfx/thump.wav" data-start="8.383" data-duration="0.2" data-track-index="1" data-volume="0.546"></audio>
+      <audio id="sfx-27-voice-chat" src="assets/sfx/voice-chat.wav" data-start="8.533" data-duration="1.0" data-track-index="2" data-volume="0.624"></audio>
+      <audio id="sfx-28-click" src="assets/sfx/click.wav" data-start="9.833" data-duration="0.12" data-track-index="1" data-volume="0.468"></audio>
+      <audio id="sfx-29-whoosh-b" src="assets/sfx/whoosh-b.wav" data-start="10.483" data-duration="0.32" data-track-index="1" data-volume="0.351"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

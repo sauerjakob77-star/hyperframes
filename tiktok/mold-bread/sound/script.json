@@ -1,0 +1,66 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Your bread just got moldy. One small green spot. Here's what's happening inside it right now."
+    },
+    {
+      "id": "l02",
+      "text": "First, a single mold spore lands on the bread. It's invisible, and it floats everywhere in the air."
+    },
+    {
+      "id": "l03",
+      "text": "Then it starts to grow. Thin root threads push down into the soft, airy bread."
+    },
+    {
+      "id": "l04",
+      "text": "A few days later, you finally see the spot. That fuzzy part is what makes new spores."
+    },
+    {
+      "id": "l05",
+      "text": "But underneath, the threads have already spread. Through the whole slice. Sometimes through the whole loaf."
+    },
+    {
+      "id": "l06",
+      "text": "Some molds also make toxins, called mycotoxins. And bacteria can grow right along with them."
+    },
+    {
+      "id": "l07",
+      "text": "So cutting off the spot doesn't help. Food safety experts say moldy bread goes in the trash."
+    },
+    {
+      "id": "l08",
+      "text": "Hard cheese or a carrot? Cut away about an inch. Bread? Never. Send this to the person who still scrapes it off."
+    }
+  ],
+  "keys": [
+    "moldy.",
+    "spot.",
+    "inside",
+    "spore",
+    "invisible,",
+    "air.",
+    "grow.",
+    "root",
+    "see",
+    "spores.",
+    "underneath,",
+    "whole",
+    "toxins,",
+    "bacteria",
+    "doesn't",
+    "trash.",
+    "inch.",
+    "never."
+  ],
+  "poses": [
+    ["l01", "Your", "point"],
+    ["l01", "Here's", "think"],
+    ["l08", "Hard", "count"],
+    ["l08", "Bread", "stop"],
+    ["l08", "Send", "thumbs"]
+  ]
+}

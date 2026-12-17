@@ -1,0 +1,106 @@
+{
+  "sounds": [
+    {
+      "name": "deep",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/deep",
+      "seed": 0
+    },
+    {
+      "name": "long",
+      "want": "a long deep whoosh that builds and passes",
+      "sound": "whoosh/long",
+      "seed": 0
+    },
+    {
+      "name": "sword",
+      "want": "a blade drawn",
+      "sound": "sword/draw",
+      "seed": 0
+    },
+    {
+      "name": "swin",
+      "want": "a deep heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "good",
+      "want": "a rising major arpeggio",
+      "sound": "success/triad",
+      "seed": 0
+    },
+    {
+      "name": "bad",
+      "want": "a short low double buzz",
+      "sound": "ui/error_buzz",
+      "seed": 0
+    },
+    {
+      "name": "swoosh",
+      "want": "a whoosh arriving",
+      "sound": "swoosh/in",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    },
+    {
+      "name": "room",
+      "want": "room_tone/quiet",
+      "sound": "room_tone/quiet",
+      "seed": 0
+    },
+    {
+      "name": "pass",
+      "want": "pass/car",
+      "sound": "pass/car",
+      "seed": 0
+    },
+    {
+      "name": "boom",
+      "want": "impact/metal",
+      "sound": "impact/metal",
+      "seed": 0
+    },
+    {
+      "name": "glass",
+      "want": "glass/break",
+      "sound": "glass/break",
+      "seed": 0
+    },
+    {
+      "name": "debris",
+      "want": "metal/drop",
+      "sound": "metal/drop",
+      "seed": 0
+    },
+    {
+      "name": "clang",
+      "want": "brake_drum/hit",
+      "sound": "brake_drum/hit",
+      "seed": 0
+    },
+    {
+      "name": "slam",
+      "want": "impact/slam",
+      "sound": "impact/slam",
+      "seed": 0
+    },
+    {
+      "name": "screech",
+      "want": "tyres/screech",
+      "sound": "tyres/screech",
+      "seed": 0
+    }
+  ]
+}

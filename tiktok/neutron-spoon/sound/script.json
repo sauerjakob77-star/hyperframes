@@ -1,0 +1,63 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This teaspoon weighs more than every human on Earth. Combined."
+    },
+    {
+      "id": "l02",
+      "text": "Not because it's big. Because of what's inside."
+    },
+    {
+      "id": "l03",
+      "text": "It's filled with matter from a neutron star. The crushed core of a dead star."
+    },
+    {
+      "id": "l04",
+      "text": "More mass than our whole Sun, squeezed into a ball about twenty kilometers wide. The size of a city."
+    },
+    {
+      "id": "l05",
+      "text": "So dense that one teaspoon weighs about a billion tons."
+    },
+    {
+      "id": "l06",
+      "text": "All eight billion humans together? Only about four hundred million tons."
+    },
+    {
+      "id": "l07",
+      "text": "One spoon. Heavier than all of us."
+    }
+  ],
+  "keys": [
+    "teaspoon",
+    "every",
+    "combined.",
+    "inside.",
+    "neutron",
+    "dead",
+    "sun,",
+    "twenty",
+    "city.",
+    "billion",
+    "eight",
+    "four",
+    "heavier"
+  ],
+  "poses": [
+    ["l01", "This", "point"],
+    ["l01", "Combined", "stop"],
+    ["l02", "Not", "shrug"],
+    ["l03", "It's", "present"],
+    ["l04", "More", "count"],
+    ["l04", "The", "point"],
+    ["l05", "So", "present"],
+    ["l06", "All", "think"],
+    ["l06", "Only", "shrug"],
+    ["l07", "One", "point"],
+    ["l07", "Heavier", "thumbs"]
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "sounds": [
+    {
+      "name": "wind",
+      "want": "high wind on a mountain",
+      "sound": "wind/mountain",
+      "seed": 0
+    },
+    {
+      "name": "hum",
+      "want": "the low hum of an engine room",
+      "sound": "space_hum/ship",
+      "seed": 0
+    },
+    {
+      "name": "jet",
+      "want": "an aircraft passing low overhead",
+      "sound": "pass/jet",
+      "seed": 0
+    },
+    {
+      "name": "spin",
+      "want": "a boomerang spinning past",
+      "sound": "whoosh/spin",
+      "seed": 0
+    },
+    {
+      "name": "deep",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/deep",
+      "seed": 0
+    },
+    {
+      "name": "pulse",
+      "want": "an even three-pulse signal",
+      "sound": "warning/pulse",
+      "seed": 0
+    },
+    {
+      "name": "beeper",
+      "want": "a truck reversing with its beeper",
+      "sound": "truck/reverse",
+      "seed": 0
+    },
+    {
+      "name": "long",
+      "want": "a long deep whoosh that builds and passes",
+      "sound": "whoosh/long",
+      "seed": 0
+    },
+    {
+      "name": "latch",
+      "want": "a pen clicked",
+      "sound": "success/click",
+      "seed": 0
+    },
+    {
+      "name": "suck",
+      "want": "a whoosh sucked inward ending in a soft pop",
+      "sound": "teleport/out",
+      "seed": 0
+    },
+    {
+      "name": "sword",
+      "want": "a blade drawn",
+      "sound": "sword/draw",
+      "seed": 0
+    },
+    {
+      "name": "swin",
+      "want": "a deep heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "good",
+      "want": "a rising major arpeggio",
+      "sound": "success/triad",
+      "seed": 0
+    },
+    {
+      "name": "bad",
+      "want": "a short low double buzz",
+      "sound": "ui/error_buzz",
+      "seed": 0
+    },
+    {
+      "name": "swoosh",
+      "want": "a whoosh arriving",
+      "sound": "swoosh/in",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    }
+  ]
+}

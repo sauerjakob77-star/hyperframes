@@ -1,0 +1,42 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why does a helicopter need that tiny tail rotor?"
+    },
+    {
+      "id": "l02",
+      "text": "The big rotor spins one way, so the body wants to spin the other way."
+    },
+    {
+      "id": "l03",
+      "text": "So make the body heavier. It still spins, just slower, and now it can barely lift off."
+    },
+    {
+      "id": "l04",
+      "text": "The trick: a small side rotor at the tail. It pushes against the spin, so the body holds still."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the tail rotor."
+    }
+  ],
+  "keys": [
+    "tail",
+    "rotor?",
+    "one",
+    "other",
+    "heavier.",
+    "slower,",
+    "barely",
+    "trick:",
+    "side",
+    "pushes",
+    "still.",
+    "rotor."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

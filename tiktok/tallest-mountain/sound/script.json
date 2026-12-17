@@ -1,0 +1,57 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Everest isn't the tallest mountain on Earth. You've probably learned the wrong one."
+    },
+    {
+      "id": "l02",
+      "text": "Everest is the highest above sea level. Eight thousand eight hundred forty-nine meters."
+    },
+    {
+      "id": "l03",
+      "text": "But Mauna Kea, in Hawaii, starts deep under the ocean."
+    },
+    {
+      "id": "l04",
+      "text": "Measured from its base on the sea floor, it's over ten thousand meters tall. More than a kilometer taller than Everest."
+    },
+    {
+      "id": "l05",
+      "text": "And there's a third winner. Earth bulges at the equator, so the peak of Chimborazo in Ecuador is the point farthest from Earth's center."
+    },
+    {
+      "id": "l06",
+      "text": "So which mountain is the tallest? It depends on how you measure."
+    }
+  ],
+  "keys": [
+    "everest",
+    "tallest",
+    "wrong",
+    "sea",
+    "eight",
+    "mauna",
+    "ocean.",
+    "ten",
+    "kilometer",
+    "third",
+    "bulges",
+    "chimborazo",
+    "measure."
+  ],
+  "poses": [
+    ["l01", "Everest", "stop"],
+    ["l01", "You've", "point"],
+    ["l02", "Everest", "present"],
+    ["l03", "But", "think"],
+    ["l04", "Measured", "point"],
+    ["l04", "More", "thumbs"],
+    ["l05", "And", "count"],
+    ["l05", "Earth", "present"],
+    ["l06", "So", "shrug"]
+  ]
+}

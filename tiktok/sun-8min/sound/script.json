@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "If the Sun vanished right now, you wouldn't notice. Not for eight whole minutes."
+    },
+    {
+      "id": "l02",
+      "text": "Because sunlight needs time to reach us."
+    },
+    {
+      "id": "l03",
+      "text": "It travels a hundred fifty million kilometers, at the speed of light. That takes about eight minutes and twenty seconds."
+    },
+    {
+      "id": "l04",
+      "text": "So for eight minutes, you'd still see it shining. And Earth would keep circling it, because gravity also travels at the speed of light."
+    },
+    {
+      "id": "l05",
+      "text": "Which means the Sun you're looking at right now? You're seeing it as it was, eight minutes ago."
+    }
+  ],
+  "keys": [
+    "sun",
+    "vanished",
+    "eight",
+    "sunlight",
+    "time",
+    "hundred",
+    "light.",
+    "twenty",
+    "shining.",
+    "gravity",
+    "old",
+    "ago."
+  ],
+  "poses": [
+    ["l01", "If", "point"],
+    ["l01", "Not", "stop"],
+    ["l02", "Because", "present"],
+    ["l03", "It", "point"],
+    ["l03", "That", "count"],
+    ["l04", "So", "present"],
+    ["l04", "because", "think"],
+    ["l05", "Which", "point"],
+    ["l05", "eight", "thumbs"]
+  ]
+}

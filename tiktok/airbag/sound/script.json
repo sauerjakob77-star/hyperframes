@@ -1,0 +1,49 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Your airbag inflates faster than you can blink. How?"
+    },
+    {
+      "id": "l02",
+      "text": "Let's build one. Put a pillow on the steering wheel. But it's in your way while you drive."
+    },
+    {
+      "id": "l03",
+      "text": "So fold it up, and fill it in a crash. With a pump? Way too slow."
+    },
+    {
+      "id": "l04",
+      "text": "So set off a tiny chemical blast. The bag is full in thirty milliseconds. But now it hits you like a wall."
+    },
+    {
+      "id": "l05",
+      "text": "So cut holes in the bag. As your head hits, the gas escapes, and it catches you softly."
+    },
+    {
+      "id": "l06",
+      "text": "You just invented the airbag. Follow for videos like this every day."
+    }
+  ],
+  "keys": [
+    "blink.",
+    "pillow",
+    "way",
+    "fold",
+    "slow.",
+    "blast.",
+    "thirty",
+    "wall.",
+    "holes",
+    "softly.",
+    "airbag.",
+    "Follow"
+  ],
+  "poses": [
+    ["l06", "You", "point"],
+    ["l06", "Follow", "thumbs"]
+  ]
+}

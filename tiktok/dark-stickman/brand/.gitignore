@@ -1,0 +1,3 @@
+# large binaries (LFS is not reachable from the cloud session); song.wav is rebuilt by song.py
+*.wav
+*.png

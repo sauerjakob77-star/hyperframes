@@ -1,0 +1,106 @@
+{
+  "sounds": [
+    {
+      "name": "sea",
+      "want": "waves washing over rocks",
+      "sound": "waves/rocks",
+      "seed": 0
+    },
+    {
+      "name": "wash",
+      "want": "a river flowing fast",
+      "sound": "stream/river",
+      "seed": 0
+    },
+    {
+      "name": "under",
+      "want": "the rush of water under water",
+      "sound": "underwater/deep",
+      "seed": 0
+    },
+    {
+      "name": "engine",
+      "want": "the low hum of an engine room",
+      "sound": "space_hum/ship",
+      "seed": 0
+    },
+    {
+      "name": "diesel",
+      "want": "a diesel engine chugging",
+      "sound": "tractor/idle",
+      "seed": 0
+    },
+    {
+      "name": "horn",
+      "want": "a ship horn blasting",
+      "sound": "ship_horn/blast",
+      "seed": 0
+    },
+    {
+      "name": "sword",
+      "want": "a blade drawn",
+      "sound": "sword/draw",
+      "seed": 0
+    },
+    {
+      "name": "swin",
+      "want": "a deep heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "plop",
+      "want": "something dipped into water from under",
+      "sound": "water/plop",
+      "seed": 0
+    },
+    {
+      "name": "pop",
+      "want": "a soft rounded pop",
+      "sound": "pop/soft",
+      "seed": 0
+    },
+    {
+      "name": "riser",
+      "want": "a cinematic riser",
+      "sound": "riser/air",
+      "seed": 0
+    },
+    {
+      "name": "boom",
+      "want": "a deep boom impact",
+      "sound": "impact/deep",
+      "seed": 0
+    },
+    {
+      "name": "good",
+      "want": "a rising major arpeggio",
+      "sound": "success/triad",
+      "seed": 0
+    },
+    {
+      "name": "bad",
+      "want": "a short low double buzz",
+      "sound": "ui/error_buzz",
+      "seed": 0
+    },
+    {
+      "name": "swoosh",
+      "want": "a whoosh arriving",
+      "sound": "swoosh/in",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    }
+  ]
+}

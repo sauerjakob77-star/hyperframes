@@ -1,0 +1,27 @@
+{
+  "sounds": [
+    { "name": "rollA", "want": "a train passing close by", "sound": "train/pass", "seed": 0 },
+    { "name": "rollB", "want": "a train passing close by", "sound": "train/pass", "seed": 1 },
+    {
+      "name": "land",
+      "want": "a steel bar falling on the ground",
+      "sound": "metal/drop",
+      "seed": 0
+    },
+    { "name": "axle", "want": "a dull metallic thunk", "sound": "shield/block", "seed": 0 },
+    { "name": "rim", "want": "a dull metallic thunk", "sound": "shield/block", "seed": 1 },
+    {
+      "name": "fall",
+      "want": "a steel bar falling on the ground",
+      "sound": "metal/drop",
+      "seed": 2
+    },
+    {
+      "name": "grind",
+      "want": "an angle grinder cutting metal",
+      "sound": "grinder/angle",
+      "seed": 0
+    },
+    { "name": "morph", "want": "a soft whoosh", "sound": "whoosh/sweep", "seed": 0 }
+  ]
+}

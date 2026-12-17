@@ -1,0 +1,36 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This bullet flies at 1,300 km/h. How can a vest stop it?",
+      "say": "This bullet flies at thirteen hundred kilometers an hour. How can a vest stop it?"
+    },
+    { "id": "l02", "text": "Wear a steel plate. It stops the bullet, but it's way too heavy." },
+    { "id": "l03", "text": "So use light fabric. One layer, and the bullet rips right through." },
+    {
+      "id": "l04",
+      "text": "So weave fibers five times stronger than steel, and stack twenty layers. They stretch like a net, spread the hit, flatten the bullet, and stop it."
+    },
+    { "id": "l05", "text": "You just invented the bulletproof vest." }
+  ],
+  "keys": [
+    "1,300",
+    "km/h.",
+    "stop",
+    "steel",
+    "heavy.",
+    "light",
+    "rips",
+    "stronger",
+    "twenty",
+    "stretch",
+    "spread",
+    "flatten",
+    "bulletproof",
+    "vest."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

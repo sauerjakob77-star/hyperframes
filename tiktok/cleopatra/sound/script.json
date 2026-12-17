@@ -1,0 +1,57 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Cleopatra lived closer to the Moon landing than to the building of the pyramids."
+    },
+    {
+      "id": "l02",
+      "text": "Sounds wrong, right? Look at the dates."
+    },
+    {
+      "id": "l03",
+      "text": "The Great Pyramid was finished around two thousand five hundred BC."
+    },
+    {
+      "id": "l04",
+      "text": "Cleopatra was born in sixty-nine BC. Almost two and a half thousand years later."
+    },
+    {
+      "id": "l05",
+      "text": "The Moon landing? Nineteen sixty-nine. Only about two thousand years after her."
+    },
+    {
+      "id": "l06",
+      "text": "So to Cleopatra, the pyramids were already ancient history. Older to her than she is to us."
+    }
+  ],
+  "keys": [
+    "cleopatra",
+    "moon",
+    "pyramids.",
+    "wrong,",
+    "dates.",
+    "pyramid",
+    "sixty-nine",
+    "half",
+    "landing?",
+    "two",
+    "ancient",
+    "older"
+  ],
+  "poses": [
+    ["l01", "Cleopatra", "point"],
+    ["l02", "Sounds", "shrug"],
+    ["l02", "Look", "present"],
+    ["l03", "The", "point"],
+    ["l04", "Cleopatra", "present"],
+    ["l04", "Almost", "count"],
+    ["l05", "The", "point"],
+    ["l05", "Only", "thumbs"],
+    ["l06", "So", "present"],
+    ["l06", "Older", "point"]
+  ]
+}

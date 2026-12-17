@@ -1,0 +1,263 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 520px;
+      opacity: 0;
+    }
+    .cmp {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+      opacity: 0;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+
+    <!-- warm full-frame backdrop with vignette (stays the whole film) -->
+    <div id="v-bg" class="beat" style="background: radial-gradient(ellipse at 50% 45%, #4a3020 0%, #2a1a10 55%, #0e0805 100%)"></div>
+
+    <!-- A: the hand, cracking (frame 0) -->
+    <div id="v-a" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 1250)"><g id="v-hand">
+  <defs>
+    <linearGradient id="v-skinH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f8d8b8" /><stop offset="0.55" stop-color="#efc29b" /><stop offset="1" stop-color="#d9a179" /></linearGradient>
+    <linearGradient id="v-backH" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#f6d2ae" /><stop offset="0.6" stop-color="#ecbd94" /><stop offset="1" stop-color="#d49a72" /></linearGradient>
+    <radialGradient id="v-hshade" cx="0.5" cy="0.35" r="0.7"><stop offset="0.6" stop-color="#000" stop-opacity="0" /><stop offset="1" stop-color="#000" stop-opacity="0.28" /></radialGradient>
+  </defs>
+  <ellipse cx="0" cy="520" rx="330" ry="60" fill="#000" opacity="0.35" />
+  <!-- sleeve -->
+  <path d="M-205,330 L-230,560 L230,560 L205,330 Q0,300 -205,330 Z" fill="#ffcf4a" stroke="#1b1b1b" stroke-width="6" />
+  <path d="M-212,330 Q0,296 212,330 L216,392 Q0,360 -216,392 Z" fill="#f0a92a" stroke="#1b1b1b" stroke-width="5" />
+  <line x1="-180" y1="329" x2="-184" y2="395" stroke="#c98612" stroke-width="4" /><line x1="-150" y1="327" x2="-153" y2="394" stroke="#c98612" stroke-width="4" /><line x1="-120" y1="325" x2="-122" y2="392" stroke="#c98612" stroke-width="4" /><line x1="-90" y1="323" x2="-92" y2="390" stroke="#c98612" stroke-width="4" /><line x1="-60" y1="322" x2="-61" y2="389" stroke="#c98612" stroke-width="4" /><line x1="-30" y1="320" x2="-31" y2="388" stroke="#c98612" stroke-width="4" /><line x1="0" y1="318" x2="0" y2="386" stroke="#c98612" stroke-width="4" /><line x1="30" y1="320" x2="31" y2="388" stroke="#c98612" stroke-width="4" /><line x1="60" y1="322" x2="61" y2="389" stroke="#c98612" stroke-width="4" /><line x1="90" y1="323" x2="92" y2="390" stroke="#c98612" stroke-width="4" /><line x1="120" y1="325" x2="122" y2="392" stroke="#c98612" stroke-width="4" /><line x1="150" y1="327" x2="153" y2="394" stroke="#c98612" stroke-width="4" /><line x1="180" y1="329" x2="184" y2="395" stroke="#c98612" stroke-width="4" />
+  <!-- back of the hand -->
+  <path d="M-150,330 C-165,240 -205,120 -200,20 C-196,-60 -160,-105 -110,-112 L120,-108 C170,-100 205,-50 200,30 C196,130 165,240 150,330 Z" fill="url(#v-backH)" stroke="#3a2418" stroke-width="6" />
+  <path d="M-150,330 C-165,240 -205,120 -200,20 C-196,-60 -160,-105 -110,-112 L120,-108 C170,-100 205,-50 200,30 C196,130 165,240 150,330 Z" fill="url(#v-hshade)" />
+  <path d="M-70,280 Q-60,150 -95,40 M10,290 Q15,160 -10,40 M80,280 Q75,160 70,40" stroke="#c98d68" stroke-width="4" fill="none" opacity="0.45" />
+  <!-- thumb -->
+  <g transform="translate(-180 120) rotate(-48)"><path d="M-46,30 C-50,-40 -42,-90 -36,-120 L36,-120 C42,-90 50,-40 46,30 Z" fill="url(#v-skinH)" stroke="#3a2418" stroke-width="5" />
+    <g transform="translate(0 -120)"><path d="M-29.0,-4 Q0,4 29.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-20.3,3 Q0,9 20.3,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-35.0,6 C-35.0,-42.8 -29.0,-66.5 -29.0,-95.0 A29.0,30.5 0 0 1 29.0,-95.0 C29.0,-66.5 35.0,-42.8 35.0,6 Z" fill="url(#v-skinH)" /><path d="M-35.0,10 C-35.0,-42.8 -29.0,-66.5 -29.0,-95.0 A29.0,30.5 0 0 1 29.0,-95.0 C29.0,-66.5 35.0,-42.8 35.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M-18.1,-90.7 Q-18.1,-116.8 0,-118.2 Q18.1,-116.8 18.1,-90.7 Q0,-82.0 -18.1,-90.7 Z" fill="#f7d9cf" stroke="#c99a86" stroke-width="3" /><path d="M-12.1,-108.0 Q0,-113.0 12.1,-108.0" stroke="#fff3ee" stroke-width="3" fill="none" opacity="0.8" /></g></g>
+  <!-- fingers (pinky, ring, middle, index) -->
+  <g transform="translate(150 -78) rotate(9)"><ellipse cx="0" cy="4" rx="43" ry="26" fill="#f9dfc4" opacity="0.9" /><path d="M-39.0,6 C-39.0,-53.1 -35.0,-82.6 -35.0,-118.0 A35.0,36.8 0 0 1 35.0,-118.0 C35.0,-82.6 39.0,-53.1 39.0,6 Z" fill="url(#v-skinH)" /><path d="M-39.0,10 C-39.0,-53.1 -35.0,-82.6 -35.0,-118.0 A35.0,36.8 0 0 1 35.0,-118.0 C35.0,-82.6 39.0,-53.1 39.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -118)"><g id="v-f4-s2"><path d="M-29.0,-4 Q0,4 29.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-20.3,3 Q0,9 20.3,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-35.0,6 C-35.0,-31.5 -31.0,-49.0 -31.0,-70.0 A31.0,32.6 0 0 1 31.0,-70.0 C31.0,-49.0 35.0,-31.5 35.0,6 Z" fill="url(#v-skinH)" /><path d="M-35.0,10 C-35.0,-31.5 -31.0,-49.0 -31.0,-70.0 A31.0,32.6 0 0 1 31.0,-70.0 C31.0,-49.0 35.0,-31.5 35.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -70)"><g id="v-f4-s3"><path d="M-25.0,-4 Q0,4 25.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-17.5,3 Q0,9 17.5,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-31.0,6 C-31.0,-27.9 -27.0,-43.4 -27.0,-62.0 A27.0,28.4 0 0 1 27.0,-62.0 C27.0,-43.4 31.0,-27.9 31.0,6 Z" fill="url(#v-skinH)" /><path d="M-31.0,10 C-31.0,-27.9 -27.0,-43.4 -27.0,-62.0 A27.0,28.4 0 0 1 27.0,-62.0 C27.0,-43.4 31.0,-27.9 31.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M-16.9,-58.0 Q-16.9,-82.2 0,-83.6 Q16.9,-82.2 16.9,-58.0 Q0,-49.9 -16.9,-58.0 Z" fill="#f7d9cf" stroke="#c99a86" stroke-width="3" /><path d="M-11.2,-74.2 Q0,-78.7 11.2,-74.2" stroke="#fff3ee" stroke-width="3" fill="none" opacity="0.8" /></g></g></g></g></g>
+  <g transform="translate(58 -100) rotate(3)"><ellipse cx="0" cy="4" rx="50" ry="31" fill="#f9dfc4" opacity="0.9" /><path d="M-46.0,6 C-46.0,-67.5 -42.0,-105.0 -42.0,-150.0 A42.0,44.1 0 0 1 42.0,-150.0 C42.0,-105.0 46.0,-67.5 46.0,6 Z" fill="url(#v-skinH)" /><path d="M-46.0,10 C-46.0,-67.5 -42.0,-105.0 -42.0,-150.0 A42.0,44.1 0 0 1 42.0,-150.0 C42.0,-105.0 46.0,-67.5 46.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -150)"><g id="v-f3-s2"><path d="M-36.0,-4 Q0,4 36.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-25.2,3 Q0,9 25.2,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-42.0,6 C-42.0,-41.4 -37.0,-64.4 -37.0,-92.0 A37.0,38.9 0 0 1 37.0,-92.0 C37.0,-64.4 42.0,-41.4 42.0,6 Z" fill="url(#v-skinH)" /><path d="M-42.0,10 C-42.0,-41.4 -37.0,-64.4 -37.0,-92.0 A37.0,38.9 0 0 1 37.0,-92.0 C37.0,-64.4 42.0,-41.4 42.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -92)"><g id="v-f3-s3"><path d="M-31.0,-4 Q0,4 31.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-21.7,3 Q0,9 21.7,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-37.0,6 C-37.0,-35.1 -32.0,-54.6 -32.0,-78.0 A32.0,33.6 0 0 1 32.0,-78.0 C32.0,-54.6 37.0,-35.1 37.0,6 Z" fill="url(#v-skinH)" /><path d="M-37.0,10 C-37.0,-35.1 -32.0,-54.6 -32.0,-78.0 A32.0,33.6 0 0 1 32.0,-78.0 C32.0,-54.6 37.0,-35.1 37.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M-20.0,-73.2 Q-20.0,-102.0 0,-103.6 Q20.0,-102.0 20.0,-73.2 Q0,-63.6 -20.0,-73.2 Z" fill="#f7d9cf" stroke="#c99a86" stroke-width="3" /><path d="M-13.3,-92.4 Q0,-97.8 13.3,-92.4" stroke="#fff3ee" stroke-width="3" fill="none" opacity="0.8" /></g></g></g></g></g>
+  <g transform="translate(-38 -106) rotate(-2)"><ellipse cx="0" cy="4" rx="52" ry="32" fill="#f9dfc4" opacity="0.9" /><path d="M-48.0,6 C-48.0,-74.2 -44.0,-115.5 -44.0,-165.0 A44.0,46.2 0 0 1 44.0,-165.0 C44.0,-115.5 48.0,-74.2 48.0,6 Z" fill="url(#v-skinH)" /><path d="M-48.0,10 C-48.0,-74.2 -44.0,-115.5 -44.0,-165.0 A44.0,46.2 0 0 1 44.0,-165.0 C44.0,-115.5 48.0,-74.2 48.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -165)"><g id="v-f2-s2"><path d="M-38.0,-4 Q0,4 38.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-26.6,3 Q0,9 26.6,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-44.0,6 C-44.0,-45.0 -39.0,-70.0 -39.0,-100.0 A39.0,41.0 0 0 1 39.0,-100.0 C39.0,-70.0 44.0,-45.0 44.0,6 Z" fill="url(#v-skinH)" /><path d="M-44.0,10 C-44.0,-45.0 -39.0,-70.0 -39.0,-100.0 A39.0,41.0 0 0 1 39.0,-100.0 C39.0,-70.0 44.0,-45.0 44.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -100)"><g id="v-f2-s3"><path d="M-33.0,-4 Q0,4 33.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-23.1,3 Q0,9 23.1,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-39.0,6 C-39.0,-37.8 -34.0,-58.8 -34.0,-84.0 A34.0,35.7 0 0 1 34.0,-84.0 C34.0,-58.8 39.0,-37.8 39.0,6 Z" fill="url(#v-skinH)" /><path d="M-39.0,10 C-39.0,-37.8 -34.0,-58.8 -34.0,-84.0 A34.0,35.7 0 0 1 34.0,-84.0 C34.0,-58.8 39.0,-37.8 39.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M-21.2,-78.9 Q-21.2,-109.5 0,-111.2 Q21.2,-109.5 21.2,-78.9 Q0,-68.7 -21.2,-78.9 Z" fill="#f7d9cf" stroke="#c99a86" stroke-width="3" /><path d="M-14.2,-99.3 Q0,-105.1 14.2,-99.3" stroke="#fff3ee" stroke-width="3" fill="none" opacity="0.8" /></g></g></g></g></g>
+  <g transform="translate(-130 -92) rotate(-8)"><ellipse cx="0" cy="4" rx="50" ry="31" fill="#f9dfc4" opacity="0.9" /><path d="M-46.0,6 C-46.0,-66.6 -42.0,-103.6 -42.0,-148.0 A42.0,44.1 0 0 1 42.0,-148.0 C42.0,-103.6 46.0,-66.6 46.0,6 Z" fill="url(#v-skinH)" /><path d="M-46.0,10 C-46.0,-66.6 -42.0,-103.6 -42.0,-148.0 A42.0,44.1 0 0 1 42.0,-148.0 C42.0,-103.6 46.0,-66.6 46.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -148)"><g id="v-f1-s2"><path d="M-36.0,-4 Q0,4 36.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-25.2,3 Q0,9 25.2,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-42.0,6 C-42.0,-41.4 -37.0,-64.4 -37.0,-92.0 A37.0,38.9 0 0 1 37.0,-92.0 C37.0,-64.4 42.0,-41.4 42.0,6 Z" fill="url(#v-skinH)" /><path d="M-42.0,10 C-42.0,-41.4 -37.0,-64.4 -37.0,-92.0 A37.0,38.9 0 0 1 37.0,-92.0 C37.0,-64.4 42.0,-41.4 42.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><g transform="translate(0 -92)"><g id="v-f1-s3"><path d="M-31.0,-4 Q0,4 31.0,-4" stroke="#b9805e" stroke-width="3" fill="none" opacity="0.75" /><path d="M-21.7,3 Q0,9 21.7,3" stroke="#b9805e" stroke-width="2.5" fill="none" opacity="0.55" /><path d="M-37.0,6 C-37.0,-35.1 -32.0,-54.6 -32.0,-78.0 A32.0,33.6 0 0 1 32.0,-78.0 C32.0,-54.6 37.0,-35.1 37.0,6 Z" fill="url(#v-skinH)" /><path d="M-37.0,10 C-37.0,-35.1 -32.0,-54.6 -32.0,-78.0 A32.0,33.6 0 0 1 32.0,-78.0 C32.0,-54.6 37.0,-35.1 37.0,10" fill="none" stroke="#3a2418" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" /><path d="M-20.0,-73.2 Q-20.0,-102.0 0,-103.6 Q20.0,-102.0 20.0,-73.2 Q0,-63.6 -20.0,-73.2 Z" fill="#f7d9cf" stroke="#c99a86" stroke-width="3" /><path d="M-13.3,-92.4 Q0,-97.8 13.3,-92.4" stroke="#fff3ee" stroke-width="3" fill="none" opacity="0.8" /></g></g></g></g></g>
+  <!-- knuckle highlights -->
+  <ellipse cx="-130" cy="-84" rx="26" ry="13" fill="#fbe6d2" opacity="0.7" /><ellipse cx="-38" cy="-98" rx="26" ry="13" fill="#fbe6d2" opacity="0.7" /><ellipse cx="58" cy="-92" rx="26" ry="13" fill="#fbe6d2" opacity="0.7" /><ellipse cx="150" cy="-70" rx="26" ry="13" fill="#fbe6d2" opacity="0.7" />
+</g></g>
+        <g id="v-burst" transform="translate(500 990)" opacity="0"><line x1="60" y1="0" x2="130" y2="0" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="42" y1="42" x2="92" y2="92" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="0" y1="60" x2="0" y2="130" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="-42" y1="42" x2="-92" y2="92" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="-60" y1="0" x2="-130" y2="0" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="-43" y1="-42" x2="-92" y2="-92" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="-0" y1="-60" x2="-0" y2="-130" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /><line x1="42" y1="-43" x2="92" y2="-92" stroke="#ffd23f" stroke-width="10" stroke-linecap="round" /></g>
+      </svg>
+      <div id="v-crack" class="center big yellow" style="top: 420px; font-size: 150px; line-height: 1">CRACK!</div>
+      <div id="v-nb" class="center big" style="top: 590px; font-size: 64px; opacity: 0">not your <span class="red">bones</span></div>
+    </div>
+
+    <!-- B: the myth -->
+    <div id="v-b" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="190" y="620" width="700" height="520" rx="60" fill="#f6c453" fill-opacity="0.25" stroke="#f6c453" stroke-width="4" />
+        <circle id="v-pb0" cx="260" cy="700" r="18" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb1" cx="357" cy="831" r="25" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb2" cx="454" cy="962" r="32" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb3" cx="551" cy="713" r="39" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb4" cx="648" cy="844" r="20" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb5" cx="745" cy="975" r="27" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb6" cx="282" cy="726" r="34" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb7" cx="379" cy="857" r="41" fill="none" stroke="#fff8e6" stroke-width="5" /><circle id="v-pb8" cx="476" cy="988" r="22" fill="none" stroke="#fff8e6" stroke-width="5" />
+      </svg>
+      <div class="center big" style="top: 460px; font-size: 64px">"popping bubbles?"</div>
+      <div id="v-x" class="center big red" style="top: 1180px; font-size: 64px; opacity: 0">✗ not exactly</div>
+    </div>
+
+    <!-- C-G: the joint cross-section -->
+    <div id="v-j" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 900)"><g id="v-jw">
+  <path id="v-cap" d="M-210,-260 Q-260,0 -210,260 L210,260 Q260,0 210,-260 Z" fill="#f2a0a8" fill-opacity="0.25" stroke="#e06b7a" stroke-width="8" />
+  <rect id="v-fluid" x="-190" y="-90" width="380" height="180" rx="80" fill="#f6c453" fill-opacity="0.55" />
+  <g id="v-bu"><path d="M-120,-420 L-120,-150 Q-150,-40 0,-40 Q150,-40 120,-150 L120,-420 Z" fill="#efe6d6" stroke="#3a2418" stroke-width="6" />
+    <path d="M-132,-110 Q0,-20 132,-110 L130,-60 Q0,-10 -130,-60 Z" fill="#cfe6f5" opacity="0.9" /></g>
+  <g id="v-bl"><path d="M-130,420 L-130,150 Q-160,40 0,40 Q160,40 130,150 L130,420 Z" fill="#efe6d6" stroke="#3a2418" stroke-width="6" />
+    <path d="M-142,110 Q0,20 142,110 L140,60 Q0,10 -140,60 Z" fill="#cfe6f5" opacity="0.9" /></g>
+  <circle id="v-bub" cx="0" cy="0" r="0" fill="#fff8e6" stroke="#fff" stroke-width="4" opacity="0.95" />
+  <circle id="v-flash" cx="0" cy="0" r="40" fill="#ffffff" opacity="0" />
+</g></g>
+      </svg>
+      <div id="v-l1" class="mono" style="position: absolute; left: 120px; top: 560px; font-size: 30px; color: #fff; letter-spacing: 2px; opacity: 0">BONE</div><div id="v-l2" class="mono" style="position: absolute; left: 700px; top: 760px; font-size: 30px; color: #cfe6f5; letter-spacing: 2px; opacity: 0">CARTILAGE</div><div id="v-l3" class="mono" style="position: absolute; left: 770px; top: 1060px; font-size: 30px; color: #e06b7a; letter-spacing: 2px; opacity: 0">CAPSULE</div><div id="v-l4" class="mono" style="position: absolute; left: 640px; top: 960px; font-size: 30px; color: #f6c453; letter-spacing: 2px; opacity: 0">JOINT FLUID</div>
+      <div id="v-pr" class="hud" style="top: 420px"><span class="mono grey" style="font-size: 32px">pressure</span><span class="big cyan" style="float: right; font-size: 50px"><span id="v-prv">100</span>%</span></div>
+      <div id="v-t" class="hud" style="top: 420px"><span class="mono grey" style="font-size: 32px">bubble forms in</span><span class="big yellow" style="float: right; font-size: 50px">&lt; 0.31 s</span></div>
+      <div id="v-ck2" class="center big yellow" style="top: 1280px; font-size: 110px; opacity: 0">CRACK</div>
+    </div>
+
+    <!-- F: the MRI -->
+    <div id="v-m" class="beat">
+      <div style="position: absolute; left: 190px; top: 470px; width: 700px; height: 760px; border-radius: 30px; background: #0b0b0b; border: 4px solid #555; overflow: hidden">
+        <svg width="700" height="760" viewBox="0 0 700 760">
+          <rect x="300" y="0" width="100" height="330" rx="40" fill="#bdbdbd" />
+          <rect x="300" y="430" width="100" height="330" rx="40" fill="#bdbdbd" />
+          <ellipse cx="350" cy="380" rx="70" ry="44" fill="#111" stroke="#e0e0e0" stroke-width="3" />
+          <rect id="v-scan" x="0" y="0" width="700" height="14" fill="#35d0ff" opacity="0.5" />
+        </svg>
+      </div>
+      <div class="center mono grey" style="top: 1260px; font-size: 30px">MRI video · University of Alberta · 2015</div>
+    </div>
+
+    <!-- G: try again (presenter steps in below) -->
+    <div id="v-g" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="540" cy="760" r="170" fill="none" stroke="#333" stroke-width="16" />
+        <circle id="v-ring" cx="540" cy="760" r="170" fill="none" stroke="#f6c453" stroke-width="16" stroke-linecap="round" stroke-dasharray="1068" stroke-dashoffset="0" transform="rotate(-90 540 760)" />
+      </svg>
+      <div class="center big" style="top: 715px; font-size: 76px"><span id="v-min">20</span><span class="grey" style="font-size: 36px"> min</span></div>
+      <div id="v-cant" class="center big red" style="top: 470px; font-size: 64px; opacity: 0">✗ can't crack again</div>
+      <div id="v-reset" class="center mono grey" style="top: 980px; font-size: 32px; opacity: 0">the joint needs to reset</div>
+    </div>
+
+    <!-- H: ending -->
+    <div id="v-h" class="beat">
+      <div class="center big" style="top: 520px; font-size: 54px">arthritis? <span class="green">no link found</span></div>
+      <div id="v-send" class="center big yellow" style="top: 650px; font-size: 52px; opacity: 0">📤 send to a knuckle cracker</div>
+      <div class="src" style="top: 760px">Kawchuk et al., PLOS ONE 2015 · Univ. of Alberta</div>
+    </div>
+    <!-- end card: follow prompt in the silent tail after the voice -->
+    <div id="v-follow" style="position: absolute; left: 0; right: 0; top: 1010px; text-align: center; opacity: 0">
+      <span style="display: inline-block; background: #fe2c55; color: #fff; font-family: Inter, sans-serif; font-weight: 800; font-size: 64px; padding: 20px 70px; border-radius: 22px">+ Follow</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":41.763,"lines":[{"id":"l01","start":0.6,"end":5.436,"words":[{"w":"That","s":0.6,"e":0.828},{"w":"crack","s":0.828,"e":1.078},{"w":"you","s":1.078,"e":1.285},{"w":"hear?","s":1.285,"e":1.641},{"w":"It's","s":1.641,"e":1.848},{"w":"not","s":1.848,"e":2.055},{"w":"your","s":2.055,"e":2.283},{"w":"bones.","s":2.283,"e":2.804},{"w":"It's","s":2.804,"e":3.011},{"w":"something","s":3.011,"e":3.631},{"w":"being","s":3.631,"e":3.881},{"w":"born","s":3.881,"e":4.109},{"w":"inside","s":4.109,"e":4.666},{"w":"your","s":4.666,"e":4.894},{"w":"finger.","s":4.894,"e":5.436}]},{"id":"l02","start":5.596,"end":8.738,"words":[{"w":"Most","s":5.596,"e":5.834},{"w":"people","s":5.834,"e":6.266},{"w":"think","s":6.266,"e":6.527},{"w":"it's","s":6.527,"e":6.742},{"w":"bubbles","s":6.742,"e":7.197},{"w":"popping.","s":7.197,"e":7.785},{"w":"Not","s":7.785,"e":8.001},{"w":"exactly.","s":8.001,"e":8.738}]},{"id":"l03","start":8.898,"end":13.47,"words":[{"w":"Every","s":8.898,"e":9.385},{"w":"knuckle","s":9.385,"e":9.781},{"w":"is","s":9.781,"e":9.95},{"w":"a","s":9.95,"e":10.099},{"w":"joint,","s":10.099,"e":10.372},{"w":"wrapped","s":10.372,"e":10.768},{"w":"in","s":10.768,"e":10.937},{"w":"a","s":10.937,"e":11.086},{"w":"capsule,","s":11.086,"e":11.658},{"w":"and","s":11.658,"e":11.846},{"w":"filled","s":11.846,"e":12.223},{"w":"with","s":12.223,"e":12.431},{"w":"a","s":12.431,"e":12.58},{"w":"slippery","s":12.58,"e":13.126},{"w":"fluid.","s":13.126,"e":13.47}]},{"id":"l04","start":13.63,"end":19.082,"words":[{"w":"When","s":13.63,"e":13.875},{"w":"you","s":13.875,"e":14.096},{"w":"pull","s":14.096,"e":14.34},{"w":"or","s":14.34,"e":14.539},{"w":"bend","s":14.539,"e":14.783},{"w":"your","s":14.783,"e":15.027},{"w":"finger,","s":15.027,"e":15.524},{"w":"the","s":15.524,"e":15.745},{"w":"joint","s":15.745,"e":16.012},{"w":"stretches","s":16.012,"e":16.524},{"w":"apart,","s":16.524,"e":16.997},{"w":"and","s":16.997,"e":17.219},{"w":"the","s":17.219,"e":17.44},{"w":"pressure","s":17.44,"e":18.082},{"w":"inside","s":18.082,"e":18.677},{"w":"drops.","s":18.677,"e":19.082}]},{"id":"l05","start":19.242,"end":23.942,"words":[{"w":"In","s":19.242,"e":19.437},{"w":"less","s":19.437,"e":19.677},{"w":"than","s":19.677,"e":19.918},{"w":"a","s":19.918,"e":20.09},{"w":"third","s":20.09,"e":20.353},{"w":"of","s":20.353,"e":20.548},{"w":"a","s":20.548,"e":20.721},{"w":"second,","s":20.721,"e":21.209},{"w":"a","s":21.209,"e":21.382},{"w":"gas","s":21.382,"e":21.599},{"w":"bubble","s":21.599,"e":22.035},{"w":"suddenly","s":22.035,"e":22.666},{"w":"forms.","s":22.666,"e":23.064},{"w":"That's","s":23.064,"e":23.326},{"w":"the","s":23.326,"e":23.544},{"w":"crack.","s":23.544,"e":23.942}]},{"id":"l06","start":24.102,"end":28.229,"words":[{"w":"Scientists","s":24.102,"e":24.599},{"w":"actually","s":24.599,"e":25.196},{"w":"filmed","s":25.196,"e":25.608},{"w":"it","s":25.608,"e":25.793},{"w":"happening,","s":25.793,"e":26.46},{"w":"inside","s":26.46,"e":27.014},{"w":"an","s":27.014,"e":27.199},{"w":"MRI","s":27.199,"e":27.668},{"w":"scanner.","s":27.668,"e":28.229}]},{"id":"l07","start":28.389,"end":34.709,"words":[{"w":"Try","s":28.389,"e":28.605},{"w":"cracking","s":28.605,"e":29.08},{"w":"the","s":29.08,"e":29.296},{"w":"same","s":29.296,"e":29.683},{"w":"knuckle","s":29.683,"e":30.136},{"w":"again,","s":30.136,"e":30.597},{"w":"right","s":30.597,"e":30.858},{"w":"now.","s":30.858,"e":31.207},{"w":"You","s":31.207,"e":31.423},{"w":"can't.","s":31.423,"e":31.795},{"w":"The","s":31.795,"e":32.01},{"w":"joint","s":32.01,"e":32.27},{"w":"needs","s":32.27,"e":32.531},{"w":"about","s":32.531,"e":32.94},{"w":"twenty","s":32.94,"e":33.371},{"w":"minutes","s":33.371,"e":33.973},{"w":"to","s":33.973,"e":34.167},{"w":"reset.","s":34.167,"e":34.709}]},{"id":"l08","start":34.869,"end":41.003,"words":[{"w":"And","s":34.869,"e":35.093},{"w":"no,","s":35.093,"e":35.348},{"w":"studies","s":35.348,"e":35.818},{"w":"haven't","s":35.818,"e":36.266},{"w":"linked","s":36.266,"e":36.713},{"w":"it","s":36.713,"e":36.914},{"w":"to","s":36.914,"e":37.115},{"w":"arthritis.","s":37.115,"e":37.925},{"w":"Send","s":37.925,"e":38.172},{"w":"this","s":38.172,"e":38.419},{"w":"to","s":38.419,"e":38.619},{"w":"the","s":38.619,"e":38.843},{"w":"friend","s":38.843,"e":39.136},{"w":"who","s":39.136,"e":39.36},{"w":"cracks","s":39.36,"e":39.653},{"w":"their","s":39.653,"e":39.923},{"w":"knuckles","s":39.923,"e":40.417},{"w":"all","s":40.417,"e":40.641},{"w":"day.","s":40.641,"e":41.003}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const tl = gsap.timeline({ paused: true });
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, t);
+      const fade = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t);
+      ["v-bg", "v-a", "v-b", "v-j", "v-m", "v-g", "v-h"].forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+
+      // frame 0: backdrop + hand already moving, CRACK lands with the sound hit
+      tl.set(["#v-bg", "#v-a"], { opacity: 1 }, 0);
+      tl.fromTo("#v-hand", { scale: 1.08, svgOrigin: "0 0", y: 40 }, { scale: 1, svgOrigin: "0 0", y: 0, duration: 0.5, ease: "power3.out" }, 0);
+      // the middle finger folds at its joints (foreshortened toward the camera), pops back on the crack
+      tl.fromTo("#v-f2-s2", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.62, transformOrigin: "50% 100%", duration: 0.2, ease: "power2.in", yoyo: true, repeat: 1 }, 0.05);
+      tl.fromTo("#v-f2-s3", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.55, transformOrigin: "50% 100%", duration: 0.2, ease: "power2.in", yoyo: true, repeat: 1 }, 0.05);
+      tl.fromTo("#v-crack", { scale: 1.35 }, { scale: 1, duration: 0.3, ease: "back.out(2.5)" }, 0);
+      tl.fromTo("#v-burst", { opacity: 1, scale: 0.4, svgOrigin: "500 990" }, { opacity: 0, scale: 1.6, svgOrigin: "500 990", duration: 0.6, ease: "power2.out" }, 0.25);
+      pop("#v-nb", W("l01", "not"));
+      // camera pushes toward the middle knuckle as the line ends
+      tl.to("#v-hand", { scale: 2.6, svgOrigin: "-40 -270", duration: 0.9, ease: "power2.in" }, S("l02") - 0.9);
+      tl.to("#v-a", { opacity: 0, duration: 0.25 }, S("l02") - 0.2);
+
+      // B: myth, bubbles pop, then "not exactly"
+      beat("v-b", S("l02"), S("l03"));
+      for (let k = 0; k < 9; k++) tl.to("#v-pb" + k, { scale: 1.6, opacity: 0, transformOrigin: "50% 50%", duration: 0.25 }, S("l02") + 0.5 + k * 0.18);
+      pop("#v-x", W("l02", "Not"));
+
+      // C: joint cross-section arrives from the zoom
+      tl.fromTo("#v-j", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, S("l03"));
+      fade("#v-l1", W("l03", "joint")); fade("#v-l2", W("l03", "joint") + 0.3);
+      fade("#v-l3", W("l03", "capsule")); fade("#v-l4", W("l03", "fluid"));
+
+      // D: pull apart, pressure drops
+      const d0 = W("l04", "pull");
+      tl.to(["#v-l1", "#v-l2", "#v-l3", "#v-l4"], { opacity: 0, duration: 0.3 }, d0 - 0.2);
+      tl.fromTo("#v-pr", { opacity: 0 }, { opacity: 1, duration: 0.3 }, d0);
+      tl.to("#v-bu", { y: -55, duration: 1.4, ease: "power2.inOut" }, d0 + 0.2);
+      tl.to("#v-bl", { y: 55, duration: 1.4, ease: "power2.inOut" }, d0 + 0.2);
+      tl.to("#v-fluid", { attr: { y: -140, height: 280 }, duration: 1.4, ease: "power2.inOut" }, d0 + 0.2);
+      const pr = { v: 100 };
+      tl.fromTo(pr, { v: 100 }, { v: 12, duration: 1.6, ease: "power2.in", onUpdate: () => (document.getElementById("v-prv").textContent = Math.round(pr.v)) }, W("l04", "pressure"));
+
+      // E: the bubble is born
+      const b0 = W("l05", "bubble");
+      tl.to("#v-pr", { opacity: 0, duration: 0.2 }, S("l05"));
+      tl.fromTo("#v-t", { opacity: 0 }, { opacity: 1, duration: 0.3 }, S("l05") + 0.2);
+      tl.fromTo("#v-flash", { opacity: 0.95, attr: { r: 30 } }, { opacity: 0, attr: { r: 260 }, duration: 0.5, ease: "power2.out", immediateRender: false }, b0);
+      tl.fromTo("#v-bub", { attr: { r: 0 } }, { attr: { r: 95 }, duration: 0.3, ease: "power4.out", immediateRender: false }, b0);
+      tl.fromTo("#v-jw", { x: -10 }, { x: 10, duration: 0.05, yoyo: true, repeat: 5, immediateRender: false }, b0);
+      pop("#v-ck2", W("l05", "crack"));
+      tl.to("#v-j", { opacity: 0, duration: 0.25 }, S("l06") - 0.2);
+
+      // F: MRI
+      beat("v-m", S("l06"), S("l07"));
+      tl.fromTo("#v-scan", { attr: { y: 0 } }, { attr: { y: 746 }, duration: 1.3, ease: "none", repeat: 2 }, S("l06"));
+
+      // G: try again, 20 minute reset ring (presenter is visible now)
+      beat("v-g", S("l07"), S("l08"));
+      pop("#v-cant", W("l07", "can't"));
+      const r0 = W("l07", "joint");
+      tl.fromTo("#v-ring", { attr: { "stroke-dashoffset": 0 } }, { attr: { "stroke-dashoffset": 1068 }, duration: S("l08") - r0, ease: "none" }, r0);
+      const mn = { v: 20 };
+      tl.fromTo(mn, { v: 20 }, { v: 0, duration: S("l08") - r0, ease: "none", onUpdate: () => (document.getElementById("v-min").textContent = Math.ceil(mn.v)) }, r0);
+      fade("#v-reset", r0);
+
+      // H: ending (holds)
+      beat("v-h", S("l08"), null);
+      pop("#v-send", W("l08", "Send"));
+      // end card in the silent tail
+      tl.fromTo("#v-follow", { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, TIMING.duration + 0.05);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,54 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You think you're sitting still. Right now, you're flying through space at over seven hundred thousand kilometers an hour."
+    },
+    {
+      "id": "l02",
+      "text": "First, Earth spins. Up to sixteen hundred kilometers an hour."
+    },
+    {
+      "id": "l03",
+      "text": "Then Earth circles the Sun. A hundred and seven thousand kilometers an hour."
+    },
+    {
+      "id": "l04",
+      "text": "And the Sun races around our galaxy. Over seven hundred thousand."
+    },
+    {
+      "id": "l05",
+      "text": "That's about two hundred times faster than a rifle bullet."
+    },
+    {
+      "id": "l06",
+      "text": "And you didn't feel a thing."
+    }
+  ],
+  "keys": [
+    "still.",
+    "flying",
+    "seven",
+    "spins.",
+    "sixteen",
+    "sun.",
+    "seven",
+    "galaxy.",
+    "seven",
+    "two",
+    "bullet.",
+    "thing."
+  ],
+  "poses": [
+    ["l01", "You", "think"],
+    ["l01", "Right", "point"],
+    ["l02", "First", "count"],
+    ["l03", "Then", "present"],
+    ["l04", "And", "point"],
+    ["l05", "That's", "shrug"],
+    ["l06", "And", "thumbs"]
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "sounds": [
+    {
+      "name": "hum",
+      "want": "the low hum of an engine room",
+      "sound": "space_hum/ship",
+      "seed": 0
+    },
+    {
+      "name": "deep",
+      "want": "a deep low whoosh",
+      "sound": "whoosh/deep",
+      "seed": 0
+    },
+    {
+      "name": "long",
+      "want": "a long deep whoosh that builds and passes",
+      "sound": "whoosh/long",
+      "seed": 0
+    },
+    {
+      "name": "sword",
+      "want": "a blade drawn",
+      "sound": "sword/draw",
+      "seed": 0
+    },
+    {
+      "name": "swin",
+      "want": "a deep heavy whoosh",
+      "sound": "whoosh/heavy",
+      "seed": 0
+    },
+    {
+      "name": "good",
+      "want": "a rising major arpeggio",
+      "sound": "success/triad",
+      "seed": 0
+    },
+    {
+      "name": "bad",
+      "want": "a short low double buzz",
+      "sound": "ui/error_buzz",
+      "seed": 0
+    },
+    {
+      "name": "swoosh",
+      "want": "a whoosh arriving",
+      "sound": "swoosh/in",
+      "seed": 0
+    },
+    {
+      "name": "click",
+      "want": "a button click",
+      "sound": "toggle/up",
+      "seed": 0
+    },
+    {
+      "name": "tap",
+      "want": "a soft tactile tap",
+      "sound": "tap/tone",
+      "seed": 0
+    },
+    {
+      "name": "rain",
+      "want": "rain/street",
+      "sound": "rain/street",
+      "seed": 0
+    },
+    {
+      "name": "wipers",
+      "want": "wipers/sweep",
+      "sound": "wipers/sweep",
+      "seed": 0
+    },
+    {
+      "name": "thunder",
+      "want": "thunder/roll",
+      "sound": "thunder/roll",
+      "seed": 0
+    },
+    {
+      "name": "glint",
+      "want": "shine/glint",
+      "sound": "shine/glint",
+      "seed": 0
+    },
+    {
+      "name": "sweep",
+      "want": "shine/sweep",
+      "sound": "shine/sweep",
+      "seed": 0
+    },
+    {
+      "name": "sparkle",
+      "want": "sparkle/burst",
+      "sound": "sparkle/burst",
+      "seed": 0
+    },
+    {
+      "name": "pass",
+      "want": "pass/car",
+      "sound": "pass/car",
+      "seed": 0
+    }
+  ]
+}

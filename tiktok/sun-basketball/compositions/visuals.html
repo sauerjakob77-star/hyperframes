@@ -1,0 +1,267 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .hud {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 520px;
+    }
+    .lbl {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1100px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #8a8a8a;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1150px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <radialGradient id="v-sun" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#ffb347" />
+          <stop offset="1" stop-color="#e2571b" />
+        </radialGradient>
+        <radialGradient id="v-earth" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#6fc3ff" />
+          <stop offset="1" stop-color="#1b4f9c" />
+        </radialGradient>
+        <g id="v-ball">
+          <circle r="100" fill="url(#v-sun)" />
+          <path d="M-100 0 L100 0 M0 -100 L0 100 M-70 -70 Q0 0 -70 70 M70 -70 Q0 0 70 70" fill="none" stroke="#7a2a08" stroke-width="5" />
+        </g>
+      </defs>
+    </svg>
+
+    <!-- B1 the basketball sun -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 820) scale(2)"><use href="#v-ball" /></g>
+      </svg>
+      <div class="lbl"><span class="yellow">SUN</span> = a basketball <span class="grey">(24 cm)</span></div>
+    </div>
+
+    <!-- B2 Earth = peppercorn -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(290 820) scale(1.8)"><use href="#v-ball" /></g>
+        <circle cx="820" cy="820" r="2" fill="#6fc3ff" />
+        <circle cx="820" cy="820" r="16" fill="none" stroke="#35d0ff" stroke-width="3" />
+        <line x1="832" y1="808" x2="880" y2="700" stroke="#35d0ff" stroke-width="3" />
+        <g transform="translate(900 640)"><g id="v-zoomE"><circle r="74" fill="#0a0a0a" stroke="#35d0ff" stroke-width="5" /><circle r="44" fill="url(#v-earth)" /></g></g>
+      </svg>
+      <div class="lbl"><span class="cyan">EARTH</span> = a peppercorn <span class="grey">(2 mm)</span></div>
+    </div>
+
+    <!-- B3 26 m away -->
+    <div id="v-b3" class="beat">
+      <div class="hud"><span class="mono grey" style="font-size: 34px">DISTANCE</span><span class="big cyan" style="float: right; font-size: 54px">26 m</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(150 840) scale(0.09)"><use href="#v-ball" /></g>
+        <line id="v-d26" x1="170" y1="840" x2="930" y2="840" stroke="#35d0ff" stroke-width="4" stroke-dasharray="14 12" />
+        <circle cx="935" cy="840" r="4" fill="#6fc3ff" />
+        <g transform="translate(540 840)"><circle cx="0" cy="-92" r="9" fill="#ffd23f" /><line x1="0" y1="-82" x2="0" y2="-46" stroke="#ffd23f" stroke-width="5" /><line x1="0" y1="-46" x2="-10" y2="-16" stroke="#ffd23f" stroke-width="5" /><line x1="0" y1="-46" x2="10" y2="-16" stroke="#ffd23f" stroke-width="5" /><line x1="-12" y1="-72" x2="12" y2="-72" stroke="#ffd23f" stroke-width="5" /></g>
+      </svg>
+      <div class="lbl">sun ● · · · · · · · · · · · · · · · ● <span class="cyan">earth</span></div>
+    </div>
+
+    <!-- B4 the Moon = a grain of sand -->
+    <div id="v-b4" class="beat">
+      <div class="hud"><span class="mono grey" style="font-size: 34px">EARTH → MOON</span><span class="big cyan" style="float: right; font-size: 54px">6.6 cm</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="330" cy="840" r="80" fill="url(#v-earth)" />
+        <line x1="420" y1="840" x2="760" y2="840" stroke="#888" stroke-width="3" stroke-dasharray="10 10" />
+        <g transform="translate(790 840)"><g id="v-moon"><circle r="22" fill="#cfcac0" /></g></g>
+      </svg>
+      <div class="lbl"><span class="grey">MOON</span> = a grain of sand</div>
+    </div>
+
+    <!-- B5 Jupiter = a grape, 134 m -->
+    <div id="v-b5" class="beat">
+      <div class="hud"><span class="mono grey" style="font-size: 34px">DISTANCE</span><span class="big cyan" style="float: right; font-size: 54px">134 m</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <rect x="150" y="700" width="620" height="280" fill="#2f7a3a" />
+        <rect x="150" y="700" width="620" height="280" fill="none" stroke="#e8f5e8" stroke-width="4" />
+        <line x1="460" y1="700" x2="460" y2="980" stroke="#e8f5e8" stroke-width="4" />
+        <circle cx="460" cy="840" r="50" fill="none" stroke="#e8f5e8" stroke-width="4" />
+        <g transform="translate(150 840) scale(0.05)"><use href="#v-ball" /></g>
+        <g transform="translate(930 840)"><g id="v-grape"><circle r="22" fill="#9b5de5" /><circle cx="-6" cy="-7" r="6" fill="#c7a3ff" /></g></g>
+        <line x1="150" y1="1010" x2="930" y2="1010" stroke="#35d0ff" stroke-width="4" />
+        <text x="460" y="1060" text-anchor="middle" font-family="JetBrains Mono" font-size="28" fill="#8a8a8a">soccer field ≈ 105 m</text>
+      </svg>
+      <div class="lbl" style="top: 610px"><span class="yellow">JUPITER</span> = a grape</div>
+    </div>
+
+    <!-- B6 Neptune, a 10 minute walk -->
+    <div id="v-b6" class="beat">
+      <div class="hud"><span class="mono grey" style="font-size: 34px">DISTANCE</span><span class="big cyan" style="float: right; font-size: 54px">775 m</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="140" y1="860" x2="940" y2="860" stroke="#444" stroke-width="10" stroke-linecap="round" />
+        <line id="v-walkline" x1="140" y1="860" x2="940" y2="860" stroke="#35d0ff" stroke-width="10" stroke-linecap="round" />
+        <g transform="translate(140 860) scale(0.04)"><use href="#v-ball" /></g>
+        <circle cx="940" cy="860" r="8" fill="#4a7dff" />
+        <g id="v-walker" transform="translate(140 0)"><g transform="translate(0 840)"><circle cx="0" cy="-70" r="9" fill="#ffd23f" /><line x1="0" y1="-60" x2="0" y2="-28" stroke="#ffd23f" stroke-width="5" /><line x1="0" y1="-28" x2="-10" y2="0" stroke="#ffd23f" stroke-width="5" /><line x1="0" y1="-28" x2="10" y2="0" stroke="#ffd23f" stroke-width="5" /></g></g>
+      </svg>
+      <div class="lbl"><span class="cyan">NEPTUNE</span> ≈ a 10-minute walk</div>
+    </div>
+
+    <!-- B7 nearest star: ~7,000 km -->
+    <div id="v-b7" class="beat">
+      <div class="hud"><span class="mono grey" style="font-size: 34px">NEAREST STAR</span><span class="big yellow" style="float: right; font-size: 54px">~7,000 km</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <path d="M-200 1150 Q540 560 1280 1150 Z" fill="url(#v-earth)" />
+        <g transform="translate(760 840) scale(0.12)"><use href="#v-ball" /></g>
+        <g transform="translate(300 880) scale(0.12)"><use href="#v-ball" /></g>
+        <path id="v-flight" d="M300 868 Q530 640 760 828" fill="none" stroke="#ffd23f" stroke-width="5" stroke-dasharray="14 10" />
+      </svg>
+      <div class="mono" style="position: absolute; left: 190px; top: 920px; font-size: 30px">Europe</div>
+      <div class="mono" style="position: absolute; left: 680px; top: 880px; font-size: 30px">New York</div>
+      <div class="lbl" style="top: 1000px; color: #fff">farther than <span class="yellow">Europe → New York</span></div>
+    </div>
+
+    <!-- B8 empty space -->
+    <div id="v-b8" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <circle cx="200" cy="700" r="2" fill="#fff" />
+        <circle cx="880" cy="1040" r="2" fill="#fff" />
+      </svg>
+      <div id="v-nothing" class="center big" style="top: 800px; font-size: 80px; color: #555">≈ nothing</div>
+    </div>
+
+    <!-- B9 galaxies collide, stars don't -->
+    <div id="v-b9" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-galA"></g>
+        <g id="v-galB"></g>
+      </svg>
+      <div id="v-miss" class="lbl" style="opacity: 0">stars almost <span class="green">never collide</span></div>
+    </div>
+
+    <!-- B10 ending -->
+    <div id="v-b10" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 720) scale(0.25)"><use href="#v-ball" /></g>
+      </svg>
+      <div class="center big" style="top: 880px; font-size: 56px">space <span class="grey">≈</span> <span class="cyan">99.99…%</span><br /><span style="font-size: 44px">empty</span></div>
+      <div class="src">Scale model: Sun = 24 cm ball · real distances ÷ ~5.8 billion</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":45.329,"lines":[{"id":"l01","start":0.25,"end":4.883,"words":[{"w":"This","s":0.25,"e":0.508},{"w":"basketball","s":0.508,"e":1.235},{"w":"is","s":1.235,"e":1.445},{"w":"the","s":1.445,"e":1.679},{"w":"Sun.","s":1.679,"e":2.058},{"w":"Now","s":2.058,"e":2.292},{"w":"guess","s":2.292,"e":2.575},{"w":"how","s":2.575,"e":2.809},{"w":"big","s":2.809,"e":3.043},{"w":"Earth","s":3.043,"e":3.325},{"w":"is,","s":3.325,"e":3.592},{"w":"and","s":3.592,"e":3.826},{"w":"where","s":3.826,"e":4.27},{"w":"it","s":4.27,"e":4.48},{"w":"goes.","s":4.48,"e":4.883}]},{"id":"l02","start":5.043,"end":7.134,"words":[{"w":"Let's","s":5.043,"e":5.26},{"w":"build","s":5.26,"e":5.498},{"w":"the","s":5.498,"e":5.695},{"w":"solar","s":5.695,"e":6.068},{"w":"system","s":6.068,"e":6.462},{"w":"to","s":6.462,"e":6.638},{"w":"scale.","s":6.638,"e":7.134}]},{"id":"l03","start":7.294,"end":9.926,"words":[{"w":"Earth","s":7.294,"e":7.522},{"w":"is","s":7.522,"e":7.691},{"w":"a","s":7.691,"e":7.841},{"w":"peppercorn.","s":7.841,"e":8.545},{"w":"Two","s":8.545,"e":8.734},{"w":"millimeters","s":8.734,"e":9.47},{"w":"wide.","s":9.47,"e":9.926}]},{"id":"l04","start":10.086,"end":13.414,"words":[{"w":"And","s":10.086,"e":10.292},{"w":"it's","s":10.292,"e":10.499},{"w":"not","s":10.499,"e":10.705},{"w":"next","s":10.705,"e":10.932},{"w":"to","s":10.932,"e":11.117},{"w":"the","s":11.117,"e":11.324},{"w":"ball.","s":11.324,"e":11.679},{"w":"It's","s":11.679,"e":11.885},{"w":"twenty-six","s":11.885,"e":12.504},{"w":"meters","s":12.504,"e":12.916},{"w":"away.","s":12.916,"e":13.414}]},{"id":"l05","start":13.574,"end":17.201,"words":[{"w":"The","s":13.574,"e":13.779},{"w":"Moon?","s":13.779,"e":14.133},{"w":"A","s":14.133,"e":14.295},{"w":"grain","s":14.295,"e":14.543},{"w":"of","s":14.543,"e":14.727},{"w":"sand,","s":14.727,"e":15.002},{"w":"six","s":15.002,"e":15.207},{"w":"centimeters","s":15.207,"e":16.006},{"w":"from","s":16.006,"e":16.233},{"w":"the","s":16.233,"e":16.438},{"w":"peppercorn.","s":16.438,"e":17.201}]},{"id":"l06","start":17.361,"end":22.417,"words":[{"w":"Jupiter","s":17.361,"e":17.951},{"w":"is","s":17.951,"e":18.14},{"w":"a","s":18.14,"e":18.307},{"w":"grape,","s":18.307,"e":18.758},{"w":"a","s":18.758,"e":18.925},{"w":"hundred","s":18.925,"e":19.369},{"w":"thirty-four","s":19.369,"e":20.024},{"w":"meters","s":20.024,"e":20.446},{"w":"out.","s":20.446,"e":20.788},{"w":"Longer","s":20.788,"e":21.21},{"w":"than","s":21.21,"e":21.442},{"w":"a","s":21.442,"e":21.61},{"w":"soccer","s":21.61,"e":22.032},{"w":"field.","s":22.032,"e":22.417}]},{"id":"l07","start":22.577,"end":26.012,"words":[{"w":"Neptune:","s":22.577,"e":23.144},{"w":"almost","s":23.144,"e":23.549},{"w":"eight","s":23.549,"e":23.794},{"w":"hundred","s":23.794,"e":24.221},{"w":"meters.","s":24.221,"e":24.753},{"w":"A","s":24.753,"e":24.913},{"w":"ten-minute","s":24.913,"e":25.662},{"w":"walk.","s":25.662,"e":26.012}]},{"id":"l08","start":26.172,"end":33.442,"words":[{"w":"And","s":26.172,"e":26.384},{"w":"the","s":26.384,"e":26.597},{"w":"nearest","s":26.597,"e":27.044},{"w":"star,","s":27.044,"e":27.33},{"w":"another","s":27.33,"e":27.923},{"w":"basketball,","s":27.923,"e":28.634},{"w":"is","s":28.634,"e":28.825},{"w":"about","s":28.825,"e":29.228},{"w":"seven","s":29.228,"e":29.631},{"w":"thousand","s":29.631,"e":30.1},{"w":"kilometers","s":30.1,"e":30.906},{"w":"away.","s":30.906,"e":31.419},{"w":"Farther","s":31.419,"e":31.866},{"w":"than","s":31.866,"e":32.101},{"w":"Europe","s":32.101,"e":32.673},{"w":"to","s":32.673,"e":32.863},{"w":"New","s":32.863,"e":33.076},{"w":"York.","s":33.076,"e":33.442}]},{"id":"l09","start":33.602,"end":36.108,"words":[{"w":"In","s":33.602,"e":33.778},{"w":"between?","s":33.778,"e":34.313},{"w":"Almost","s":34.313,"e":34.706},{"w":"nothing.","s":34.706,"e":35.241},{"w":"Empty","s":35.241,"e":35.614},{"w":"space.","s":35.614,"e":36.109}]},{"id":"l10","start":36.268,"end":40.981,"words":[{"w":"That's","s":36.268,"e":36.534},{"w":"why,","s":36.534,"e":36.807},{"w":"when","s":36.807,"e":37.05},{"w":"two","s":37.05,"e":37.27},{"w":"galaxies","s":37.27,"e":37.908},{"w":"crash","s":37.908,"e":38.173},{"w":"into","s":38.173,"e":38.568},{"w":"each","s":38.568,"e":38.811},{"w":"other,","s":38.811,"e":39.281},{"w":"the","s":39.281,"e":39.501},{"w":"stars","s":39.501,"e":39.767},{"w":"almost","s":39.767,"e":40.207},{"w":"never","s":40.207,"e":40.624},{"w":"hit.","s":40.624,"e":40.981}]},{"id":"l11","start":41.141,"end":44.569,"words":[{"w":"Space","s":41.141,"e":41.544},{"w":"isn't","s":41.544,"e":41.778},{"w":"full","s":41.778,"e":42.013},{"w":"of","s":42.013,"e":42.203},{"w":"stars.","s":42.203,"e":42.591},{"w":"It's","s":42.591,"e":42.804},{"w":"almost","s":42.804,"e":43.228},{"w":"entirely","s":43.228,"e":43.99},{"w":"nothing.","s":43.99,"e":44.569}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, attrs, parent) => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        parent.appendChild(e);
+        return e;
+      };
+      // galaxies: two clouds of stars (seeded positions)
+      function galaxy(g, cx, cy, col, seed) {
+        for (let i = 0; i < 70; i++) {
+          const a = i * 2.39996 + seed;
+          const r = 8 + Math.sqrt(i) * 24;
+          mk("circle", { cx: cx + Math.cos(a) * r * 1.4, cy: cy + Math.sin(a) * r * 0.7, r: 2.5 + (i % 3), fill: col, opacity: 0.85 }, g);
+        }
+      }
+      galaxy(document.getElementById("v-galA"), 380, 820, "#9ad3ff", 0);
+      galaxy(document.getElementById("v-galB"), 700, 860, "#ffd23f", 1.3);
+
+      const tl = gsap.timeline({ paused: true });
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7", "v-b8", "v-b9", "v-b10"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      // zoom-out beats: each new view arrives from "too close", the old one shrinks away
+      function zbeat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, scale: 1.7, transformOrigin: "50% 45%" }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, Math.max(0, t0 - 0.05));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, scale: 0.55, duration: 0.45, ease: "power3.in" }, t1 - 0.35);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.4 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      zbeat("v-b1", 0, S("l03"));
+      zbeat("v-b2", S("l03"), S("l04"));
+      pop("#v-zoomE", W("l03", "peppercorn"), { transformOrigin: "50% 50%" });
+      zbeat("v-b3", S("l04"), S("l05"));
+      tl.fromTo("#v-d26", { attr: { x2: 170 } }, { attr: { x2: 930 }, duration: 0.9, ease: "power2.inOut" }, W("l04", "twenty-six") - 0.4);
+      zbeat("v-b4", S("l05"), S("l06"));
+      pop("#v-moon", W("l05", "sand"), { transformOrigin: "50% 50%" });
+      zbeat("v-b5", S("l06"), S("l07"));
+      pop("#v-grape", W("l06", "grape"), { transformOrigin: "50% 50%" });
+      zbeat("v-b6", S("l07"), S("l08"));
+      tl.fromTo("#v-walkline", { attr: { x2: 140 } }, { attr: { x2: 940 }, duration: S("l08") - S("l07") - 0.4, ease: "none" }, S("l07") + 0.2);
+      tl.fromTo("#v-walker", { x: 0 }, { x: 800, duration: S("l08") - S("l07") - 0.4, ease: "none" }, S("l07") + 0.2);
+      zbeat("v-b7", S("l08"), S("l09"));
+      const fl = document.getElementById("v-flight").getTotalLength();
+      tl.fromTo("#v-flight", { attr: { "stroke-dasharray": `${fl} ${fl}`, "stroke-dashoffset": fl } }, { attr: { "stroke-dashoffset": 0 }, duration: 1.2, ease: "power2.inOut" }, W("l08", "Farther") - 0.3);
+      zbeat("v-b8", S("l09"), S("l10"));
+      tl.fromTo("#v-nothing", { opacity: 0 }, { opacity: 1, duration: 0.8 }, W("l09", "nothing"));
+      zbeat("v-b9", S("l10"), S("l11"));
+      tl.fromTo("#v-galA", { x: -120 }, { x: 120, duration: S("l11") - S("l10"), ease: "none" }, S("l10"));
+      tl.fromTo("#v-galB", { x: 120 }, { x: -120, duration: S("l11") - S("l10"), ease: "none" }, S("l10"));
+      pop("#v-miss", W("l10", "never"), { y: 10, scale: 1 });
+      zbeat("v-b10", S("l11"), null);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

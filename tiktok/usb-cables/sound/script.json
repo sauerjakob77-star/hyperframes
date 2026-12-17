@@ -1,0 +1,87 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.14,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "These two cables look exactly the same. Same plug. Same shape.",
+      "say": "These two cables look exactly the same. Same plug. Same shape."
+    },
+    {
+      "id": "l02",
+      "text": "But one copies a fifty gigabyte game in ten seconds. The other one? Fourteen minutes.",
+      "say": "But one copies a fifty gigabyte game in ten seconds. The other one? Fourteen minutes."
+    },
+    {
+      "id": "l03",
+      "text": "Because USB-C is only the shape of the plug. It tells you nothing about the speed.",
+      "say": "Because U S B C is only the shape of the plug. It tells you nothing about the speed."
+    },
+    {
+      "id": "l04",
+      "text": "The slow one is still running USB 2.0. Four hundred eighty megabits. Technology from the year 2000.",
+      "say": "The slow one is still running U S B two point oh. Four hundred eighty megabits. Technology from the year two thousand."
+    },
+    {
+      "id": "l05",
+      "text": "And then the names got weird.",
+      "say": "And then the names got weird."
+    },
+    {
+      "id": "l06",
+      "text": "USB 3.0 was renamed to USB 3.2 Gen 1. USB 3.1 became USB 3.2 Gen 2.",
+      "say": "U S B three point oh was renamed to U S B three point two, Gen one. U S B three point one became U S B three point two, Gen two."
+    },
+    {
+      "id": "l07",
+      "text": "And the faster one is called USB 3.2 Gen 2 by 2. Seriously.",
+      "say": "And the faster one is called U S B three point two, Gen two by two. Seriously."
+    },
+    {
+      "id": "l08",
+      "text": "Here's how to read it. Ignore the 3.2. The Gen is the speed of one lane.",
+      "say": "Here's how to read it. Ignore the three point two. The Gen is the speed of one lane."
+    },
+    {
+      "id": "l09",
+      "text": "Gen 1 is five gigabits. Gen 2 is ten. And by 2 means two lanes. Two times ten, twenty.",
+      "say": "Gen one is five gigabits. Gen two is ten. And by two means two lanes. Two times ten, twenty."
+    },
+    {
+      "id": "l10",
+      "text": "USB4 doubles that to forty. And USB4 version 2 goes up to eighty.",
+      "say": "U S B four doubles that to forty. And U S B four, version two goes up to eighty."
+    },
+    {
+      "id": "l11",
+      "text": "The good news? The USB group gave up on these names. New boxes just print the speed. USB 40 gigabits per second.",
+      "say": "The good news? The U S B group gave up on these names. New boxes just print the speed. U S B forty gigabits per second."
+    },
+    {
+      "id": "l12",
+      "text": "Quick test. Check the box or the plug. No speed printed? Assume the slowest. Four hundred eighty megabits.",
+      "say": "Quick test. Check the box or the plug. No speed printed? Assume the slowest. Four hundred eighty megabits."
+    },
+    {
+      "id": "l13",
+      "text": "But careful. Speed and power are two different numbers.",
+      "say": "But careful. Speed and power are two different numbers."
+    },
+    {
+      "id": "l14",
+      "text": "Most cables top out at sixty watts. For a hundred or two hundred forty watts, the plug needs a tiny chip inside, called an e-marker.",
+      "say": "Most cables top out at sixty watts. For a hundred or two hundred forty watts, the plug needs a tiny chip inside, called an e marker."
+    },
+    {
+      "id": "l15",
+      "text": "So a cable can charge your laptop at full power and still copy files like it's the year 2000.",
+      "say": "So a cable can charge your laptop at full power and still copy files like it's the year two thousand."
+    },
+    {
+      "id": "l16",
+      "text": "Before you buy, check two numbers. Gigabits, and watts.",
+      "say": "Before you buy, check two numbers. Gigabits, and watts."
+    }
+  ]
+}

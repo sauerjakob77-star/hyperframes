@@ -1,0 +1,45 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "How does this sprinkler know there's a fire?"
+    },
+    {
+      "id": "l02",
+      "text": "Turn them all on at once. Now the whole building floods."
+    },
+    {
+      "id": "l03",
+      "text": "So add a switch. But at night, nobody's there to flip it."
+    },
+    {
+      "id": "l04",
+      "text": "So plug each one with a tiny glass bulb of liquid. At 68 \u00b0C, the liquid expands, the glass bursts, and only the sprinkler above the fire opens.",
+      "say": "So plug each one with a tiny glass bulb of liquid. At sixty-eight degrees, the liquid expands, the glass bursts, and only the sprinkler above the fire opens."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the fire sprinkler."
+    }
+  ],
+  "keys": [
+    "know",
+    "fire?",
+    "floods.",
+    "switch.",
+    "night,",
+    "glass",
+    "bulb",
+    "68",
+    "\u00b0C,",
+    "expands,",
+    "bursts,",
+    "only",
+    "fire",
+    "sprinkler."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

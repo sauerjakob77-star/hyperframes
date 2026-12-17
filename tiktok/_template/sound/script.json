@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Replace with the first line of the script."
+    }
+  ],
+  "keys": [],
+  "poses": [["l01", "Replace", "point"]]
+}

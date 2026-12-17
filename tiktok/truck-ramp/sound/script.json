@@ -1,0 +1,41 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Why do mountain roads have gravel ramps that go nowhere?"
+    },
+    {
+      "id": "l02",
+      "text": "Going downhill, a heavy truck's brakes get hotter and hotter. Too hot, and they stop working."
+    },
+    {
+      "id": "l03",
+      "text": "So build a steel wall at the bottom. It stops the truck, but the crash is deadly."
+    },
+    {
+      "id": "l04",
+      "text": "The trick: a long ramp of deep, loose gravel. The wheels sink in and drag, until the truck rolls to a stop."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the runaway truck ramp."
+    }
+  ],
+  "keys": [
+    "gravel",
+    "nowhere?",
+    "hotter",
+    "working.",
+    "wall",
+    "deadly.",
+    "trick:",
+    "gravel.",
+    "sink",
+    "stop.",
+    "ramp."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

@@ -1,0 +1,310 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .purple {
+      color: #b48cff;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+    .slot {
+      display: inline-block;
+      width: 200px;
+      height: 280px;
+      margin: 0 14px;
+      border-radius: 22px;
+      border: 4px dashed #444;
+      vertical-align: top;
+      position: relative;
+    }
+    .slot .n {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 88px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 80px;
+      color: #35d0ff;
+    }
+    .slot .l {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 190px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      color: #8a8a8a;
+    }
+    .digits {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 54px;
+      line-height: 1.18;
+      letter-spacing: 0.02em;
+      word-break: break-all;
+    }
+    .rung {
+      position: absolute;
+      left: 90px;
+      right: 90px;
+    }
+    .rung .lab {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      color: #9a9a9a;
+      margin-bottom: 6px;
+    }
+    .rung .num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      opacity: 0.85;
+      white-space: nowrap;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <g id="v-card">
+          <rect x="-90" y="-130" width="180" height="260" rx="18" fill="#fbfaf6" stroke="#cfc8b8" stroke-width="3" />
+        </g>
+      </defs>
+    </svg>
+
+    <!-- B1 hook: a fan of cards -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 900)">
+          <g id="v-fan"></g>
+        </g>
+      </svg>
+      <div id="v-never" class="center big" style="top: 1080px; font-size: 54px; opacity: 0"><span class="red">never</span> existed before</div>
+    </div>
+
+    <!-- B2 let's check: 52 cards -->
+    <div id="v-b2" class="beat">
+      <div class="center big" style="top: 700px; font-size: 200px; line-height: 1">52</div>
+      <div class="center mono grey" style="top: 940px; font-size: 40px">cards</div>
+    </div>
+
+    <!-- B3 the choices -->
+    <div id="v-b3" class="beat">
+      <div class="center mono grey" style="top: 560px; font-size: 34px">choices for each position</div>
+      <div class="center" style="top: 660px">
+        <div id="v-s1" class="slot" style="opacity: 0"><div class="n">52</div><div class="l">1st card</div></div>
+        <div id="v-s2" class="slot" style="opacity: 0"><div class="n">51</div><div class="l">2nd card</div></div>
+        <div id="v-s3" class="slot" style="opacity: 0"><div class="n">50</div><div class="l">3rd card</div></div>
+      </div>
+      <div id="v-dots" class="center big grey" style="top: 980px; font-size: 60px; opacity: 0">… × 2 × 1</div>
+    </div>
+
+    <!-- B4 the 68-digit number -->
+    <div id="v-b4" class="beat">
+      <div class="center big" style="top: 540px; font-size: 44px"><span class="cyan">52</span> <span class="grey">×</span> 51 <span class="grey">×</span> 50 <span class="grey">× … × 1 =</span></div>
+      <div id="v-digits" class="digits" style="position: absolute; left: 140px; right: 140px; top: 630px; text-align: center">80658175170943878571660636856403766975289505440883277824000000000000</div>
+      <div id="v-68" class="center big" style="top: 1060px; font-size: 52px; opacity: 0"><span class="yellow">68</span> digits <span class="grey">≈ 8 × 10⁶⁷</span></div>
+    </div>
+
+    <!-- B5 the climb: digits of ever-bigger numbers -->
+    <div id="v-b5" class="beat">
+      <div id="v-r1" class="rung" style="top: 980px; opacity: 0">
+        <div class="lab">people on Earth · <span class="cyan">10 digits</span></div>
+        <div class="num" data-layout-ignore><span class="v-clip">8000000000</span></div>
+      </div>
+      <div id="v-r2" class="rung" style="top: 840px; opacity: 0">
+        <div class="lab">all humans, 1 shuffle/s since Big Bang · <span class="cyan">28</span></div>
+        <div class="num" data-layout-ignore><span class="v-clip">3528000000000000000000000000</span></div>
+      </div>
+      <div id="v-r3" class="rung" style="top: 700px; opacity: 0">
+        <div class="lab">atoms in the entire Earth · <span class="cyan">51</span></div>
+        <div class="num" data-layout-ignore><span class="v-clip">133000000000000000000000000000000000000000000000000</span></div>
+      </div>
+      <div id="v-r4" class="rung" style="top: 560px; opacity: 0">
+        <div class="lab">ways to order 52 cards · <span class="yellow">68</span></div>
+        <div class="num yellow" data-layout-ignore><span class="v-clip">80658175170943878571660636856403766975289505440883277824000000000000</span></div>
+      </div>
+      <div id="v-more" class="center big" style="top: 1068px; font-size: 42px; opacity: 0"><span class="yellow">52!</span> <span class="grey">≈</span> 600 quadrillion <span class="grey">× more</span></div>
+      <div class="src" style="top: 1140px">Atoms in Earth ≈ 1.3 × 10⁵⁰ (estimate) · universe 13.8 bn yrs</div>
+    </div>
+
+    <!-- B6 the chance -->
+    <div id="v-b6" class="beat">
+      <div class="center mono grey" style="top: 600px; font-size: 40px">chance your order happened before</div>
+      <div id="v-zero" class="center big green" style="top: 690px; font-size: 220px; line-height: 1">≈ 0</div>
+    </div>
+
+    <!-- B7 one condition: shuffle well -->
+    <div id="v-b7" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-riffle"></g>
+      </svg>
+      <div id="v-x7" class="center big" style="top: 930px; font-size: 64px; opacity: 0"><span class="cyan">7</span> riffle shuffles</div>
+      <div id="v-new" class="center mono" style="top: 1030px; font-size: 36px; opacity: 0"><span class="red">new deck, barely shuffled</span> <span class="grey">→ can repeat</span></div>
+      <div class="src">Bayer &amp; Diaconis (1992): about seven riffle shuffles mix a deck</div>
+    </div>
+
+    <!-- B8 ending: one card -->
+    <div id="v-b8" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 820)"><g id="v-one"><use href="#v-card" /><text x="0" y="-60" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="60" fill="#ff5a52">A</text><text x="0" y="40" text-anchor="middle" font-size="110" fill="#ff5a52">♥</text></g></g>
+      </svg>
+      <div id="v-1of" class="center big" style="top: 1010px; font-size: 48px; opacity: 0">1 of <span class="yellow">8 × 10⁶⁷</span></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":56.555,"lines":[{"id":"l01","start":0.25,"end":6.11,"words":[{"w":"Shuffle","s":0.25,"e":0.69},{"w":"a","s":0.69,"e":0.855},{"w":"deck","s":0.855,"e":1.086},{"w":"of","s":1.086,"e":1.273},{"w":"cards.","s":1.273,"e":1.655},{"w":"That","s":1.655,"e":1.886},{"w":"exact","s":1.886,"e":2.282},{"w":"order","s":2.282,"e":2.679},{"w":"has","s":2.679,"e":2.888},{"w":"almost","s":2.888,"e":3.306},{"w":"certainly","s":3.306,"e":3.933},{"w":"never","s":3.933,"e":4.329},{"w":"existed","s":4.329,"e":4.913},{"w":"before.","s":4.913,"e":5.605},{"w":"Ever.","s":5.605,"e":6.11}]},{"id":"l02","start":6.27,"end":7.88,"words":[{"w":"Sounds","s":6.27,"e":6.582},{"w":"crazy.","s":6.582,"e":7.181},{"w":"Let's","s":7.181,"e":7.444},{"w":"check.","s":7.444,"e":7.88}]},{"id":"l03","start":8.04,"end":14.012,"words":[{"w":"The","s":8.04,"e":8.255},{"w":"first","s":8.255,"e":8.516},{"w":"card","s":8.516,"e":8.754},{"w":"can","s":8.754,"e":8.969},{"w":"be","s":8.969,"e":9.163},{"w":"any","s":9.163,"e":9.527},{"w":"of","s":9.527,"e":9.721},{"w":"fifty-two.","s":9.721,"e":10.479},{"w":"The","s":10.479,"e":10.695},{"w":"second,","s":10.695,"e":11.178},{"w":"any","s":11.178,"e":11.543},{"w":"of","s":11.543,"e":11.736},{"w":"fifty-one.","s":11.736,"e":12.495},{"w":"Then","s":12.495,"e":12.733},{"w":"fifty.","s":12.733,"e":13.276},{"w":"And","s":13.276,"e":13.492},{"w":"so","s":13.492,"e":13.685},{"w":"on.","s":13.685,"e":14.012}]},{"id":"l04","start":14.172,"end":16.584,"words":[{"w":"Multiply","s":14.172,"e":14.756},{"w":"them","s":14.756,"e":14.979},{"w":"all,","s":14.979,"e":15.229},{"w":"and","s":15.229,"e":15.43},{"w":"you","s":15.43,"e":15.632},{"w":"get","s":15.632,"e":15.833},{"w":"this","s":15.833,"e":16.056},{"w":"number.","s":16.056,"e":16.584}]},{"id":"l05","start":16.744,"end":21.062,"words":[{"w":"Sixty-eight","s":16.744,"e":17.308},{"w":"digits.","s":17.308,"e":17.92},{"w":"About","s":17.92,"e":18.363},{"w":"eight,","s":18.363,"e":18.701},{"w":"followed","s":18.701,"e":19.378},{"w":"by","s":19.378,"e":19.588},{"w":"sixty-seven","s":19.588,"e":20.474},{"w":"zeros.","s":20.474,"e":21.062}]},{"id":"l06","start":21.222,"end":24.388,"words":[{"w":"How","s":21.222,"e":21.441},{"w":"big","s":21.441,"e":21.66},{"w":"is","s":21.66,"e":21.857},{"w":"that?","s":21.857,"e":22.234},{"w":"Eight","s":22.234,"e":22.499},{"w":"billion","s":22.499,"e":22.96},{"w":"people","s":22.96,"e":23.398},{"w":"live","s":23.398,"e":23.791},{"w":"on","s":23.791,"e":23.987},{"w":"Earth.","s":23.987,"e":24.388}]},{"id":"l07","start":24.548,"end":29.425,"words":[{"w":"Now","s":24.548,"e":24.726},{"w":"imagine","s":24.726,"e":25.345},{"w":"every","s":25.345,"e":25.805},{"w":"single","s":25.805,"e":26.161},{"w":"one","s":26.161,"e":26.462},{"w":"of","s":26.462,"e":26.621},{"w":"them","s":26.621,"e":26.818},{"w":"shuffling","s":26.818,"e":27.229},{"w":"a","s":27.229,"e":27.37},{"w":"deck","s":27.37,"e":27.566},{"w":"every","s":27.566,"e":28.026},{"w":"second,","s":28.026,"e":28.425},{"w":"since","s":28.425,"e":28.762},{"w":"the","s":28.762,"e":28.94},{"w":"Big","s":28.94,"e":29.118},{"w":"Bang.","s":29.118,"e":29.425}]},{"id":"l08","start":29.585,"end":33.104,"words":[{"w":"That's","s":29.585,"e":29.844},{"w":"a","s":29.844,"e":30.015},{"w":"number","s":30.015,"e":30.444},{"w":"with","s":30.444,"e":30.681},{"w":"twenty-eight","s":30.681,"e":31.222},{"w":"digits.","s":31.222,"e":31.785},{"w":"Our","s":31.785,"e":32.0},{"w":"deck","s":32.0,"e":32.237},{"w":"has","s":32.237,"e":32.452},{"w":"sixty-eight.","s":32.452,"e":33.104}]},{"id":"l09","start":33.264,"end":40.337,"words":[{"w":"There","s":33.264,"e":33.636},{"w":"are","s":33.636,"e":33.968},{"w":"more","s":33.968,"e":34.321},{"w":"ways","s":34.321,"e":34.537},{"w":"to","s":34.537,"e":34.714},{"w":"shuffle","s":34.714,"e":35.127},{"w":"a","s":35.127,"e":35.283},{"w":"deck","s":35.283,"e":35.5},{"w":"than","s":35.5,"e":35.716},{"w":"there","s":35.716,"e":36.089},{"w":"are","s":36.089,"e":36.421},{"w":"atoms","s":36.421,"e":36.794},{"w":"in","s":36.794,"e":36.97},{"w":"the","s":36.97,"e":37.166},{"w":"entire","s":37.166,"e":37.695},{"w":"Earth.","s":37.695,"e":38.054},{"w":"Hundreds","s":38.054,"e":38.487},{"w":"of","s":38.487,"e":38.664},{"w":"quadrillions","s":38.664,"e":39.314},{"w":"of","s":39.314,"e":39.49},{"w":"times","s":39.49,"e":39.863},{"w":"more.","s":39.863,"e":40.337}]},{"id":"l10","start":40.497,"end":44.618,"words":[{"w":"So","s":40.497,"e":40.662},{"w":"the","s":40.662,"e":40.846},{"w":"chance","s":40.846,"e":41.215},{"w":"that","s":41.215,"e":41.418},{"w":"your","s":41.418,"e":41.621},{"w":"order","s":41.621,"e":41.97},{"w":"ever","s":41.97,"e":42.3},{"w":"happened","s":42.3,"e":42.834},{"w":"before","s":42.834,"e":43.329},{"w":"is","s":43.329,"e":43.494},{"w":"basically","s":43.494,"e":44.173},{"w":"zero.","s":44.173,"e":44.618}]},{"id":"l11","start":44.778,"end":51.252,"words":[{"w":"One","s":44.778,"e":45.14},{"w":"condition:","s":45.14,"e":45.782},{"w":"shuffle","s":45.782,"e":46.232},{"w":"well.","s":46.232,"e":46.601},{"w":"About","s":46.601,"e":47.007},{"w":"seven","s":47.007,"e":47.413},{"w":"riffle","s":47.413,"e":47.841},{"w":"shuffles.","s":47.841,"e":48.447},{"w":"A","s":48.447,"e":48.616},{"w":"brand","s":48.616,"e":48.875},{"w":"new","s":48.875,"e":49.089},{"w":"deck,","s":49.089,"e":49.377},{"w":"barely","s":49.377,"e":49.952},{"w":"shuffled,","s":49.952,"e":50.477},{"w":"can","s":50.477,"e":50.691},{"w":"repeat.","s":50.691,"e":51.252}]},{"id":"l12","start":51.412,"end":55.795,"words":[{"w":"So","s":51.412,"e":51.576},{"w":"next","s":51.576,"e":51.778},{"w":"time","s":51.778,"e":52.106},{"w":"you","s":52.106,"e":52.29},{"w":"shuffle,","s":52.29,"e":52.719},{"w":"you're","s":52.719,"e":53.066},{"w":"holding","s":53.066,"e":53.452},{"w":"something","s":53.452,"e":54.001},{"w":"no","s":54.001,"e":54.165},{"w":"one","s":54.165,"e":54.475},{"w":"has","s":54.475,"e":54.658},{"w":"ever","s":54.658,"e":54.986},{"w":"held","s":54.986,"e":55.189},{"w":"before.","s":55.189,"e":55.795}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, attrs, parent) => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        parent.appendChild(e);
+        return e;
+      };
+      const tl = gsap.timeline({ paused: true });
+
+      // ---------- static drawing
+      const SUITS = [["♠", "#1b1b1b"], ["♥", "#e0383e"], ["♦", "#e0383e"], ["♣", "#1b1b1b"], ["♥", "#e0383e"]];
+      const RANKS = ["7", "Q", "3", "K", "9"];
+      const fan = document.getElementById("v-fan");
+      SUITS.forEach(([s, c], i) => {
+        const ang = (i - 2) * 14;
+        const outer = mk("g", { transform: `rotate(${ang}) translate(0 -40)` }, fan);
+        const g = mk("g", { class: "v-fc" }, outer);
+        mk("use", { href: "#v-card" }, g);
+        const r = mk("text", { x: -60, y: -82, "text-anchor": "middle", "font-family": "JetBrains Mono", "font-weight": 700, "font-size": 40, fill: c }, g);
+        r.textContent = RANKS[i];
+        const su = mk("text", { x: 0, y: 36, "text-anchor": "middle", "font-size": 100, fill: c }, g);
+        su.textContent = s;
+      });
+      // riffle: two half-decks interleaving
+      const rif = document.getElementById("v-riffle");
+      for (let i = 0; i < 12; i++) {
+        const left = i % 2 === 0;
+        const outer = mk("g", { transform: `translate(${left ? 360 : 720} ${560 + i * 12})` }, rif);
+        const g = mk("g", { class: "v-rc", "data-left": left ? 1 : 0 }, outer);
+        mk("rect", { x: -110, y: -8, width: 220, height: 16, rx: 5, fill: left ? "#35d0ff" : "#ffd23f", stroke: "#000", "stroke-width": 2 }, g);
+      }
+
+      // ---------- beats
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7", "v-b8"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+
+      // B1 fan of cards
+      beat("v-b1", 0, S("l02"));
+      tl.fromTo("#v-fan .v-fc", { y: 300, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, stagger: 0.08, ease: "back.out(1.5)" }, 0.05);
+      pop("#v-never", W("l01", "never"));
+
+      // B2 52 cards
+      beat("v-b2", S("l02"), S("l03"));
+
+      // B3 choices
+      beat("v-b3", S("l03"), S("l04"));
+      pop("#v-s1", W("l03", "fifty-two"), { y: 30 });
+      pop("#v-s2", W("l03", "fifty-one"), { y: 30 });
+      pop("#v-s3", W("l03", "fifty."), { y: 30 });
+      pop("#v-dots", W("l03", "And"));
+
+      // B4 the number writes itself out (l04 + l05)
+      beat("v-b4", S("l04"), S("l06"));
+      tl.fromTo("#v-digits", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 1.6, ease: "none" }, W("l04", "you"));
+      pop("#v-68", W("l05", "Sixty-eight"));
+
+      // B5 the climb: four rungs, each longer
+      beat("v-b5", S("l06"), S("l10"));
+      const rungs = [
+        ["#v-r1", W("l06", "Eight"), 0.4],
+        ["#v-r2", W("l08", "That's"), 0.8],
+        ["#v-r3", W("l09", "atoms"), 1.0],
+        ["#v-r4", W("l08", "Our"), 1.2],
+      ];
+      rungs.forEach(([sel, t, d]) => {
+        tl.fromTo(sel, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t - 0.1);
+        tl.fromTo(sel + " .v-clip", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power1.inOut" }, t);
+      });
+      tl.set(".v-clip", { display: "inline-block" }, 0);
+      pop("#v-more", W("l09", "Hundreds"));
+
+      // B6 chance ~ 0
+      beat("v-b6", S("l10"), S("l11"));
+      tl.fromTo("#v-zero", { scale: 0.6 }, { scale: 1, duration: 0.6, ease: "back.out(2.2)" }, W("l10", "basically"));
+
+      // B7 riffle
+      beat("v-b7", S("l11"), S("l12"));
+      document.querySelectorAll("#v-riffle .v-rc").forEach((g, i) => {
+        const left = g.dataset.left === "1";
+        tl.fromTo(g, { x: 0 }, { x: left ? 180 : -180, duration: 0.5, ease: "power2.inOut" }, W("l11", "About") + i * 0.05);
+      });
+      pop("#v-x7", W("l11", "seven"));
+      pop("#v-new", W("l11", "brand"), { y: 20 });
+
+      // B8 one card (holds to the end)
+      beat("v-b8", S("l12"), null);
+      tl.fromTo("#v-one", { rotation: -12, scale: 0.6, svgOrigin: "0 0" }, { rotation: 0, scale: 1.15, svgOrigin: "0 0", duration: 0.7, ease: "back.out(1.8)" }, S("l12"));
+      pop("#v-1of", W("l12", "no"));
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

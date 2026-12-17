@@ -1,0 +1,45 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "This tower is half a kilometer tall. Why don't typhoons and earthquakes snap it?"
+    },
+    {
+      "id": "l02",
+      "text": "Build it totally stiff, and the shaking cracks it."
+    },
+    {
+      "id": "l03",
+      "text": "So make it flexible. Now it sways further, and further."
+    },
+    {
+      "id": "l04",
+      "text": "So hang a 660-ton steel ball near the top. When the tower sways, the ball lags behind and pulls against it, while dampers soak up the energy. The sway drops by up to 40 percent.",
+      "say": "So hang a six hundred sixty ton steel ball near the top. When the tower sways, the ball lags behind and pulls against it, while dampers soak up the energy. The sway drops by up to forty percent."
+    },
+    {
+      "id": "l05",
+      "text": "You just invented the tuned mass damper."
+    }
+  ],
+  "keys": [
+    "half",
+    "snap",
+    "stiff,",
+    "cracks",
+    "flexible.",
+    "further,",
+    "further.",
+    "660-ton",
+    "ball",
+    "lags",
+    "dampers",
+    "energy.",
+    "40",
+    "damper."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

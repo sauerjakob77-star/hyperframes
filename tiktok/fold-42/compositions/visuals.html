@@ -1,0 +1,348 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 28px;
+      color: #8a8a8a;
+      text-align: center;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <pattern id="v-pages" width="20" height="8" patternUnits="userSpaceOnUse">
+          <rect width="20" height="8" fill="#f4f1ea" />
+          <line x1="0" y1="7.5" x2="20" y2="7.5" stroke="#cfc8b8" stroke-width="1.2" />
+        </pattern>
+        <radialGradient id="v-moon" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#f3f1ea" />
+          <stop offset="1" stop-color="#9c9a93" />
+        </radialGradient>
+        <radialGradient id="v-earth" cx="40%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#5fb7ff" />
+          <stop offset="1" stop-color="#1b4f9c" />
+        </radialGradient>
+      </defs>
+    </svg>
+
+    <!-- B1 hook: a sheet of paper and the Moon -->
+    <div id="v-b1" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-sheet"><path d="M250 1000 L650 1000 L830 920 L430 920 Z" fill="#f4f1ea" stroke="#cfc8b8" stroke-width="3" /></g>
+        <g id="v-moon1" opacity="0"><circle cx="820" cy="620" r="70" fill="url(#v-moon)" /><circle cx="800" cy="600" r="12" fill="#b9b6ad" /><circle cx="845" cy="645" r="8" fill="#b9b6ad" /></g>
+        <path id="v-arc" d="M540 920 Q560 650 760 640" fill="none" stroke="#35d0ff" stroke-width="5" stroke-dasharray="14 12" opacity="0" />
+      </svg>
+      <div id="v-thin" class="center mono" style="top: 1040px; font-size: 40px; opacity: 0"><span class="yellow">0.1 mm</span> <span class="grey">thick</span></div>
+      <div id="v-42" class="mono" style="position: absolute; left: 520px; top: 700px; font-size: 44px; opacity: 0"><span class="cyan">× 42 folds</span></div>
+    </div>
+
+    <!-- B2 let's check: the formula -->
+    <div id="v-b2" class="beat">
+      <div id="v-form" class="center big" style="top: 760px; font-size: 64px"><span class="yellow">0.1 mm</span> <span class="grey">×</span> 2 <span class="grey">×</span> 2 <span class="grey">×</span> 2 <span class="grey">…</span></div>
+    </div>
+
+    <!-- B3 every fold doubles: mini stacks -->
+    <div id="v-b3" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-dbl"></g>
+      </svg>
+      <div class="center big" style="top: 1060px; font-size: 56px"><span class="grey">each fold =</span> <span class="cyan">×2</span></div>
+    </div>
+
+    <!-- B4 the climb: milestones zooming out -->
+    <div id="v-b4" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 1080)">
+          <!-- 7 folds: finger -->
+          <g id="v-m7" opacity="0">
+            <rect x="-190" y="-130" width="110" height="130" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="3" />
+            <g transform="translate(110 0)"><rect x="-55" y="-440" width="110" height="440" rx="55" fill="#f2c9a0" stroke="#1b1b1b" stroke-width="6" /><rect x="-36" y="-420" width="72" height="80" rx="30" fill="#ffe3cf" stroke="#c99b78" stroke-width="4" /></g>
+          </g>
+          <!-- 10 folds: phone -->
+          <g id="v-m10" opacity="0">
+            <rect x="-190" y="-420" width="110" height="420" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="3" />
+            <g transform="translate(110 0)"><rect x="-110" y="-440" width="220" height="440" rx="34" fill="#1d1f24" stroke="#555" stroke-width="5" /><rect x="-96" y="-420" width="192" height="400" rx="22" fill="#2a3550" /><rect x="-30" y="-414" width="60" height="14" rx="7" fill="#000" /></g>
+          </g>
+          <!-- 20 folds: building -->
+          <g id="v-m20" opacity="0">
+            <rect x="-190" y="-440" width="110" height="440" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="3" />
+            <g transform="translate(110 0)"><rect x="-100" y="-440" width="200" height="440" fill="#3a4152" stroke="#6b7488" stroke-width="4" /><g class="v-windows"></g></g>
+          </g>
+          <!-- 23 folds: tallest building -->
+          <g id="v-m23" opacity="0">
+            <rect x="-190" y="-455" width="110" height="455" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="3" />
+            <g transform="translate(110 0)"><path d="M-80 0 L-60 -140 L-44 -150 L-36 -280 L-22 -290 L-16 -380 L-6 -390 L0 -450 L6 -390 L16 -380 L22 -290 L36 -280 L44 -150 L60 -140 L80 0 Z" fill="#8fa3c0" stroke="#c9d6ea" stroke-width="3" /></g>
+          </g>
+          <!-- 27 folds: Everest -->
+          <g id="v-m27" opacity="0">
+            <rect x="-190" y="-460" width="110" height="460" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="3" />
+            <g transform="translate(110 0)"><path d="M-260 0 L-90 -250 L-40 -200 L40 -300 L120 -180 L260 0 Z" fill="#4c5a6e" /><path d="M40 -300 L0 -240 L20 -250 L40 -228 L62 -255 L80 -240 Z" fill="#fff" /><path d="M-90 -250 L-118 -208 L-96 -214 L-80 -200 Z" fill="#fff" /></g>
+          </g>
+          <!-- 30 folds: edge of space -->
+          <g id="v-m30" opacity="0">
+            <rect x="-190" y="-470" width="110" height="470" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="3" />
+            <path d="M-560 60 Q0 -120 560 60 Z" fill="url(#v-earth)" />
+            <path d="M-560 30 Q0 -170 560 30" fill="none" stroke="#5fb7ff" stroke-width="22" opacity="0.25" />
+            <line x1="-420" y1="-440" x2="420" y2="-440" stroke="#b48cff" stroke-width="4" stroke-dasharray="16 12" />
+          </g>
+          <!-- 42 folds: the Moon -->
+          <g id="v-m42" opacity="0">
+            <circle cx="0" cy="-40" r="50" fill="url(#v-earth)" />
+            <circle cx="200" cy="-360" r="62" fill="url(#v-moon)" />
+            <line x1="200" y1="-298" x2="200" y2="-40" stroke="#888" stroke-width="3" stroke-dasharray="10 10" />
+            <rect id="v-stack42" x="-24" y="-450" width="48" height="360" fill="url(#v-pages)" stroke="#bdb5a3" stroke-width="2" />
+          </g>
+        </g>
+      </svg>
+      <!-- HUD per milestone -->
+      <div class="v-hud" id="v-h7" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">7 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">1.3 cm</span></div>
+      <div class="v-hud" id="v-h10" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">10 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">10 cm</span></div>
+      <div class="v-hud" id="v-h20" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">20 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">105 m</span></div>
+      <div class="v-hud" id="v-h23" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">23 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">839 m</span></div>
+      <div class="v-hud" id="v-h27" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">27 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">13.4 km</span></div>
+      <div class="v-hud" id="v-h30" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">30 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">107 km</span></div>
+      <div class="v-hud" id="v-h42" style="position: absolute; left: 120px; right: 120px; top: 540px; opacity: 0"><span class="big" style="font-size: 54px">42 <span class="grey" style="font-size: 30px">folds</span></span><span class="big cyan" style="float: right; font-size: 54px">439,805 km</span></div>
+      <!-- comparison captions -->
+      <div class="v-cmp center mono grey" id="v-c7" style="top: 1110px; font-size: 32px; opacity: 0">≈ a finger</div>
+      <div class="v-cmp center mono grey" id="v-c10" style="top: 1110px; font-size: 32px; opacity: 0">≈ a phone</div>
+      <div class="v-cmp center mono grey" id="v-c20" style="top: 1110px; font-size: 32px; opacity: 0">≈ a 30-story building</div>
+      <div class="v-cmp center mono grey" id="v-c23" style="top: 1110px; font-size: 32px; opacity: 0">tallest building: 828 m</div>
+      <div class="v-cmp center mono grey" id="v-c27" style="top: 1110px; font-size: 32px; opacity: 0">Mount Everest: 8,849 m</div>
+      <div class="v-cmp center mono grey" id="v-c30" style="top: 1110px; font-size: 32px; opacity: 0">edge of space: 100 km</div>
+      <div class="v-cmp center mono" id="v-c42" style="top: 1110px; font-size: 32px; opacity: 0"><span class="grey">Moon:</span> 384,400 km <span class="grey">· 0.1 mm × 2⁴²</span></div>
+    </div>
+
+    <!-- B5 why not? -->
+    <div id="v-b5" class="beat">
+      <div id="v-why" class="center big" style="top: 700px; font-size: 130px">WHY <span class="red">NOT?</span></div>
+    </div>
+
+    <!-- B6 every fold eats paper -->
+    <div id="v-b6" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g id="v-folds" transform="translate(300 830)"></g>
+      </svg>
+      <div id="v-eat" class="center mono" style="top: 1050px; font-size: 40px; opacity: 0"><span class="red">curves eat paper</span></div>
+      <div id="v-thick" class="center mono" style="top: 1110px; font-size: 40px; opacity: 0"><span class="grey">+ too thick to bend</span></div>
+    </div>
+
+    <!-- B7 the record -->
+    <div id="v-b7" class="beat">
+      <div class="center big" style="top: 580px; font-size: 140px; line-height: 1">
+        <span id="v-r7" style="display: inline-block; opacity: 0">7<span class="red" style="font-size: 80px">✗</span></span>
+        <span style="display: inline-block; width: 80px"></span>
+        <span id="v-r12" style="display: inline-block; opacity: 0">12<span class="green" style="font-size: 80px">✓</span></span>
+      </div>
+      <div id="v-who" class="center mono" style="top: 820px; font-size: 40px; opacity: 0"><span class="yellow">2002</span> <span class="grey">·</span> Britney Gallivan</div>
+      <div class="src">Guinness World Records: most times to fold a single piece of paper</div>
+    </div>
+
+    <!-- B8 a kilometer-long strip -->
+    <div id="v-b8" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <defs>
+          <linearGradient id="v-fade" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#f4f1ea" />
+            <stop offset="0.8" stop-color="#f4f1ea" />
+            <stop offset="1" stop-color="#f4f1ea" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <rect id="v-strip" x="120" y="860" width="960" height="26" fill="url(#v-fade)" />
+        <g transform="translate(150 860)"><circle cx="0" cy="-58" r="10" fill="#ffd23f" /><rect x="-7" y="-46" width="14" height="40" rx="6" fill="#ffd23f" /></g>
+      </svg>
+      <div class="center big" style="top: 940px; font-size: 64px"><span class="cyan">&gt; 1 km</span> <span class="grey" style="font-size: 40px">of paper</span></div>
+      <div class="src">Tissue paper about 1.2 km long</div>
+    </div>
+
+    <!-- B9 plus vs times two -->
+    <div id="v-b9" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="140" y1="1080" x2="940" y2="1080" stroke="#444" stroke-width="4" />
+        <line x1="140" y1="1080" x2="140" y2="560" stroke="#444" stroke-width="4" />
+        <path id="v-lin" d="M140 1080 L940 960" fill="none" stroke="#8a8a8a" stroke-width="8" stroke-linecap="round" />
+        <path id="v-exp" fill="none" stroke="#35d0ff" stroke-width="10" stroke-linecap="round" />
+      </svg>
+      <div id="v-lplus" class="mono" style="position: absolute; left: 880px; top: 975px; font-size: 44px; color: #8a8a8a; opacity: 0">+1</div>
+      <div id="v-lx2" class="big cyan" style="position: absolute; left: 700px; top: 560px; font-size: 56px; opacity: 0">×2</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":63.126,"lines":[{"id":"l01","start":0.25,"end":5.96,"words":[{"w":"This","s":0.25,"e":0.484},{"w":"paper","s":0.484,"e":0.885},{"w":"is","s":0.885,"e":1.075},{"w":"a","s":1.075,"e":1.243},{"w":"tenth","s":1.243,"e":1.499},{"w":"of","s":1.499,"e":1.689},{"w":"a","s":1.689,"e":1.856},{"w":"millimeter","s":1.856,"e":2.66},{"w":"thick.","s":2.66,"e":3.047},{"w":"Fold","s":3.047,"e":3.28},{"w":"it","s":3.28,"e":3.47},{"w":"forty-two","s":3.47,"e":4.084},{"w":"times,","s":4.084,"e":4.536},{"w":"and","s":4.536,"e":4.748},{"w":"it","s":4.748,"e":4.938},{"w":"reaches","s":4.938,"e":5.383},{"w":"the","s":5.383,"e":5.595},{"w":"Moon.","s":5.595,"e":5.96}]},{"id":"l02","start":6.12,"end":7.987,"words":[{"w":"Sounds","s":6.12,"e":6.403},{"w":"impossible.","s":6.403,"e":7.355},{"w":"Let's","s":7.355,"e":7.593},{"w":"check.","s":7.593,"e":7.987}]},{"id":"l03","start":8.147,"end":12.203,"words":[{"w":"Every","s":8.147,"e":8.725},{"w":"fold","s":8.725,"e":8.972},{"w":"doubles","s":8.972,"e":9.442},{"w":"the","s":9.442,"e":9.666},{"w":"thickness.","s":9.666,"e":10.321},{"w":"Seven","s":10.321,"e":10.745},{"w":"folds:","s":10.745,"e":11.015},{"w":"about","s":11.015,"e":11.439},{"w":"a","s":11.439,"e":11.617},{"w":"finger.","s":11.617,"e":12.203}]},{"id":"l04","start":12.363,"end":16.296,"words":[{"w":"Ten","s":12.363,"e":12.602},{"w":"folds:","s":12.602,"e":12.891},{"w":"ten","s":12.891,"e":13.13},{"w":"centimeters.","s":13.13,"e":14.21},{"w":"Twenty","s":14.21,"e":14.688},{"w":"folds:","s":14.688,"e":14.977},{"w":"a","s":14.977,"e":15.166},{"w":"hundred","s":15.166,"e":15.669},{"w":"meters.","s":15.669,"e":16.296}]},{"id":"l05","start":16.456,"end":19.881,"words":[{"w":"Twenty-three","s":16.456,"e":17.162},{"w":"folds:","s":17.162,"e":17.428},{"w":"taller","s":17.428,"e":17.869},{"w":"than","s":17.869,"e":18.112},{"w":"the","s":18.112,"e":18.332},{"w":"tallest","s":18.332,"e":18.795},{"w":"building","s":18.795,"e":19.281},{"w":"on","s":19.281,"e":19.478},{"w":"Earth.","s":19.478,"e":19.881}]},{"id":"l06","start":20.041,"end":24.758,"words":[{"w":"Twenty-seven:","s":20.041,"e":20.846},{"w":"higher","s":20.846,"e":21.259},{"w":"than","s":21.259,"e":21.487},{"w":"Mount","s":21.487,"e":21.737},{"w":"Everest.","s":21.737,"e":22.442},{"w":"Thirty:","s":22.442,"e":22.855},{"w":"it","s":22.855,"e":23.041},{"w":"crosses","s":23.041,"e":23.475},{"w":"the","s":23.475,"e":23.682},{"w":"edge","s":23.682,"e":24.052},{"w":"of","s":24.052,"e":24.238},{"w":"space.","s":24.238,"e":24.758}]},{"id":"l07","start":24.918,"end":34.218,"words":[{"w":"And","s":24.918,"e":25.151},{"w":"at","s":25.151,"e":25.36},{"w":"forty-two","s":25.36,"e":26.035},{"w":"folds,","s":26.035,"e":26.373},{"w":"the","s":26.373,"e":26.606},{"w":"stack","s":26.606,"e":26.887},{"w":"is","s":26.887,"e":27.096},{"w":"about","s":27.096,"e":27.538},{"w":"four","s":27.538,"e":27.796},{"w":"hundred","s":27.796,"e":28.286},{"w":"forty","s":28.286,"e":28.728},{"w":"thousand","s":28.728,"e":29.242},{"w":"kilometers","s":29.242,"e":30.127},{"w":"tall.","s":30.127,"e":30.528},{"w":"The","s":30.528,"e":30.762},{"w":"Moon","s":30.762,"e":31.019},{"w":"is","s":31.019,"e":31.228},{"w":"only","s":31.228,"e":31.646},{"w":"three","s":31.646,"e":31.927},{"w":"hundred","s":31.927,"e":32.417},{"w":"eighty-four","s":32.417,"e":33.141},{"w":"thousand","s":33.141,"e":33.655},{"w":"away.","s":33.655,"e":34.218}]},{"id":"l08","start":34.378,"end":36.08,"words":[{"w":"So","s":34.378,"e":34.542},{"w":"why","s":34.542,"e":34.725},{"w":"can't","s":34.725,"e":34.926},{"w":"you","s":34.926,"e":35.109},{"w":"actually","s":35.109,"e":35.639},{"w":"do","s":35.639,"e":35.803},{"w":"it?","s":35.803,"e":36.08}]},{"id":"l09","start":36.24,"end":43.725,"words":[{"w":"Because","s":36.24,"e":36.861},{"w":"every","s":36.861,"e":37.435},{"w":"fold","s":37.435,"e":37.681},{"w":"eats","s":37.681,"e":37.926},{"w":"paper.","s":37.926,"e":38.485},{"w":"The","s":38.485,"e":38.707},{"w":"curve","s":38.707,"e":39.128},{"w":"around","s":39.128,"e":39.573},{"w":"each","s":39.573,"e":39.818},{"w":"fold","s":39.818,"e":40.063},{"w":"needs","s":40.063,"e":40.331},{"w":"more","s":40.331,"e":40.73},{"w":"and","s":40.73,"e":40.952},{"w":"more","s":40.952,"e":41.35},{"w":"length,","s":41.35,"e":41.695},{"w":"and","s":41.695,"e":41.917},{"w":"the","s":41.917,"e":42.139},{"w":"stack","s":42.139,"e":42.407},{"w":"gets","s":42.407,"e":42.652},{"w":"too","s":42.652,"e":42.874},{"w":"thick","s":42.874,"e":43.143},{"w":"to","s":43.143,"e":43.342},{"w":"bend.","s":43.342,"e":43.725}]},{"id":"l10","start":43.885,"end":53.094,"words":[{"w":"Most","s":43.885,"e":44.155},{"w":"people","s":44.155,"e":44.644},{"w":"give","s":44.644,"e":45.082},{"w":"up","s":45.082,"e":45.302},{"w":"at","s":45.302,"e":45.521},{"w":"seven.","s":45.521,"e":46.136},{"w":"The","s":46.136,"e":46.381},{"w":"record","s":46.381,"e":46.87},{"w":"for","s":46.87,"e":47.115},{"w":"a","s":47.115,"e":47.309},{"w":"single","s":47.309,"e":47.798},{"w":"sheet","s":47.798,"e":48.093},{"w":"is","s":48.093,"e":48.312},{"w":"twelve","s":48.312,"e":48.801},{"w":"folds,","s":48.801,"e":49.156},{"w":"set","s":49.156,"e":49.4},{"w":"in","s":49.4,"e":49.619},{"w":"2002","s":49.619,"e":50.142},{"w":"by","s":50.142,"e":50.361},{"w":"a","s":50.361,"e":50.555},{"w":"high","s":50.555,"e":50.825},{"w":"school","s":50.825,"e":51.146},{"w":"student,","s":51.146,"e":51.719},{"w":"Britney","s":51.719,"e":52.234},{"w":"Gallivan.","s":52.234,"e":53.094}]},{"id":"l11","start":53.254,"end":56.263,"words":[{"w":"She","s":53.254,"e":53.432},{"w":"needed","s":53.432,"e":53.788},{"w":"a","s":53.788,"e":53.929},{"w":"strip","s":53.929,"e":54.144},{"w":"of","s":54.144,"e":54.304},{"w":"paper","s":54.304,"e":54.642},{"w":"more","s":54.642,"e":54.961},{"w":"than","s":54.961,"e":55.157},{"w":"a","s":55.157,"e":55.299},{"w":"kilometer","s":55.299,"e":55.956},{"w":"long.","s":55.956,"e":56.263}]},{"id":"l12","start":56.423,"end":62.366,"words":[{"w":"That's","s":56.423,"e":56.71},{"w":"the","s":56.71,"e":56.948},{"w":"trick.","s":56.948,"e":57.383},{"w":"Your","s":57.383,"e":57.646},{"w":"brain","s":57.646,"e":57.933},{"w":"thinks","s":57.933,"e":58.245},{"w":"in","s":58.245,"e":58.458},{"w":"plus.","s":58.458,"e":58.869},{"w":"Doubling","s":58.869,"e":59.394},{"w":"thinks","s":59.394,"e":59.706},{"w":"in","s":59.706,"e":59.919},{"w":"times","s":59.919,"e":60.371},{"w":"two.","s":60.371,"e":60.757},{"w":"And","s":60.757,"e":60.995},{"w":"it","s":60.995,"e":61.208},{"w":"gets","s":61.208,"e":61.471},{"w":"huge,","s":61.471,"e":61.955},{"w":"fast.","s":61.955,"e":62.366}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const NS = "http://www.w3.org/2000/svg";
+      const mk = (tag, attrs, parent) => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        parent.appendChild(e);
+        return e;
+      };
+      const tl = gsap.timeline({ paused: true });
+
+      // ---------- static drawing
+      document.querySelectorAll(".v-windows").forEach((g) => {
+        for (let r = 0; r < 14; r++) for (let c = 0; c < 4; c++) mk("rect", { x: -80 + c * 42, y: -420 + r * 29, width: 26, height: 16, fill: (r * 3 + c * 5) % 7 === 0 ? "#ffd86b" : "#59627a" }, g);
+      });
+      // doubling mini stacks: 1, 2, 4, 8 layers
+      const dbl = document.getElementById("v-dbl");
+      [1, 2, 4, 8].forEach((n, i) => {
+        const g = mk("g", { class: "v-mini" }, mk("g", { transform: `translate(${210 + i * 220} 1000)` }, dbl));
+        for (let k = 0; k < n; k++) mk("rect", { x: -70, y: -(k + 1) * 22, width: 140, height: 18, rx: 3, fill: "#f4f1ea", stroke: "#bdb5a3", "stroke-width": 2 }, g);
+        const t = mk("text", { x: 0, y: -(n + 1) * 22 - 14, "text-anchor": "middle", "font-family": "JetBrains Mono", "font-size": 34, fill: "#9a9a9a" }, g);
+        t.textContent = n + (n === 1 ? " layer" : "");
+      });
+      // nested fold curves (side view of a folded stack)
+      const folds = document.getElementById("v-folds");
+      for (let k = 0; k < 6; k++) {
+        const r = 14 + k * 16;
+        mk("path", { class: "v-fold", d: `M520 ${-r} L0 ${-r} A${r} ${r} 0 0 0 0 ${r} L520 ${r}`, fill: "none", stroke: k === 5 ? "#ff5a52" : "#f4f1ea", "stroke-width": 9, "stroke-linecap": "round" }, folds);
+      }
+      // exponential curve path
+      let d = "";
+      for (let i = 0; i <= 80; i++) {
+        const x = i / 80;
+        const y = (Math.pow(2, x * 10) - 1) / 1023;
+        d += (i ? " L" : "M") + (140 + x * 800).toFixed(1) + " " + (1080 - y * 520).toFixed(1);
+      }
+      document.getElementById("v-exp").setAttribute("d", d);
+
+      // ---------- beats
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6", "v-b7", "v-b8", "v-b9"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.45, ease: "back.out(2)" }, t);
+      const draw = (sel, t, dur) => {
+        const el = document.querySelector(sel);
+        const len = el.getTotalLength();
+        tl.fromTo(sel, { attr: { "stroke-dasharray": len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: dur, ease: "power2.inOut" }, t);
+      };
+
+      // B1 hook
+      beat("v-b1", 0, S("l02"));
+      tl.fromTo("#v-sheet", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.05);
+      pop("#v-thin", W("l01", "tenth"));
+      pop("#v-moon1", W("l01", "Moon"), { scale: 0.3, transformOrigin: "50% 50%" });
+      tl.to("#v-arc", { opacity: 1, duration: 0.01 }, W("l01", "Fold"));
+      draw("#v-arc", W("l01", "Fold"), 0.9);
+      pop("#v-42", W("l01", "forty-two"));
+
+      // B2 formula
+      beat("v-b2", S("l02"), S("l03"));
+
+      // B3 doubling mini stacks (until the climb starts on "Seven")
+      const tClimb = W("l03", "Seven");
+      beat("v-b3", S("l03"), tClimb);
+      document.querySelectorAll("#v-dbl .v-mini").forEach((g, i) => pop(g, S("l03") + 0.15 + i * 0.32, { y: 30 }));
+
+      // B4 the climb: each milestone zooms the previous one out
+      beat("v-b4", tClimb, S("l08"));
+      const MS = [
+        [7, tClimb],
+        [10, W("l04", "Ten")],
+        [20, W("l04", "Twenty")],
+        [23, W("l05", "Twenty-three")],
+        [27, W("l06", "Twenty-seven")],
+        [30, W("l06", "Thirty")],
+        [42, W("l07", "forty-two")],
+      ];
+      MS.forEach(([n, t], i) => {
+        tl.fromTo("#v-m" + n, { opacity: 0, scale: 2.4, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.7, ease: "power3.out" }, t - 0.1);
+        tl.fromTo("#v-h" + n, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+        tl.fromTo("#v-c" + n, { opacity: 0 }, { opacity: 1, duration: 0.3 }, t + 0.25);
+        if (i < MS.length - 1) {
+          const tn = MS[i + 1][1];
+          tl.to("#v-m" + n, { opacity: 0, scale: 0.3, svgOrigin: "0 0", duration: 0.6, ease: "power3.in" }, tn - 0.2);
+          tl.to(["#v-h" + n, "#v-c" + n], { opacity: 0, duration: 0.2 }, tn - 0.15);
+        }
+      });
+      tl.fromTo("#v-stack42", { scaleY: 0, svgOrigin: "0 -90" }, { scaleY: 1, svgOrigin: "0 -90", duration: 1.2, ease: "power2.inOut" }, W("l07", "forty-two"));
+
+      // B5 why not
+      beat("v-b5", S("l08"), S("l09"));
+      tl.fromTo("#v-why", { scale: 0.7 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, S("l08"));
+
+      // B6 folds eat paper
+      beat("v-b6", S("l09"), S("l10"));
+      document.querySelectorAll("#v-folds .v-fold").forEach((p, i) => {
+        const len = p.getTotalLength();
+        tl.fromTo(p, { attr: { "stroke-dasharray": len, "stroke-dashoffset": len } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.5, ease: "power2.out" }, S("l09") + 0.2 + i * 0.25);
+      });
+      pop("#v-eat", W("l09", "curve"));
+      pop("#v-thick", W("l09", "thick"));
+
+      // B7 the record
+      beat("v-b7", S("l10"), S("l11"));
+      pop("#v-r7", W("l10", "seven"));
+      pop("#v-r12", W("l10", "twelve"));
+      pop("#v-who", W("l10", "Britney"), { y: 20 });
+
+      // B8 the long strip
+      beat("v-b8", S("l11"), S("l12"));
+      tl.fromTo("#v-strip", { scaleX: 0, svgOrigin: "120 873" }, { scaleX: 1, svgOrigin: "120 873", duration: 1.4, ease: "power2.inOut" }, S("l11") + 0.2);
+
+      // B9 plus vs times two (holds to the end)
+      beat("v-b9", S("l12"), null);
+      draw("#v-lin", W("l12", "plus"), 0.8);
+      pop("#v-lplus", W("l12", "plus") + 0.4);
+      draw("#v-exp", W("l12", "Doubling"), 1.4);
+      pop("#v-lx2", W("l12", "two") + 0.2);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>

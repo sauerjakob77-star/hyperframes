@@ -1,0 +1,33 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "gap": 0.16,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "You're falling at 200 km/h. How can a piece of cloth save you?",
+      "say": "You're falling at two hundred kilometers an hour. How can a piece of cloth save you?"
+    },
+    { "id": "l02", "text": "Hold a small sheet. It barely slows you down." },
+    { "id": "l03", "text": "So open a huge one at full speed. The jolt rips it apart." },
+    {
+      "id": "l04",
+      "text": "So pack it tight. A tiny pilot chute pulls it out, and a slider lets it open slowly. Now you fall ten times slower."
+    },
+    { "id": "l05", "text": "You just invented the parachute." }
+  ],
+  "keys": [
+    "200",
+    "km/h.",
+    "cloth",
+    "barely",
+    "huge",
+    "rips",
+    "pilot",
+    "slider",
+    "slowly.",
+    "ten",
+    "parachute."
+  ],
+  "poses": [["l05", "You", "point"]]
+}

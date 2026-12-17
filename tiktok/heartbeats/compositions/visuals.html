@@ -1,0 +1,240 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #000;
+      font-family: "Inter", sans-serif;
+      color: #fff;
+      overflow: hidden;
+    }
+    .beat {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+    .big {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+    }
+    .center {
+      position: absolute;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    .src {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      top: 1130px;
+      font-size: 26px;
+      color: #7a7a7a;
+      text-align: center;
+    }
+    .card {
+      position: absolute;
+      left: 120px;
+      right: 120px;
+      height: 130px;
+      border: 4px solid #2c2c2c;
+      border-radius: 24px;
+      background: #0e0e0e;
+      opacity: 0;
+    }
+    .card .k {
+      position: absolute;
+      left: 34px;
+      top: 40px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 38px;
+      color: #8a8a8a;
+    }
+    .card .v {
+      position: absolute;
+      right: 34px;
+      top: 26px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 62px;
+    }
+    .cyan {
+      color: #35d0ff;
+    }
+    .yellow {
+      color: #ffd23f;
+    }
+    .red {
+      color: #ff5a52;
+    }
+    .green {
+      color: #39d98a;
+    }
+    .grey {
+      color: #8a8a8a;
+    }
+  </style>
+
+  <div id="root" data-composition-id="visuals" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <radialGradient id="v-hg" cx="40%" cy="35%" r="75%">
+          <stop offset="0" stop-color="#ff8a80" />
+          <stop offset="1" stop-color="#d7263d" />
+        </radialGradient>
+        <path id="v-heart" d="M0 70 C-140 -20 -100 -130 0 -60 C100 -130 140 -20 0 70 Z" fill="url(#v-hg)" />
+      </defs>
+    </svg>
+
+    <!-- B1 hook (visible on frame 0) -->
+    <div id="v-b1" class="beat">
+      <div class="center big" style="top: 500px; font-size: 64px; line-height: 1.05">YOUR HEART<br /><span class="red">HAS A NUMBER</span></div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 820)"><g class="v-pulse"><use href="#v-heart" transform="scale(1.35)" /></g></g>
+      </svg>
+      <div class="center big yellow" style="top: 960px; font-size: 76px">≈ 3,000,000,000</div>
+      <div class="center mono grey" style="top: 1055px; font-size: 32px">beats in a lifetime</div>
+      <div id="v-vid" class="center mono" style="top: 1110px; font-size: 34px; opacity: 0"><span class="grey">this video:</span> <span class="red">≈ 50 beats</span></div>
+    </div>
+
+    <!-- B2 open loop: how many have you used? -->
+    <div id="v-b2" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 680)"><g class="v-pulse"><use href="#v-heart" transform="scale(0.8)" /></g></g>
+      </svg>
+      <div class="center mono grey" style="top: 820px; font-size: 38px">already used:</div>
+      <div id="v-q" class="center big yellow" style="top: 880px; font-size: 110px">???,???,???</div>
+    </div>
+
+    <!-- B3 rates -->
+    <div id="v-b3" class="beat">
+      <div id="v-c1" class="card" style="top: 560px"><span class="k">1 minute</span><span class="v cyan">≈ 70</span></div>
+      <div id="v-c2" class="card" style="top: 720px"><span class="k">1 day</span><span class="v cyan">≈ 100,000</span></div>
+      <div id="v-c3" class="card" style="top: 880px"><span class="k">1 year</span><span class="v yellow">≈ 37 million</span></div>
+      <div id="v-c4" class="center mono" style="top: 1060px; font-size: 36px; opacity: 0"><span class="green">&gt; 1 beat</span> <span class="grey">for every second you've lived</span></div>
+    </div>
+
+    <!-- B4 the climb by age -->
+    <div id="v-b4" class="beat">
+      <div class="center mono grey" style="top: 540px; font-size: 36px">beats so far, at age</div>
+      <div id="v-age" class="center big cyan" style="top: 590px; font-size: 120px">0</div>
+      <div id="v-cnt" class="center big yellow" style="top: 760px; font-size: 92px">0</div>
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <line x1="140" y1="960" x2="940" y2="960" stroke="#333" stroke-width="10" stroke-linecap="round" />
+        <line id="v-bar" x1="140" y1="960" x2="140" y2="960" stroke="#ff5a52" stroke-width="10" stroke-linecap="round" />
+        <g id="v-ticks"></g>
+      </svg>
+      <div class="src">Estimate: ~70 beats/min average (normal resting rate: 60–100)</div>
+    </div>
+
+    <!-- B5 average, not a limit -->
+    <div id="v-b5" class="beat">
+      <div class="center big" style="top: 640px; font-size: 76px">average <span class="red">≠</span> limit</div>
+      <div class="center mono grey" style="top: 800px; font-size: 38px">every heart is different</div>
+    </div>
+
+    <!-- B6 right now -->
+    <div id="v-b6" class="beat">
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; inset: 0">
+        <g transform="translate(540 790)"><g class="v-pulse"><use href="#v-heart" transform="scale(1.6)" /></g></g>
+      </svg>
+      <div class="center big red" style="top: 1010px; font-size: 64px">+1 · +1 · +1</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TIMING = /*TIMING*/{"duration":41.399,"lines":[{"id":"l01","start":0.25,"end":6.747,"words":[{"w":"Your","s":0.25,"e":0.484},{"w":"heart","s":0.484,"e":0.739},{"w":"will","s":0.739,"e":0.973},{"w":"beat","s":0.973,"e":1.206},{"w":"about","s":1.206,"e":1.608},{"w":"three","s":1.608,"e":1.863},{"w":"billion","s":1.863,"e":2.309},{"w":"times","s":2.309,"e":2.71},{"w":"in","s":2.71,"e":2.9},{"w":"your","s":2.9,"e":3.134},{"w":"life.","s":3.134,"e":3.645},{"w":"And","s":3.645,"e":3.856},{"w":"during","s":3.856,"e":4.28},{"w":"this","s":4.28,"e":4.513},{"w":"video,","s":4.513,"e":4.966},{"w":"it'll","s":4.966,"e":5.199},{"w":"beat","s":5.199,"e":5.433},{"w":"about","s":5.433,"e":5.835},{"w":"fifty","s":5.835,"e":6.236},{"w":"more.","s":6.236,"e":6.747}]},{"id":"l02","start":6.907,"end":10.051,"words":[{"w":"And","s":6.907,"e":7.081},{"w":"the","s":7.081,"e":7.256},{"w":"number","s":7.256,"e":7.604},{"w":"you've","s":7.604,"e":7.935},{"w":"already","s":7.935,"e":8.422},{"w":"used?","s":8.422,"e":8.843},{"w":"It's","s":8.843,"e":9.017},{"w":"bigger","s":9.017,"e":9.366},{"w":"than","s":9.366,"e":9.558},{"w":"you","s":9.558,"e":9.732},{"w":"think.","s":9.732,"e":10.051}]},{"id":"l03","start":10.211,"end":12.197,"words":[{"w":"Every","s":10.211,"e":10.647},{"w":"minute:","s":10.647,"e":11.099},{"w":"about","s":11.099,"e":11.419},{"w":"seventy","s":11.419,"e":11.889},{"w":"beats.","s":11.889,"e":12.197}]},{"id":"l04","start":12.357,"end":15.898,"words":[{"w":"Every","s":12.357,"e":12.865},{"w":"day:","s":12.865,"e":13.061},{"w":"around","s":13.061,"e":13.454},{"w":"a","s":13.454,"e":13.61},{"w":"hundred","s":13.61,"e":14.023},{"w":"thousand.","s":14.023,"e":14.578},{"w":"Without","s":14.578,"e":14.991},{"w":"a","s":14.991,"e":15.147},{"w":"single","s":15.147,"e":15.54},{"w":"break.","s":15.54,"e":15.898}]},{"id":"l05","start":16.058,"end":18.383,"words":[{"w":"Every","s":16.058,"e":16.551},{"w":"year:","s":16.551,"e":16.761},{"w":"about","s":16.761,"e":17.122},{"w":"thirty-seven","s":17.122,"e":17.864},{"w":"million.","s":17.864,"e":18.383}]},{"id":"l05b","start":18.543,"end":21.529,"words":[{"w":"That's","s":18.543,"e":18.735},{"w":"more","s":18.735,"e":19.022},{"w":"than","s":19.022,"e":19.198},{"w":"one","s":19.198,"e":19.468},{"w":"beat","s":19.468,"e":19.645},{"w":"for","s":19.645,"e":19.804},{"w":"every","s":19.804,"e":20.218},{"w":"second","s":20.218,"e":20.537},{"w":"you've","s":20.537,"e":20.84},{"w":"been","s":20.84,"e":21.017},{"w":"alive.","s":21.017,"e":21.529}]},{"id":"l06","start":21.689,"end":24.725,"words":[{"w":"By","s":21.689,"e":21.863},{"w":"age","s":21.863,"e":22.191},{"w":"ten,","s":22.191,"e":22.431},{"w":"you've","s":22.431,"e":22.799},{"w":"passed","s":22.799,"e":23.187},{"w":"three","s":23.187,"e":23.421},{"w":"hundred","s":23.421,"e":23.829},{"w":"sixty","s":23.829,"e":24.197},{"w":"million.","s":24.197,"e":24.725}]},{"id":"l07","start":24.885,"end":27.168,"words":[{"w":"By","s":24.885,"e":25.064},{"w":"twenty:","s":25.064,"e":25.464},{"w":"over","s":25.464,"e":25.823},{"w":"seven","s":25.823,"e":26.202},{"w":"hundred","s":26.202,"e":26.623},{"w":"million.","s":26.623,"e":27.168}]},{"id":"l08","start":27.328,"end":29.796,"words":[{"w":"By","s":27.328,"e":27.511},{"w":"forty:","s":27.511,"e":27.897},{"w":"almost","s":27.897,"e":28.305},{"w":"one","s":28.305,"e":28.65},{"w":"and","s":28.65,"e":28.854},{"w":"a","s":28.854,"e":29.015},{"w":"half","s":29.015,"e":29.24},{"w":"billion.","s":29.24,"e":29.796}]},{"id":"l09","start":29.956,"end":32.631,"words":[{"w":"And","s":29.956,"e":30.201},{"w":"by","s":30.201,"e":30.42},{"w":"eighty:","s":30.42,"e":30.91},{"w":"about","s":30.91,"e":31.374},{"w":"three","s":31.374,"e":31.669},{"w":"billion","s":31.669,"e":32.184},{"w":"beats.","s":32.184,"e":32.631}]},{"id":"l10","start":32.791,"end":36.001,"words":[{"w":"That's","s":32.791,"e":33.001},{"w":"an","s":33.001,"e":33.157},{"w":"average,","s":33.157,"e":33.805},{"w":"not","s":33.805,"e":33.979},{"w":"a","s":33.979,"e":34.117},{"w":"limit.","s":34.117,"e":34.555},{"w":"Every","s":34.555,"e":35.005},{"w":"heart","s":35.005,"e":35.215},{"w":"is","s":35.215,"e":35.371},{"w":"different.","s":35.371,"e":36.001}]},{"id":"l11","start":36.161,"end":40.639,"words":[{"w":"But","s":36.161,"e":36.369},{"w":"right","s":36.369,"e":36.62},{"w":"now,","s":36.62,"e":36.878},{"w":"while","s":36.878,"e":37.272},{"w":"you","s":37.272,"e":37.48},{"w":"watch","s":37.48,"e":37.73},{"w":"this,","s":37.73,"e":38.01},{"w":"it's","s":38.01,"e":38.218},{"w":"doing","s":38.218,"e":38.468},{"w":"it","s":38.468,"e":38.655},{"w":"again.","s":38.655,"e":39.178},{"w":"And","s":39.178,"e":39.386},{"w":"again.","s":39.386,"e":39.909},{"w":"And","s":39.909,"e":40.116},{"w":"again.","s":40.116,"e":40.639}]}]}/*END*/;
+      const L = Object.fromEntries(TIMING.lines.map((l) => [l.id, l]));
+      function W(id, prefix, n) {
+        const ws = L[id].words.filter((x) => x.w.toLowerCase().startsWith(prefix.toLowerCase()));
+        const w = ws[n || 0];
+        return w ? w.s : L[id].start;
+      }
+      const S = (id) => L[id].start;
+      const END = TIMING.duration + 1.5;
+      const NS = "http://www.w3.org/2000/svg";
+      const fmt = (n) => Math.round(n).toLocaleString("en-US");
+      const tl = gsap.timeline({ paused: true });
+
+      // age ruler ticks (0..80)
+      const ticks = document.getElementById("v-ticks");
+      [0, 10, 20, 40, 80].forEach((a) => {
+        const x = 140 + (a / 80) * 800;
+        const l = document.createElementNS(NS, "line");
+        l.setAttribute("x1", x); l.setAttribute("x2", x); l.setAttribute("y1", 940); l.setAttribute("y2", 980);
+        l.setAttribute("stroke", "#666"); l.setAttribute("stroke-width", 4);
+        ticks.appendChild(l);
+        const t = document.createElementNS(NS, "text");
+        t.setAttribute("x", x); t.setAttribute("y", 1030); t.setAttribute("text-anchor", "middle");
+        t.setAttribute("font-family", "JetBrains Mono"); t.setAttribute("font-size", 32); t.setAttribute("fill", "#8a8a8a");
+        t.textContent = a;
+        ticks.appendChild(t);
+      });
+
+      // heartbeat pulse at 70 bpm, deterministic (one squeeze per beat)
+      const period = 60 / 70;
+      for (let t = 0; t < END; t += period) {
+        tl.fromTo(".v-pulse", { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.12, duration: 0.09, ease: "power2.out", immediateRender: false }, t);
+        tl.to(".v-pulse", { scale: 1, duration: 0.25, ease: "power2.in" }, t + 0.09);
+      }
+
+      // beats: B1 visible on frame 0 (no fade-in)
+      const ids = ["v-b1", "v-b2", "v-b3", "v-b4", "v-b5", "v-b6"];
+      ids.forEach((b) => tl.set("#" + b, { opacity: 0 }, 0));
+      tl.set("#v-b1", { opacity: 1 }, 0);
+      tl.to("#v-b1", { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, S("l02") - 0.22);
+      function beat(id, t0, t1) {
+        tl.fromTo("#" + id, { opacity: 0, y: 40, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "power3.out" }, Math.max(0, t0));
+        if (t1 !== null) tl.to("#" + id, { opacity: 0, y: -30, duration: 0.22, ease: "power2.in" }, t1 - 0.22);
+      }
+      const pop = (sel, t, from) => tl.fromTo(sel, Object.assign({ opacity: 0, scale: 0.6 }, from || {}), { opacity: 1, scale: 1, y: 0, x: 0, duration: 0.4, ease: "back.out(2)" }, t);
+
+      // B1: per-video counter
+      pop("#v-vid", W("l01", "during"), { y: 10, scale: 1 });
+
+      // B2: open loop
+      beat("v-b2", S("l02"), S("l03"));
+      tl.fromTo("#v-q", { opacity: 1 }, { opacity: 0.35, duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, S("l02") + 0.3);
+
+      // B3: rates
+      beat("v-b3", S("l03"), S("l06"));
+      pop("#v-c1", W("l03", "minute"), { y: 30, scale: 1 });
+      pop("#v-c2", W("l04", "day"), { y: 30, scale: 1 });
+      pop("#v-c3", W("l05", "year"), { y: 30, scale: 1 });
+      pop("#v-c4", S("l05b"), { y: 10, scale: 1 });
+
+      // B4: the climb (payoff of the open loop)
+      beat("v-b4", S("l06"), S("l10"));
+      const yr = 70 * 60 * 24 * 365.25;
+      const ms = [
+        [10, W("l06", "ten")],
+        [20, W("l07", "twenty")],
+        [40, W("l08", "forty")],
+        [80, W("l09", "eighty")],
+      ];
+      const st = { a: 0 };
+      let prevA = 0;
+      ms.forEach(([a, t]) => {
+        tl.fromTo(st, { a: prevA }, {
+          a: a, duration: 0.9, ease: "power2.inOut",
+          onUpdate: () => {
+            document.getElementById("v-age").textContent = Math.round(st.a);
+            document.getElementById("v-cnt").textContent = "≈ " + fmt(Math.round((st.a * yr) / 1e6) * 1e6);
+            document.getElementById("v-bar").setAttribute("x2", 140 + (st.a / 80) * 800);
+          },
+        }, t - 0.2);
+        prevA = a;
+      });
+
+      // B5 & B6
+      beat("v-b5", S("l10"), S("l11"));
+      beat("v-b6", S("l11"), null);
+
+      window.__timelines["visuals"] = tl;
+    })();
+  </script>
+</template>
