@@ -66,9 +66,68 @@ def moneybag():
     return im
 
 
+def bez(p0, p1, p2, n=30):
+    return [((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0], (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]) for t in (i / n for i in range(n + 1))]
+
+
+def rat(tail=True):
+    """Side view, facing right. Without a tail: a short cut stub."""
+    W, H = 1000 * SS, 460 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    PINK, GREY, GREY_L = (232, 150, 160, 255), (132, 126, 142, 255), (176, 170, 184, 255)
+    if tail:
+        pts = [(x * SS, y * SS) for x, y in bez((360, 300), (120, 400), (40, 200))]
+        d.line(pts, fill=INK, width=40 * SS, joint="curve"); d.line(pts, fill=PINK, width=22 * SS, joint="curve")
+    else:
+        d.line(S(372, 300, 318, 316), fill=INK, width=40 * SS); d.line(S(372, 300, 322, 315), fill=PINK, width=22 * SS)
+        d.ellipse(S(300, 300, 334, 332), fill=(200, 70, 80, 255), outline=INK, width=6 * SS)
+    for x in (430, 520, 650, 730):                                # little legs
+        d.line(S(x, 340, x + 12, 412), fill=INK, width=18 * SS); d.line(S(x + 12, 412, x + 40, 412), fill=INK, width=16 * SS)
+    d.ellipse(S(340, 150, 760, 390), fill=GREY, outline=INK, width=14 * SS)        # body
+    d.polygon(S(700, 170, 940, 270, 905, 300, 700, 350), fill=GREY)                 # snout
+    d.line(S(700, 170, 940, 270, 905, 300, 700, 350), fill=INK, width=14 * SS)
+    d.ellipse(S(410, 260, 700, 380), fill=GREY_L)                                   # belly
+    d.ellipse(S(670, 110, 770, 210), fill=PINK, outline=INK, width=12 * SS)         # ear
+    d.ellipse(S(915, 255, 955, 295), fill=PINK, outline=INK, width=8 * SS)          # nose
+    d.ellipse(S(790, 225, 822, 257), fill=INK)                                      # eye
+    d.ellipse(S(800, 230, 810, 240), fill=(255, 255, 255, 255))
+    for dy in (-18, 0, 18): d.line(S(905, 285, 985, 285 + dy * 2), fill=INK, width=4 * SS)
+    return im
+
+
+def tailpile():
+    W, H = 900 * SS, 620 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
+    rng = np.random.default_rng(1902)
+    d.polygon([(90 * SS, 330 * SS), (810 * SS, 330 * SS), (740 * SS, 600 * SS), (160 * SS, 600 * SS)], fill=(186, 140, 82, 255))   # basket
+    for i in range(14):
+        a = 330 + i * 19; d.line([(90 * SS + (a - 330) * 0.26 * SS, a * SS), (810 * SS - (a - 330) * 0.26 * SS, a * SS)], fill=(150, 106, 58, 255), width=5 * SS)
+    for k in range(38):                                     # heaped tails above the rim
+        cx, cy = rng.uniform(170, 730), rng.uniform(140, 330) + abs(rng.uniform(-1, 1)) * 0.0
+        cy = 330 - (230 - abs(cx - 450) * 0.6) * rng.uniform(0.15, 1.0)
+        a, L = rng.uniform(0, 2 * np.pi), rng.uniform(110, 190); bend = rng.uniform(-80, 80)
+        p0 = (cx - np.cos(a) * L / 2, cy - np.sin(a) * L / 2 * 0.5); p2 = (cx + np.cos(a) * L / 2, cy + np.sin(a) * L / 2 * 0.5)
+        pts = [(x * SS, y * SS) for x, y in bez(p0, (cx - np.sin(a) * bend, cy + np.cos(a) * bend * 0.5), p2)]
+        d.line(pts, fill=INK, width=26 * SS, joint="curve"); d.line(pts, fill=(232, 150, 160, 255), width=13 * SS, joint="curve")
+    d.line([(90 * SS, 330 * SS), (810 * SS, 330 * SS), (740 * SS, 600 * SS), (160 * SS, 600 * SS), (90 * SS, 330 * SS)], fill=INK, width=14 * SS)
+    return im
+
+
+def coin():
+    W = H = 520 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
+    d.ellipse([20 * SS, 20 * SS, W - 20 * SS, H - 20 * SS], fill=(236, 186, 70, 255), outline=INK, width=16 * SS)
+    d.ellipse([80 * SS, 80 * SS, W - 80 * SS, H - 80 * SS], outline=(196, 140, 40, 255), width=10 * SS)
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 190 * SS)
+    d.text((W / 2, H / 2 + 6 * SS), "1¢", font=f, fill=(120, 74, 20, 255), anchor="mm")
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
     save(os.path.join(root, "hoop"), hoop(), "hoop")
     save(os.path.join(root, "moneybag"), moneybag(), "moneybag")
+    save(os.path.join(root, "rat"), rat(True), "rat")
+    save(os.path.join(root, "ratnt"), rat(False), "ratnt")
+    save(os.path.join(root, "tailpile"), tailpile(), "tailpile")
+    save(os.path.join(root, "coin"), coin(), "coin")
     print("ok")

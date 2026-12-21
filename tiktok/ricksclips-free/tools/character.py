@@ -89,6 +89,14 @@ def hat(p, c):
     elif kind == "tall":         # doctor's dark round cap with a brim
         p.poly([(x - 120, y - r + 70), (x - 100, y - r - 70), (x + 110, y - r - 70), (x + 130, y - r + 70)], fill=col)
         p.ellipse((x + 5, y - r + 72), 190, 34, fill=shade(col, 1.2))
+    elif kind == "helmet":       # colonial pith helmet: dome + brim + band
+        p.ellipse((x, y - r + 70), r + 40, 40, fill=shade(col, 0.9))
+        p.d.chord([(x - r + 10) * SS, (y - r - 52) * SS, (x + r - 10) * SS, (y - r + 150) * SS], 180, 360, fill=col, outline=INK, width=OL * SS)
+        p.line([(x - r + 16, y - r + 40), (x + r - 16, y - r + 40)], shade(col, 0.7), 18)
+    elif kind == "conical":      # woven conical straw hat
+        p.poly([(x - r - 70, y - r + 92), (x, y - r - 54), (x + r + 70, y - r + 92)], fill=col)
+        for k in range(1, 4):
+            t = k / 4; p.line([(x - (r + 70) * t, y - r - 54 + 146 * t), (x + (r + 70) * t, y - r - 54 + 146 * t)], shade(col, 0.75), 6)
     elif kind == "hair":
         hc = hexc(c.get("hatColor", "#5a3a2a"))
         p.d.chord([(x - r - 4) * SS, (y - r - 8) * SS, (x + r + 4) * SS, (y + r * 0.2) * SS], 185, 355, fill=hc, outline=INK, width=OL * SS)
@@ -225,6 +233,10 @@ CHARS = [
     {"id": "townB", "cloth": "#5d6f9c", "detail": "apron", "hat": "coif", "hatColor": "#efe6d4", "cheeks": True},
     {"id": "townC", "cloth": "#7a4d7e", "detail": "tunic", "hat": "beret", "hatColor": "#6b3d2a"},
     {"id": "brewer", "cloth": "#2f5a46", "detail": "gown", "hat": "tall", "hatColor": "#1f1a26", "moustache": True},
+    {"id": "official", "cloth": "#ece5d3", "detail": "gown", "hat": "helmet", "hatColor": "#efe3c2", "moustache": True},
+    {"id": "hunterA", "cloth": "#4a6d8c", "detail": "tunic", "hat": "conical", "hatColor": "#e3c27e"},
+    {"id": "hunterB", "cloth": "#8a5a3a", "detail": "tunic", "hat": "conical", "hatColor": "#d9b46c"},
+    {"id": "townD", "cloth": "#b5543e", "detail": "apron", "hat": "hair", "hatColor": "#231c22", "cheeks": True},
     {"id": "clerk", "cloth": "#6d7a86", "detail": "tunic", "hat": "hair", "hatColor": "#2e2420"},
 ]
 

@@ -84,10 +84,62 @@ def vat():
     add(box([0.3, 7.6, 0.3]), WOOD_D, (2.6, 3.8, 0.6)); add(box([0.3, 0.3, 2.0]), WOOD_D, (2.6, 7.4, 0.0))   # ladder post
 
 
+def rot(m, axis, deg):
+    m.apply_transform(trimesh.transformations.rotation_matrix(np.radians(deg), axis)); return m
+
+
+def sewer():
+    # a stone canal wall with an arched sewer mouth and a dark water channel in front
+    BRICK, DARK, WATER = (176, 98, 74), (30, 22, 34), (52, 70, 66)
+    add(box([11, 3.8, 1.0]), BRICK, (0, 1.9, 0))
+    add(box([11.4, 0.3, 1.3]), STONE_D, (0, 3.95, 0))
+    add(cylinder(1.55, 0.12, 28), STONE, (0, 1.6, 0.53), ((1, 0, 0), 0))
+    add(cylinder(1.2, 0.14, 28), DARK, (0, 1.6, 0.58), ((1, 0, 0), 0))
+    add(box([2.4, 1.6, 0.14]), DARK, (0, 0.8, 0.58))
+    for x in (-1.37, 1.37): add(box([0.32, 1.6, 0.12]), STONE, (x, 0.8, 0.53))
+    add(box([2.6, 0.06, 7]), WATER, (0, 0.03, 4.0))
+    for x in (-1.45, 1.45): add(box([0.3, 0.18, 7]), STONE_D, (x, 0.09, 4.0))
+
+
+def desk():
+    # the bounty office table: top, legs, a ledger and a coin tray
+    add(box([2.6, 0.12, 1.2]), WOOD, (0, 1.0, 0))
+    for x in (-1.15, 1.15):
+        for z in (-0.5, 0.5): add(box([0.12, 1.0, 0.12]), WOOD_D, (x, 0.5, z))
+    add(box([0.9, 0.08, 0.6]), (240, 232, 214), (-0.6, 1.1, 0.0)); add(box([0.02, 0.09, 0.6]), (120, 90, 80), (-0.6, 1.11, 0.0))
+    add(box([0.7, 0.1, 0.45]), (110, 70, 50), (0.65, 1.11, 0.1))
+    for i in range(5): add(cylinder(0.07, 0.03, 12), GOLD, (0.5 + 0.07 * i, 1.18, 0.1 + 0.04 * (i % 2)), UP)
+
+
+def pen():
+    # a ramshackle wooden rat pen: posts, rails and a little shed roof
+    for x in np.linspace(-2.2, 2.2, 6):
+        for z in (-1.6, 1.6): add(box([0.14, 1.1, 0.14]), WOOD_D, (x, 0.55, z))
+    for z in np.linspace(-1.6, 1.6, 4):
+        for x in (-2.2, 2.2): add(box([0.14, 1.1, 0.14]), WOOD_D, (x, 0.55, z))
+    for y in (0.35, 0.85):
+        for z in (-1.6, 1.6): add(box([4.5, 0.12, 0.06]), WOOD, (0, y, z))
+        for x in (-2.2, 2.2): add(box([0.06, 0.12, 3.3]), WOOD, (x, y, 0))
+    add(box([4.6, 0.05, 3.4]), (120, 92, 60), (0, 0.03, 0))
+
+
+def palm():
+    for i in range(7): add(cylinder(0.2 - 0.012 * i, 0.78, 10), (122, 92, 64) if i % 2 else (104, 78, 56), (0.05 * i * i * 0.2, 0.39 + 0.78 * i, 0), UP)
+    top = (0.05 * 36 * 0.2, 5.5, 0)
+    for k in range(8):
+        f = box([2.6, 0.06, 0.55]); f.apply_translation((1.3, 0, 0))
+        rot(f, (0, 0, 1), -28 - 6 * (k % 2)); rot(f, (0, 1, 0), k * 45 + 10)
+        add(f, (70, 132, 74) if k % 2 else (92, 154, 82), top)
+
+
 if __name__ == "__main__":
     out = os.path.join(sys.argv[1], "models"); os.makedirs(out, exist_ok=True)
     stage(); flush(os.path.join(out, "stage.glb"))
     chapel(); flush(os.path.join(out, "chapel.glb"))
     spire(); flush(os.path.join(out, "cathedral.glb"))
     vat(); flush(os.path.join(out, "vat.glb"))
+    sewer(); flush(os.path.join(out, "sewer.glb"))
+    desk(); flush(os.path.join(out, "desk.glb"))
+    pen(); flush(os.path.join(out, "pen.glb"))
+    palm(); flush(os.path.join(out, "palm.glb"))
     print(sorted(os.listdir(out)))

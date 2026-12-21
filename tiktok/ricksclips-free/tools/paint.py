@@ -141,6 +141,51 @@ def bricks(n=1024, rows=16, cols=6):
     return np.asarray(im, float) * (0.9 + 0.14 * pnoise(n, 30, 9))[..., None]
 
 
+def hanoi(W=2520, H=1080):
+    """Warm tropical sky, green tree canopy, low tiled roofs and twin cathedral towers (Hanoi, 1902)."""
+    r = np.random.default_rng(1902)
+    yy = np.linspace(0, 1, H)[:, None, None]
+    sky = np.array([96, 150, 214]) * (1 - yy) + np.array([250, 214, 160]) * yy
+    im = Image.fromarray(np.repeat(sky, W, 1).astype(np.uint8)).convert("RGBA"); d = ImageDraw.Draw(im, "RGBA")
+    for _ in range(9):
+        cx, cy = r.uniform(0, W), r.uniform(80, 400); s = r.uniform(80, 170)
+        for _ in range(6):
+            ox, oy = r.uniform(-1.6, 1.6) * s, r.uniform(-0.3, 0.3) * s; rr = s * r.uniform(0.45, 0.8)
+            d.ellipse([cx + ox - rr * 1.4, cy + oy - rr, cx + ox + rr * 1.4, cy + oy + rr * 0.7], fill=(255, 246, 236, 150))
+    hz = int(H * 0.8); t = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(t)
+    for cx in (W * 0.22, W * 0.22 + W / 2):                 # twin towers of the cathedral (wraps twice)
+        for dx in (-70, 70):
+            td.rectangle([cx + dx - 42, hz - 330, cx + dx + 42, H], fill=(150, 132, 140, 255))
+            td.polygon([(cx + dx - 48, hz - 330), (cx + dx, hz - 372), (cx + dx + 48, hz - 330)], fill=(140, 120, 132, 255))
+        td.rectangle([cx - 70, hz - 230, cx + 70, H], fill=(156, 138, 146, 255))
+    x = 0
+    while x < W:                                            # canopy of tropical trees
+        rr = r.uniform(40, 90); td.ellipse([x - rr, hz - 120 - rr * 0.8, x + rr, hz - 120 + rr * 0.8], fill=(98, 138, 104, 255)); x += rr * 1.1
+    for k in range(14):                                     # palm silhouettes
+        cx = (k + 0.3 + r.uniform(-0.2, 0.2)) * W / 14; top = hz - r.uniform(200, 280)
+        td.line([(cx, hz), (cx + 10, top)], fill=(96, 106, 96, 255), width=8)
+        for a in range(7):
+            ang = a / 7 * np.pi * 2; td.line([(cx + 10, top), (cx + 10 + 60 * np.cos(ang), top + 26 + 22 * np.sin(ang))], fill=(84, 118, 88, 255), width=10)
+    x = 0
+    while x < W:                                            # low houses with orange tile roofs
+        w = r.uniform(60, 130); h = r.uniform(40, 90); col = (226, 196, 140, 255) if r.random() < .5 else (214, 180, 132, 255)
+        td.rectangle([x, hz - h, x + w, H], fill=col); td.polygon([(x - 6, hz - h), (x + w / 2, hz - h - w * 0.35), (x + w + 6, hz - h)], fill=(196, 110, 76, 255))
+        x += w - 4
+    im.alpha_composite(t.filter(ImageFilter.GaussianBlur(1.5)))
+    haze = Image.new("RGBA", (W, H)); hd = ImageDraw.Draw(haze)
+    for i in range(60): hd.rectangle([0, hz - 300 + i * 6, W, H], fill=(246, 222, 190, 5))
+    im.alpha_composite(haze); ImageDraw.Draw(im).rectangle([0, hz, W, H], fill=(176, 154, 124, 255))
+    return np.asarray(im.convert("RGB"), float)
+
+
+def ochre(n=1024):
+    """Colonial yellow plaster."""
+    a = plaster(n); return a * np.array([1.0, 0.9, 0.62]) + np.array([12, 8, 0])
+
+
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "hanoi":
+    lib = sys.argv[1]; save(hanoi(), lib + "/bg/hanoi.jpg"); save(ochre(), lib + "/textures/ochre.jpg"); print("ok"); sys.exit()
+
 if __name__ == "__main__":
     lib = sys.argv[1]; os.makedirs(lib + "/textures", exist_ok=True); os.makedirs(lib + "/bg", exist_ok=True)
     save(cobble(), lib + "/textures/cobble.jpg"); save(plaster(), lib + "/textures/plaster.jpg")
