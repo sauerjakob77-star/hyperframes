@@ -64,7 +64,7 @@ def street(x0, palms=True, front=True):
 
 
 T = {k: at(*v) for k, v in {
-    "hook": ("In",), "got": ("And got more rats",), "french": ("French",), "full": ("and they were full",), "afraid": ("Afraid",),
+    "hook": ("This",), "got": ("And got more rats",), "french": ("French",), "full": ("were full",), "afraid": ("Afraid",),
     "paid": ("paid hunters",), "cent": ("One cent",), "proof": ("The proof",), "bring": ("Just bring",), "thousands": ("Thousands",),
     "yousee": ("You see",), "spotted": ("spotted",), "notails": ("with no tails",), "cut": ("Hunters cut",), "let": ("let the rat go",),
     "make": ("so it could",), "some": ("Some even",), "cancelled": ("The city cancelled",), "year": ("One year later",),

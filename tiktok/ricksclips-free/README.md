@@ -52,7 +52,7 @@ The project folder links `puppets/ textures/ models/ bg/` to `library/`.
 ## Per-video checklist (same every time)
 
 1. Topic: a true story with a paradox; fact-check every date, name and number, leave out disputed figures.
-2. Script: paradox in line 1, escalation, "You see...", twist in the last line; ~4 words/s; numbers spelled out in `tts_text.txt`.
+2. Script: write the hook first, per [HOOKS.md](HOOKS.md): 10 candidates, scored, top 3 shown. Line 1 is at most 11 words and 2.5 s, with no year in front. Then escalation, "You see...", and the twist in the last line. About 4 words/s; spell numbers out in `tts_text.txt`. After the voice, run `python3 tools/hookcheck.py $P`.
 3. Voice (Kokoro `am_michael`), word timings, pizzicato bed: quiet from "You see", stops on the punch line.
 4. `build.py` (copy the newest one): one shot per phrase, day -> deep-blue night on "You see", dissolve on every location change.
 5. `--stills` until the check is clean and the sheet looks right, then the full render.

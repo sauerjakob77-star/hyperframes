@@ -1,12 +1,12 @@
 {
   "text": "Who pays|for rat|*tails*?",
   "tag": "TRUE STORY",
-  "card_at": 24.66,
+  "card_at": 23.98,
   "question": "audio/question.wav",
-  "question_at": 24.96,
+  "question_at": 24.28,
   "question_words": [0.0, 0.1, 0.32, 0.72, 0.92],
   "hold": 0.7,
-  "splice_at": 24.5,
+  "splice_at": 23.82,
   "source": "out.mp4",
   "out": "final.mp4"
 }

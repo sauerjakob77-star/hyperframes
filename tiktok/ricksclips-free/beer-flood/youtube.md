@@ -2,11 +2,11 @@
 
 ## Title
 
-In 1814, a Flood Killed 8 People in London… It Was Beer 🍺
+8 People Were Killed in London… by BEER 🍺 (1814)
 
 ## Description
 
-In 1814, a flood in London killed eight people. It wasn't water. It was beer. 🍺
+Eight people were killed in London… by beer. 🍺
 
 October 17, 1814: at the Horse Shoe Brewery, an iron hoop snaps off a giant vat of porter, seven meters tall. An hour later the vat bursts, smashes the vats next to it, and a wave of beer tears through the brewery wall, straight into one of the poorest slums in London.
 Two homes collapse. Eight people die, among them mourners at a wake for a two-year-old boy.

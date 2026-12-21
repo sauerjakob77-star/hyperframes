@@ -6,7 +6,7 @@ A City Paid People to Kill Rats… and Got MORE Rats 🐀
 
 ## Description
 
-In 1902, a city paid people to kill rats… and ended up with more rats. 🐀
+This city paid people to kill rats… and got MORE rats. 🐀
 
 1902, French colonial Hanoi: the brand-new sewers are crawling with rats, and the city is terrified of plague. So it pays a bounty for every rat killed. The proof? Just bring in the tail.
 Thousands of tails pile up. Then people start spotting rats running around… with no tails. 💀

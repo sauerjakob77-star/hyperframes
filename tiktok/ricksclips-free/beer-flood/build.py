@@ -54,7 +54,7 @@ def street(x0, flooded=False, wall=True):
 
 
 T = {k: at(*v) for k, v in {
-    "hook": ("In",), "water": ("It wasn't water",), "oct": ("October",), "giant": ("A giant vat",), "held": ("held together",),
+    "hook": ("Eight",), "water": ("by beer",), "oct": ("October",), "giant": ("A giant vat",), "held": ("held together",),
     "snaps": ("One hoop snaps",), "panics": ("Nobody panics",), "hour": ("An hour later",), "bursts": ("bursts",),
     "smashes": ("It smashes",), "wave": ("and a wave of beer",), "tears": ("tears through",), "yousee": ("You see",),
     "tiny": ("Tiny houses",), "two": ("Two homes collapse",), "inone": ("In one",), "mother": ("His mother",),
@@ -69,10 +69,10 @@ FAR = 400                                                 # where things wait of
 HX = 140
 street(HX)
 for i, (x, h) in enumerate(((-1.6, 4.6), (2.4, 4.2))):
-    ch("hwave%d" % i, "beerwave", [HX + x, 0, -24 - i * 1.5], h=h)
-    act(0.05 + 0.25 * i, "hwave%d" % i, to=[HX + x, 0, 3], over=4.6)
+    ch("hwave%d" % i, "beerwave", [HX + x, 0, -15 - i * 1.5], h=h)
+    act(0.0 + 0.15 * i, "hwave%d" % i, to=[HX + x, 0, 3], over=3.6)
 for i, (x, p) in enumerate(((-1.4, "townA"), (1.3, "townB"), (0.1, "clerk"))):
-    ch("hrun%d" % i, p, [HX + x, 0, -12 - i * 1.6], face="shocked")
+    ch("hrun%d" % i, p, [HX + x, 0, -8 - i * 1.4], face="shocked")
     act(0.0, "hrun%d" % i, to=[HX + x * 1.6, 0, 9 + i], walk=True, over=3.2, shake=3.0, pose={"armL": 130, "armR": -130})
 
 # ---------------------------------------------------------------- A: the brewery yard
