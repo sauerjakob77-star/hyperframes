@@ -1,0 +1,8 @@
+tools/*.onnx
+tools/*.bin
+stage/node_modules/
+*/out_stills/
+*/audio/*.wav
+*.mp4
+!downloads/*.mp4
+*/audio/*.mp3
