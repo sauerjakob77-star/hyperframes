@@ -6,3 +6,4 @@ stage/node_modules/
 *.mp4
 */audio/*.mp3
 downloads/
+*/*_stills/

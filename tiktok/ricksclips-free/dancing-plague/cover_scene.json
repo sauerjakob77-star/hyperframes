@@ -1,0 +1,8990 @@
+{
+  "fps": 30,
+  "audio": { "voice": "audio/voice.mp3", "music": "audio/music.mp3", "musicDb": -17 },
+  "words": "audio/words.json",
+  "captions": false,
+  "moods": {
+    "day": {
+      "sun": { "azimuth": 35, "elevation": 52, "color": "#ffe0b5", "intensity": 2.5 },
+      "sky": { "top": "#5f86d8", "horizon": "#f2b98a" },
+      "fill": { "sky": "#8ea2ff", "ground": "#6a3b6e", "intensity": 1.1 }
+    },
+    "night": {
+      "sun": { "azimuth": -40, "elevation": 42, "color": "#9fb4ff", "intensity": 1.8 },
+      "sky": { "top": "#0f1a58", "horizon": "#4a4fa8" },
+      "fill": { "sky": "#6676e6", "ground": "#40357e", "intensity": 1.6 },
+      "exposure": 1.15
+    }
+  },
+  "lighting": [
+    { "t": 0, "mood": "day" },
+    { "t": "w:78", "mood": "night", "fade": 0.8 }
+  ],
+  "ground": { "texture": "textures/cobble.jpg", "repeat": [160, 160] },
+  "backdrop": { "image": "bg/strasbourg.jpg" },
+  "ink": { "set": 4 },
+  "characters": [
+    {
+      "id": "troffea",
+      "puppet": "puppets/troffea",
+      "pos": [-2.6, 0, -2.4],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "a0",
+      "puppet": "puppets/townA",
+      "pos": [-13.4, 0, 0.8],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "a1",
+      "puppet": "puppets/townB",
+      "pos": [13.3, 0, 0.6],
+      "height": 1.8,
+      "face": "nervous",
+      "flip": true
+    },
+    {
+      "id": "a2",
+      "puppet": "puppets/townC",
+      "pos": [-12.3, 0, -2.2],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "a3",
+      "puppet": "puppets/townA",
+      "pos": [12.4, 0, -2.5],
+      "height": 1.8,
+      "face": "nervous",
+      "flip": true
+    },
+    {
+      "id": "a4",
+      "puppet": "puppets/townB",
+      "pos": [-14.8, 0, -1.0],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "a5",
+      "puppet": "puppets/townC",
+      "pos": [14.8, 0, -1.2],
+      "height": 1.8,
+      "face": "nervous",
+      "flip": true
+    },
+    {
+      "id": "a6",
+      "puppet": "puppets/townA",
+      "pos": [11.1, 0, 2.6],
+      "height": 1.8,
+      "face": "nervous",
+      "flip": true
+    },
+    {
+      "id": "a7",
+      "puppet": "puppets/townB",
+      "pos": [-13.6, 0, 3.1],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "a8",
+      "puppet": "puppets/townC",
+      "pos": [13.8, 0, 3.0],
+      "height": 1.8,
+      "face": "nervous",
+      "flip": true
+    },
+    {
+      "id": "councillor",
+      "puppet": "puppets/councillor",
+      "pos": [-60, 0, 0],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "doctor",
+      "puppet": "puppets/doctor",
+      "pos": [-57.6, 0, -0.6],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "piper",
+      "puppet": "puppets/piper",
+      "pos": [68.8, 1.09, -3.4],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "drummer",
+      "puppet": "puppets/townC",
+      "pos": [71.4, 1.09, -3.6],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "b0",
+      "puppet": "puppets/troffea",
+      "pos": [67.0, 0, 1.2],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b1",
+      "puppet": "puppets/townA",
+      "pos": [69.0, 0, 1.6],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b2",
+      "puppet": "puppets/townB",
+      "pos": [71.1, 0, 1.3],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b3",
+      "puppet": "puppets/townC",
+      "pos": [73.1, 0, 1.7],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b4",
+      "puppet": "puppets/troffea",
+      "pos": [67.9, 0, 3.3],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b5",
+      "puppet": "puppets/townA",
+      "pos": [70.1, 0, 3.6],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b6",
+      "puppet": "puppets/townB",
+      "pos": [72.2, 0, 3.4],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b7",
+      "puppet": "puppets/townC",
+      "pos": [66.1, 0, 3.0],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b8",
+      "puppet": "puppets/troffea",
+      "pos": [74.0, 0, 3.2],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b9",
+      "puppet": "puppets/townA",
+      "pos": [69.1, 0, 5.2],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "b10",
+      "puppet": "puppets/townB",
+      "pos": [71.4, 0, 5.4],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "late0",
+      "puppet": "puppets/townB",
+      "pos": [57.04, 0, 11.8],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "late1",
+      "puppet": "puppets/townA",
+      "pos": [82.48, 0, 12.0],
+      "height": 1.8,
+      "face": "happy",
+      "flip": true
+    },
+    {
+      "id": "late2",
+      "puppet": "puppets/townC",
+      "pos": [59.44, 0, 13.2],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "late3",
+      "puppet": "puppets/troffea",
+      "pos": [81.03999999999999, 0, 13.3],
+      "height": 1.8,
+      "face": "happy",
+      "flip": true
+    },
+    {
+      "id": "late4",
+      "puppet": "puppets/townB",
+      "pos": [70.72, 0, 13.6],
+      "height": 1.8,
+      "face": "happy",
+      "flip": true
+    },
+    {
+      "id": "councillorB",
+      "puppet": "puppets/councillor",
+      "pos": [61.5, 0, 9.5],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "d0",
+      "puppet": "puppets/troffea",
+      "pos": [-133.6, 0, 5.0],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "d1",
+      "puppet": "puppets/townA",
+      "pos": [-126.6, 0, 5.6],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "d2",
+      "puppet": "puppets/townB",
+      "pos": [-131.0, 0, 6.2],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "d3",
+      "puppet": "puppets/townC",
+      "pos": [-128.4, 0, 6.8],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "troffeaD",
+      "puppet": "puppets/troffea",
+      "pos": [-131.2, 0, 4.6],
+      "height": 1.8,
+      "face": "nervous"
+    }
+  ],
+  "props": [
+    {
+      "type": "house",
+      "pos": [-10.5, 0, -10],
+      "size": [6.5, 5.2, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-3.6, 0, -10],
+      "size": [6.4, 6.0, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [3.2, 0, -10],
+      "size": [6.2, 5.0, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [10.0, 0, -10],
+      "size": [6.6, 5.8, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "model",
+      "file": "models/cathedral.glb",
+      "pos": [5, 0, -48],
+      "height": 35,
+      "rotY": -8
+    },
+    { "type": "crate", "pos": [-6.2, 0, -5.8], "size": 0.8, "texture": "textures/planks.jpg" },
+    {
+      "type": "crate",
+      "pos": [-6.0, 0.8, -5.9],
+      "size": 0.55,
+      "rotY": 20,
+      "texture": "textures/planks.jpg"
+    },
+    { "type": "barrel", "pos": [6.4, 0, -6.2] },
+    { "type": "barrel", "pos": [7.3, 0, -5.8], "color": "#7a4a30" },
+    { "type": "post", "pos": [-5.0, 0, 1.5], "h": 2.8, "color": "#4a3a3f" },
+    { "type": "tree", "pos": [7.5, 0, -7.6], "scale": 1.4 },
+    {
+      "type": "house",
+      "pos": [-61, 0, -9],
+      "size": [13, 7.5, 6],
+      "wall": "textures/planks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-50, 0, -9.5],
+      "size": [7, 6, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-72, 0, -9.5],
+      "size": [7, 6.4, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    { "type": "barrel", "pos": [-64.2, 0, -4.2] },
+    { "type": "crate", "pos": [-55.4, 0, -4.6], "size": 0.9, "texture": "textures/planks.jpg" },
+    { "type": "tree", "pos": [-53.5, 0, -5.5], "scale": 1.3 },
+    { "type": "model", "file": "models/stage.glb", "pos": [70, 0, -3.2], "height": 4.2 },
+    {
+      "type": "house",
+      "pos": [61, 0, -12],
+      "size": [7, 5.6, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [70.5, 0, -13],
+      "size": [9, 7.5, 6],
+      "wall": "textures/planks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [80, 0, -12],
+      "size": [7, 6.2, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    { "type": "post", "pos": [64, 0, 2], "h": 2.6 },
+    { "type": "post", "pos": [76.5, 0, 2.5], "h": 2.6 },
+    { "type": "barrel", "pos": [64.8, 0, -1.5] },
+    { "type": "crate", "pos": [75, 0, -1.2], "size": 0.8, "texture": "textures/planks.jpg" },
+    { "type": "model", "file": "models/chapel.glb", "pos": [-130, 0, -6], "height": 7.2 },
+    { "type": "tree", "pos": [-135, 0, -6], "scale": 1.6 },
+    { "type": "tree", "pos": [-124.8, 0, -7], "scale": 1.5 },
+    { "type": "tree", "pos": [-121.5, 0, -4], "scale": 1.2 },
+    { "type": "post", "pos": [-133, 0, 0.5], "h": 2.4 }
+  ],
+  "actions": [
+    { "t": 4.7, "who": "troffea", "to": [0, 0, 0], "walk": true, "over": 1.4 },
+    { "t": 5.94, "who": "troffea", "face": "happy" },
+    {
+      "t": 5.94,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 99.84071385220903,
+        "armR": -17.504835405546935,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 6.199,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.173721639869914,
+        "armR": -77.04263237256518,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 6.716,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 95.66012887195987,
+        "armR": -34.984142028480235,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    { "t": 6.94, "who": "troffea", "face": "nervous" },
+    {
+      "t": 6.974,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.92987735578378,
+        "armR": -116.53031324701348,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    { "t": 6.974, "who": "troffea", "hop": 0.10686913481799762 },
+    {
+      "t": 7.233,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 120.012236603312,
+        "armR": -17.247794026424657,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 7.492,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 12.464204681383663,
+        "armR": -80.25285155286909,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 7.75,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 112.95056902096923,
+        "armR": -14.107711932009149,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 8.009,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.179574663386255,
+        "armR": -69.79448423770353,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    { "t": 8.22, "who": "troffea", "face": "shocked", "shake": 0.6 },
+    {
+      "t": 8.526,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 68.49881858342482,
+        "armR": -39.591575801175814,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 8.785,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.997476295744832,
+        "armR": -72.3877365790946,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 9.043,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 131.3553007769802,
+        "armR": -37.77490030648096,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 9.302,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.07261445995953,
+        "armR": -79.92789551805713,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    { "t": 9.302, "who": "troffea", "hop": 0.10816800857904185 },
+    { "t": 9.36, "who": "troffea", "face": "nervous" },
+    {
+      "t": 9.56,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.83989784202214,
+        "armR": -11.856746940660752,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 9.819,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.368067374782463,
+        "armR": -112.42986915295552,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 10.078,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 110.31692369268004,
+        "armR": -37.71524963832001,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 10.336,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.666944122981548,
+        "armR": -91.94954468183235,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    { "t": 10.36, "who": "a0", "to": [-2.4, 0, 0.8], "walk": true, "over": 0.9 },
+    { "t": 10.48, "who": "a1", "to": [2.3, 0, 0.6], "walk": true, "over": 0.9 },
+    {
+      "t": 10.595,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 130.60879180570626,
+        "armR": -28.68963132385117,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    { "t": 10.6, "who": "a2", "to": [-1.3, 0, -2.2], "walk": true, "over": 0.9 },
+    { "t": 10.72, "who": "a3", "to": [1.4, 0, -2.5], "walk": true, "over": 0.9 },
+    {
+      "t": 10.853,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.211739067677726,
+        "armR": -118.21764889470576,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 11.26,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 123.87224911419368,
+        "armR": -32.47807957035306,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 11.371,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.95236285390044,
+        "armR": -11.603567472224555,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 11.38,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 105.1619844231407,
+        "armR": -39.65713816497835,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 11.5,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 88.97222484935322,
+        "armR": -32.083331145507344,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 11.519,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.315217736887924,
+        "armR": -111.03179100003109,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 11.519, "who": "a0", "hop": 0.14753654185411189 },
+    {
+      "t": 11.62,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 95.22256976387455,
+        "armR": -17.44074596449248,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 11.639,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.13068471624746,
+        "armR": -98.99697332954347,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 11.639, "who": "a1", "hop": 0.13456267098974894 },
+    {
+      "t": 11.759,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.20368989345245,
+        "armR": -105.15932130116252,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 11.777,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 106.89829183100952,
+        "armR": -34.455363245439045,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 11.888,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.471542666968276,
+        "armR": -117.77366333909943,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    { "t": 11.888, "who": "troffea", "hop": 0.12183480469371154 },
+    {
+      "t": 11.897,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 127.701399839798,
+        "armR": -13.741382080889265,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    { "t": 11.98, "who": "a4", "to": [-3.8, 0, -1.0], "walk": true, "over": 0.9 },
+    {
+      "t": 12.036,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.04025277317451,
+        "armR": -125.1330940966271,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 12.08, "who": "a5", "to": [3.8, 0, -1.2], "walk": true, "over": 0.9 },
+    {
+      "t": 12.137,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.053029364502645,
+        "armR": -90.28209097788114,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 12.18, "who": "a6", "to": [0.1, 0, 2.6], "walk": true, "over": 0.9 },
+    {
+      "t": 12.276,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 74.22468685758106,
+        "armR": -34.828385908757106,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    { "t": 12.28, "who": "a7", "to": [-2.6, 0, 3.1], "walk": true, "over": 0.9 },
+    {
+      "t": 12.294,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 76.47839847696999,
+        "armR": -16.99540100626166,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    { "t": 12.38, "who": "a8", "to": [2.8, 0, 3.0], "walk": true, "over": 0.9 },
+    {
+      "t": 12.396,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 107.48474987301834,
+        "armR": -35.608836571708004,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 12.405,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 113.8742734357119,
+        "armR": -15.582078799107277,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 12.414,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.53162948209652,
+        "armR": -91.4233392558486,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 12.553,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.880164151628545,
+        "armR": -123.69737590623973,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 12.654,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.49386887550658,
+        "armR": -76.86783091834134,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 12.664,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.522756999347338,
+        "armR": -115.0834405492578,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 12.673,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 85.60949987624649,
+        "armR": -18.20185152100595,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 12.793,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.699382593452688,
+        "armR": -97.43359175894898,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 12.793, "who": "a2", "hop": 0.15548578864156384 },
+    {
+      "t": 12.812,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 105.24775464763117,
+        "armR": -36.0894919153468,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 12.88,
+      "who": "a4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 89.89851774890003,
+        "armR": -19.893939817923584,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 12.913,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 74.91225675013284,
+        "armR": -21.462076230149464,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 12.922,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 96.14555211033218,
+        "armR": -11.460746045760581,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 12.98,
+      "who": "a5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.418945182273585,
+        "armR": -99.99080266401603,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.052,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 122.61216926005841,
+        "armR": -17.01034395896734,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.07,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.55657017663878,
+        "armR": -130.38262558112652,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.08,
+      "who": "a6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.167994636883122,
+        "armR": -119.59087765135432,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.139,
+      "who": "a4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 12.71023237903024,
+        "armR": -81.15233992179749,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 13.139, "who": "a4", "hop": 0.12178580556182231 },
+    {
+      "t": 13.18,
+      "who": "a7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 127.46150040348704,
+        "armR": -26.998738678866776,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.181,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.60002663524659,
+        "armR": -75.46310869224146,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    { "t": 13.181, "who": "troffea", "hop": 0.12958341664585057 },
+    {
+      "t": 13.19,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.46323962285002,
+        "armR": -99.3041997452931,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.28,
+      "who": "a8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.472703877131842,
+        "armR": -87.67625843265438,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.31,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.545706298734377,
+        "armR": -71.30552714328867,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.329,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 72.69138589603237,
+        "armR": -34.32794649826994,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.43,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.792850201120064,
+        "armR": -70.68342690710524,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.439,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 76.18827470145823,
+        "armR": -30.71317328003242,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 13.439,
+      "who": "a7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.301638656672292,
+        "armR": -77.53053948541142,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.449,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 75.3088742877919,
+        "armR": -38.190224093491835,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.497,
+      "who": "a5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 96.18490620885089,
+        "armR": -19.63058289559484,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.587,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.70979526272687,
+        "armR": -88.03372731384492,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 13.587, "who": "a0", "hop": 0.14339023205491372 },
+    {
+      "t": 13.597,
+      "who": "a6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 140.21212769342134,
+        "armR": -11.446813973098621,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.656,
+      "who": "a4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 132.19716896005394,
+        "armR": -12.135706912617888,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.697,
+      "who": "a7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 88.60776853443718,
+        "armR": -24.474626571279643,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.698,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.182703592881166,
+        "armR": -128.14174327120338,
+        "legL": -11.200000000000001,
+        "legR": -6.4,
+        "head": -9,
+        "body": -4.800000000000001
+      }
+    },
+    {
+      "t": 13.797,
+      "who": "a8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.9310538852161,
+        "armR": -37.17681197824522,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.827,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 72.50096516491519,
+        "armR": -32.67816807701182,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.846,
+      "who": "a0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 135.29048843793447,
+        "armR": -10.8930882868283,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.856,
+      "who": "a6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.08172520932254,
+        "armR": -102.51306717004934,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 13.947,
+      "who": "a3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 136.97943557033315,
+        "armR": -12.708053561019394,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 13.957,
+      "who": "troffea",
+      "ease": 0.11,
+      "pose": {
+        "armL": 116.46028432663208,
+        "armR": -14.050034653843761,
+        "legL": 11.200000000000001,
+        "legR": 6.4,
+        "head": 9,
+        "body": 4.800000000000001
+      }
+    },
+    {
+      "t": 13.966,
+      "who": "a1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.32589545740195,
+        "armR": -113.82881636414677,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 14.014,
+      "who": "a5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.870640433894174,
+        "armR": -95.66414813640209,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    {
+      "t": 14.056,
+      "who": "a8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.835673323824096,
+        "armR": -85.44697527548561,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 14.056, "who": "a8", "hop": 0.10610361846842543 },
+    {
+      "t": 14.086,
+      "who": "a2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.046750377992176,
+        "armR": -131.63079152454037,
+        "legL": -12.6,
+        "legR": -7.2,
+        "head": -9,
+        "body": -5.4
+      }
+    },
+    { "t": 14.086, "who": "a2", "hop": 0.13679476794576956 },
+    {
+      "t": 14.114,
+      "who": "a6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 83.82554486604039,
+        "armR": -11.419701251949771,
+        "legL": 12.6,
+        "legR": 7.2,
+        "head": 9,
+        "body": 5.4
+      }
+    },
+    {
+      "t": 14.14,
+      "who": "troffea",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a0",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a1",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a2",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a3",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a4",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a5",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a6",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a7",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 14.14,
+      "who": "a8",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 14.14, "who": "councillor", "face": "shocked", "pose": { "head": -6 } },
+    { "t": 15.09, "who": "councillor", "face": "happy", "pose": { "armR": -135, "head": 6 } },
+    {
+      "t": 15.9,
+      "who": "councillor",
+      "face": "shouting",
+      "pose": { "armR": 0, "armL": 110, "head": -8 }
+    },
+    { "t": 16.6, "who": "councillor", "pose": { "armL": 0, "head": 0 }, "face": "default" },
+    {
+      "t": 17.06,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 121.1350306607811,
+        "armR": -11.43344709521356,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.06,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 86.09245063983138,
+        "armR": -16.78046159307157,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.06,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.21407644315515,
+        "armR": -138.0527125004275,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.06, "who": "b6", "hop": 0.10575826132660716 },
+    {
+      "t": 17.06,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 30.33084810046443,
+        "armR": -119.57570096121151,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.06, "who": "b9", "hop": 0.16227439146801093 },
+    {
+      "t": 17.16,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 114.81623970356094,
+        "armR": -31.291053226884763,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.16,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 112.13307375268865,
+        "armR": -11.086118968942145,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.16,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 80.40157262887632,
+        "armR": -18.059106968561057,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.16,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 71.1582142654625,
+        "armR": -22.546367697584184,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.26,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 138.94282486558853,
+        "armR": -19.16157518477377,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.26,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 22.785222586501984,
+        "armR": -71.82058515528357,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.26,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 112.33219850237238,
+        "armR": -10.413853599256054,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.319,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.787792118144473,
+        "armR": -75.99663721779318,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.319,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.787708606733823,
+        "armR": -85.17240362988386,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.319,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 129.18461545891103,
+        "armR": -19.91115654446779,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.419,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.83035545021538,
+        "armR": -84.40126643467444,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.419, "who": "b1", "hop": 0.10691567909898944 },
+    {
+      "t": 17.419,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.053866647293475,
+        "armR": -72.17106184067022,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.519,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.56168387511602,
+        "armR": -99.73173896076982,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.519,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 137.16614868035617,
+        "armR": -20.8025868947804,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.519,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.39999411505001,
+        "armR": -79.57857614360081,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.519, "who": "b8", "hop": 0.14659936419033967 },
+    {
+      "t": 17.577,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.51097468839797,
+        "armR": -31.91753763163973,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.577,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 142.54301240800035,
+        "armR": -15.1240047684691,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.577,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 110.46632001012313,
+        "armR": -27.274234055027243,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.677,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.01539759890031,
+        "armR": -27.98630600566341,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.677,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 33.720061151725034,
+        "armR": -135.59695343907546,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.677, "who": "b7", "hop": 0.1410167191220156 },
+    {
+      "t": 17.677,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.43718907017573,
+        "armR": -147.32701954406042,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.777,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.375908180444576,
+        "armR": -140.17886046227264,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.777,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.97491975118957,
+        "armR": -16.070538926519273,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.836,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.940634031174,
+        "armR": -89.08550342203173,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.836, "who": "b0", "hop": 0.12816383088350872 },
+    {
+      "t": 17.836,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.86417080428521,
+        "armR": -83.29180216636104,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.836, "who": "b3", "hop": 0.1252905409305976 },
+    {
+      "t": 17.836,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.65173398225282,
+        "armR": -90.10288538706565,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 17.936,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 91.1532645789321,
+        "armR": -29.218313230144915,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.936,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.40720002566236,
+        "armR": -111.28346931876796,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 17.936, "who": "b4", "hop": 0.10275159462794242 },
+    {
+      "t": 17.936,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 84.16568612227475,
+        "armR": -12.218319371609187,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 17.936,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 72.66724808853428,
+        "armR": -24.212818667290602,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.036,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 94.7573008495116,
+        "armR": -20.12675790878454,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.094,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 81.70498372220753,
+        "armR": -18.53851645368082,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.094,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.53357847164317,
+        "armR": -10.692961914952289,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.094,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.70029133239258,
+        "armR": -135.78712052870367,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.094,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 73.76552747385327,
+        "armR": -18.463307262263847,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.194,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.858789267574636,
+        "armR": -100.09800347120503,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.194,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 84.15982183978525,
+        "armR": -23.4406556571644,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.194,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.80705591674123,
+        "armR": -115.35718337932961,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.194,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.93361167479216,
+        "armR": -136.69345338617393,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.24, "who": "piper", "face": "happy" },
+    {
+      "t": 18.24,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    { "t": 18.24, "who": "drummer", "face": "happy" },
+    { "t": 18.24, "who": "drummer", "ease": 0.1, "pose": { "armL": 30, "armR": -110, "head": -5 } },
+    {
+      "t": 18.294,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.877397218851485,
+        "armR": -132.8286221859424,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.294, "who": "b2", "hop": 0.1772452826362798 },
+    {
+      "t": 18.294,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 117.33375102209254,
+        "armR": -12.714520093427526,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.294,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.603290549807717,
+        "armR": -73.9681496145924,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.353,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.767707358987778,
+        "armR": -109.51471516418577,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.353,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.33876343484613,
+        "armR": -17.98844242000836,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.353,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.623826820488823,
+        "armR": -99.82508234390139,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.353, "who": "b9", "hop": 0.1451467585811712 },
+    {
+      "t": 18.453,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.394186508371675,
+        "armR": -92.00505749381577,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.453,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 101.74576813186654,
+        "armR": -22.44070906831962,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.553,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.589936482174267,
+        "armR": -121.44710586751312,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.553,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.97299938929693,
+        "armR": -12.696405545428306,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.612,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 114.18488588776779,
+        "armR": -39.19774271337526,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.612,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 38.6876909877235,
+        "armR": -143.33277170039463,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.612,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.055539697654913,
+        "armR": -85.82079651824654,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.612, "who": "b6", "hop": 0.137298363103315 },
+    {
+      "t": 18.612,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 149.60717796454566,
+        "armR": -29.191197453536795,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.712,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 117.32330414017619,
+        "armR": -19.230174488480188,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.712,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 95.93869227475729,
+        "armR": -21.073570839859237,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.712,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 99.05090565831856,
+        "armR": -36.58815391111392,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.712,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.32090447859068,
+        "armR": -110.29163391700983,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.712, "who": "b10", "hop": 0.12261580419521427 },
+    {
+      "t": 18.757,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 18.757, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 18.812,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 124.77675990306328,
+        "armR": -28.920091964833183,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.812,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 87.06671004629675,
+        "armR": -19.338867362167598,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.87,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.78644521446378,
+        "armR": -141.78238387660554,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.87, "who": "b0", "hop": 0.1047078592323462 },
+    {
+      "t": 18.87,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 101.83702341583556,
+        "armR": -32.030911863808136,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.87,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 142.58951076761196,
+        "armR": -25.762199444088182,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 18.87,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.22050220597096,
+        "armR": -142.9878760691418,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.97,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.204915733371223,
+        "armR": -146.52379551687974,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.97, "who": "b1", "hop": 0.12672551235855609 },
+    {
+      "t": 18.97,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.481498693837395,
+        "armR": -85.8109409135065,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 18.97,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.997062390591587,
+        "armR": -71.34139872364631,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 18.97, "who": "b7", "hop": 0.11884292249426034 },
+    {
+      "t": 18.97,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 149.66630890236448,
+        "armR": -24.258494528356398,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.07,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.706504051415727,
+        "armR": -134.75548351978955,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.07,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.738229368478137,
+        "armR": -120.93379682843089,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.07,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.60376952208932,
+        "armR": -84.72758070273797,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.129,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 88.8714806293033,
+        "armR": -27.431604244718645,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.129,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.59434239540333,
+        "armR": -75.33468525948909,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 19.129, "who": "b3", "hop": 0.15095567141890526 },
+    {
+      "t": 19.129,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.18851469784452,
+        "armR": -32.304585661781346,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.229,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 109.38951359796474,
+        "armR": -10.975588326350197,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.229,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 95.66748909805341,
+        "armR": -26.01463237181325,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.229,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.43510524397852,
+        "armR": -75.94051816688382,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.274,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 19.274,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 19.329,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 148.34145072335522,
+        "armR": -38.71922154470112,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.387,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.009822507336427,
+        "armR": -73.01715938050774,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.387,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.99991682410898,
+        "armR": -77.47011977703589,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.387,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.69247319952879,
+        "armR": -149.0048935061547,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.487,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 130.5500569433334,
+        "armR": -27.802881542067226,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.487,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.049499563325824,
+        "armR": -115.90658088172977,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.587,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 71.06158419789841,
+        "armR": -19.569462640895694,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.587,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.064452670393258,
+        "armR": -114.14476890517105,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.587,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 124.28353819659281,
+        "armR": -36.41484595437365,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.646,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 95.5409046633197,
+        "armR": -36.17750348993137,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.646,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 106.4213682008752,
+        "armR": -39.97268583816667,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.646,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 139.07680705544234,
+        "armR": -21.830041113137877,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.646,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 104.328648667067,
+        "armR": -28.74934216198368,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.746,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.501713171186175,
+        "armR": -78.15668563265946,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.746,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 107.79480042138343,
+        "armR": -10.759584088346362,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.746,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 123.14679777897724,
+        "armR": -28.394625388184227,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 19.792,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 19.792, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 19.846,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.87023491853847,
+        "armR": -118.86825749243684,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 19.846, "who": "b2", "hop": 0.15608221893456228 },
+    {
+      "t": 19.846,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.39507365098361,
+        "armR": -86.47121529590876,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.905,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.016238768663722,
+        "armR": -144.26222627908552,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.905,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.920896654656959,
+        "armR": -104.71347419825547,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 19.905,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.187802955934007,
+        "armR": -85.66899165068489,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 19.905, "who": "b6", "hop": 0.1550709501161237 },
+    {
+      "t": 20.005,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 117.87444573271821,
+        "armR": -19.368793173485585,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.005,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.173914010154679,
+        "armR": -135.193999860076,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.005,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.856020915729717,
+        "armR": -77.06865082467411,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.105,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 80.71127221103885,
+        "armR": -29.109033188064025,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.105,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 142.29410933347268,
+        "armR": -22.333900986673974,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.105,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 86.48683622879884,
+        "armR": -23.864840729463097,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.163,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 111.64363479493115,
+        "armR": -13.043525937867052,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.163,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.699996547388466,
+        "armR": -141.34369895427312,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.263,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 78.09249356712448,
+        "armR": -34.048525631725354,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.263,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 121.1618913946748,
+        "armR": -20.522435213563746,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.263,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.89016172118415,
+        "armR": -71.44388992072716,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 20.263, "who": "b10", "hop": 0.10767683969348787 },
+    { "t": 20.3, "who": "doctor", "face": "default" },
+    {
+      "t": 20.309,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 20.309,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 20.363,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.259363390595016,
+        "armR": -134.0002380554919,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.422,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 103.20618350417519,
+        "armR": -39.417957478338025,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.422,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.129611417627554,
+        "armR": -100.59771306121117,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 20.422, "who": "b3", "hop": 0.10317529851998385 },
+    {
+      "t": 20.422,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 77.29477098329009,
+        "armR": -39.119715651645436,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.422,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 145.66005326527403,
+        "armR": -14.790923889149397,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.522,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.09945562743014,
+        "armR": -141.19106322625026,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 20.522, "who": "b1", "hop": 0.14301871881813272 },
+    {
+      "t": 20.522,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.33263786839173,
+        "armR": -90.26781926963758,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.522,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 117.95502141875328,
+        "armR": -19.315318381191993,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.622,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.36000338867303,
+        "armR": -126.94806278310031,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.622,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.943462101144153,
+        "armR": -102.67494473223752,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.622,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 139.35995504943668,
+        "armR": -19.814343696430058,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.68,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.94103029342228,
+        "armR": -139.2020051080176,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.68,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 95.47152527239561,
+        "armR": -10.469712982439306,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.68,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.96534111406132,
+        "armR": -108.07958432280485,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.68,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.54227914172892,
+        "armR": -111.46387962150516,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 20.68, "who": "b9", "hop": 0.12491872157889419 },
+    {
+      "t": 20.78,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 111.078276140025,
+        "armR": -24.688900820811487,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.78,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.741262832080004,
+        "armR": -114.61179098945865,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 20.78, "who": "b4", "hop": 0.10478459971643629 },
+    {
+      "t": 20.826,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 20.826, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 20.88,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 137.96023403603766,
+        "armR": -11.997120524013146,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.88,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 147.46189364170834,
+        "armR": -32.979147030993786,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.939,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 126.191122566138,
+        "armR": -39.101540492010436,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.939,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.200324447284714,
+        "armR": -107.21078142191013,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 20.939,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 104.95802130440029,
+        "armR": -31.491192653118514,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 20.939,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 98.6294078820118,
+        "armR": -16.765578773846435,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.039,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.87936457537768,
+        "armR": -77.77330638860205,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.039,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 110.01833599307045,
+        "armR": -14.89214849835663,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.039,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 143.39620727398517,
+        "armR": -26.533698417604363,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.039,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.78484288773817,
+        "armR": -74.22184698420413,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.139,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.806912031475637,
+        "armR": -121.47176224493043,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.139,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.601490465431226,
+        "armR": -92.69807765427956,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.139, "who": "b5", "hop": 0.14347199299006763 },
+    {
+      "t": 21.139,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.348691145105262,
+        "armR": -102.79085999753678,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.198,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.470619408866492,
+        "armR": -123.69360721739278,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.198, "who": "b6", "hop": 0.14748117894775759 },
+    {
+      "t": 21.198,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.744607802179274,
+        "armR": -83.6016369586489,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.298,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.63473077275516,
+        "armR": -39.793854361069336,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.298,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.441227480719114,
+        "armR": -71.84806976070433,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.298,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.317160814438104,
+        "armR": -73.7642091739877,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.298,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.5789589162878,
+        "armR": -20.639687195529408,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.343,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 21.343,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 21.398,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 137.9741967920711,
+        "armR": -16.357628549459,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.398,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 120.18447396146962,
+        "armR": -26.30738787596614,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.456,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 30.814259105604403,
+        "armR": -88.15123026033528,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.456, "who": "b0", "hop": 0.15956994269859381 },
+    {
+      "t": 21.456,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 123.70804142125988,
+        "armR": -37.05313019801304,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.456,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 94.90821935043579,
+        "armR": -29.73794053758099,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.556,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 33.327045885808,
+        "armR": -129.82079941341516,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.556, "who": "b1", "hop": 0.16617055072941644 },
+    {
+      "t": 21.556,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 73.37060720039108,
+        "armR": -16.680593553475788,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.556,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 115.7621840508132,
+        "armR": -32.154754245827846,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.656,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.8858778837064,
+        "armR": -139.65700739121422,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.656,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 101.09719592339414,
+        "armR": -22.63433908001287,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.715,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.54761178053436,
+        "armR": -135.62673746335705,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.715, "who": "b3", "hop": 0.16312274882923242 },
+    {
+      "t": 21.715,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.92549780436784,
+        "armR": -27.885405310027156,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.815,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.90972781870678,
+        "armR": -33.45239130402952,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.815,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.599743802135542,
+        "armR": -115.9460398546897,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.815,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.551929737395096,
+        "armR": -141.4127532534556,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.82, "who": "doctor", "face": "happy", "pose": { "armR": -160, "head": 8 } },
+    {
+      "t": 21.86,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 21.86, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 21.915,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.047230931892468,
+        "armR": -89.2304322395501,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.915,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 108.0548623439627,
+        "armR": -39.50179701501291,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.915,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.252467879889004,
+        "armR": -96.2151065683548,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 21.915, "who": "b8", "hop": 0.1411580406733006 },
+    {
+      "t": 21.973,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 137.36489726755042,
+        "armR": -25.37809643921379,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.973,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 121.00112051580369,
+        "armR": -22.695042882305334,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 21.973,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.436149195133533,
+        "armR": -107.56070457546075,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 21.973,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.75602132541661,
+        "armR": -132.82081375726193,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.073,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.802873147228631,
+        "armR": -114.83199806538947,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.073,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.771919063851705,
+        "armR": -144.23415175510638,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.073,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 147.56684988577103,
+        "armR": -16.206480813556148,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.173,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 121.56764028156125,
+        "armR": -32.51784717711109,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.173,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 22.016041778842578,
+        "armR": -93.50188417713085,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 22.173, "who": "b5", "hop": 0.17887729276244152 },
+    {
+      "t": 22.232,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 115.46974693802383,
+        "armR": -12.363941053860955,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.332,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 74.24100227591975,
+        "armR": -25.247690618727272,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.332,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 105.4939508152151,
+        "armR": -17.263617440107662,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.378,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 22.378,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 22.432,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.231962675866804,
+        "armR": -94.04087498948681,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 22.432, "who": "b2", "hop": 0.11795685600970839 },
+    {
+      "t": 22.432,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 108.34588446077902,
+        "armR": -36.87927786459424,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.491,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.37906287917744,
+        "armR": -142.3135508666022,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.491,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.438181734080645,
+        "armR": -138.78945359989086,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.491,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.04054589453766,
+        "armR": -110.36883611262851,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 22.491, "who": "b6", "hop": 0.1120009850415424 },
+    {
+      "t": 22.491,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 85.54460558764785,
+        "armR": -14.502926516402031,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.591,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.662206927034454,
+        "armR": -133.34524579661712,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 22.591, "who": "b1", "hop": 0.1256664052273505 },
+    {
+      "t": 22.591,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 113.96734545919958,
+        "armR": -13.65441497656345,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.591,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.587706865913844,
+        "armR": -71.61180780776553,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 22.591, "who": "b7", "hop": 0.17509055155809833 },
+    {
+      "t": 22.691,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 83.71370078444741,
+        "armR": -34.14810846953257,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.691,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 71.48358486438089,
+        "armR": -32.76245347941833,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.691,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.586908835425344,
+        "armR": -146.1499858020245,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.749,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 73.27908143499815,
+        "armR": -12.48313963734076,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.749,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 136.56535303703862,
+        "armR": -14.880823186394032,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 22.849,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.12867859077288,
+        "armR": -93.78403146217892,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.849,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.651002655707298,
+        "armR": -141.89659896611823,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 22.895,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 22.895, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    { "t": 22.92, "who": "doctor", "face": "shouting", "shake": 0.5 },
+    {
+      "t": 23.008,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.911508459926694,
+        "armR": -133.08859856426892,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.008,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 138.24249766959315,
+        "armR": -11.0501367227565,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.008,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.23987339004143,
+        "armR": -108.29060270043696,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.108,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 143.54843513814632,
+        "armR": -32.986583365199074,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.108,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 147.31282936827202,
+        "armR": -28.607366154784064,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.108,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 136.19893537259574,
+        "armR": -13.747501638875253,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.208,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.812620600983536,
+        "armR": -81.05281529473837,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.208,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.9356313598013,
+        "armR": -114.69413360183484,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.208,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 105.8261473185076,
+        "armR": -17.00531224944197,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.266,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 83.2948598207783,
+        "armR": -10.566252033750015,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.266,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.10103115759178,
+        "armR": -128.1274055089554,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 23.266, "who": "b3", "hop": 0.14049315454204853 },
+    {
+      "t": 23.266,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 111.67285119310145,
+        "armR": -24.391158387541893,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.366,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.43172817630893,
+        "armR": -83.71385764371288,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.366,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.20857528642323,
+        "armR": -142.6471875731039,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 23.366, "who": "b4", "hop": 0.14823591779400075 },
+    {
+      "t": 23.366,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.10591636867167,
+        "armR": -26.7139637896334,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.412,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 23.412,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 23.466,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 142.71055104522748,
+        "armR": -22.406181088502407,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.466,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.540364055381303,
+        "armR": -73.82301389143831,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 23.466, "who": "b8", "hop": 0.10818871016261901 },
+    {
+      "t": 23.525,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 79.2238679879093,
+        "armR": -24.434382405923074,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.525,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.62630180121909,
+        "armR": -70.06258739294285,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.525,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.222709180137947,
+        "armR": -117.20489815284526,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.625,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.15081703988754,
+        "armR": -16.103238448732604,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.625,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 80.94739394816729,
+        "armR": -24.66226917416299,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.625,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.06336933916959,
+        "armR": -71.98021213086771,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.625,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.23180194124407,
+        "armR": -115.63758093807019,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 23.625, "who": "b10", "hop": 0.1456988700780463 },
+    {
+      "t": 23.725,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 149.41745707189642,
+        "armR": -23.32430047460639,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.725,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.157001088880357,
+        "armR": -84.66361393829541,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.725,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 140.4726638313889,
+        "armR": -24.776037207456806,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.784,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.557305319235226,
+        "armR": -127.82087009778878,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.784,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.724275023443056,
+        "armR": -70.0667054569775,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.784,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 76.88541601603008,
+        "armR": -19.15662300049072,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.884,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 30.469870970068207,
+        "armR": -105.76504406706988,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.884,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.356058647060365,
+        "armR": -104.56824380973349,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 23.884,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 124.35716197389726,
+        "armR": -26.88255368169261,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.929,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 23.929, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 23.984,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 129.13442276471588,
+        "armR": -15.404869756840727,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 23.984,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.681053517587465,
+        "armR": -134.18308319311308,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.042,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 145.9792633477124,
+        "armR": -10.858801493559863,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.042,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.48434342540762,
+        "armR": -12.383958994331103,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.042,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 144.78707283783064,
+        "armR": -39.078203662303636,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.142,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.3229546708381,
+        "armR": -13.61809254484048,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.142,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.47282349350566,
+        "armR": -27.745367604417922,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.142,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.98509309280087,
+        "armR": -132.70802879634846,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 24.142, "who": "b7", "hop": 0.11792940834435023 },
+    {
+      "t": 24.142,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 144.20309445769067,
+        "armR": -34.89288904259424,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.242,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.447215778345036,
+        "armR": -86.0810230605037,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.242,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.46903663970224,
+        "armR": -74.99395647607513,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.242,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 139.7154286304125,
+        "armR": -23.31471060701696,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.301,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.539282644902393,
+        "armR": -72.71898350415854,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.301,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 22.32690585760961,
+        "armR": -111.98782829332933,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 24.32, "who": "doctor", "face": "happy" },
+    {
+      "t": 24.32,
+      "who": "doctor",
+      "ease": 0.11,
+      "pose": {
+        "armL": 90.60948215730704,
+        "armR": -13.461389727211621,
+        "legL": 9.799999999999999,
+        "legR": 5.6,
+        "head": 9,
+        "body": 4.199999999999999
+      }
+    },
+    {
+      "t": 24.401,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.327992024157925,
+        "armR": -123.46207443079993,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.401,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.541251833675968,
+        "armR": -119.98264941079012,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.401,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 134.54288804105002,
+        "armR": -34.15985431728926,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.446,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 24.446,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 24.501,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 132.28731736922305,
+        "armR": -22.26147775822439,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.501,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.426399103237802,
+        "armR": -87.7772401119781,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 24.501, "who": "b8", "hop": 0.12512982155781022 },
+    {
+      "t": 24.559,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.953855605993333,
+        "armR": -83.44487789664238,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 24.559, "who": "b0", "hop": 0.10066641803409784 },
+    {
+      "t": 24.559,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.928729054396314,
+        "armR": -116.9745839150202,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.559,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.44057705208735,
+        "armR": -36.12265167708311,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.579,
+      "who": "doctor",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.555963439438527,
+        "armR": -93.33246876548108,
+        "legL": -9.799999999999999,
+        "legR": -5.6,
+        "head": -9,
+        "body": -4.199999999999999
+      }
+    },
+    {
+      "t": 24.659,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 107.52879477444809,
+        "armR": -25.388798813206904,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.659,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.517703072335614,
+        "armR": -133.9640993992599,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.659,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.17773467126841,
+        "armR": -98.58500351748248,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.759,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 133.9105895247729,
+        "armR": -19.075335301684728,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.759,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 137.27242184050425,
+        "armR": -26.04682865325141,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.818,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.98498210414398,
+        "armR": -123.22338900415005,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 24.818,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.7070912040601,
+        "armR": -12.298894775957598,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.837,
+      "who": "doctor",
+      "ease": 0.11,
+      "pose": {
+        "armL": 99.61629229940411,
+        "armR": -13.656723178954138,
+        "legL": 9.799999999999999,
+        "legR": 5.6,
+        "head": 9,
+        "body": 4.199999999999999
+      }
+    },
+    {
+      "t": 24.918,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.244702885731634,
+        "armR": -90.94065114499118,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 24.918, "who": "b1", "hop": 0.11814169134589574 },
+    {
+      "t": 24.918,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 128.6742526857926,
+        "armR": -35.027293581893964,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.918,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 98.56154505357414,
+        "armR": -33.907610371123575,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.918,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 129.8787651794098,
+        "armR": -14.623338072838974,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 24.964,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 24.964, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 25.018,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.660774031094594,
+        "armR": -124.1251681933255,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.018,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.464636532390925,
+        "armR": -107.08585088755572,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 25.018, "who": "b5", "hop": 0.14482789886474748 },
+    {
+      "t": 25.018,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.79622178892326,
+        "armR": -148.58216311223777,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.077,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 103.13238653245307,
+        "armR": -21.813295363554758,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.077,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.06187758112235,
+        "armR": -36.476523459137056,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.077,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.58308103418572,
+        "armR": -124.17553454896701,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.177,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 84.430274429789,
+        "armR": -36.31497985455188,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.177,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.466276379627377,
+        "armR": -93.55848034899459,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.177,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.19597896972823,
+        "armR": -139.81630511002467,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 25.177, "who": "b10", "hop": 0.11343341115165702 },
+    {
+      "t": 25.2,
+      "who": "doctor",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 25.277,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 110.3490175895303,
+        "armR": -13.675917389065699,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.335,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.820994973477534,
+        "armR": -121.01475153156818,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.335,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.35842493912689,
+        "armR": -143.89414389377828,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.335,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 91.9726328232327,
+        "armR": -38.78724062392499,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.335,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 145.429679415313,
+        "armR": -28.57088139283559,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.435,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 38.36510760926708,
+        "armR": -82.91136899547536,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.435,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 71.2810863823518,
+        "armR": -22.19889962591967,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.435,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.11323664164518,
+        "armR": -75.52124789416568,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 25.435, "who": "b7", "hop": 0.13245705734860985 },
+    {
+      "t": 25.435,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 118.95518761484826,
+        "armR": -16.982902096499433,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.481,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 25.481,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 25.535,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 99.10356797569595,
+        "armR": -33.09162360197385,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.535,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 142.06371636561482,
+        "armR": -14.203887663206004,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.594,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 107.00156531724836,
+        "armR": -16.51024017152459,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.594,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.06950654373986,
+        "armR": -19.772493629165446,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.594,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.269391847142245,
+        "armR": -91.99723144696308,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.694,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 116.4864437993147,
+        "armR": -16.863721285775604,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.694,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 132.66634619492032,
+        "armR": -28.53679665965116,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.694,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.311942135608993,
+        "armR": -95.60656806745835,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.794,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.85814946952169,
+        "armR": -112.31291987360717,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.794,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 38.53946197142518,
+        "armR": -145.5347376546326,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 25.794, "who": "b8", "hop": 0.1201439323016326 },
+    {
+      "t": 25.852,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 33.400881332916875,
+        "armR": -147.5556968743519,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.852,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 12.99179893254358,
+        "armR": -123.04815517448348,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 25.852, "who": "b6", "hop": 0.12677757539654833 },
+    {
+      "t": 25.952,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.713073318286924,
+        "armR": -131.46997063088946,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 25.952, "who": "b1", "hop": 0.1517032010728745 },
+    {
+      "t": 25.952,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.761454615272477,
+        "armR": -108.18267285973614,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 25.952,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 114.11313498292506,
+        "armR": -12.75611968101601,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 25.998,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 25.998, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 26.052,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 22.38929972049944,
+        "armR": -80.61635615798004,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.052,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 139.2689093100149,
+        "armR": -27.998982485445246,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.111,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.86665753274491,
+        "armR": -38.72678959254278,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.111,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.214360970795237,
+        "armR": -105.55592554235785,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 26.111, "who": "b3", "hop": 0.16490391325375378 },
+    {
+      "t": 26.111,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 123.75780004033157,
+        "armR": -25.58201340116496,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.111,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 87.87176602200631,
+        "armR": -33.01758494418684,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.211,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.01561655117638,
+        "armR": -16.345446464836193,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.211,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.69668046484892,
+        "armR": -30.12901121284485,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.211,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.845131799712243,
+        "armR": -127.12541543488038,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.311,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.39473618188678,
+        "armR": -26.564429439551272,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.311,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.815049350259535,
+        "armR": -71.33906625840902,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 26.311, "who": "b5", "hop": 0.1785900230886068 },
+    {
+      "t": 26.311,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.11374804237721,
+        "armR": -26.413303398942535,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.37,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.8613031362802,
+        "armR": -125.4806163779787,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.37,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 85.63503790384972,
+        "armR": -23.668254384644804,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.37,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.152420149789766,
+        "armR": -130.3749099899036,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 26.37, "who": "b9", "hop": 0.1761839340116052 },
+    {
+      "t": 26.47,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.87163335751205,
+        "armR": -91.12918058846822,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.47,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.68078029337943,
+        "armR": -36.70467491679885,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.47,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.54029213641986,
+        "armR": -130.12576081544523,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 26.47, "who": "b10", "hop": 0.16738005709581172 },
+    {
+      "t": 26.515,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 26.515,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 26.57,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.737173091328025,
+        "armR": -101.68191210352536,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.57,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 114.5232087008425,
+        "armR": -21.2231102669009,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.57,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.0153350390444,
+        "armR": -129.26003152907484,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.628,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 99.5935086487454,
+        "armR": -25.582285248794555,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.628,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.262257338551194,
+        "armR": -87.77453151654481,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.628,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.550744649082194,
+        "armR": -100.01631447848571,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.628,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 71.48547062139795,
+        "armR": -38.586108525087695,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.728,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 30.193143887289196,
+        "armR": -120.2446012855463,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.728,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 127.16440452748918,
+        "armR": -28.128503369404747,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.728,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.384556686390752,
+        "armR": -148.94911829244978,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 26.728, "who": "b7", "hop": 0.13744661417485904 },
+    {
+      "t": 26.728,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 138.35136681369983,
+        "armR": -20.5983525100772,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.828,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 129.7674999535318,
+        "armR": -26.73720246801293,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.828,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.96476717704213,
+        "armR": -72.46752264049152,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.887,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 118.95915027587812,
+        "armR": -13.701233445567679,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 26.887,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.141934147990778,
+        "armR": -146.27194721378604,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 26.987,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.703889598114095,
+        "armR": -112.16550837039775,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 26.987, "who": "b4", "hop": 0.1671765298005622 },
+    {
+      "t": 26.987,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 100.93235278312245,
+        "armR": -12.136096987405159,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.032,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 27.032, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 27.087,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.563867151593119,
+        "armR": -132.3615701897955,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 27.087, "who": "b2", "hop": 0.1744574302764534 },
+    {
+      "t": 27.087,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 139.51835622278838,
+        "armR": -16.007105011681,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.145,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.975352010753543,
+        "armR": -132.24842609202545,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.145,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.11328817502923,
+        "armR": -75.59110616399396,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 27.145, "who": "b3", "hop": 0.15621870172968771 },
+    {
+      "t": 27.145,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 137.86769986752884,
+        "armR": -28.823136184425532,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.145,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 108.49316322412605,
+        "armR": -12.304987714724376,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.245,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.48245877449817,
+        "armR": -37.303595222651296,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.245,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.099209162175654,
+        "armR": -112.63828391730063,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.245,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.511030498510486,
+        "armR": -109.55737494841469,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.345,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 140.58548312626226,
+        "armR": -31.17282456699269,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.345,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 103.4596272014254,
+        "armR": -23.713760359633106,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    { "t": 27.4, "who": "councillorB", "face": "nervous", "pose": { "head": -8 } },
+    {
+      "t": 27.404,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 120.70858981261793,
+        "armR": -10.721882678483375,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.404,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 135.3992711506434,
+        "armR": -13.850609213177396,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.404,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.962701047946624,
+        "armR": -120.68377700013167,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 27.404, "who": "b6", "hop": 0.11418233032298312 },
+    {
+      "t": 27.404,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.121205795619089,
+        "armR": -77.7901838608576,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 27.404, "who": "b9", "hop": 0.11331232519998097 },
+    {
+      "t": 27.504,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 133.25064585587697,
+        "armR": -24.36688505891552,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.504,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.79612026126497,
+        "armR": -39.53971738941216,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.55,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    { "t": 27.55, "who": "drummer", "ease": 0.1, "pose": { "armL": 30, "armR": -110, "head": -5 } },
+    {
+      "t": 27.604,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.3905248051086,
+        "armR": -121.8842698997914,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.663,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.107184747000005,
+        "armR": -83.80998046949796,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.663,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.875847168982126,
+        "armR": -129.29144787504293,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.663,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 86.53290016568812,
+        "armR": -16.00904245575275,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.763,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.707017481258088,
+        "armR": -127.2429179345668,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 27.763, "who": "b1", "hop": 0.15880944859396215 },
+    {
+      "t": 27.763,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 12.944797254894224,
+        "armR": -78.95749162183591,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.763,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 145.7487017061769,
+        "armR": -23.511100209557185,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.763,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.43322851807342,
+        "armR": -70.27099271463766,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 27.763, "who": "b10", "hop": 0.13679253589391738 },
+    {
+      "t": 27.863,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.743978778818658,
+        "armR": -125.60908283287608,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.863,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.071789087545318,
+        "armR": -78.6218456203212,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 27.921,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 146.57423697753907,
+        "armR": -31.98575673841358,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.921,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 134.51321608635456,
+        "armR": -17.988445292668985,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.921,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 122.40731393895618,
+        "armR": -37.50146338603247,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 27.921,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.36338373490819,
+        "armR": -135.97537975884362,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.021,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 70.87385260469411,
+        "armR": -35.33248161533091,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.021,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 97.8009370479914,
+        "armR": -36.89422530772277,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.021,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.856265091486993,
+        "armR": -128.5891971965953,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 28.021, "who": "b7", "hop": 0.17318610772370138 },
+    {
+      "t": 28.021,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 130.6368824197765,
+        "armR": -14.87859163363256,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.067,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 28.067, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 28.121,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 144.24240280382384,
+        "armR": -30.789582381087342,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.121,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 134.87175693487546,
+        "armR": -19.429316527523422,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.121,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 138.27456671910744,
+        "armR": -30.28609172528424,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.18,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.51058634885003,
+        "armR": -138.67977775464033,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.18,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.894375913328659,
+        "armR": -93.2446438663099,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.18,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.154150077395986,
+        "armR": -77.36155625664179,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.18,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 117.92898996275834,
+        "armR": -15.419876747123645,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.28,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.094305091513476,
+        "armR": -135.46737420696167,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.38,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 33.09339909289642,
+        "armR": -118.64241384566265,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 28.38, "who": "b2", "hop": 0.12465760934794781 },
+    { "t": 28.4, "who": "late0", "to": [64.6, 0, 5.8], "walk": true, "over": 1.3 },
+    {
+      "t": 28.438,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 102.87775491024108,
+        "armR": -35.62414638590718,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.538,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.573360257381612,
+        "armR": -142.23072568265852,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.538,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.51227206813361,
+        "armR": -101.66118742719395,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 28.538, "who": "b4", "hop": 0.11359657696858062 },
+    {
+      "t": 28.538,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 149.73623333626907,
+        "armR": -29.401533339920412,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    { "t": 28.55, "who": "late1", "to": [75.2, 0, 6.0], "walk": true, "over": 1.3 },
+    {
+      "t": 28.584,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 28.584,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 28.638,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 36.30760177284139,
+        "armR": -101.66826191824947,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.638,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.09138393250722,
+        "armR": -130.33576903457333,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.697,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 80.49035253577048,
+        "armR": -13.70121237260175,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.697,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.62992374232094,
+        "armR": -36.66419098315227,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.697,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.663863139351065,
+        "armR": -125.76001092565554,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 28.7, "who": "late2", "to": [65.6, 0, 7.2], "walk": true, "over": 1.3 },
+    {
+      "t": 28.797,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 141.06433359927428,
+        "armR": -11.905462404832624,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.797,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 73.1195491128782,
+        "armR": -32.517110837027516,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.797,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.563015381151434,
+        "armR": -142.90424775213944,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.797,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 107.99521980078705,
+        "armR": -16.878494822067207,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    { "t": 28.85, "who": "late3", "to": [74.6, 0, 7.3], "walk": true, "over": 1.3 },
+    {
+      "t": 28.897,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 122.05864660421572,
+        "armR": -37.16499529050771,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 28.956,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.976059115854284,
+        "armR": -84.49694419739842,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 28.956,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.819728331698798,
+        "armR": -70.86957720383258,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 28.956, "who": "b6", "hop": 0.15395704309274852 },
+    {
+      "t": 28.956,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 94.87022275577434,
+        "armR": -36.535379161856454,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    { "t": 29.0, "who": "late4", "to": [70.3, 0, 7.6], "walk": true, "over": 1.3 },
+    {
+      "t": 29.056,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.320890451928022,
+        "armR": -107.16552969363599,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.056,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 33.463963508054945,
+        "armR": -110.0844473433676,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.056,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 141.8387672424285,
+        "armR": -16.177723768227267,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.056,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.260998191934604,
+        "armR": -122.97813841731278,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 29.056, "who": "b10", "hop": 0.10681693167590361 },
+    {
+      "t": 29.101,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 29.101, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 29.156,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 33.80190024788243,
+        "armR": -105.06379260045745,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.156,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 104.19188404460726,
+        "armR": -27.923792792491717,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.156,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 112.42533161126869,
+        "armR": -10.504431786707833,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.214,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.902731645737752,
+        "armR": -149.87765874837595,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.214,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 147.28013261529372,
+        "armR": -31.51536024967578,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.214,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 132.57641757061484,
+        "armR": -32.02889034211951,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.214,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.53623230022641,
+        "armR": -96.13598082961684,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.314,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 116.92955796612674,
+        "armR": -35.58083305091406,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.314,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 121.63528358784983,
+        "armR": -17.59760274555199,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.314,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.529294534774905,
+        "armR": -117.60940214739676,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 29.314, "who": "b7", "hop": 0.10092783906547961 },
+    {
+      "t": 29.314,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 75.70992179777092,
+        "armR": -39.26297316459274,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.414,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.12458359707662,
+        "armR": -38.42024051826121,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.414,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.31422989754821,
+        "armR": -74.45846667794387,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 29.414, "who": "b5", "hop": 0.15903644698919894 },
+    {
+      "t": 29.473,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.897264446253644,
+        "armR": -113.0854596788806,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 29.473, "who": "b3", "hop": 0.1375165579141628 },
+    {
+      "t": 29.473,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 141.87613272779998,
+        "armR": -20.61007648907201,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.573,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 13.661122301433137,
+        "armR": -138.62519588674138,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.573,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 12.407958275851367,
+        "armR": -130.2819262276734,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.573,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.811031957630654,
+        "armR": -110.39569856002915,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.618,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 29.618,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 29.673,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 38.45716081975476,
+        "armR": -139.09344185485554,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 29.673, "who": "b8", "hop": 0.14181542584837198 },
+    {
+      "t": 29.731,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 144.53518181210865,
+        "armR": -15.899987518465593,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.731,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 84.99673257108626,
+        "armR": -34.65281865644642,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.731,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.440540428317732,
+        "armR": -142.09465632628155,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.731,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 19.971614858179166,
+        "armR": -73.68401470012076,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.8,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 113.11468322517484,
+        "armR": -30.60184578560368,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.831,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 125.2572408708716,
+        "armR": -38.184135444858384,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.831,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 119.10399101669307,
+        "armR": -11.409920169507211,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.831,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 118.25849666056483,
+        "armR": -13.564553194101448,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.931,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.23870092502127,
+        "armR": -144.1563526259764,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.931,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 88.28845648906281,
+        "armR": -34.01844311550313,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 29.95,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.101172659384353,
+        "armR": -81.09610277063955,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 29.99,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 90.69764044803738,
+        "armR": -10.627386357577372,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.059,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 22.838571293644613,
+        "armR": -98.83857821586903,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.09,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 34.054897938920035,
+        "armR": -84.92269968308733,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 30.09, "who": "b1", "hop": 0.10320539835845634 },
+    {
+      "t": 30.09,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.55084688769719,
+        "armR": -36.80052643084261,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.1,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 96.29577412746254,
+        "armR": -38.00461483366168,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.136,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 30.136, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 30.19,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 90.96957319026559,
+        "armR": -22.569349309218612,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.19,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 38.76741469476673,
+        "armR": -104.0645587364312,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.19,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 77.23774677014325,
+        "armR": -38.64290095143602,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.209,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 104.11768567925304,
+        "armR": -32.04543292243678,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.249,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.154185404867246,
+        "armR": -130.32213913073207,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.249,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.66901703476552,
+        "armR": -126.20885212625251,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.249,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.02698986583718,
+        "armR": -37.962288007332965,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.249,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 34.37467110909587,
+        "armR": -96.25175526210721,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.25,
+      "who": "late3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.53226335080285,
+        "armR": -79.96343770913569,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 30.25, "who": "late3", "hop": 0.1439089827743087 },
+    {
+      "t": 30.28,
+      "who": "councillorB",
+      "face": "shouting",
+      "shake": 1.0,
+      "pose": { "armL": 140, "armR": -140, "head": 0 }
+    },
+    {
+      "t": 30.317,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 85.52658555204013,
+        "armR": -15.052032220127433,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.349,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 105.94212828887919,
+        "armR": -32.72311371841774,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.349,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.151676583151428,
+        "armR": -84.4780845897955,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.349,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.03000788315134,
+        "armR": -130.97117604861663,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.349,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.114714029711397,
+        "armR": -98.48786507313655,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.359,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 35.70239319394107,
+        "armR": -85.49310968537519,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.4,
+      "who": "late4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 128.72452543201243,
+        "armR": -18.758441243049653,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.449,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.558322990114334,
+        "armR": -145.9384938031186,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.449,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 21.950536728185057,
+        "armR": -124.41632632129705,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.507,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 131.64743980955507,
+        "armR": -24.28236182632444,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.507,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 94.25519426793952,
+        "armR": -36.01268242231808,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.507,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.43348894101073,
+        "armR": -120.5856774907772,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 30.507, "who": "b6", "hop": 0.12812189706686006 },
+    {
+      "t": 30.507,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 120.45762920717958,
+        "armR": -19.834645180712997,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.509,
+      "who": "late3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 85.44930736241696,
+        "armR": -20.346224725869224,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.576,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.89325143757113,
+        "armR": -90.30005938659794,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 30.576, "who": "late0", "hop": 0.11694525411227395 },
+    {
+      "t": 30.607,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.796499088178763,
+        "armR": -89.08738194083374,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.607,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 147.61152523152933,
+        "armR": -23.1217146752735,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.607,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 88.14746156173129,
+        "armR": -31.54071113340756,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.617,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 87.18698941640207,
+        "armR": -19.53615552711631,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.653,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 142, "armR": -158, "head": -6, "legL": -6 }
+    },
+    {
+      "t": 30.653,
+      "who": "drummer",
+      "ease": 0.1,
+      "pose": { "armL": 30, "armR": -110, "head": -5 }
+    },
+    {
+      "t": 30.659,
+      "who": "late4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.603147514352152,
+        "armR": -133.5353888438936,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.707,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.66439701026269,
+        "armR": -34.5261523484799,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.707,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.69663476331037,
+        "armR": -34.23817158202391,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.707,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 135.1289724156028,
+        "armR": -11.150554401203598,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.726,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.40960225093171,
+        "armR": -118.18049565131777,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.766,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.613020386776256,
+        "armR": -149.09004128266577,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.766,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.064495430269226,
+        "armR": -128.48090234871677,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 30.766, "who": "b3", "hop": 0.11202767809805607 },
+    {
+      "t": 30.766,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 101.62708658824579,
+        "armR": -24.976887084776635,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.766,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.3186229658275,
+        "armR": -136.00530345396652,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 30.766, "who": "b9", "hop": 0.15476614691915894 },
+    {
+      "t": 30.767,
+      "who": "late3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.023329812478593,
+        "armR": -127.00736236275878,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.834,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.26770980062194,
+        "armR": -38.40050578103849,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.866,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 94.60249406884763,
+        "armR": -29.422259747885647,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.866,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.227496986963228,
+        "armR": -81.36492486208857,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.876,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.198150605397792,
+        "armR": -122.85564446242387,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.917,
+      "who": "late4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 74.71518727332344,
+        "armR": -22.825338472421272,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 30.966,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.66354876211075,
+        "armR": -139.18112834888836,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.966,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.91490029617431,
+        "armR": -114.8840080821303,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.966,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.34400369504173,
+        "armR": -75.03255606811456,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 30.984,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 101.75127240413522,
+        "armR": -28.401548008739656,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.024,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 93.9474336017651,
+        "armR": -12.748210111901876,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.024,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 71.16262606853138,
+        "armR": -34.769196327903245,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.024,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 38.94982077916803,
+        "armR": -70.91067454592283,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.024,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 121.56190338415735,
+        "armR": -37.47902267927222,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.026,
+      "who": "late3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 107.46165690260534,
+        "armR": -29.906368145383876,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.093,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 27.620684898640924,
+        "armR": -105.61708306478563,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.124,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 132.45934483998795,
+        "armR": -13.98456180929794,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.124,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 20.310300782861425,
+        "armR": -108.63913892350251,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.124, "who": "b4", "hop": 0.14970884280588154 },
+    {
+      "t": 31.124,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 26.78417888570061,
+        "armR": -132.86895564058926,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.124, "who": "b7", "hop": 0.15824509207243348 },
+    {
+      "t": 31.124,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 144.49837409052418,
+        "armR": -21.834754375358017,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.134,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 118.9673973932009,
+        "armR": -27.686717641337726,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.17,
+      "who": "piper",
+      "ease": 0.1,
+      "pose": { "armL": 158, "armR": -142, "head": 6, "legL": 6 }
+    },
+    { "t": 31.17, "who": "drummer", "ease": 0.1, "pose": { "armL": 110, "armR": -30, "head": 5 } },
+    {
+      "t": 31.224,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 140.7246040553947,
+        "armR": -13.728910492114379,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.224,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 75.12937087923171,
+        "armR": -14.261656860222581,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.224,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 145.30078988564657,
+        "armR": -33.67793756792867,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.243,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 14.991522738569135,
+        "armR": -136.28723147486062,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.243, "who": "late1", "hop": 0.16597577947231287 },
+    {
+      "t": 31.26,
+      "who": "piper",
+      "face": "shocked",
+      "ease": 0.2,
+      "pose": { "armL": 0, "armR": 0, "head": 0, "legL": 0 }
+    },
+    {
+      "t": 31.26,
+      "who": "drummer",
+      "face": "shocked",
+      "ease": 0.2,
+      "pose": { "armL": 0, "armR": 0, "head": 0, "legL": 0 }
+    },
+    {
+      "t": 31.283,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.339950747681705,
+        "armR": -126.78564543369656,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.283, "who": "b0", "hop": 0.1335358364147212 },
+    {
+      "t": 31.283,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 122.64320204251084,
+        "armR": -19.79038703990517,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.283,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.78598896245205,
+        "armR": -123.14888210204231,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.284,
+      "who": "late3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.68642663056011,
+        "armR": -104.61682918045987,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.284, "who": "late3", "hop": 0.1484285044306782 },
+    {
+      "t": 31.383,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 115.3268833344994,
+        "armR": -36.52217738843399,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.383,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 18.929393205295362,
+        "armR": -96.64257954310663,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.393,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 31.379360203528453,
+        "armR": -106.05869018816617,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.434,
+      "who": "late4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 22.377248205284904,
+        "armR": -105.2317578563787,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.483,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 28.559068376128398,
+        "armR": -146.53620795920597,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.483,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.14619552948622,
+        "armR": -123.69574938106643,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.502,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 146.50942645902035,
+        "armR": -12.44476700216558,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.542,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 75.18897887629974,
+        "armR": -26.19145151067479,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.542,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.046917232677977,
+        "armR": -137.04477463348553,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.542,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 11.358122814086881,
+        "armR": -127.49026109364368,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.542,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 139.5926800106856,
+        "armR": -21.802342554931755,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.61,
+      "who": "late0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 88.7743042202226,
+        "armR": -30.553963200272687,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.642,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.797423294414166,
+        "armR": -81.61795552202702,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.642, "who": "b1", "hop": 0.11773091509493472 },
+    {
+      "t": 31.642,
+      "who": "b4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 37.880650333023084,
+        "armR": -135.54970927680844,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.642,
+      "who": "b7",
+      "ease": 0.11,
+      "pose": {
+        "armL": 133.08189421508303,
+        "armR": -12.696304750400184,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.642,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 113.53741622484226,
+        "armR": -31.29928391129721,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.652,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 129.7092515013957,
+        "armR": -29.67793483334984,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    { "t": 31.66, "who": "councillorB", "pose": { "armL": 0, "armR": -100 } },
+    {
+      "t": 31.742,
+      "who": "b8",
+      "ease": 0.11,
+      "pose": {
+        "armL": 10.6611438398432,
+        "armR": -104.4805675098307,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.76,
+      "who": "late1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 17.649323590755824,
+        "armR": -82.07657820119175,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.8,
+      "who": "b3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 70.80994934081991,
+        "armR": -24.11939921318199,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.8,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 149.91899521321176,
+        "armR": -18.240707360586747,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.8,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 32.595632657832255,
+        "armR": -105.89783153109093,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    { "t": 31.8, "who": "b9", "hop": 0.1732935555998414 },
+    {
+      "t": 31.802,
+      "who": "late3",
+      "ease": 0.11,
+      "pose": {
+        "armL": 101.35158279195582,
+        "armR": -11.034896749740197,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.9,
+      "who": "b1",
+      "ease": 0.11,
+      "pose": {
+        "armL": 86.92405745534964,
+        "armR": -18.670777354609562,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 31.9,
+      "who": "b10",
+      "ease": 0.11,
+      "pose": {
+        "armL": 16.92816872372374,
+        "armR": -123.87495914630101,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.91,
+      "who": "late2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 23.08164876079401,
+        "armR": -135.69292574118145,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 31.952,
+      "who": "late4",
+      "ease": 0.11,
+      "pose": {
+        "armL": 75.50614758374658,
+        "armR": -13.347327179838942,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 32.0,
+      "who": "b2",
+      "ease": 0.11,
+      "pose": {
+        "armL": 114.72184205342764,
+        "armR": -19.890665922688008,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 32.0,
+      "who": "b5",
+      "ease": 0.11,
+      "pose": {
+        "armL": 74.71323016763708,
+        "armR": -26.369572854374884,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 32.059,
+      "who": "b0",
+      "ease": 0.11,
+      "pose": {
+        "armL": 29.238055654670863,
+        "armR": -131.8952372790242,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 32.059,
+      "who": "b6",
+      "ease": 0.11,
+      "pose": {
+        "armL": 25.358496966848747,
+        "armR": -74.93679812007274,
+        "legL": -14.0,
+        "legR": -8.0,
+        "head": -9,
+        "body": -6.0
+      }
+    },
+    {
+      "t": 32.059,
+      "who": "b9",
+      "ease": 0.11,
+      "pose": {
+        "armL": 126.22672236390366,
+        "armR": -37.91361317863682,
+        "legL": 14.0,
+        "legR": 8.0,
+        "head": 9,
+        "body": 6.0
+      }
+    },
+    {
+      "t": 32.12,
+      "who": "b0",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 32.12, "who": "b0", "face": "nervous" },
+    {
+      "t": 32.12,
+      "who": "b1",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b2",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b3",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b4",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b5",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b6",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b7",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b8",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b9",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "b10",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    {
+      "t": 32.12,
+      "who": "late0",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 32.12, "who": "late0", "face": "nervous" },
+    {
+      "t": 32.12,
+      "who": "late1",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 32.12, "who": "late1", "face": "nervous" },
+    {
+      "t": 32.12,
+      "who": "late2",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 32.12, "who": "late2", "face": "nervous" },
+    {
+      "t": 32.12,
+      "who": "late3",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 32.12, "who": "late3", "face": "nervous" },
+    {
+      "t": 32.12,
+      "who": "late4",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 32.12, "who": "late4", "face": "nervous" },
+    { "t": 32.12, "who": "councillorB", "pose": { "armR": 0, "armL": 100 } },
+    { "t": 32.17, "who": "b1", "face": "confused" },
+    { "t": 32.22, "who": "b2", "face": "nervous" },
+    { "t": 32.27, "who": "b3", "face": "confused" },
+    { "t": 32.32, "who": "b4", "face": "nervous" },
+    { "t": 32.37, "who": "b5", "face": "confused" },
+    { "t": 32.42, "who": "b6", "face": "nervous" },
+    { "t": 32.47, "who": "b7", "face": "confused" },
+    { "t": 32.52, "who": "b8", "face": "nervous" },
+    { "t": 32.57, "who": "b9", "face": "confused" },
+    { "t": 32.62, "who": "b10", "face": "nervous" },
+    { "t": 32.92, "who": "councillorB", "pose": { "armL": 0 } },
+    { "t": 33.38, "who": "d0", "to": [-131.1, 0, -1.2], "walk": true, "over": 2.6 },
+    { "t": 33.38, "who": "d1", "to": [-129.0, 0, -0.8999999999999999], "walk": true, "over": 2.6 },
+    { "t": 33.38, "who": "d2", "to": [-130.1, 0, -0.6], "walk": true, "over": 2.6 },
+    { "t": 33.38, "who": "d3", "to": [-128.3, 0, -0.30000000000000004], "walk": true, "over": 2.6 },
+    { "t": 33.38, "who": "troffeaD", "to": [-130.6, 0, 1.4], "walk": true, "over": 2.2 },
+    {
+      "t": 33.38,
+      "who": "troffeaD",
+      "ease": 0.11,
+      "pose": {
+        "armL": 15.268243775790182,
+        "armR": -65.07591660930368,
+        "legL": -4.8999999999999995,
+        "legR": -2.8,
+        "head": -9,
+        "body": -2.0999999999999996
+      }
+    },
+    {
+      "t": 33.897,
+      "who": "troffeaD",
+      "ease": 0.11,
+      "pose": {
+        "armL": 72.7459001439606,
+        "armR": -13.587633357966947,
+        "legL": 4.8999999999999995,
+        "legR": 2.8,
+        "head": 9,
+        "body": 2.0999999999999996
+      }
+    },
+    {
+      "t": 34.156,
+      "who": "troffeaD",
+      "ease": 0.11,
+      "pose": {
+        "armL": 24.26609511239723,
+        "armR": -75.21251994259767,
+        "legL": -4.8999999999999995,
+        "legR": -2.8,
+        "head": -9,
+        "body": -2.0999999999999996
+      }
+    },
+    { "t": 34.156, "who": "troffeaD", "hop": 0.11333338102198867 },
+    {
+      "t": 34.414,
+      "who": "troffeaD",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.06298338614019,
+        "armR": -27.973818041838847,
+        "legL": 4.8999999999999995,
+        "legR": 2.8,
+        "head": 9,
+        "body": 2.0999999999999996
+      }
+    },
+    {
+      "t": 34.673,
+      "who": "troffeaD",
+      "ease": 0.11,
+      "pose": {
+        "armL": 39.92980371709503,
+        "armR": -83.86135134604638,
+        "legL": -4.8999999999999995,
+        "legR": -2.8,
+        "head": -9,
+        "body": -2.0999999999999996
+      }
+    },
+    {
+      "t": 35.19,
+      "who": "troffeaD",
+      "ease": 0.11,
+      "pose": {
+        "armL": 82.97866997994853,
+        "armR": -24.034736727597377,
+        "legL": 4.8999999999999995,
+        "legR": 2.8,
+        "head": 9,
+        "body": 2.0999999999999996
+      }
+    },
+    {
+      "t": 35.22,
+      "who": "d0",
+      "face": "default",
+      "pose": { "head": -10, "armL": 25, "armR": -25 }
+    },
+    {
+      "t": 35.22,
+      "who": "d1",
+      "face": "default",
+      "pose": { "head": -10, "armL": 25, "armR": -25 }
+    },
+    {
+      "t": 35.22,
+      "who": "d2",
+      "face": "default",
+      "pose": { "head": -10, "armL": 25, "armR": -25 }
+    },
+    {
+      "t": 35.22,
+      "who": "d3",
+      "face": "default",
+      "pose": { "head": -10, "armL": 25, "armR": -25 }
+    },
+    {
+      "t": 35.22,
+      "who": "troffeaD",
+      "ease": 0.25,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 }
+    },
+    { "t": 36.32, "who": "d0", "face": "default", "pose": { "head": 0, "armL": 0, "armR": 0 } },
+    { "t": 36.32, "who": "d1", "face": "default", "pose": { "head": 0, "armL": 0, "armR": 0 } },
+    { "t": 36.32, "who": "d2", "face": "default", "pose": { "head": 0, "armL": 0, "armR": 0 } },
+    { "t": 36.32, "who": "d3", "face": "default", "pose": { "head": 0, "armL": 0, "armR": 0 } },
+    { "t": 36.32, "who": "troffeaD", "face": "nervous" },
+    {
+      "t": 37.02,
+      "who": "troffeaD",
+      "ease": 0.3,
+      "pose": { "armL": 0, "armR": 0, "legL": 0, "legR": 0, "head": 0, "body": 0 },
+      "face": "default"
+    },
+    { "t": 37.52, "who": "councillorB", "face": "default", "pose": { "head": 5 } },
+    { "t": 39.84, "who": "councillorB", "face": "neutral", "pose": { "head": 0 } }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "anchor": [70, 1.8, 2.2],
+      "distance": 12.5,
+      "yaw": 14,
+      "pitch": 9,
+      "frameY": 0.02,
+      "zoom": 8,
+      "pan": [-30, 6]
+    },
+    {
+      "start": "w:11",
+      "target": "piper",
+      "headWidth": 0.24,
+      "yaw": -18,
+      "pitch": 10,
+      "zoom": 6,
+      "pan": [24, 0],
+      "out": "dissolve"
+    }
+  ],
+  "end": 3.5
+}
