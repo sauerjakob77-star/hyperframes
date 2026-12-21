@@ -132,6 +132,45 @@ def palm():
         add(f, (70, 132, 74) if k % 2 else (92, 154, 82), top)
 
 
+def barn():
+    BARN, TRIM = (168, 58, 48), (240, 232, 214)
+    add(box([7, 4.2, 6]), BARN, (0, 2.1, 0))
+    add(prism(7.6, 2.6, 6.4), (84, 70, 74), (0, 4.2, 0))
+    add(box([2.6, 3.0, 0.08]), (120, 40, 36), (0, 1.5, 3.02))
+    for dx in (-1.3, 1.3, 0): add(box([0.14, 3.0, 0.1]), TRIM, (dx, 1.5, 3.06))
+    add(box([2.6, 0.14, 0.1]), TRIM, (0, 3.0, 3.06))
+    add(box([1.0, 1.0, 0.08]), TRIM, (0, 4.8, 3.04))
+    add(box([0.8, 0.8, 0.1]), (60, 44, 50), (0, 4.8, 3.06))
+
+
+def kettle():
+    # soap kettle: black cauldron on a fire
+    add(cylinder(0.75, 0.9, 20), (52, 48, 56), (0, 0.95, 0), UP)
+    add(cylinder(0.82, 0.12, 20), (40, 36, 44), (0, 1.42, 0), UP)
+    add(cylinder(0.62, 0.05, 20), (230, 222, 190), (0, 1.46, 0), UP)
+    for k in range(3):
+        a = k / 3 * 2 * np.pi; add(box([0.1, 0.6, 0.1]), (40, 36, 44), (0.6 * np.cos(a), 0.3, 0.6 * np.sin(a)))
+    for k in range(6):
+        a = k / 6 * 2 * np.pi; add(box([0.9, 0.12, 0.14]), WOOD_D, (0.25 * np.cos(a), 0.08, 0.25 * np.sin(a)), ((0, 1, 0), np.degrees(a)))
+    for k, (dx, dz, h) in enumerate(((0, 0, 0.55), (0.18, 0.1, 0.4), (-0.18, -0.08, 0.42))):
+        add(cone(0.2, h, 8), (248, 150, 50) if k else (250, 200, 80), (dx, 0.15 + h / 2, dz), ((1, 0, 0), -90))
+
+
+def microscope():
+    BR, DK = (196, 156, 64), (60, 52, 62)
+    add(box([0.5, 0.08, 0.4]), DK, (0, 0.04, 0))
+    add(box([0.12, 0.7, 0.12]), DK, (-0.12, 0.4, -0.1))
+    add(box([0.32, 0.04, 0.3]), DK, (0.04, 0.32, 0))
+    add(cylinder(0.07, 0.5, 14), BR, (0.04, 0.68, 0.0), ((1, 0, 0), 90))
+    add(cylinder(0.09, 0.12, 14), DK, (0.04, 0.96, 0.0), UP)
+    add(box([0.16, 0.02, 0.12]), (200, 70, 76), (0.04, 0.35, 0))
+
+
+def fence():
+    for x in np.linspace(-5, 5, 6): add(box([0.16, 1.2, 0.16]), WOOD_D, (x, 0.6, 0))
+    for y in (0.45, 0.95): add(box([10.3, 0.12, 0.06]), WOOD, (0, y, 0))
+
+
 if __name__ == "__main__":
     out = os.path.join(sys.argv[1], "models"); os.makedirs(out, exist_ok=True)
     stage(); flush(os.path.join(out, "stage.glb"))
@@ -142,4 +181,8 @@ if __name__ == "__main__":
     desk(); flush(os.path.join(out, "desk.glb"))
     pen(); flush(os.path.join(out, "pen.glb"))
     palm(); flush(os.path.join(out, "palm.glb"))
+    barn(); flush(os.path.join(out, "barn.glb"))
+    kettle(); flush(os.path.join(out, "kettle.glb"))
+    microscope(); flush(os.path.join(out, "microscope.glb"))
+    fence(); flush(os.path.join(out, "fence.glb"))
     print(sorted(os.listdir(out)))

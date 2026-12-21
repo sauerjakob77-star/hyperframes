@@ -1,0 +1,12 @@
+{
+  "text": "Would you eat|meat from|the *sky*?",
+  "tag": "TRUE STORY",
+  "card_at": 26.04,
+  "question": "audio/question.wav",
+  "question_at": 26.34,
+  "question_words": [0.0, 0.1, 0.22, 0.74, 0.94, 1.06, 1.2],
+  "hold": 0.7,
+  "splice_at": 25.88,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

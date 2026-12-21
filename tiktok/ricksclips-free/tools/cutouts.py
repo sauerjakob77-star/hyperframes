@@ -121,6 +121,44 @@ def coin():
     return im
 
 
+def meat(seed):
+    """A raw chunk of meat: red, darker marbling, a streak of fat."""
+    W, H = 600 * SS, 460 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); r = np.random.default_rng(seed)
+    n = 11; ang = np.sort(r.uniform(0, 2 * np.pi, n)); rad = r.uniform(0.75, 1.0, n)
+    pts = [((300 + 250 * rr * np.cos(a)) * SS, (240 + 190 * rr * np.sin(a)) * SS) for a, rr in zip(ang, rad)]
+    d.polygon(pts, fill=(196, 58, 64, 255))
+    m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).polygon(pts, fill=255)
+    q = Image.new("RGBA", (W, H)); qd = ImageDraw.Draw(q)
+    for k in range(5):
+        y0 = r.uniform(120, 360); pts2 = [(x * SS, (y0 + 26 * np.sin(x / 60 + k)) * SS) for x in np.linspace(40, 560, 40)]
+        qd.line(pts2, fill=(150, 34, 46, 255), width=12 * SS)
+    y0 = r.uniform(170, 300); qd.line([(x * SS, (y0 + 30 * np.sin(x / 90)) * SS) for x in np.linspace(40, 560, 40)], fill=(246, 222, 200, 255), width=26 * SS)
+    im.paste(q, (0, 0), Image.fromarray(np.minimum(np.asarray(m), np.asarray(q.getchannel("A")))))
+    d.line(pts + [pts[0]], fill=INK, width=14 * SS, joint="curve")
+    return im
+
+
+def vulture():
+    """Flying vulture, wings spread, facing right."""
+    W, H = 1400 * SS, 700 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    BR, BR_D = (78, 60, 58, 255), (52, 40, 42, 255)
+    L = [(690, 330), (430, 210), (130, 150), (80, 205), (170, 218), (120, 262), (215, 266), (180, 315), (290, 308), (300, 352), (420, 345), (650, 425)]
+    for wing in (L, [(1460 - x, y) for x, y in L]):
+        pts = [(x * SS, y * SS) for x, y in wing]
+        d.polygon(pts, fill=BR)
+        for k in range(4):
+            t = 0.3 + 0.17 * k; a0 = wing[0]; a1 = wing[2]
+            d.line(S(a0[0] + (a1[0] - a0[0]) * t, a0[1] + (a1[1] - a0[1]) * t + 20, a0[0] + (a1[0] - a0[0]) * t, a0[1] + (a1[1] - a0[1]) * t + 120), fill=BR_D, width=9 * SS)
+        d.line(pts + [pts[0]], fill=INK, width=12 * SS, joint="curve")
+    d.ellipse(S(580, 300, 880, 460), fill=BR, outline=INK, width=14 * SS)                 # body
+    d.polygon(S(560, 380, 430, 330, 440, 450), fill=BR_D); d.line(S(560, 380, 430, 330, 440, 450, 560, 400), fill=INK, width=12 * SS)   # tail
+    d.ellipse(S(860, 300, 940, 360), fill=(240, 236, 226, 255), outline=INK, width=10 * SS)   # ruff
+    d.ellipse(S(905, 250, 1015, 340), fill=(206, 92, 84, 255), outline=INK, width=12 * SS)     # bald red head
+    d.polygon(S(1005, 290, 1070, 310, 1005, 322), fill=(236, 220, 180, 255)); d.line(S(1005, 290, 1070, 310, 1005, 322), fill=INK, width=8 * SS)
+    d.ellipse(S(965, 272, 985, 292), fill=INK)
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
@@ -130,4 +168,7 @@ if __name__ == "__main__":
     save(os.path.join(root, "ratnt"), rat(False), "ratnt")
     save(os.path.join(root, "tailpile"), tailpile(), "tailpile")
     save(os.path.join(root, "coin"), coin(), "coin")
+    save(os.path.join(root, "meatA"), meat(1), "meatA")
+    save(os.path.join(root, "meatB"), meat(7), "meatB")
+    save(os.path.join(root, "vulture"), vulture(), "vulture")
     print("ok")

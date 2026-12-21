@@ -183,6 +183,44 @@ def ochre(n=1024):
     a = plaster(n); return a * np.array([1.0, 0.9, 0.62]) + np.array([12, 8, 0])
 
 
+def grass(n=1024):
+    """Painted meadow: soft green patches plus short blade strokes. Tiles."""
+    a = np.array([118, 164, 86], float) * (0.85 + 0.25 * pnoise(n, 10, 21))[..., None]
+    a *= (0.93 + 0.12 * pnoise(n, 50, 22))[..., None]
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im); r = np.random.default_rng(1876)
+    for _ in range(2600):
+        x, y = r.uniform(0, n, 2); h = r.uniform(8, 18); c = (84, 132, 66) if r.random() < 0.6 else (150, 190, 104)
+        for ox in (-n, 0, n):
+            for oy in (-n, 0, n): d.line([(x + ox, y + oy), (x + ox + r.uniform(-4, 4), y + oy - h)], fill=c, width=3)
+    return np.asarray(im, float)
+
+
+def kentucky(W=2520, H=1080):
+    """Blue sky, rolling green hills, scattered trees (Bath County, 1876)."""
+    r = np.random.default_rng(76)
+    yy = np.linspace(0, 1, H)[:, None, None]
+    sky = np.array([92, 150, 224]) * (1 - yy) + np.array([232, 226, 196]) * yy
+    im = Image.fromarray(np.repeat(sky, W, 1).astype(np.uint8)).convert("RGBA"); d = ImageDraw.Draw(im, "RGBA")
+    for _ in range(8):
+        cx, cy = r.uniform(0, W), r.uniform(80, 380); s = r.uniform(70, 150)
+        for _ in range(6):
+            ox, oy = r.uniform(-1.6, 1.6) * s, r.uniform(-0.3, 0.3) * s; rr = s * r.uniform(0.45, 0.8)
+            d.ellipse([cx + ox - rr * 1.4, cy + oy - rr, cx + ox + rr * 1.4, cy + oy + rr * 0.7], fill=(255, 250, 240, 160))
+    hz = int(H * 0.8); xs = np.arange(0, W + 20, 20)
+    for k, (col, base, amp) in enumerate((((150, 178, 160), 170, 60), ((120, 162, 112), 110, 45), ((104, 150, 92), 50, 30))):
+        y = hz - base - amp * np.sin(xs / W * 2 * np.pi * (2 + k) + k) - amp * 0.5 * np.sin(xs / W * 2 * np.pi * (5 + k))
+        t = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(t); td.polygon([(0, H)] + list(zip(xs, y)) + [(W, H)], fill=col + (255,))
+        for _ in range(26 + 12 * k):
+            x = r.uniform(0, W); yi = np.interp(x, xs, y) + r.uniform(4, 30); rr = r.uniform(10, 22) * (1 + 0.5 * k)
+            td.ellipse([x - rr, yi - rr * 1.4, x + rr, yi + rr * 0.4], fill=(70 + 10 * k, 116 + 10 * k, 70, 255))
+        im.alpha_composite(t.filter(ImageFilter.GaussianBlur(1.6 - 0.4 * k)))
+    ImageDraw.Draw(im).rectangle([0, hz, W, H], fill=(108, 150, 84, 255))
+    return np.asarray(im.convert("RGB"), float)
+
+
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "kentucky":
+    lib = sys.argv[1]; save(kentucky(), lib + "/bg/kentucky.jpg"); save(grass(), lib + "/textures/grass.jpg"); print("ok"); sys.exit()
+
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "hanoi":
     lib = sys.argv[1]; save(hanoi(), lib + "/bg/hanoi.jpg"); save(ochre(), lib + "/textures/ochre.jpg"); print("ok"); sys.exit()
 

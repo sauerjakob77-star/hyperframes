@@ -97,6 +97,10 @@ def hat(p, c):
         p.poly([(x - r - 70, y - r + 92), (x, y - r - 54), (x + r + 70, y - r + 92)], fill=col)
         for k in range(1, 4):
             t = k / 4; p.line([(x - (r + 70) * t, y - r - 54 + 146 * t), (x + (r + 70) * t, y - r - 54 + 146 * t)], shade(col, 0.75), 6)
+    elif kind == "straw":        # wide-brim farmer's straw hat
+        p.ellipse((x, y - r + 70), r + 70, 38, fill=col)
+        p.d.chord([(x - r * 0.62) * SS, (y - r - 52) * SS, (x + r * 0.62) * SS, (y - r + 150) * SS], 180, 360, fill=shade(col, 1.06), outline=INK, width=OL * SS)
+        p.line([(x - r * 0.6, y - r + 44), (x + r * 0.6, y - r + 44)], hexc("#9b3b30"), 16)
     elif kind == "hair":
         hc = hexc(c.get("hatColor", "#5a3a2a"))
         p.d.chord([(x - r - 4) * SS, (y - r - 8) * SS, (x + r + 4) * SS, (y + r * 0.2) * SS], 185, 355, fill=hc, outline=INK, width=OL * SS)
@@ -237,6 +241,8 @@ CHARS = [
     {"id": "hunterA", "cloth": "#4a6d8c", "detail": "tunic", "hat": "conical", "hatColor": "#e3c27e"},
     {"id": "hunterB", "cloth": "#8a5a3a", "detail": "tunic", "hat": "conical", "hatColor": "#d9b46c"},
     {"id": "townD", "cloth": "#b5543e", "detail": "apron", "hat": "hair", "hatColor": "#231c22", "cheeks": True},
+    {"id": "farmer", "cloth": "#4a6aa0", "detail": "tunic", "hat": "straw", "hatColor": "#e6cf8a"},
+    {"id": "farmwife", "cloth": "#8c4a6a", "detail": "apron", "hat": "coif", "hatColor": "#f4efe4", "cheeks": True},
     {"id": "clerk", "cloth": "#6d7a86", "detail": "tunic", "hat": "hair", "hatColor": "#2e2420"},
 ]
 
