@@ -1,0 +1,17 @@
+[
+  { "id": "l01", "say": "Getting one percent better every day sounds like nothing.", "gap": 0.25 },
+  { "id": "l02", "say": "That's exactly why it works.", "gap": 0.45 },
+  { "id": "l03", "say": "One percent better, every day, for a year.", "gap": 0.3 },
+  { "id": "l04", "say": "You end up almost thirty eight times better.", "gap": 0.45 },
+  { "id": "l05", "say": "One percent worse, every day.", "gap": 0.3 },
+  {
+    "id": "l06",
+    "say": "You end up with less than three percent of where you started.",
+    "gap": 0.45
+  },
+  { "id": "l07", "say": "On day one, both people look the same.", "gap": 0.25 },
+  { "id": "l08", "say": "After a month, the gap is small.", "gap": 0.25 },
+  { "id": "l09", "say": "After a year, they live in different worlds.", "gap": 0.5 },
+  { "id": "l10", "say": "Small choices aren't small.", "gap": 0.2 },
+  { "id": "l11", "say": "They just take time to show up.", "gap": 1.2 }
+]

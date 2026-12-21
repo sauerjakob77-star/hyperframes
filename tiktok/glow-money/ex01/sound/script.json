@@ -1,0 +1,17 @@
+[
+  { "id": "l01", "say": "Would you take one million dollars right now,", "gap": 0.12 },
+  { "id": "l02", "say": "or one penny that doubles every day for thirty days?", "gap": 0.4 },
+  { "id": "l03", "say": "Most people grab the million.", "gap": 0.2 },
+  { "id": "l04", "say": "And for three weeks, they look smart.", "gap": 0.35 },
+  { "id": "l05", "say": "On day ten, the penny is worth five dollars.", "gap": 0.25 },
+  { "id": "l06", "say": "On day twenty, just five thousand.", "gap": 0.25 },
+  { "id": "l07", "say": "That's when most people would quit.", "gap": 0.45 },
+  { "id": "l08", "say": "But watch the last ten days.", "gap": 0.3 },
+  { "id": "l09", "say": "Day twenty five. One hundred sixty seven thousand.", "gap": 0.25 },
+  { "id": "l10", "say": "Day twenty eight. It passes the million.", "gap": 0.25 },
+  { "id": "l11", "say": "Day thirty. Five point three million.", "gap": 0.5 },
+  { "id": "l12", "say": "Growth doesn't feel like growth at the start.", "gap": 0.15 },
+  { "id": "l13", "say": "It feels like nothing.", "gap": 0.4 },
+  { "id": "l14", "say": "Most people don't fail.", "gap": 0.2 },
+  { "id": "l15", "say": "They quit on day twenty.", "gap": 1.2 }
+]

@@ -1,0 +1,22 @@
+[
+  { "id": "l01", "say": "Paying with a card makes you spend more.", "gap": 0.3 },
+  { "id": "l02", "say": "Not because you're careless,", "gap": 0.1 },
+  { "id": "l03", "say": "but because of what cash does to your brain.", "gap": 0.4 },
+  {
+    "id": "l04",
+    "say": "At M I T, researchers auctioned off tickets to a sold out basketball game.",
+    "gap": 0.3
+  },
+  { "id": "l05", "say": "One group had to pay in cash.", "gap": 0.15 },
+  { "id": "l06", "say": "The other group could pay by credit card.", "gap": 0.4 },
+  { "id": "l07", "say": "The card group bid more.", "gap": 0.2 },
+  { "id": "l08", "say": "About twice as much.", "gap": 0.4 },
+  { "id": "l09", "say": "Same tickets. Same game.", "gap": 0.2 },
+  { "id": "l10", "say": "The only difference was how the money left.", "gap": 0.4 },
+  { "id": "l11", "say": "Handing over cash feels like a small loss.", "gap": 0.15 },
+  { "id": "l12", "say": "A card feels like nothing at all.", "gap": 0.45 },
+  { "id": "l13", "say": "So the secret isn't earning more.", "gap": 0.15 },
+  { "id": "l14", "say": "It's making your spending feel real again.", "gap": 0.45 },
+  { "id": "l15", "say": "Cards don't make you poor.", "gap": 0.2 },
+  { "id": "l16", "say": "Not feeling the cost does.", "gap": 1.2 }
+]

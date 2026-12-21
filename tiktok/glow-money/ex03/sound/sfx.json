@@ -1,0 +1,22 @@
+[
+  ["boom", 0.0, -6],
+  ["glass", 0.05, -8],
+  ["pop", "W:l01:every", -8],
+  ["tick", "W:l02:works", -8],
+  ["whoosh", "S:l03", -10, -0.2],
+  ["pop", "S:l03", -8, 0.1],
+  ["swell", "S:l03", -12, 0.4],
+  ["glass", "W:l04:thirty", -6],
+  ["boom", "W:l04:thirty", -6],
+  ["pop", "S:l05", -8],
+  ["drop", "W:l06:three", -6],
+  ["whoosh", "S:l07", -10, -0.35],
+  ["tick", "W:l07:one", -8],
+  ["tick", "W:l08:month", -6],
+  ["swell", "W:l09:year", -10, -0.3],
+  ["boom", "W:l09:worlds", -4],
+  ["coins", "W:l09:worlds", -14],
+  ["whoosh", "S:l10", -12, -0.3],
+  ["glass", "S:l11", -6],
+  ["ding", "W:l11:show", -8, 0.3]
+]

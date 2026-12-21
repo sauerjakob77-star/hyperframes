@@ -52,5 +52,48 @@ built with the same canvas generator (`epNN/sound/visuals_gen.py`).
 
 ## Rules
 
-- Use your own comparisons and scenes only. Do not rebuild scenes from the reference accounts.
+- For original episodes, use your own comparisons and scenes. For remakes, see "References" below.
 - Numbers on screen must be true or plainly symbolic. Example: 52 books = 1 hour a day for a year at ~7 h per book.
+
+## Since ep22: one scene, sound effects only
+
+From ep22 on, most episodes are a single 24 s scene instead of three 8 s comparisons. Many remake an
+uploaded reference in this style, with the QUICK WHY figure and logo.
+
+- **Story shape:** the weak side and the hero side do the same task at the same time. The weak side
+  fails or stalls; the hero side keeps going and wins. Name both sides with small caps labels
+  (EGO / DISCIPLINE, OVERTHINKER / DOER, PERFECTIONIST / ACTION TAKER).
+- **Hero figure:** the hero always glows gold (`#ffc94a`). Everyone else is white.
+- **No flash-forward** of the ending at the start. Start in the action at frame 0.
+- **Excuse bubbles:** the weak side speaks in short white rounded speech bubbles with dark text
+  ("TOO HIGH.", "MAYBE TOMORROW.", "NOT YET."). Each bubble gets a pop sound.
+- **Counters** carry the score: FAILS 0 vs 4, #1 vs #15, tries vs mastered.
+- **Payoff:** the hero's win gets a gold beat (spotlight, ring burst, sparkles, small zoom-in) and the
+  closing line ends in gold ("DONE IS BETTER / THAN PERFECT.", "NO FAILS, / NO PROGRESS.").
+- **Money and status comparisons** (worker vs boss, where your work goes) belong in the scenes.
+- **Smooth motion:** pose changes blend over ~0.35 s with `mixP`, and arms reach their targets with
+  two-bone IK (`ik2` / `armTo`). Keep heads clear of props.
+- **Zoom:** the whole set is drawn under one zoom (`ZS` around 1.2–1.3) so the figures fill the frame.
+
+### Text placement (trial in ep33 and ep34)
+
+The top lines sit low, directly above the picture, instead of at y 118/192, because TikTok's top bar
+covers them. This is being tried and has not been confirmed as the standard yet.
+
+### Sound
+
+- From 2026-12-06 each new episode ships as **"NN Dark Stickman XX (nur SFX).mp4"**: sound effects only,
+  no music.
+- SFX are made with `earshot make` and placed in a small Python mix (`sound/mix_split.py` has the mixlib
+  inlined).
+- Master with `loudnorm=I=-16:TP=-1.5:LRA=11`, AAC 192k at 48 kHz, exactly 24 s.
+
+### Captions
+
+Use two short lines, then "Follow for videos like this every day.", then
+`#motivation #mindset #discipline #selfimprovement #fyp`. Never end with "part 2" or "check bio".
+
+### References
+
+- Remakes may copy the idea and the motion of the reference.
+- Never copy the creator's watermark or handle, third-party images, or the platform outro.
