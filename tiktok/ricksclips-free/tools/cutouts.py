@@ -198,6 +198,200 @@ def carriage():
     return im
 
 
+def emu():
+    """Side view, facing right, running: shaggy grey-brown body, long neck, long legs."""
+    W, H = 900 * SS, 1300 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    FE, FE_D, SK = (112, 96, 84, 255), (84, 70, 62, 255), (120, 140, 170, 255)
+    for (hx, hy), (kx, ky), (fx, fy) in (((400, 760), (300, 1000), (360, 1270)), ((470, 760), (600, 980), (700, 1180))):
+        d.line(S(hx, hy, kx, ky, fx, fy), fill=INK, width=30 * SS, joint="curve"); d.line(S(hx, hy, kx, ky, fx, fy), fill=(150, 140, 120, 255), width=16 * SS, joint="curve")
+        d.line(S(fx, fy, fx + 70, fy + 6), fill=INK, width=18 * SS)
+    d.ellipse(S(140, 430, 640, 820), fill=FE, outline=INK, width=16 * SS)             # body
+    for k in range(9):                                                                 # shaggy feather strokes
+        x0 = 190 + k * 48; d.line(S(x0, 560 + (k % 3) * 40, x0 - 50, 740 + (k % 2) * 40), fill=FE_D, width=12 * SS)
+    neck = [(x * SS, y * SS) for x, y in bez((560, 520), (700, 380), (690, 120))]
+    d.line(neck, fill=INK, width=96 * SS, joint="curve"); d.line(neck, fill=SK, width=70 * SS, joint="curve")
+    d.ellipse(S(620, 50, 790, 190), fill=SK, outline=INK, width=14 * SS)               # head
+    d.polygon(S(770, 110, 880, 135, 770, 160), fill=(60, 52, 50, 255)); d.line(S(770, 110, 880, 135, 770, 160), fill=INK, width=10 * SS)
+    d.ellipse(S(705, 92, 745, 132), fill=(240, 120, 60, 255), outline=INK, width=6 * SS); d.ellipse(S(718, 104, 734, 120), fill=INK)
+    for k in range(4): d.line(S(630 + k * 20, 70, 600 + k * 26, 30), fill=FE_D, width=10 * SS)
+    return im
+
+
+def truck():
+    """Side view, facing right: a 1930s flatbed truck with a machine gun on the back."""
+    W, H = 1800 * SS, 1100 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    BODY, BODY_D = (96, 112, 84, 255), (70, 84, 62, 255)
+    d.rectangle(S(120, 620, 1120, 760), fill=(140, 104, 64, 255), outline=INK, width=14 * SS)               # flatbed
+    for x in range(160, 1120, 120): d.line(S(x, 630, x, 750), fill=(110, 80, 48, 255), width=8 * SS)
+    d.rounded_rectangle(S(1100, 360, 1460, 780), 40 * SS, fill=BODY, outline=INK, width=16 * SS)            # cab
+    d.rounded_rectangle(S(1160, 420, 1400, 580), 20 * SS, fill=(196, 222, 236, 255), outline=INK, width=12 * SS)
+    d.rounded_rectangle(S(1440, 540, 1740, 790), 50 * SS, fill=BODY, outline=INK, width=16 * SS)            # bonnet
+    for k in range(5): d.line(S(1500 + k * 44, 580, 1500 + k * 44, 720), fill=BODY_D, width=10 * SS)
+    d.ellipse(S(1700, 600, 1760, 660), fill=(250, 230, 160, 255), outline=INK, width=8 * SS)
+    for cx in (420, 1480):
+        r = 170; cy = 1090 - r
+        d.ellipse(S(cx - r, cy - r, cx + r, cy + r), fill=(52, 46, 54, 255), outline=INK, width=16 * SS)
+        d.ellipse(S(cx - 70, cy - 70, cx + 70, cy + 70), fill=(170, 160, 150, 255), outline=INK, width=10 * SS)
+    d.line(S(560, 620, 600, 470), fill=INK, width=24 * SS)                                                  # gun post
+    d.rounded_rectangle(S(420, 410, 900, 480), 20 * SS, fill=(60, 56, 64, 255), outline=INK, width=12 * SS)  # gun
+    d.rectangle(S(900, 428, 1080, 460), fill=(60, 56, 64, 255), outline=INK, width=10 * SS)
+    d.ellipse(S(560, 340, 700, 420), fill=(80, 76, 86, 255), outline=INK, width=10 * SS)                    # drum magazine
+    return im
+
+
+def lewis():
+    """A machine gun on a bipod, facing right."""
+    W, H = 1100 * SS, 520 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    for x2 in (700, 820): d.line(S(760, 220, x2, 510), fill=INK, width=18 * SS)
+    d.polygon(S(40, 250, 260, 200, 260, 300, 60, 340), fill=(140, 104, 64, 255)); d.line(S(40, 250, 260, 200, 260, 300, 60, 340, 40, 250), fill=INK, width=12 * SS)
+    d.rounded_rectangle(S(250, 170, 860, 280), 40 * SS, fill=(70, 66, 74, 255), outline=INK, width=14 * SS)
+    for k in range(8): d.line(S(560 + k * 36, 180, 560 + k * 36, 270), fill=(46, 42, 50, 255), width=8 * SS)
+    d.rectangle(S(860, 205, 1080, 245), fill=(70, 66, 74, 255), outline=INK, width=10 * SS)
+    d.ellipse(S(330, 60, 560, 190), fill=(88, 84, 94, 255), outline=INK, width=12 * SS)
+    return im
+
+
+def pig():
+    """Side view, facing right: a round pink pig."""
+    W, H = 900 * SS, 620 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    PK, PK_D = (240, 170, 176, 255), (214, 136, 146, 255)
+    for x in (250, 340, 560, 650): d.rounded_rectangle(S(x - 32, 430, x + 32, 600), 16 * SS, fill=PK_D, outline=INK, width=12 * SS)
+    d.line([(x * SS, y * SS) for x, y in bez((110, 300), (40, 250), (80, 200))], fill=INK, width=16 * SS, joint="curve")
+    d.ellipse(S(90, 170, 720, 520), fill=PK, outline=INK, width=16 * SS)
+    d.ellipse(S(560, 150, 820, 420), fill=PK, outline=INK, width=16 * SS)
+    d.ellipse(S(770, 250, 870, 350), fill=PK_D, outline=INK, width=12 * SS)
+    for y in (285, 315): d.ellipse(S(820, y - 10, 840, y + 10), fill=INK)
+    d.polygon(S(600, 190, 640, 70, 700, 170), fill=PK_D); d.line(S(600, 190, 640, 70, 700, 170), fill=INK, width=12 * SS)
+    d.ellipse(S(700, 220, 740, 260), fill=INK); d.ellipse(S(710, 226, 722, 238), fill=(255, 255, 255, 255))
+    return im
+
+
+def warship():
+    """Side view, facing right: a dark three-masted steam frigate with white sails and gun ports."""
+    W, H = 2000 * SS, 1700 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    for mx, mh in ((560, 360), (1000, 200), (1440, 360)):
+        d.line(S(mx, 1250, mx, mh), fill=INK, width=26 * SS)
+        for k, (w, y0, y1) in enumerate(((340, mh + 60, mh + 330), (300, mh + 360, mh + 620), (250, mh + 650, mh + 880))):
+            if y1 > 1200: continue
+            pts = S(mx - w / 2, y0, mx + w / 2, y0, mx + w / 2 + 20, y1, mx - w / 2 - 20, y1)
+            d.polygon(pts, fill=(246, 240, 224, 255)); d.line(pts + pts[:2], fill=INK, width=10 * SS)
+        d.polygon(S(mx, mh - 60, mx + 110, mh - 30, mx, mh), fill=(200, 50, 60, 255))
+    d.rectangle(S(1100, 1000, 1180, 1250), fill=(40, 36, 44, 255), outline=INK, width=10 * SS)              # funnel
+    hull = S(80, 1180, 1940, 1180, 1820, 1520, 220, 1520)
+    d.polygon(hull, fill=(36, 34, 44, 255)); d.line(hull + hull[:2], fill=INK, width=16 * SS)
+    d.rectangle(S(140, 1270, 1880, 1310), fill=(236, 226, 200, 255))
+    for x in range(260, 1800, 130): d.rectangle(S(x, 1276, x + 50, 1304), fill=INK)
+    d.line(S(1940, 1180, 2000, 1080), fill=INK, width=14 * SS)
+    return im
+
+
+def cannon():
+    W, H = 900 * SS, 520 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    d.polygon(S(120, 200, 800, 130, 820, 250, 140, 330), fill=(60, 58, 66, 255)); d.line(S(120, 200, 800, 130, 820, 250, 140, 330, 120, 200), fill=INK, width=14 * SS)
+    d.ellipse(S(60, 180, 200, 340), fill=(60, 58, 66, 255), outline=INK, width=12 * SS)
+    d.ellipse(S(220, 230, 500, 510), fill=(140, 96, 58, 255), outline=INK, width=14 * SS)
+    for a in range(6):
+        t = a / 6 * np.pi; d.line(S(360 - 130 * np.cos(t), 370 - 130 * np.sin(t), 360 + 130 * np.cos(t), 370 + 130 * np.sin(t)), fill=INK, width=8 * SS)
+    return im
+
+
+def chicken(headless=False):
+    """Side view, facing right: a white farm chicken; headless: a neck stub instead of a head."""
+    W, H = 700 * SS, 820 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    WH, WH_D, RED, YEL = (250, 248, 240, 255), (214, 210, 200, 255), (214, 58, 58, 255), (240, 182, 60, 255)
+    for x in (300, 380):
+        d.line(S(x, 640, x - 10, 790), fill=YEL, width=16 * SS); d.line(S(x - 10, 790, x + 50, 795), fill=YEL, width=12 * SS)
+    d.polygon(S(130, 470, 40, 300, 110, 330, 90, 250, 190, 400), fill=WH); d.line(S(130, 470, 40, 300, 110, 330, 90, 250, 190, 400), fill=INK, width=12 * SS)
+    d.ellipse(S(100, 360, 560, 700), fill=WH, outline=INK, width=16 * SS)
+    d.ellipse(S(200, 450, 420, 600), fill=WH_D, outline=INK, width=10 * SS)                              # wing
+    if headless:
+        d.rounded_rectangle(S(420, 250, 540, 440), 40 * SS, fill=WH, outline=INK, width=14 * SS)          # neck stub
+        d.ellipse(S(424, 222, 536, 282), fill=(196, 70, 74, 255), outline=INK, width=10 * SS)
+    else:
+        d.rounded_rectangle(S(420, 250, 540, 440), 40 * SS, fill=WH)
+        d.ellipse(S(400, 120, 600, 320), fill=WH, outline=INK, width=14 * SS)
+        for k in range(3): d.ellipse(S(430 + k * 46, 70 + (k % 2) * 16, 490 + k * 46, 150), fill=RED, outline=INK, width=8 * SS)
+        d.polygon(S(590, 200, 680, 225, 590, 250), fill=YEL); d.line(S(590, 200, 680, 225, 590, 250), fill=INK, width=8 * SS)
+        d.ellipse(S(560, 250, 600, 320), fill=RED, outline=INK, width=6 * SS)
+        d.ellipse(S(520, 180, 550, 210), fill=INK)
+    return im
+
+
+def axe():
+    W, H = 360 * SS, 900 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    d.rounded_rectangle(S(150, 120, 210, 880), 20 * SS, fill=(170, 120, 72, 255), outline=INK, width=12 * SS)
+    d.polygon(S(130, 60, 330, 20, 340, 260, 130, 220), fill=(190, 194, 206, 255)); d.line(S(130, 60, 330, 20, 340, 260, 130, 220, 130, 60), fill=INK, width=12 * SS)
+    return im
+
+
+def dropper():
+    W, H = 200 * SS, 700 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    d.rounded_rectangle(S(50, 20, 150, 200), 50 * SS, fill=(214, 70, 70, 255), outline=INK, width=12 * SS)
+    d.polygon(S(64, 200, 136, 200, 116, 640, 84, 640), fill=(220, 236, 246, 255)); d.line(S(64, 200, 136, 200, 116, 640, 84, 640, 64, 200), fill=INK, width=10 * SS)
+    d.rectangle(S(72, 360, 128, 600), fill=(240, 220, 150, 255))
+    return im
+
+
+def quarter():
+    W = H = 520 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im)
+    d.ellipse([20 * SS, 20 * SS, W - 20 * SS, H - 20 * SS], fill=(206, 208, 214, 255), outline=INK, width=16 * SS)
+    d.ellipse([80 * SS, 80 * SS, W - 80 * SS, H - 80 * SS], outline=(160, 162, 172, 255), width=10 * SS)
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 170 * SS)
+    d.text((W / 2, H / 2 + 6 * SS), "25¢", font=f, fill=(90, 92, 104, 255), anchor="mm")
+    return im
+
+
+def tent():
+    """A striped sideshow tent with a banner: MIRACLE MIKE."""
+    W, H = 1800 * SS, 1600 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    base = [(120, 1580), (1680, 1580), (1600, 800), (200, 800)]
+    for k in range(8):
+        x0 = 120 + k * 195; c = (214, 62, 62, 255) if k % 2 == 0 else (250, 240, 220, 255)
+        d.polygon(S(x0, 1580, x0 + 195, 1580, 200 + (k + 1) * 175, 800, 200 + k * 175, 800), fill=c)
+    d.line(S(*sum(base + [base[0]], ())), fill=INK, width=16 * SS)
+    roof = S(150, 820, 900, 260, 1650, 820)
+    d.polygon(roof, fill=(214, 62, 62, 255)); d.line(roof + roof[:2], fill=INK, width=16 * SS)
+    for k in range(1, 5): d.line(S(900, 260, 150 + k * 300, 820), fill=(250, 240, 220, 255), width=40 * SS)
+    d.line(roof + roof[:2], fill=INK, width=16 * SS)
+    d.line(S(900, 260, 900, 120), fill=INK, width=14 * SS); d.polygon(S(900, 120, 1040, 160, 900, 200), fill=(240, 182, 60, 255))
+    d.polygon(S(700, 1580, 1100, 1580, 900, 1060), fill=(52, 40, 56, 255))
+    d.rounded_rectangle(S(260, 860, 1540, 1060), 30 * SS, fill=(250, 226, 120, 255), outline=INK, width=14 * SS)
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 130 * SS)
+    d.text((900 * SS, 962 * SS), "MIRACLE MIKE", font=f, fill=(170, 40, 40, 255), anchor="mm")
+    return im
+
+
+def motelsign():
+    W, H = 900 * SS, 1300 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    d.rectangle(S(420, 500, 480, 1290), fill=(90, 84, 96, 255), outline=INK, width=12 * SS)
+    d.rounded_rectangle(S(80, 40, 820, 520), 60 * SS, fill=(44, 110, 120, 255), outline=INK, width=16 * SS)
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 190 * SS)
+    d.text((450 * SS, 290 * SS), "MOTEL", font=f, fill=(255, 120, 110, 255), anchor="mm")
+    return im
+
+
+def pigdead():
+    """The pig on its back, legs up, X eyes."""
+    im = pig().rotate(180); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    W, H = im.size; ex, ey = W / SS - 720, H / SS - 240
+    for a in (-1, 1): d.line(S(ex - 26, ey - 26 * a, ex + 26, ey + 26 * a), fill=INK, width=12 * SS)
+    return im
+
+
+def tomb():
+    W, H = 700 * SS, 900 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    d.rectangle(S(300, 60, 400, 880), fill=(150, 108, 66, 255), outline=INK, width=12 * SS)
+    d.rectangle(S(80, 240, 620, 340), fill=(150, 108, 66, 255), outline=INK, width=12 * SS)
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 80 * SS)
+    d.text((350 * SS, 292 * SS), "PIG", font=f, fill=(250, 240, 220, 255), anchor="mm")
+    d.ellipse(S(120, 820, 580, 900), fill=(110, 84, 60, 255), outline=INK, width=10 * SS)
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
@@ -212,4 +406,7 @@ if __name__ == "__main__":
     save(os.path.join(root, "vulture"), vulture(), "vulture")
     save(os.path.join(root, "rabbit"), rabbit(), "rabbit")
     save(os.path.join(root, "carriage"), carriage(), "carriage")
+    for n, f in (("emu", emu), ("truck", truck), ("lewis", lewis), ("pig", pig), ("warship", warship), ("cannon", cannon), ("chicken", chicken),
+                 ("headless", lambda: chicken(True)), ("axe", axe), ("dropper", dropper), ("quarter", quarter), ("tent", tent), ("motelsign", motelsign), ("pigdead", pigdead), ("tomb", tomb)):
+        save(os.path.join(root, n), f(), n)
     print("ok")

@@ -840,8 +840,23 @@ window.setup = async (spec) => {
       bh = Math.round((2048 * img.height) / img.width);
     const cv = canvasOf(bw, bh),
       g = cv.getContext("2d");
+    // pad with mirrored copies first so the blur does not fade the wrap seams to transparent
+    const pad = 64,
+      wide = canvasOf(bw + 2 * pad, bh),
+      wg = wide.getContext("2d");
+    wg.drawImage(img, pad, 0, bw, bh);
+    wg.save();
+    wg.translate(pad, 0);
+    wg.scale(-1, 1);
+    wg.drawImage(img, 0, 0, bw, bh);
+    wg.restore();
+    wg.save();
+    wg.translate(pad + 2 * bw, 0);
+    wg.scale(-1, 1);
+    wg.drawImage(img, 0, 0, bw, bh);
+    wg.restore();
     g.filter = `blur(${b.blur ?? 5}px)`;
-    g.drawImage(img, 0, 0, bw, bh);
+    g.drawImage(wide, -pad, 0);
     g.filter = "none";
     g.globalCompositeOperation = "destination-out";
     const fade = g.createLinearGradient(0, 0, 0, bh * 0.22);

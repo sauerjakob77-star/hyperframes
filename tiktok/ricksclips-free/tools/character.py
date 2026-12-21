@@ -107,10 +107,33 @@ def hat(p, c):
         p.poly(pts, fill=col)
         p.line([(x - r + 10, y - r + 64), (x + r - 10, y - r + 64)], hexc("#d9b24a"), 8)
         cx, cy = x + 10, y - r + 6
-        p.ellipse((cx, cy), 34, 34, fill=hexc("#2f4fa8"), w=6); p.ellipse((cx, cy), 22, 22, fill=hexc("#f4efe4"), w=0); p.dot((cx, cy), 11, hexc("#c43a3a"))
+        if c.get("cockade", True): p.ellipse((cx, cy), 34, 34, fill=hexc("#2f4fa8"), w=6); p.ellipse((cx, cy), 22, 22, fill=hexc("#f4efe4"), w=0); p.dot((cx, cy), 11, hexc("#c43a3a"))
+        else: p.ellipse((cx, cy), 30, 30, fill=hexc("#1c1a24"), w=6); p.dot((cx, cy), 10, hexc("#e0b13c"))
         if c.get("feather"):
             f = hexc(c["feather"]); pts = bezier((x - 70, y - r - 10), (x - 20, y - r - 70), (x + 90, y - r - 48))
             p.line(pts, f, 30); p.line(pts, shade(f, 0.75), 6)
+    elif kind == "slouch":       # Australian slouch hat, left brim pinned up
+        p.ellipse((x + 20, y - r + 74), r + 54, 30, fill=col)
+        p.d.chord([(x - r * 0.66) * SS, (y - r - 50) * SS, (x + r * 0.66) * SS, (y - r + 150) * SS], 180, 360, fill=shade(col, 1.08), outline=INK, width=OL * SS)
+        p.line([(x - r * 0.64, y - r + 46), (x + r * 0.64, y - r + 46)], shade(col, 0.55), 16)
+        p.poly([(x - r * 0.6, y - r + 72), (x - r - 12, y - r + 62), (x - r * 0.75, y - r - 26)], fill=shade(col, 0.92))
+        p.dot((x - r * 0.72, y - r + 30), 14, hexc("#e0b13c"))
+    elif kind == "kepi":         # 1850s US forage cap with a visor
+        p.poly([(x - r * 0.72, y - r + 72), (x - r * 0.6, y - r - 44), (x + r * 0.7, y - r - 24), (x + r * 0.74, y - r + 72)], fill=col)
+        p.ellipse((x + r * 0.55, y - r + 78), 96, 20, fill=hexc("#1c1a22"))
+        p.line([(x - r * 0.7, y - r + 54), (x + r * 0.72, y - r + 54)], shade(col, 0.6), 10)
+        p.dot((x + 30, y - r + 8), 13, hexc("#e0b13c"))
+    elif kind == "shako":        # British shako: short tall cap, visor, white pompom
+        p.poly([(x - r * 0.62, y - r + 74), (x - r * 0.68, y - r - 40), (x + r * 0.68, y - r - 40), (x + r * 0.62, y - r + 74)], fill=col)
+        p.ellipse((x, y - r - 40), r * 0.68, 16, fill=shade(col, 1.3), w=8)
+        p.ellipse((x + r * 0.4, y - r + 80), 100, 20, fill=shade(col, 0.7))
+        p.line([(x - r * 0.62, y - r + 56), (x + r * 0.62, y - r + 56)], hexc("#e9e1cf"), 10)
+        p.dot((x + 6, y - r + 4), 18, hexc("#e0b13c")); p.ellipse((x + 6, y - r + 4), 18, 18, w=5)
+        p.ellipse((x, y - r - 50), 22, 14, fill=hexc("#f4efe4"), w=6)
+    elif kind == "tophat":       # short top hat with a band
+        p.poly([(x - r * 0.52, y - r + 64), (x - r * 0.56, y - r - 46), (x + r * 0.56, y - r - 46), (x + r * 0.52, y - r + 64)], fill=col)
+        p.line([(x - r * 0.53, y - r + 40), (x + r * 0.53, y - r + 40)], hexc(c.get("band", "#8a2f3a")), 18)
+        p.ellipse((x, y - r + 68), r * 0.95, 24, fill=shade(col, 1.25))
     elif kind == "hair":
         hc = hexc(c.get("hatColor", "#5a3a2a"))
         p.d.chord([(x - r - 4) * SS, (y - r - 8) * SS, (x + r + 4) * SS, (y + r * 0.2) * SS], 185, 355, fill=hc, outline=INK, width=OL * SS)
@@ -198,6 +221,14 @@ def draw_body(c):
         for k in range(4): p.dot((x - 62, top + 80 + k * 55), 9, hexc("#e0b13c")); p.dot((x + 62, top + 80 + k * 55), 9, hexc("#e0b13c"))
         for sx in (-1, 1): p.ellipse((x + sx * 112, top + 52), 40, 20, fill=hexc("#e0b13c"), w=7)
         if c.get("sash"): p.line([(x - 120, top + 60), (x + 110, bot - 70)], hexc(c["sash"]), 26)
+    elif det == "khaki":         # 1930s army khaki: brown belt, shoulder strap, two pockets
+        for sx in (-1, 1): p.poly([(x + sx * 40 - 30, top + 90), (x + sx * 40 + 30, top + 90), (x + sx * 40 + 30, top + 150), (x + sx * 40 - 30, top + 150)], fill=shade(col, 0.85), w=6)
+        p.line([(x - 120, top + 40), (x + 110, bot - 120)], hexc("#6b4429"), 16)
+        p.line([(x - 136, bot - 110), (x + 136, bot - 110)], hexc("#6b4429"), 20); p.dot((x, bot - 110), 14, hexc("#c9a446"))
+    elif det == "redcoat":       # red coat with white cross belts
+        p.line([(x - 120, top + 50), (x + 110, bot - 90)], hexc("#f2ede2"), 20); p.line([(x + 120, top + 50), (x - 110, bot - 90)], hexc("#f2ede2"), 20)
+        p.dot((x, top + 150), 16, hexc("#e0b13c"))
+        p.line([(x - 136, bot - 100), (x + 136, bot - 100)], hexc("#f2ede2"), 18)
     elif det == "tunic":
         p.line([(x - 132, bot - 110), (x + 132, bot - 110)], hexc("#5a3a2a"), 18)
         p.dot((x, bot - 110), 14, hexc("#c9a446"))
@@ -261,8 +292,21 @@ CHARS = [
     {"id": "napoleon", "cloth": "#2c3a6e", "detail": "uniform", "hat": "bicorne", "hatColor": "#22202a"},
     {"id": "berthier", "cloth": "#2f4a7a", "detail": "uniform", "hat": "bicorne", "hatColor": "#2a2630", "feather": "#f4efe4", "sash": "#b8323a", "moustache": True},
     {"id": "clerk", "cloth": "#6d7a86", "detail": "tunic", "hat": "hair", "hatColor": "#2e2420"},
+    {"id": "meredith", "cloth": "#8f7d52", "detail": "khaki", "hat": "slouch", "hatColor": "#7a6440", "moustache": True},
+    {"id": "gunner", "cloth": "#87784e", "detail": "khaki", "hat": "slouch", "hatColor": "#6f5c3c"},
+    {"id": "cutlar", "cloth": "#9b4a3a", "detail": "tunic", "hat": "straw", "hatColor": "#d9bf7a"},
+    {"id": "griffin", "cloth": "#2f4a3a", "detail": "gown", "hat": "tophat", "hatColor": "#2a2430", "moustache": True},
+    {"id": "usA", "cloth": "#2c3a6e", "detail": "tunic", "hat": "kepi", "hatColor": "#2c3a6e"},
+    {"id": "usB", "cloth": "#33437a", "detail": "tunic", "hat": "kepi", "hatColor": "#33437a", "moustache": True},
+    {"id": "pickett", "cloth": "#2c3a6e", "detail": "uniform", "hat": "kepi", "hatColor": "#26325e", "moustache": True},
+    {"id": "rmA", "cloth": "#b8323a", "detail": "redcoat", "hat": "shako", "hatColor": "#1f1c26"},
+    {"id": "rmB", "cloth": "#a82e36", "detail": "redcoat", "hat": "shako", "hatColor": "#1f1c26", "moustache": True},
+    {"id": "baynes", "cloth": "#1f2a4a", "detail": "uniform", "hat": "bicorne", "hatColor": "#1c1a24", "cockade": False, "moustache": True},
+    {"id": "showman", "cloth": "#7a2f5a", "detail": "stripes", "stripe": "#e3bd45", "hat": "tophat", "hatColor": "#c43a3a", "band": "#e3bd45", "moustache": True},
 ]
 
 if __name__ == "__main__":
     root = sys.argv[1]
-    for c in CHARS: print(build(c, root))
+    only = sys.argv[2:]
+    for c in CHARS:
+        if not only or c["id"] in only: print(build(c, root))

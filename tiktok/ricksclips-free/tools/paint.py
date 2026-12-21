@@ -218,6 +218,99 @@ def kentucky(W=2520, H=1080):
     return np.asarray(im.convert("RGB"), float)
 
 
+def wheat(n=1024):
+    """Golden wheat stubble: warm patches plus short pale strokes. Tiles."""
+    a = np.array([214, 178, 92], float) * (0.85 + 0.25 * pnoise(n, 10, 31))[..., None]
+    a *= (0.93 + 0.12 * pnoise(n, 50, 32))[..., None]
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im); r = np.random.default_rng(1932)
+    for _ in range(2600):
+        x, y = r.uniform(0, n, 2); h = r.uniform(8, 20); c = (176, 134, 60) if r.random() < 0.55 else (240, 214, 140)
+        for ox in (-n, 0, n):
+            for oy in (-n, 0, n): d.line([(x + ox, y + oy), (x + ox + r.uniform(-4, 4), y + oy - h)], fill=c, width=3)
+    return np.asarray(im, float)
+
+
+def water(n=1024):
+    """Calm painted sea: blue with soft light ripples. Tiles."""
+    a = np.array([62, 118, 176], float) * (0.88 + 0.2 * pnoise(n, 8, 41))[..., None]
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im); r = np.random.default_rng(1859)
+    for _ in range(500):
+        x, y = r.uniform(0, n, 2); w = r.uniform(20, 60)
+        for ox in (-n, 0, n):
+            for oy in (-n, 0, n): d.arc([x + ox - w, y + oy - 8, x + ox + w, y + oy + 8], 200, 340, fill=(150, 196, 232), width=3)
+    return np.asarray(im, float)
+
+
+def _sky(W, H, top, bot, seed, clouds=8):
+    r = np.random.default_rng(seed); yy = np.linspace(0, 1, H)[:, None, None]
+    sky = np.array(top) * (1 - yy) + np.array(bot) * yy
+    im = Image.fromarray(np.repeat(sky, W, 1).astype(np.uint8)).convert("RGBA"); d = ImageDraw.Draw(im, "RGBA")
+    for _ in range(clouds):
+        cx, cy = r.uniform(0, W), r.uniform(80, 380); s = r.uniform(70, 150)
+        for _ in range(6):
+            ox, oy = r.uniform(-1.6, 1.6) * s, r.uniform(-0.3, 0.3) * s; rr = s * r.uniform(0.45, 0.8)
+            d.ellipse([cx + ox - rr * 1.4, cy + oy - rr, cx + ox + rr * 1.4, cy + oy + rr * 0.7], fill=(255, 250, 240, 160))
+    return im, r
+
+
+def _ridge(im, xs, y, col, H, blur):
+    t = Image.new("RGBA", im.size); ImageDraw.Draw(t).polygon([(0, H)] + list(zip(xs, y)) + [(im.size[0], H)], fill=col + (255,))
+    im.alpha_composite(t.filter(ImageFilter.GaussianBlur(blur)))
+
+
+def outback(W=2520, H=1080):
+    """Pale hot sky, flat red-ochre plains, a few gum trees (Western Australia, 1932)."""
+    im, r = _sky(W, H, [110, 160, 220], [246, 222, 184], 32, 5)
+    hz = int(H * 0.8); xs = np.arange(0, W + 20, 20)
+    for k, (col, base, amp) in enumerate((((196, 150, 120), 90, 22), ((206, 128, 84), 40, 12))):
+        _ridge(im, xs, hz - base - amp * np.sin(xs / W * 2 * np.pi * (2 + k) + k), col, H, 1.4 - 0.4 * k)
+    d = ImageDraw.Draw(im)
+    for _ in range(18):
+        x = r.uniform(0, W); y = hz - r.uniform(0, 30); s = r.uniform(0.6, 1.2)
+        d.line([(x, y), (x + 4, y - 70 * s)], fill=(150, 130, 120, 255), width=int(6 * s) + 1)
+        for _ in range(5):
+            ox, oy = r.uniform(-34, 34) * s, r.uniform(-110, -60) * s
+            d.ellipse([x + ox - 26 * s, y + oy - 16 * s, x + ox + 26 * s, y + oy + 16 * s], fill=(122, 140, 96, 255))
+    d.rectangle([0, hz, W, H], fill=(214, 176, 96, 255))
+    return np.asarray(im.convert("RGB"), float)
+
+
+def sanjuan(W=2520, H=1080):
+    """Blue sky, a strait of sea, dark fir-covered islands and a far snowy peak (San Juan Island, 1859)."""
+    im, r = _sky(W, H, [92, 150, 224], [226, 230, 222], 59, 7)
+    hz = int(H * 0.8); xs = np.arange(0, W + 20, 20)
+    peak = hz - 140 - 260 * np.exp(-((xs - W * 0.7) / 260.0) ** 2)
+    _ridge(im, xs, peak, (186, 196, 214), H, 2)
+    d = ImageDraw.Draw(im); d.polygon([(W * 0.7 - 120, hz - 330), (W * 0.7, hz - 400), (W * 0.7 + 130, hz - 320), (W * 0.7, hz - 350)], fill=(246, 248, 252, 255))
+    d.rectangle([0, hz - 120, W, H], fill=(70, 124, 178, 255))
+    for k, (col, base, amp) in enumerate((((76, 110, 98), 120, 40), ((54, 92, 72), 50, 26))):
+        y = hz - base - amp * np.abs(np.sin(xs / W * 2 * np.pi * (1.5 + k) + k)) * 2 + 40
+        y = np.where(np.sin(xs / W * 2 * np.pi * (1.2 + k) + 2 * k) > -0.2, y, hz - 60 + 40 * k + 60)
+        _ridge(im, xs, np.minimum(y, hz + 10), col, H, 1.2)
+    ImageDraw.Draw(im).rectangle([0, hz, W, H], fill=(108, 150, 84, 255))
+    return np.asarray(im.convert("RGB"), float)
+
+
+def colorado(W=2520, H=1080):
+    """Blue sky, red sandstone mesas behind green farmland (Fruita, Colorado, 1945)."""
+    im, r = _sky(W, H, [92, 150, 224], [236, 220, 196], 45, 6)
+    hz = int(H * 0.8); xs = np.arange(0, W + 20, 20)
+    mesa = hz - 120 - 170 * (np.clip(np.sin(xs / W * 2 * np.pi * 1.6 + 0.6) * 3, -1, 1) + 1) / 2
+    _ridge(im, xs, mesa, (192, 104, 76), H, 1.0)
+    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).polygon([(0, H)] + list(zip(xs, mesa)) + [(W, H)], fill=255)
+    st = Image.new("RGBA", im.size); sd = ImageDraw.Draw(st)
+    for k in range(6): sd.line([(0, hz - 140 - k * 26), (W, hz - 140 - k * 26)], fill=(160, 82, 62, 255), width=5)
+    st.putalpha(Image.fromarray(np.minimum(np.asarray(m), np.asarray(st.getchannel("A"))))); im.alpha_composite(st)
+    _ridge(im, xs, hz - 40 - 18 * np.sin(xs / W * 2 * np.pi * 3), (112, 156, 92), H, 1.2)
+    ImageDraw.Draw(im).rectangle([0, hz, W, H], fill=(108, 150, 84, 255))
+    return np.asarray(im.convert("RGB"), float)
+
+
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "three":
+    lib = sys.argv[1]; save(outback(), lib + "/bg/outback.jpg"); save(wheat(), lib + "/textures/wheat.jpg")
+    save(sanjuan(), lib + "/bg/sanjuan.jpg"); save(water(), lib + "/textures/water.jpg"); save(colorado(), lib + "/bg/colorado.jpg"); print("ok"); sys.exit()
+
+
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "kentucky":
     lib = sys.argv[1]; save(kentucky(), lib + "/bg/kentucky.jpg"); save(grass(), lib + "/textures/grass.jpg"); print("ok"); sys.exit()
 

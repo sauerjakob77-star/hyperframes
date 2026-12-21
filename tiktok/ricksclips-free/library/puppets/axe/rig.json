@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "axe",
+  "size": [360, 900],
+  "feetY": 898,
+  "head": {
+    "center": [180.0, 315.0],
+    "diameter": 180.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 360, 900],
+      "pivot": [180.0, 898]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [178, 0, 4, 4],
+      "pivot": [180.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

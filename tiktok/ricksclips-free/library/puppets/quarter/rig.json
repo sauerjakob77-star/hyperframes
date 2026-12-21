@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "quarter",
+  "size": [520, 520],
+  "feetY": 518,
+  "head": {
+    "center": [260.0, 182.0],
+    "diameter": 260.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 520, 520],
+      "pivot": [260.0, 518]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [258, 0, 4, 4],
+      "pivot": [260.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

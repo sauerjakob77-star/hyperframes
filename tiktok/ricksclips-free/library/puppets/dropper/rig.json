@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "dropper",
+  "size": [200, 700],
+  "feetY": 698,
+  "head": {
+    "center": [100.0, 244.99999999999997],
+    "diameter": 100.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 200, 700],
+      "pivot": [100.0, 698]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [98, 0, 4, 4],
+      "pivot": [100.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}
