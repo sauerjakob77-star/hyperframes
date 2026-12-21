@@ -23,8 +23,9 @@ function createArena(opts) {
   const B2 = (RTIP - REND) / SD;
   const NG = 4,
     GW2 = 30; // gates on the rim and their half-width
-  const WAVES = [4, 8, 14, 22, 32, 44, 58, 76, 98, 124, 154, 188, 226, 268, 320];
-  const QUOTA = [1, 2, 4, 6, 9, 12, 15, 19, 23, 27, 31, 35, 39, 43, 40];
+  const WAVES = [4, 8, 14, 22, 34, 50, 70, 96, 128, 168, 216, 272, 336, 410, 0]; // the last (gold) wave fills the arena up to FULL
+  const QUOTA = [1, 2, 4, 6, 9, 12, 15, 19, 23, 27, 31, 35, 39, 43, 0];
+  const FULL = opts.FULL || 2050; // balls that pack the arena: 100 %
   const TB = opts.TB || 1e9;
   const VMIN = 130,
     VMAX = 650,
@@ -107,9 +108,14 @@ function createArena(opts) {
   }
   function spawn(t) {
     S.wi++;
-    const m = WAVES[S.wi];
+    let m = WAVES[S.wi];
+    if (S.wi === WAVES.length - 1) {
+      let c = 0;
+      for (let i = 0; i < S.n; i++) if (S.a[i] === 1) c++;
+      m = Math.max(0, FULL - c); // gold pours in until the arena is packed
+    }
     S.queue = m;
-    S.qper = Math.max(1, Math.ceil(m / NG / 40));
+    S.qper = Math.max(1, Math.ceil(m / NG / (S.wi === WAVES.length - 1 ? 90 : 40)));
     S.got = 0;
     S.lastSpawn = t;
     ev.push([t, "spawn", S.wi, m]);
@@ -179,7 +185,13 @@ function createArena(opts) {
       S.nextSpawn = 0;
       spawn(t);
     }
-    if (S.queue > 0 && !S.broken) emit();
+    if (S.queue > 0 && !S.broken) {
+      emit();
+      if (S.queue === 0 && S.wi === WAVES.length - 1 && S.finalT < 0) {
+        S.finalT = t;
+        ev.push([t, "final"]);
+      }
+    }
     if (!S.broken && t >= TB) {
       S.broken = 1;
       ev.push([TB, "break", 1]);
@@ -407,6 +419,7 @@ function createArena(opts) {
     TB,
     FPS,
     WAVES,
+    FULL,
     QUOTA,
   };
 }

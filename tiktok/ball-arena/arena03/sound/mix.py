@@ -71,7 +71,7 @@ counts = E["counts"]; fps = E["fps"]
 ev = E["ev"]
 booms = [e for e in ev if e[1] == "boom"]
 spawns = [e for e in ev if e[1] == "spawn"]
-fill = lambda t: min(1.0, counts[min(len(counts) - 1, int(t * fps))] / 1350)
+fill = lambda t: min(1.0, counts[min(len(counts) - 1, int(t * fps))] / 2050)
 
 # ---- 1. the bed: a warm pad that opens up as the arena fills, gone just before the break
 bed = ck.pad(TB + 0.2, lambda t: 0.15 + 0.85 * fill(t))

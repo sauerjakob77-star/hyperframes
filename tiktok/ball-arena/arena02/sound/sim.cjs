@@ -22,7 +22,8 @@ function createArena(opts) {
     T_HOLD = 0.42,
     T_OPEN = 0.5,
     SPAWN_DELAY = 0.55;
-  const WAVES = [1, 3, 6, 10, 16, 24, 36, 52, 74, 100, 135, 180, 240, 320, 420];
+  const WAVES = [1, 3, 6, 10, 18, 30, 46, 68, 100, 140, 200, 280, 400, 560, 0]; // the last (gold) wave fills the arena up to FULL
+  const FULL = opts.FULL || 2150; // balls that pack the arena: 100 %
   const TB = opts.TB || 1e9; // the arena breaks (set from a first run)
   const VMIN = 130,
     VMAX = 650,
@@ -70,6 +71,8 @@ function createArena(opts) {
     lastSpawn: -9,
     broken: 0,
     finalT: -1,
+    gq: 0,
+    gper: 0,
   };
   const ev = [];
   const rnd = () => {
@@ -139,8 +142,21 @@ function createArena(opts) {
     return out;
   }
 
+  const aliveCount = () => {
+    let c = 0;
+    for (let i = 0; i < S.n; i++) if (S.a[i] === 1) c++;
+    return c;
+  };
   function spawn(t) {
     S.wi++;
+    if (S.wi === WAVES.length - 1) {
+      // the gold wave: it pours out of the hub until the arena is full
+      S.gq = Math.max(0, FULL - aliveCount());
+      S.gper = Math.max(1, Math.ceil(S.gq / 110));
+      S.lastSpawn = t;
+      ev.push([t, "spawn", S.wi, S.gq]);
+      return;
+    }
     const m = WAVES[S.wi];
     let j;
     do {
@@ -191,10 +207,6 @@ function createArena(opts) {
         caught++;
       }
     }
-    if (S.wi === WAVES.length - 1 && S.finalT < 0) {
-      S.finalT = t;
-      ev.push([t, "final", k]);
-    }
     ev.push([t, "snap", k, caught]);
     if (S.wi < WAVES.length - 1) S.nextSpawn = t + SPAWN_DELAY;
   }
@@ -212,6 +224,28 @@ function createArena(opts) {
     if (!S.broken && S.nextSpawn > 0 && t >= S.nextSpawn) {
       S.nextSpawn = 0;
       spawn(t);
+    }
+    if (!S.broken && S.gq > 0) {
+      for (let q = 0; q < S.gper && S.gq > 0; q++) {
+        const an = rnd() * Math.PI * 2,
+          rr = 40 * rnd(),
+          sp = 260 + 160 * rnd();
+        if (
+          add(
+            CX + Math.cos(an) * rr,
+            CY + Math.sin(an) * rr,
+            Math.cos(an) * sp,
+            Math.sin(an) * sp,
+            S.wi,
+          ) < 0
+        )
+          S.gq = 0;
+        else S.gq--;
+      }
+      if (S.gq === 0 && S.finalT < 0) {
+        S.finalT = t;
+        ev.push([t, "final", -1]);
+      }
     }
     if (!S.broken && t >= TB) {
       S.broken = 1;
@@ -462,6 +496,7 @@ function createArena(opts) {
     TB,
     FPS,
     WAVES,
+    FULL,
     T_CLOSE,
   };
 }

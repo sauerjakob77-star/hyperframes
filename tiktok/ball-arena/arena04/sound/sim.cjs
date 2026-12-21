@@ -22,13 +22,14 @@ function createArena(opts) {
     { r: 132, gap: 0.5, w: 1.75, a0: -Math.PI / 2 - 0.9 },
   ];
   const NP = 6; // ports on the rim
-  const WAVES = [5, 8, 12, 16, 24, 34, 46, 62, 82, 106, 134, 166, 202, 242, 300];
+  const WAVES = [5, 8, 12, 18, 28, 40, 56, 76, 100, 130, 166, 208, 256, 330, 0];
+  const FULL = opts.FULL || 2500; // 100 %: the arena is packed
   const TB = opts.TB || 1e9;
   const VMIN = 140,
     VMAX = 650,
     G = 620,
     GC = 450;
-  const MAXN = 2400;
+  const MAXN = 2800;
   const PA = [];
   for (let k = 0; k < NP; k++) PA.push(-Math.PI / 2 + (k * Math.PI * 2) / NP);
   const wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a));
@@ -101,19 +102,45 @@ function createArena(opts) {
     return i;
   };
   const HOLD = (w) => 0.35 + 0.05 * w; // the core stays shut this long after a burst
-  const coreOpen = (t) =>
-    t - S.lastBoom > HOLD(Math.max(0, S.wi)) && S.queue === 0 && S.nextSpawn === 0;
   const finalWave = () => S.wi === WAVES.length - 1;
+  const coreOpen = (t) =>
+    !finalWave() && t - S.lastBoom > HOLD(Math.max(0, S.wi)) && S.queue === 0 && S.nextSpawn === 0;
+  const aliveCount = () => {
+    let c = 0;
+    for (let i = 0; i < S.n; i++) if (S.a[i] === 1) c++;
+    return c;
+  };
 
   function spawn(t) {
     S.wi++;
-    const m = WAVES[S.wi];
+    // the gold wave tops the arena up to exactly 100 %
+    const m = finalWave() ? Math.max(0, FULL - aliveCount()) : WAVES[S.wi];
     S.queue = m;
-    S.qper = Math.max(1, Math.ceil(m / NP / 36));
+    S.qper = finalWave() ? Math.max(1, Math.ceil(m / 240)) : Math.max(1, Math.ceil(m / NP / 36));
     S.lastSpawn = t;
     ev.push([t, "spawn", S.wi, m]);
   }
   function emit() {
+    if (finalWave()) {
+      // the gold wells up out of the core and fills the rings from the inside
+      for (let q = 0; q < S.qper && S.queue > 0; q++) {
+        const a = rnd() * Math.PI * 2,
+          rr = RC + BR + 1 + rnd() * 4,
+          sp = 220 + 160 * rnd();
+        if (
+          add(
+            CX + Math.cos(a) * rr,
+            CY + Math.sin(a) * rr,
+            Math.cos(a) * sp,
+            Math.sin(a) * sp,
+            S.wi,
+          ) >= 0
+        )
+          S.queue--;
+        else S.queue = 0;
+      }
+      return;
+    }
     // the wave streams in through the ports, aimed roughly at the middle
     for (let p = 0; p < NP && S.queue > 0; p++)
       for (let q = 0; q < S.qper && S.queue > 0; q++) {
@@ -152,13 +179,6 @@ function createArena(opts) {
           S.vy[j] += (dy / d) * 260;
         }
       }
-    if (finalWave()) {
-      if (S.finalT < 0) {
-        S.finalT = t;
-        ev.push([t, "final"]);
-      }
-      return;
-    }
     S.nextSpawn = t + 0.1;
   }
 
@@ -178,7 +198,13 @@ function createArena(opts) {
       S.nextSpawn = 0;
       spawn(t);
     }
-    if (S.queue > 0 && !S.broken) emit();
+    if (S.queue > 0 && !S.broken && true) {
+      emit();
+      if (finalWave() && S.queue === 0 && S.finalT < 0) {
+        S.finalT = t;
+        ev.push([t, "final"]);
+      }
+    }
     if (!S.broken && t >= TB) {
       S.broken = 1;
       ev.push([TB, "break", 1]);
@@ -290,17 +316,11 @@ function createArena(opts) {
         dy = y - CY,
         r = Math.hypot(dx, dy) + 1e-9;
       if (!S.broken && r < RC + BR) {
-        if (open && (!finalWave() || S.c[i] === WAVES.length - 1)) {
+        if (open) {
           boom(t, i);
           open = false;
           continue;
         }
-        if (finalWave() && S.c[i] !== WAVES.length - 1 && t - S.lastSpawn > 0.4) {
-          S.a[i] = 3;
-          S.die[i] = t;
-          ev.push([t, "eat", S.c[i]]);
-          continue;
-        } // the hungry core drains every other colour
         const ux = dx / r,
           uy = dy / r;
         x = CX + ux * (RC + BR);
@@ -437,6 +457,7 @@ function createArena(opts) {
     TB,
     FPS,
     WAVES,
+    FULL,
   };
 }
 if (typeof module !== "undefined") module.exports = { createArena };

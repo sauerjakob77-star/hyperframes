@@ -71,7 +71,7 @@ counts = E["counts"]; fps = E["fps"]
 ev = E["ev"]
 booms = [e for e in ev if e[1] == "boom"]
 spawns = [e for e in ev if e[1] == "spawn"]
-fill = lambda t: min(1.0, counts[min(len(counts) - 1, int(t * fps))] / 1350)
+fill = lambda t: min(1.0, counts[min(len(counts) - 1, int(t * fps))] / 2050)
 
 # ---- 1. the bed: a warm pad that opens up as the arena fills, gone just before the break
 bed = ck.pad(TB + 0.2, lambda t: 0.15 + 0.85 * fill(t))
@@ -111,7 +111,7 @@ for e in ev:
     lastE = e[0]; put(ck.bloop(300 + 200 * rng.random(), 140, 0.18), e[0], -22)
 
 # ---- 5. the burst: round sub pop + bubble + a rising bell chord
-for n_, b in enumerate(booms[:-1]):
+for n_, b in enumerate(booms):
     t = b[0]
     put(ck.soft_pop(170, 48, 0.8), t, -6)
     put(ck.bloop(340, 120, 0.35), t + 0.01, -12)

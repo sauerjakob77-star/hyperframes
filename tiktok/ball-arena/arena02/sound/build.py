@@ -14,7 +14,7 @@ DUR = TIM["DUR"]
 sim = open(os.path.join(HERE, "sim.cjs")).read()
 sim = re.sub(r'\nif \(typeof module.*\n?$', "\n", sim)
 
-RENDER = r"""
+RENDER = (r"""
       const A = createArena({ TB: __TB__ });
       const { CX, CY, R, BR, TB, FPS } = A;
       const DUR = __DUR__;
@@ -137,6 +137,7 @@ RENDER = r"""
           if (age < 0.12) { const s = 0.4 + 0.6 * age / 0.12; g.drawImage(sp, S.x[i] - half * s, S.y[i] - half * s, 48 * s, 48 * s); }
           else g.drawImage(sp, S.x[i] - half, S.y[i] - half, 48, 48); }
       }
+""" + open(os.path.join(ROOT, "..", "shared", "pct_badge.js")).read() + r"""
       const renderAt = (t) => {
         const f = clamp(Math.round(t * FPS), 0, Math.round(DUR * FPS)); goTo(f); const tt = f / FPS;
         g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.fillStyle = "#000"; g.fillRect(0, 0, 1080, 1920);
@@ -150,7 +151,7 @@ RENDER = r"""
         const fill = clamp(tt / 26, 0, 1), z = 1 + 0.06 * sstep(fill) + (tt > TB ? 0.1 * sstep((tt - TB) / 0.9) : 0);
         const sh = tt > TB && tt < TB + 0.6 ? 16 * (1 - (tt - TB) / 0.6) : 0;
         g.translate(540 + sh * (hash(f) - 0.5), 960 + sh * (hash(f + 3) - 0.5)); g.scale(z, z); g.translate(-CX, -CY);
-        drawHub(tt); drawBalls(tt); drawJaws(tt); drawWall(tt);
+        countAlive(); drawHub(tt); drawBalls(tt); drawJaws(tt); drawPct(tt, CX, CY, 40); drawWall(tt);
         g.setTransform(1, 0, 0, 1, 0, 0);
         if (tt > TB && tt < TB + 0.25) { g.fillStyle = "rgba(255,255,255," + 0.55 * (1 - (tt - TB) / 0.25) + ")"; g.fillRect(0, 0, 1080, 1920); }
         if (tt > DUR - 0.5) { g.fillStyle = "rgba(0,0,0," + sstep((tt - DUR + 0.5) / 0.5) + ")"; g.fillRect(0, 0, 1080, 1920); }
@@ -162,7 +163,7 @@ RENDER = r"""
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => renderAt(tl.time()));
       renderAt(0);
       window.__timelines["visuals"] = tl;
-""".replace("__DUR__", str(DUR)).replace("__TB__", str(TIM["TB"]))
+""").replace("__DUR__", str(DUR)).replace("__TB__", str(TIM["TB"]))
 
 VIS = """<template>
   <style>
