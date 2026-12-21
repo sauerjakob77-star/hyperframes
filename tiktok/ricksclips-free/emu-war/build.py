@@ -68,7 +68,7 @@ ch("hlg", "lewis", [HX - 0.3, 0, -2.9], h=0.55, idle=False)
 act(0, "hlg", shake=2.6); act(0, "hgun", shake=2.6, pose={"armR": -70})
 act(0, "hmer", pose={"armL": 140, "armR": -140})
 for k in range(9):
-    x0 = HX + 2.2 + k * 1.3; z0 = -1.8 - (k % 3) * 1.6
+    x0 = HX + 1.0 + k * 1.3; z0 = -1.8 - (k % 3) * 1.6
     emu("he%d" % k, [x0, 0, z0], flip=True)
     run("he%d" % k, -0.3 + 0.12 * k, [x0 - 16, 0, z0 - 0.4], 3.4)
 act(t("lost"), "hmer", face="confused", pose={"armL": 0, "armR": 0})
