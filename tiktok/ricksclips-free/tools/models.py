@@ -69,9 +69,25 @@ def spire():
     for x in (-3.2, 0, 3.2): add(box([1.4, 3.2, 0.2]), (80, 54, 64), (x, 1.6, 2.05))
 
 
+UP = ((1, 0, 0), 90)   # trimesh cylinders run along z: stand them up
+
+
+def vat():
+    # a 7 m porter vat: wooden staves held by iron hoops, on a low plinth
+    add(cylinder(2.3, 0.4, 24), STONE_D, (0, 0.2, 0), UP)
+    add(cylinder(2.2, 6.6, 28), WOOD, (0, 3.7, 0), UP)
+    for i in range(14):
+        a = i / 14 * 2 * np.pi; add(box([0.06, 6.6, 0.06]), WOOD_D, (2.21 * np.cos(a), 3.7, 2.21 * np.sin(a)))
+    for y in (1.0, 2.2, 3.4, 4.6, 5.8, 6.8):
+        add(cylinder(2.27, 0.16, 28), (58, 50, 60), (0, y, 0), UP)
+    add(cylinder(2.25, 0.12, 28), WOOD_D, (0, 7.05, 0), UP)
+    add(box([0.3, 7.6, 0.3]), WOOD_D, (2.6, 3.8, 0.6)); add(box([0.3, 0.3, 2.0]), WOOD_D, (2.6, 7.4, 0.0))   # ladder post
+
+
 if __name__ == "__main__":
     out = os.path.join(sys.argv[1], "models"); os.makedirs(out, exist_ok=True)
     stage(); flush(os.path.join(out, "stage.glb"))
     chapel(); flush(os.path.join(out, "chapel.glb"))
     spire(); flush(os.path.join(out, "cathedral.glb"))
+    vat(); flush(os.path.join(out, "vat.glb"))
     print(sorted(os.listdir(out)))

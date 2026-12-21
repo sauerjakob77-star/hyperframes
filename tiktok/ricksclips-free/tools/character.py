@@ -224,6 +224,8 @@ CHARS = [
     {"id": "townA", "cloth": "#8a6a3e", "detail": "tunic", "hat": "hair", "hatColor": "#5a3a2a"},
     {"id": "townB", "cloth": "#5d6f9c", "detail": "apron", "hat": "coif", "hatColor": "#efe6d4", "cheeks": True},
     {"id": "townC", "cloth": "#7a4d7e", "detail": "tunic", "hat": "beret", "hatColor": "#6b3d2a"},
+    {"id": "brewer", "cloth": "#2f5a46", "detail": "gown", "hat": "tall", "hatColor": "#1f1a26", "moustache": True},
+    {"id": "clerk", "cloth": "#6d7a86", "detail": "tunic", "hat": "hair", "hatColor": "#2e2420"},
 ]
 
 if __name__ == "__main__":

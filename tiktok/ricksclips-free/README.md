@@ -40,4 +40,28 @@ python3 $P/build.py                                                  # writes sh
 cd stage && node render.mjs ../$P/short.json ../$P/out.mp4 --stills && node render.mjs ../$P/short.json ../$P/out.mp4
 ```
 
+Then the loop end card, cover and texts:
+
+```bash
+python3 tools/endcard.py $P $P/endcard.json     # -> $P/final.mp4 + $P/cover.jpg
+# $P/youtube.md: title + description (English, "Subscribe", #shorts)
+```
+
 The project folder links `puppets/ textures/ models/ bg/` to `library/`.
+
+## Per-video checklist (same every time)
+
+1. Topic: a true story with a paradox; fact-check every date, name and number, leave out disputed figures.
+2. Script: paradox in line 1, escalation, "You see...", twist in the last line; ~4 words/s; numbers spelled out in `tts_text.txt`.
+3. Voice (Kokoro `am_michael`), word timings, pizzicato bed: quiet from "You see", stops on the punch line.
+4. `build.py` (copy the newest one): one shot per phrase, day -> deep-blue night on "You see", dissolve on every location change.
+5. `--stills` until the check is clean and the sheet looks right, then the full render.
+6. End card: a spoken question that the first line answers; the title words appear as they are spoken.
+7. `youtube.md`, then commit (mp3/mp4 stay out of git: the repo rejects files over 500 KB).
+
+## Pitfalls
+
+- A `house` roof is a pyramid as wide as the house: keep houses about 8 wide or less, or the roof swallows the camera (`CAMERA_INSIDE_PROP`).
+- trimesh cylinders run along z: stand them up (`UP` in `tools/models.py`).
+- Locations far from the origin need `"ground": {"size": 600}`.
+- Every puppet needs a `head` layer; cutouts get an invisible one.

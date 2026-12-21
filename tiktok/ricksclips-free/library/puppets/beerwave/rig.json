@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "beerwave",
+  "size": [1500, 900],
+  "feetY": 898,
+  "head": {
+    "center": [750.0, 315.0],
+    "diameter": 450.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1500, 900],
+      "pivot": [750.0, 898]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [748, 0, 4, 4],
+      "pivot": [750.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

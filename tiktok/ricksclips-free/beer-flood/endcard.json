@@ -1,0 +1,12 @@
+{
+  "text": "What if the|flood was|*beer*?",
+  "tag": "TRUE STORY",
+  "card_at": 31.66,
+  "question": "audio/question.wav",
+  "question_at": 31.96,
+  "question_words": [0.0, 0.16, 0.26, 0.4, 0.68, 1.02],
+  "hold": 0.7,
+  "splice_at": 31.5,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

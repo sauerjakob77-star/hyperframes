@@ -131,8 +131,18 @@ def backdrop(W=2520, H=1080):
     return np.asarray(im.convert("RGB"), float)
 
 
+def bricks(n=1024, rows=16, cols=6):
+    im = Image.new("RGB", (n, n), (96, 62, 66)); d = ImageDraw.Draw(im); h = n / rows; w = n / cols
+    r2 = np.random.default_rng(1814)
+    for r in range(rows):
+        for c in range(-1, cols + 1):
+            x = c * w + (w / 2 if r % 2 else 0); t = r2.uniform(0.82, 1.12)
+            d.rounded_rectangle([x + 5, r * h + 5, x + w - 5, (r + 1) * h - 5], 6, fill=(int(170 * t), int(86 * t), int(64 * t)))
+    return np.asarray(im, float) * (0.9 + 0.14 * pnoise(n, 30, 9))[..., None]
+
+
 if __name__ == "__main__":
     lib = sys.argv[1]; os.makedirs(lib + "/textures", exist_ok=True); os.makedirs(lib + "/bg", exist_ok=True)
     save(cobble(), lib + "/textures/cobble.jpg"); save(plaster(), lib + "/textures/plaster.jpg")
     save(shingles(), lib + "/textures/shingles.jpg"); save(planks(), lib + "/textures/planks.jpg")
-    save(backdrop(), lib + "/bg/strasbourg.jpg"); print("ok")
+    save(backdrop(), lib + "/bg/strasbourg.jpg"); save(bricks(), lib + "/textures/bricks.jpg"); print("ok")
