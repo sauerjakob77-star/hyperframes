@@ -1,0 +1,12 @@
+{
+  "text": "Who loses a|battle to|*rabbits*?",
+  "tag": "TRUE STORY",
+  "card_at": 23.78,
+  "question": "audio/question.wav",
+  "question_at": 24.08,
+  "question_words": [0.0, 0.12, 0.4, 0.56, 0.82, 1.04],
+  "hold": 0.7,
+  "splice_at": 23.62,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

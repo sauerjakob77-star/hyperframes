@@ -101,6 +101,16 @@ def hat(p, c):
         p.ellipse((x, y - r + 70), r + 70, 38, fill=col)
         p.d.chord([(x - r * 0.62) * SS, (y - r - 52) * SS, (x + r * 0.62) * SS, (y - r + 150) * SS], 180, 360, fill=shade(col, 1.06), outline=INK, width=OL * SS)
         p.line([(x - r * 0.6, y - r + 44), (x + r * 0.6, y - r + 44)], hexc("#9b3b30"), 16)
+    elif kind == "bicorne":      # Napoleonic bicorne, worn side to side, with a tricolour cockade
+        L, R = (x - r - 24, y - r + 86), (x + r + 24, y - r + 86)
+        pts = bezier(L, (x, y - r - 170), R) + bezier(R, (x, y - r + 40), L)[1:]
+        p.poly(pts, fill=col)
+        p.line([(x - r + 10, y - r + 64), (x + r - 10, y - r + 64)], hexc("#d9b24a"), 8)
+        cx, cy = x + 10, y - r + 6
+        p.ellipse((cx, cy), 34, 34, fill=hexc("#2f4fa8"), w=6); p.ellipse((cx, cy), 22, 22, fill=hexc("#f4efe4"), w=0); p.dot((cx, cy), 11, hexc("#c43a3a"))
+        if c.get("feather"):
+            f = hexc(c["feather"]); pts = bezier((x - 70, y - r - 10), (x - 20, y - r - 70), (x + 90, y - r - 48))
+            p.line(pts, f, 30); p.line(pts, shade(f, 0.75), 6)
     elif kind == "hair":
         hc = hexc(c.get("hatColor", "#5a3a2a"))
         p.d.chord([(x - r - 4) * SS, (y - r - 8) * SS, (x + r + 4) * SS, (y + r * 0.2) * SS], 185, 355, fill=hc, outline=INK, width=OL * SS)
@@ -183,6 +193,11 @@ def draw_body(c):
     elif det == "gown":          # doctor: long dark gown with buttons
         for k in range(4): p.dot((x + 18, top + 90 + k * 58), 9, hexc("#d9c27a"))
         p.line([(x - 60, top + 30), (x + 18, top + 70), (x + 90, top + 30)], hexc("#efe9dc"), 16)
+    elif det == "uniform":       # military coat: white front, gold buttons, epaulettes, optional sash
+        p.poly([(x - 40, top + 20), (x + 40, top + 20), (x + 52, bot - 30), (x - 52, bot - 30)], fill=hexc("#f2ede2"), w=8)
+        for k in range(4): p.dot((x - 62, top + 80 + k * 55), 9, hexc("#e0b13c")); p.dot((x + 62, top + 80 + k * 55), 9, hexc("#e0b13c"))
+        for sx in (-1, 1): p.ellipse((x + sx * 112, top + 52), 40, 20, fill=hexc("#e0b13c"), w=7)
+        if c.get("sash"): p.line([(x - 120, top + 60), (x + 110, bot - 70)], hexc(c["sash"]), 26)
     elif det == "tunic":
         p.line([(x - 132, bot - 110), (x + 132, bot - 110)], hexc("#5a3a2a"), 18)
         p.dot((x, bot - 110), 14, hexc("#c9a446"))
@@ -243,6 +258,8 @@ CHARS = [
     {"id": "townD", "cloth": "#b5543e", "detail": "apron", "hat": "hair", "hatColor": "#231c22", "cheeks": True},
     {"id": "farmer", "cloth": "#4a6aa0", "detail": "tunic", "hat": "straw", "hatColor": "#e6cf8a"},
     {"id": "farmwife", "cloth": "#8c4a6a", "detail": "apron", "hat": "coif", "hatColor": "#f4efe4", "cheeks": True},
+    {"id": "napoleon", "cloth": "#2c3a6e", "detail": "uniform", "hat": "bicorne", "hatColor": "#22202a"},
+    {"id": "berthier", "cloth": "#2f4a7a", "detail": "uniform", "hat": "bicorne", "hatColor": "#2a2630", "feather": "#f4efe4", "sash": "#b8323a", "moustache": True},
     {"id": "clerk", "cloth": "#6d7a86", "detail": "tunic", "hat": "hair", "hatColor": "#2e2420"},
 ]
 

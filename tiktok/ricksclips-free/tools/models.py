@@ -171,6 +171,20 @@ def fence():
     for y in (0.45, 0.95): add(box([10.3, 0.12, 0.06]), WOOD, (0, y, 0))
 
 
+def chateau():
+    CREAM, SLATE, WIN = (232, 218, 188), (92, 104, 132), (70, 84, 130)
+    add(box([14, 6, 5]), CREAM, (0, 3, 0))
+    add(prism(14.4, 3.0, 5.4), SLATE, (0, 6, 0), ((0, 1, 0), 0))
+    for x in (-8.2, 8.2):
+        add(box([3.4, 8, 3.4]), CREAM, (x, 4, 0.4)); add(cone(2.6, 3.6, 4), SLATE, (x, 9.8, 0.4), ((1, 0, 0), -90))
+    for row, y in enumerate((1.6, 4.2)):
+        for x in np.linspace(-5.4, 5.4, 7):
+            if row == 0 and abs(x) < 0.1: continue
+            add(box([0.9, 1.5, 0.08]), WIN, (x, y, 2.52))
+    add(box([1.6, 2.6, 0.1]), (96, 60, 52), (0, 1.3, 2.53))
+    add(box([16, 0.3, 1.6]), STONE_D, (0, 0.15, 3.2))
+
+
 if __name__ == "__main__":
     out = os.path.join(sys.argv[1], "models"); os.makedirs(out, exist_ok=True)
     stage(); flush(os.path.join(out, "stage.glb"))
@@ -185,4 +199,5 @@ if __name__ == "__main__":
     kettle(); flush(os.path.join(out, "kettle.glb"))
     microscope(); flush(os.path.join(out, "microscope.glb"))
     fence(); flush(os.path.join(out, "fence.glb"))
+    chateau(); flush(os.path.join(out, "chateau.glb"))
     print(sorted(os.listdir(out)))

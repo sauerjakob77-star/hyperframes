@@ -159,6 +159,45 @@ def vulture():
     return im
 
 
+def rabbit():
+    """Side view, facing right: a round farm rabbit mid-hop, tall ears, white cotton tail."""
+    W, H = 760 * SS, 680 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    FUR, FUR_D, PINK = (176, 140, 110, 255), (140, 106, 82, 255), (236, 168, 176, 255)
+    d.ellipse(S(60, 330, 200, 460), fill=(250, 248, 242, 255), outline=INK, width=12 * SS)        # tail
+    d.ellipse(S(110, 300, 520, 620), fill=FUR, outline=INK, width=14 * SS)                         # body
+    d.ellipse(S(140, 470, 330, 640), fill=FUR_D, outline=INK, width=12 * SS)                       # hind leg
+    d.ellipse(S(440, 560, 560, 630), fill=FUR_D, outline=INK, width=10 * SS)                       # front paw
+    for ex, tilt in ((470, -30), (540, 10)):                                                       # ears
+        d.ellipse(S(ex - 40 + tilt, 30, ex + 40 + tilt, 330), fill=FUR, outline=INK, width=12 * SS)
+        d.ellipse(S(ex - 18 + tilt, 70, ex + 18 + tilt, 290), fill=PINK)
+    d.ellipse(S(400, 230, 690, 480), fill=FUR, outline=INK, width=14 * SS)                         # head
+    d.ellipse(S(560, 300, 600, 340), fill=INK); d.ellipse(S(572, 306, 584, 318), fill=(255, 255, 255, 255))
+    d.ellipse(S(664, 360, 700, 392), fill=PINK, outline=INK, width=7 * SS)
+    for dy in (-14, 6, 26): d.line(S(660, 390, 740, 390 + dy * 1.6), fill=INK, width=4 * SS)
+    d.ellipse(S(470, 390, 560, 440), fill=(236, 200, 190, 255))
+    return im
+
+
+def carriage():
+    """Side view of a dark coach with gold trim, a window and two big wheels (it can drive off)."""
+    W, H = 1600 * SS, 1100 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    BODY, GOLD = (52, 40, 70, 255), (224, 178, 64, 255)
+    d.rounded_rectangle(S(330, 230, 1260, 800), 90 * SS, fill=BODY, outline=INK, width=16 * SS)
+    d.rounded_rectangle(S(380, 280, 1210, 750), 60 * SS, outline=GOLD, width=10 * SS)
+    d.rounded_rectangle(S(520, 320, 1060, 560), 30 * SS, fill=(250, 226, 160, 255), outline=INK, width=12 * SS)
+    d.line(S(790, 320, 790, 560), fill=INK, width=10 * SS)
+    d.rectangle(S(300, 170, 1290, 240), fill=(70, 56, 90, 255), outline=INK, width=12 * SS)
+    d.ellipse(S(760, 610, 820, 670), fill=GOLD, outline=INK, width=8 * SS)
+    for cx, r in ((470, 210), (1130, 230)):
+        cy = 1080 - r
+        d.ellipse(S(cx - r, cy - r, cx + r, cy + r), fill=(120, 60, 46, 255), outline=INK, width=16 * SS)
+        d.ellipse(S(cx - r + 40, cy - r + 40, cx + r - 40, cy + r - 40), fill=(0, 0, 0, 0), outline=(90, 46, 36, 255), width=10 * SS)
+        for a in range(8):
+            t = a / 8 * 2 * np.pi; d.line(S(cx, cy, cx + (r - 30) * np.cos(t), cy + (r - 30) * np.sin(t)), fill=INK, width=10 * SS)
+        d.ellipse(S(cx - 34, cy - 34, cx + 34, cy + 34), fill=GOLD, outline=INK, width=8 * SS)
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
@@ -171,4 +210,6 @@ if __name__ == "__main__":
     save(os.path.join(root, "meatA"), meat(1), "meatA")
     save(os.path.join(root, "meatB"), meat(7), "meatB")
     save(os.path.join(root, "vulture"), vulture(), "vulture")
+    save(os.path.join(root, "rabbit"), rabbit(), "rabbit")
+    save(os.path.join(root, "carriage"), carriage(), "carriage")
     print("ok")
