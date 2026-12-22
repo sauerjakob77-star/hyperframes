@@ -1,0 +1,3663 @@
+{
+  "title": "In This Town, Christmas Is Banned",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "tail": 1.7,
+  "style": {
+    "caption": {
+      "preset": "bold"
+    },
+    "nightLook": "snownight"
+  },
+  "cast": {
+    "sam": {
+      "preset": "hero",
+      "scarf": "#e0202a"
+    },
+    "mom": {
+      "preset": "mom",
+      "skin": "#e0ab82"
+    },
+    "dad": {
+      "preset": "dad",
+      "top": "sweater",
+      "shirt": "#2f8a4a",
+      "scarf": "#e0202a"
+    },
+    "dadghost": {
+      "preset": "dad",
+      "top": "sweater",
+      "shirt": "#2f8a4a",
+      "scarf": "#e0202a",
+      "ghost": true
+    },
+    "neighbor": {
+      "skin": "#c58c5c",
+      "top": "sweater",
+      "shirt": "#e0202a",
+      "pants": "#2b3a55",
+      "hair": "short",
+      "hairColor": "#1b120c",
+      "hat": "santa",
+      "hatColor": "#e0202a"
+    },
+    "santa": {
+      "skin": "#f1c0a0",
+      "top": "tee",
+      "shirt": "#e0202a",
+      "shirtDesign": "belt",
+      "pants": "#c81a24",
+      "shoes": "#151518",
+      "santabeard": true,
+      "hat": "santa",
+      "hatColor": "#e0202a"
+    },
+    "cop1": {
+      "preset": "guard",
+      "shirtDesign": "guard:NO XMAS"
+    },
+    "cop2": {
+      "preset": "guard",
+      "shirtDesign": "guard:NO XMAS",
+      "skin": "#e9b98f"
+    },
+    "elf1": {
+      "preset": "guard",
+      "shirtDesign": "guard:XMAS",
+      "hat": "santa",
+      "hatColor": "#e0202a"
+    },
+    "elf2": {
+      "preset": "guard",
+      "shirtDesign": "guard:XMAS",
+      "skin": "#e9b98f",
+      "hat": "santa",
+      "hatColor": "#e0202a"
+    },
+    "mayor": {
+      "preset": "mayor",
+      "skin": "#e9b98f",
+      "shirt": "#3a3f4c",
+      "accent": "#c81a24",
+      "pants": "#23262f",
+      "bandColor": "#c81a24"
+    },
+    "girl": {
+      "preset": "girl",
+      "skin": "#e8b892",
+      "scarf": "#ffffff"
+    },
+    "kid": {
+      "preset": "kid",
+      "scarf": "#ffd21f"
+    },
+    "boy": {
+      "preset": "boy",
+      "scarf": "#2f9bff"
+    },
+    "grandma": {
+      "preset": "grandma",
+      "skin": "#d9a47c",
+      "hairColor": "#b9b9c2",
+      "scarf": "#e0202a"
+    },
+    "worker": {
+      "preset": "worker",
+      "sleeves": "long",
+      "hat": "santa",
+      "hatColor": "#e0202a"
+    },
+    "mia": {
+      "preset": "sister",
+      "skin": "#a5714a",
+      "scarf": "#ffffff"
+    },
+    "baby": {
+      "preset": "bestfriend"
+    }
+  },
+  "music": [
+    {
+      "at": "c0",
+      "mood": "mystery"
+    },
+    {
+      "at": "c16",
+      "mood": "funny"
+    },
+    {
+      "at": "c23",
+      "mood": "calm",
+      "gain": 0.5
+    },
+    {
+      "at": "c30",
+      "mood": "mystery"
+    },
+    {
+      "at": "c37",
+      "mood": "tension"
+    },
+    {
+      "at": "c47",
+      "mood": "calm",
+      "gain": 0
+    },
+    {
+      "at": "c54",
+      "mood": "chase"
+    },
+    {
+      "at": "c65",
+      "mood": "calm",
+      "gain": 0
+    },
+    {
+      "at": "c68",
+      "mood": "wonder"
+    },
+    {
+      "at": "c79",
+      "mood": "chase"
+    },
+    {
+      "at": "c87",
+      "mood": "calm",
+      "gain": 0
+    },
+    {
+      "at": "c101",
+      "mood": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "c": [0, 1],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "neighbor": {
+          "expr": "happy",
+          "at": [-1.3, 0.3, 3.9],
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "neighbor",
+        "shot": "cowboy",
+        "move": "push",
+        "angle": "low",
+        "look": [0.5, 1.2, 0],
+        "amount": 0.1
+      },
+      "fx": [
+        {
+          "pop": "CHRISTMAS",
+          "at": 0,
+          "color": "#ff4d4d",
+          "pos": [0.5, 0.15],
+          "size": 0.13
+        },
+        {
+          "sfx": "sleigh",
+          "at": 0,
+          "gain": 0.8
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "props": [
+        {
+          "type": "xtree",
+          "at": [3.4, 0, -1.4]
+        }
+      ],
+      "look": "xmasnight"
+    },
+    {
+      "c": [2, 2],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "neighbor": {
+          "expr": "shock",
+          "at": [-1.3, 0.3, 3.9],
+          "do": [
+            {
+              "do": "panic",
+              "at": 0.1,
+              "dur": 1.2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "neighbor",
+        "shot": "cowboy",
+        "move": "push",
+        "angle": "low",
+        "look": [0.5, 1.2, 0],
+        "amount": 0.1
+      },
+      "fx": [
+        {
+          "stamp": {
+            "text": "BANNED",
+            "y": 0.12
+          },
+          "at": "banned",
+          "gain": 0.55
+        },
+        {
+          "sfx": "night_hit",
+          "at": 0,
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "xtree",
+          "at": [3.4, 0, -1.4],
+          "lit": false
+        }
+      ]
+    },
+    {
+      "c": [3, 4],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "neighbor": {
+          "expr": "grin",
+          "at": [-0.6, 0.3, 3.6],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 3,
+              "up": true
+            }
+          ],
+          "face": 25,
+          "hold": {
+            "type": "tinylight",
+            "on": "light",
+            "light": 9,
+            "color": "#ffd21f",
+            "up": true
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-1.6, 3.0, 14.6],
+            "look": [-0.9, 4.3, 3.6],
+            "fov": 42
+          },
+          "to": {
+            "pos": [-1.5, 3.0, 13.6],
+            "look": [-0.9, 4.3, 3.6],
+            "fov": 42
+          },
+          "S": 8
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "light",
+          "gain": 0.8
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [5, 6],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-3, 1.6, 17],
+            "look": [0, 12, -12],
+            "fov": 62
+          },
+          "to": {
+            "pos": [-2, 1.4, 14],
+            "look": [0, 15, -16],
+            "fov": 62
+          },
+          "S": 30
+        }
+      },
+      "fx": [
+        {
+          "sfx": "servo",
+          "at": 0,
+          "gain": 0.7
+        },
+        {
+          "shake": 0.09,
+          "at": "giant",
+          "gain": 0.6
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, -70, 0.1],
+            ["giant-0.4", -14, 0.7]
+          ],
+          "beam": true
+        }
+      ]
+    },
+    {
+      "c": [7, 8],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "neighbor": {
+          "expr": "terrified",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "panic",
+              "at": 0,
+              "dur": 2
+            },
+            {
+              "do": "hide",
+              "at": "off"
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": 7,
+            "off": "off"
+          }
+        }
+      },
+      "camera": {
+        "on": [0, 3.6, 3.6],
+        "shot": "full",
+        "move": "static",
+        "angle": "low"
+      },
+      "fx": [
+        {
+          "sfx": "erase",
+          "at": "wipes",
+          "gain": 0.9
+        },
+        {
+          "shake": 0.1,
+          "at": "off",
+          "sfx": false
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "eraserblock",
+          "at": [-9, 0, 5.4],
+          "move": {
+            "to": [9, 0, 5.4],
+            "at": "wipes-0.05",
+            "dur": 1.15
+          }
+        },
+        {
+          "type": "crumbs",
+          "at": [0, 0.3, 4.2],
+          "from": "off"
+        }
+      ]
+    },
+    {
+      "c": [9, 9],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.6, 2.2, 9.2],
+            "look": [0, 1.35, 4],
+            "fov": 36
+          },
+          "to": {
+            "pos": [0.4, 2.0, 7.9],
+            "look": [0, 1.35, 4],
+            "fov": 36
+          },
+          "S": 4
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "light",
+          "gain": 0.6
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "tinylight",
+          "at": [0, 0.75, 4],
+          "scale": 1.25,
+          "on": "light",
+          "light": 5,
+          "em": 1.0
+        }
+      ]
+    },
+    {
+      "c": [10, 10],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "girl": {
+          "expr": "scared",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "girl",
+        "shot": "close",
+        "move": "push"
+      },
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [11, 11],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.4, 3.4, 10],
+            "look": [0, 1.0, 4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [0.2, 2.8, 8.4],
+            "look": [0, 1.0, 4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "pop": "GONE",
+          "at": "Gone",
+          "color": "#ff4d4d",
+          "pos": [0.5, 0.2],
+          "size": 0.22,
+          "gain": 0.6
+        },
+        {
+          "sfx": "poof",
+          "at": "Gone",
+          "gain": 0.6
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "crumbs",
+          "at": [0, 0.3, 4]
+        },
+        {
+          "type": "tinylight",
+          "at": [0.9, 0.75, 4.4],
+          "on": false,
+          "scale": 1.1
+        }
+      ]
+    },
+    {
+      "c": [12, 13],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [4, 27, 27],
+            "look": [0, 11, -20],
+            "fov": 56
+          },
+          "to": {
+            "pos": [2, 25, 23],
+            "look": [0, 11, -20],
+            "fov": 56
+          },
+          "S": 34
+        }
+      },
+      "fx": [
+        {
+          "sticker": "calendar",
+          "at": "December",
+          "pos": [0.2, 0.15],
+          "size": 0.26,
+          "text": "DEC"
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, -40, 0.1],
+            [0.1, 25, 1.2]
+          ],
+          "beam": true
+        }
+      ]
+    },
+    {
+      "c": [14, 15],
+      "set": "living_room",
+      "cast": {
+        "sam": {
+          "expr": "worried",
+          "spot": "sofa"
+        },
+        "mom": {
+          "expr": "sad",
+          "spot": "sofa2",
+          "do": [
+            {
+              "expr": "scared",
+              "at": "dark"
+            }
+          ],
+          "offset": [0, 0, 0.6]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "cowboy",
+        "move": "push",
+        "from": "front-right"
+      },
+      "mood": "night"
+    },
+    {
+      "c": [16, 17],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "overcast",
+      "cast": {
+        "cop1": {
+          "expr": "angry",
+          "at": [-3, 0.3, 3.2],
+          "do": [
+            {
+              "do": "grab",
+              "at": "arrested-0.2",
+              "dur": 1.5
+            }
+          ],
+          "face": 25
+        },
+        "cop2": {
+          "expr": "furious",
+          "at": [3, 0.3, 3.2],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 0.6
+            },
+            {
+              "do": "grab",
+              "at": "arrested-0.2",
+              "dur": 1.5,
+              "arm": "L"
+            }
+          ],
+          "face": -25
+        }
+      },
+      "camera": {
+        "on": [0, 3.4, 4],
+        "shot": "full",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "stamp": {
+            "text": "ARRESTED",
+            "y": 0.2
+          },
+          "at": "arrested",
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "snowman",
+          "at": [0, 0.3, 4]
+        }
+      ]
+    },
+    {
+      "c": [18, 20],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "overcast",
+      "cast": {
+        "santa": {
+          "expr": "sad",
+          "at": [-1.7, 0, 13.4],
+          "do": [
+            {
+              "do": "wave",
+              "at": 0,
+              "dur": 1.6
+            },
+            {
+              "expr": "worried",
+              "at": "wash"
+            }
+          ],
+          "face": 20,
+          "hold": "sponge"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.4, 3.4, 27],
+            "look": [-0.7, 4.9, 9],
+            "fov": 54
+          },
+          "to": {
+            "pos": [0.2, 3.2, 25],
+            "look": [-0.7, 4.9, 9],
+            "fov": 54
+          },
+          "S": 12
+        }
+      },
+      "fx": [
+        {
+          "sfx": "steam",
+          "at": 0,
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "carwash",
+          "at": [0, 0, 8]
+        },
+        {
+          "type": "car",
+          "at": [0.6, 0, 9.6],
+          "color": "#ffd21f",
+          "yaw": -90
+        }
+      ]
+    },
+    {
+      "c": [21, 22],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "overcast",
+      "cast": {
+        "sam": {
+          "expr": "smile",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "wave",
+              "at": 0,
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "from": "front-left"
+      },
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [23, 24],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dad": {
+          "expr": "smile",
+          "at": [-0.4, 0.5, -3.5],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0.2,
+              "dur": 3,
+              "up": true
+            }
+          ],
+          "face": 10,
+          "hold": {
+            "type": "tinylight",
+            "on": false,
+            "up": true
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.6, 2.6, 11.5],
+            "look": [-0.4, 3.9, -3.5],
+            "fov": 46
+          },
+          "to": {
+            "pos": [1.2, 2.7, 10],
+            "look": [-0.4, 3.9, -3.5],
+            "fov": 46
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "pop": "3 YEARS AGO",
+          "at": 0,
+          "color": "#7fdcff",
+          "pos": [0.5, 0.08],
+          "size": 0.1,
+          "sfx": "whoosh",
+          "gain": 0.6
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "in": "flash"
+    },
+    {
+      "c": [25, 26],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dad": {
+          "expr": "grin",
+          "at": [-0.4, 0.5, -3.5],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 3,
+              "up": true
+            },
+            {
+              "expr": "happy",
+              "at": "light"
+            }
+          ],
+          "face": 15,
+          "hold": {
+            "type": "tinylight",
+            "on": "light",
+            "light": 8,
+            "up": true
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-1.2, 3.4, 7.2],
+            "look": [-0.8, 4.5, -3.5],
+            "fov": 42
+          },
+          "to": {
+            "pos": [-1.1, 3.4, 6.2],
+            "look": [-0.8, 4.5, -3.5],
+            "fov": 42
+          },
+          "S": 8
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "light",
+          "gain": 0.8
+        },
+        {
+          "sfx": "silent_a",
+          "at": "light+0.1",
+          "gain": 0.8
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [27, 27],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dad": {
+          "expr": "happy",
+          "at": [-1.3, 0.5, -3.4],
+          "face": 30,
+          "hold": {
+            "type": "tinylight",
+            "light": 9
+          }
+        },
+        "sam": {
+          "expr": "love",
+          "at": [1.2, 0.5, -3.2],
+          "face": -25,
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "on": ["dad", "sam"],
+        "shot": "full",
+        "move": "push",
+        "look": [0, 0.5, 0]
+      },
+      "fx": [
+        {
+          "sticker": "heart",
+          "at": "me",
+          "pos": [0.5, 0.16],
+          "size": 0.2,
+          "sfx": "pop_small"
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [28, 28],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "golden",
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [0, 0.5, -4],
+          "do": [
+            {
+              "do": "run",
+              "at": 0,
+              "dur": 0.65,
+              "to": [0, 0.3, 0.6],
+              "face": "front"
+            }
+          ],
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "on": [0, 2.4, 0],
+        "shot": "full",
+        "move": "static"
+      },
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [29, 29],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "golden",
+      "cast": {
+        "sam": {
+          "expr": "sad",
+          "at": [0, 0.3, 0.8],
+          "do": [
+            {
+              "expr": "cry",
+              "at": "erased"
+            }
+          ],
+          "scale": 0.72,
+          "eyes": "down"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.2, 4.6, 10.4],
+            "look": [0.1, 2.6, 1.2],
+            "fov": 44
+          },
+          "to": {
+            "pos": [1.0, 4.2, 9.2],
+            "look": [0.1, 2.6, 1.2],
+            "fov": 44
+          },
+          "S": 7
+        }
+      },
+      "fx": [
+        {
+          "sticker": "broken",
+          "at": "erased",
+          "pos": [0.82, 0.13],
+          "size": 0.22,
+          "gain": 0.45
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "crumbs",
+          "at": [0.2, 0.32, 2.6]
+        },
+        {
+          "type": "tinylight",
+          "at": [1.3, 0.7, 2.9],
+          "on": false
+        }
+      ]
+    },
+    {
+      "c": [30, 31],
+      "set": "bedroom",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "spot": "bed"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2.6, 6.2, 0.6],
+            "look": [-2.3, 2.2, -4.4],
+            "fov": 56
+          },
+          "to": {
+            "pos": [2.0, 5.8, -0.1],
+            "look": [-2.3, 2.2, -4.4],
+            "fov": 56
+          },
+          "S": 7
+        }
+      },
+      "fx": [
+        {
+          "pop": "CHRISTMAS EVE",
+          "at": "Christmas",
+          "color": "#7fdcff",
+          "pos": [0.5, 0.15],
+          "size": 0.1,
+          "sfx": "sleigh",
+          "gain": 0.6
+        }
+      ],
+      "mood": "night",
+      "setOpts": {
+        "raised": true
+      }
+    },
+    {
+      "c": [32, 34],
+      "set": "bedroom",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "spot": "bed"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [5.2, 1.7, 0.6],
+            "look": [-1.4, 1.35, -2.2],
+            "fov": 44
+          },
+          "to": {
+            "pos": [3.6, 1.4, 0.2],
+            "look": [-1.4, 1.15, -2.2],
+            "fov": 44
+          },
+          "S": 6
+        }
+      },
+      "fx": [
+        {
+          "sfx": "sparkle",
+          "at": "present",
+          "gain": 0.8
+        },
+        {
+          "sparkle": [-1.1, 0.9, -1.8],
+          "at": "present",
+          "sfx": false
+        }
+      ],
+      "mood": "night",
+      "setOpts": {
+        "raised": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [-1.1, 0, -1.9],
+          "scale": 0.62,
+          "yaw": 20,
+          "from": "present"
+        }
+      ]
+    },
+    {
+      "c": [35, 36],
+      "set": "bedroom",
+      "cast": {
+        "sam": {
+          "expr": "confused",
+          "at": [1.4, 0, 0.4],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 3,
+              "pose": {
+                "aL": [-1.25, 0, 0.05],
+                "aR": [-1.25, 0, -0.05]
+              }
+            },
+            {
+              "eyes": "down",
+              "at": 0
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, -0.2, 0],
+        "amount": 0.12
+      },
+      "fx": [
+        {
+          "sticker": "question",
+          "at": "name",
+          "pos": [0.8, 0.16],
+          "size": 0.2
+        },
+        {
+          "sticker": "no",
+          "at": "card",
+          "pos": [0.2, 0.16],
+          "size": 0.2
+        }
+      ],
+      "mood": "night",
+      "setOpts": {
+        "raised": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [1.4, 2.35, 2.3],
+          "scale": 0.8,
+          "yaw": 12
+        }
+      ]
+    },
+    {
+      "c": [37, 38],
+      "set": "bedroom",
+      "cast": {
+        "sam": {
+          "expr": "thinking",
+          "at": [1.4, 0, 0.2],
+          "do": [
+            {
+              "expr": "shock",
+              "at": "ticking"
+            },
+            {
+              "eyes": "down",
+              "at": 0
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2.0, 2.6, 9.6],
+            "look": [1.4, 2.7, 1.2],
+            "fov": 44
+          },
+          "to": {
+            "pos": [1.8, 2.5, 7.8],
+            "look": [1.4, 2.7, 1.2],
+            "fov": 44
+          },
+          "S": 6
+        }
+      },
+      "fx": [
+        {
+          "sticker": "clock",
+          "at": "ticking",
+          "pos": [0.8, 0.17],
+          "size": 0.22,
+          "sfx": false
+        },
+        {
+          "sfx": "tick",
+          "at": "was",
+          "gain": 1.3
+        },
+        {
+          "sfx": "tick",
+          "at": "was+0.25",
+          "gain": 1.3
+        },
+        {
+          "sfx": "tick",
+          "at": "was+0.5",
+          "gain": 1.3
+        },
+        {
+          "sfx": "tick",
+          "at": "was+0.75",
+          "gain": 1.3
+        }
+      ],
+      "mood": "night",
+      "setOpts": {
+        "raised": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [1.4, 0, 2.6],
+          "scale": 1.15,
+          "tick": "was"
+        }
+      ]
+    },
+    {
+      "c": [39, 40],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "determined",
+          "at": [0, 0.5, -3.6],
+          "do": [
+            {
+              "do": "run",
+              "at": 0,
+              "dur": 1.05,
+              "to": [0, 0.3, 3.2],
+              "face": "front"
+            }
+          ],
+          "hold": {
+            "type": "gift",
+            "scale": 0.8
+          }
+        }
+      },
+      "camera": {
+        "on": [0, 2.9, 1.5],
+        "shot": "full",
+        "move": "push",
+        "from": "front-left"
+      },
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [41, 42],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "strain",
+          "at": [0, 0.3, 3.0],
+          "do": [
+            {
+              "do": "kneel",
+              "at": 0,
+              "dur": 3,
+              "hold": true
+            },
+            {
+              "expr": "surprised",
+              "at": "open"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "cowboy",
+        "move": "push",
+        "look": [0, -0.4, 0]
+      },
+      "fx": [
+        {
+          "sfx": "swish",
+          "at": "ripped",
+          "gain": 0.8
+        },
+        {
+          "sfx": "sparkle",
+          "at": "open",
+          "gain": 0.7
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [0, 0.3, 4.9],
+          "scale": 1.0,
+          "open": "ripped"
+        }
+      ]
+    },
+    {
+      "c": [43, 44],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.7, 5.0, 11.2],
+            "look": [0, 2.95, 4.4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [0.5, 4.6, 9.8],
+            "look": [0, 2.95, 4.4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "sfx": "tick",
+          "at": "countdown",
+          "gain": 1.2
+        },
+        {
+          "sfx": "tick",
+          "at": "countdown+0.4",
+          "gain": 1.2
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [0, 0.3, 4.4],
+          "scale": 1.5,
+          "open": -2
+        },
+        {
+          "type": "countdown",
+          "at": [0, 3.5, 4.4],
+          "start": 10,
+          "at0": "countdown",
+          "bob": 0.06,
+          "scale": 0.72
+        }
+      ]
+    },
+    {
+      "c": [45, 45],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.7, 5.0, 11.2],
+            "look": [0, 2.95, 4.4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [0.5, 4.6, 9.8],
+            "look": [0, 2.95, 4.4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "sfx": "ding",
+          "at": "light",
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [0, 0.3, 4.4],
+          "scale": 1.5,
+          "open": -2
+        },
+        {
+          "type": "tinylight",
+          "at": [0, 2.7, 4.4],
+          "scale": 1.4,
+          "on": false,
+          "bob": 0.06
+        }
+      ]
+    },
+    {
+      "c": [46, 46],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.7, 5.0, 11.2],
+            "look": [0, 2.95, 4.4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [0.5, 4.6, 9.8],
+            "look": [0, 2.95, 4.4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "sfx": "swish_soft",
+          "at": 0,
+          "gain": 0.8
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [0, 0.3, 4.4],
+          "scale": 1.5,
+          "open": -2
+        },
+        {
+          "type": "note",
+          "at": [0, 3.75, 4.5],
+          "text": "For Sam",
+          "bob": 0.06,
+          "scale": 0.66
+        }
+      ]
+    },
+    {
+      "c": [47, 48],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.2, 3.9, 13.2],
+            "look": [0, 3.2, 4.5],
+            "fov": 44
+          },
+          "to": {
+            "pos": [0.1, 3.7, 12.3],
+            "look": [0, 3.2, 4.5],
+            "fov": 44
+          },
+          "S": 6
+        }
+      },
+      "fx": [
+        {
+          "sfx": "silent_b",
+          "at": 0,
+          "gain": 0.85
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "note",
+          "at": [0, 3.7, 4.5],
+          "text": "Erased isn't\ngone, Sam.",
+          "bob": 0.05
+        }
+      ]
+    },
+    {
+      "c": [49, 49],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [0, 0.3, 3.4],
+          "do": [
+            {
+              "expr": "worried",
+              "at": "Sam"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push"
+      },
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [50, 51],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dadghost": {
+          "expr": "smile",
+          "at": [0, 0.3, 3.4],
+          "do": [
+            {
+              "do": "nod",
+              "at": "turn",
+              "dur": 1
+            }
+          ],
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": "dadghost",
+        "shot": "cowboy",
+        "move": "push",
+        "from": "front-left"
+      },
+      "xmas": {
+        "dark": true
+      },
+      "tint": "#6a8cff"
+    },
+    {
+      "c": [52, 53],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "sad",
+          "at": [0, 0.3, 3.4],
+          "do": [
+            {
+              "expr": "cry",
+              "at": "Dad"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "sticker": "heart",
+          "at": "Love",
+          "pos": [0.8, 0.16],
+          "size": 0.2,
+          "sfx": "pop_small"
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [54, 55],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "sad",
+          "at": [0, 0.3, 4.2],
+          "face": "back"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2.4, 3.2, 13],
+            "look": [0, 9, -12],
+            "fov": 60
+          },
+          "to": {
+            "pos": [2.0, 3.0, 11.6],
+            "look": [0, 11, -14],
+            "fov": 60
+          },
+          "S": 26
+        }
+      },
+      "fx": [
+        {
+          "sfx": "servo",
+          "at": "giant-0.3",
+          "gain": 1
+        },
+        {
+          "shake": 0.1,
+          "at": "giant",
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, -75, 0.1],
+            ["giant", -30, 0.8]
+          ]
+        }
+      ]
+    },
+    {
+      "c": [56, 57],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [3, 15, 14],
+            "look": [0, 22.5, -20],
+            "fov": 46
+          },
+          "to": {
+            "pos": [0.6, 15, 6],
+            "look": [0, 22.8, -20],
+            "fov": 46
+          },
+          "S": 22
+        }
+      },
+      "fx": [
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.7
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "tint": "#ff5a5a",
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, -40, 0.1],
+            ["turned", 0, 0.55]
+          ],
+          "pitch": 14
+        }
+      ]
+    },
+    {
+      "c": [58, 59],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "mayor": {
+          "expr": "furious",
+          "at": [3.2, 0, 8],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ],
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "angle": "low",
+        "dutch": 6
+      },
+      "fx": [
+        {
+          "punch": 0.1,
+          "at": "light"
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [60, 61],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "mayor": {
+          "expr": "furious",
+          "at": [3.2, 0, 8],
+          "do": [
+            {
+              "do": "panic",
+              "at": "screamed",
+              "dur": 1
+            }
+          ]
+        },
+        "cop1": {
+          "expr": "angry",
+          "at": [0.6, 0, 7],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ]
+        },
+        "cop2": {
+          "expr": "angry",
+          "at": [5.8, 0, 7],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [3.2, 2.6, 19.4],
+            "look": [3.2, 3.7, 7.5],
+            "fov": 46
+          },
+          "to": {
+            "pos": [3.2, 2.6, 18],
+            "look": [3.2, 3.7, 7.5],
+            "fov": 46
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "icon": "anger",
+          "on": "mayor",
+          "at": "screamed"
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [62, 62],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.4, 3.7, 9.4],
+            "look": [0, 3.2, 4.4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [0.2, 3.5, 7.8],
+            "look": [0, 3.2, 4.4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "sfx": "tick",
+          "at": "Three",
+          "gain": 1.4
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "countdown",
+          "at": [0, 3.2, 4.4],
+          "text": "0:03",
+          "scale": 0.5
+        }
+      ]
+    },
+    {
+      "c": [63, 63],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "scared",
+          "at": [0, 0.3, 4.2],
+          "do": [
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "on": false
+          }
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "full",
+        "move": "push",
+        "angle": "high",
+        "look": [0, 0.8, 0]
+      },
+      "fx": [
+        {
+          "pop": "2",
+          "at": "Two",
+          "color": "#ff4d4d",
+          "pos": [0.5, 0.15],
+          "size": 0.3
+        },
+        {
+          "sfx": "tick",
+          "at": "Two",
+          "gain": 1.2
+        },
+        {
+          "sfx": "erase",
+          "at": 0.2,
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "eraserblock",
+          "at": [-7.2, 0, 2.6],
+          "move": {
+            "to": [-4.8, 0, 2.6],
+            "at": 0,
+            "dur": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "c": [64, 64],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "determined",
+          "at": [0, 0.3, 4.2]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "extreme",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "pop": "1",
+          "at": "One",
+          "color": "#ff4d4d",
+          "pos": [0.5, 0.15],
+          "size": 0.3
+        },
+        {
+          "sfx": "tick",
+          "at": "One",
+          "gain": 1.2
+        }
+      ],
+      "xmas": {
+        "dark": true
+      }
+    },
+    {
+      "c": [65, 65],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.5, 3.0, 8.4],
+            "look": [0, 2.7, 4.4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [0.4, 2.9, 7.6],
+            "look": [0, 2.7, 4.4],
+            "fov": 40
+          },
+          "S": 4
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "Click",
+          "gain": 1.2
+        }
+      ],
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "tinylight",
+          "at": [0, 2.0, 4.4],
+          "scale": 1.15,
+          "on": "Click",
+          "light": 6,
+          "em": 1.0
+        }
+      ]
+    },
+    {
+      "c": [66, 67],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "scared",
+          "at": [0, 0.3, 4.2],
+          "do": [
+            {
+              "expr": "asleep",
+              "at": "closed"
+            },
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 3
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": 8
+          }
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.2, 0]
+      },
+      "xmas": {
+        "dark": true
+      },
+      "props": [
+        {
+          "type": "eraserblock",
+          "at": [-6.5, 0, 1.4],
+          "move": {
+            "to": [-3.4, 0, 1.4],
+            "at": 0,
+            "dur": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "c": [68, 68],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "at": [13.0, 0.3, 4.6],
+          "hold": {
+            "type": "tinylight",
+            "light": 6
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [17.4, 3.6, 19.5],
+            "look": [14.6, 5.6, -4],
+            "fov": 58
+          },
+          "to": {
+            "pos": [17.2, 3.6, 18.6],
+            "look": [14.6, 5.6, -4],
+            "fov": 58
+          },
+          "S": 16
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "Click",
+          "gain": 1.2
+        }
+      ],
+      "xmas": {
+        "on": {
+          "4": "Click+0.14"
+        }
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [69, 70],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [13.0, 0.3, 4.6],
+          "do": [
+            {
+              "expr": "happy",
+              "at": "lit"
+            }
+          ],
+          "face": 0,
+          "hold": {
+            "type": "tinylight",
+            "light": 6
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [16.4, 3.0, 15.2],
+            "look": [14.2, 5.4, -3],
+            "fov": 60
+          },
+          "to": {
+            "pos": [16.0, 3.0, 13.8],
+            "look": [14.2, 5.4, -3],
+            "fov": 60
+          },
+          "S": 16
+        }
+      },
+      "fx": [
+        {
+          "sfx": "sleigh",
+          "at": "lit",
+          "gain": 0.6
+        }
+      ],
+      "xmas": {
+        "on": {
+          "4": 0
+        }
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [71, 72],
+      "set": "school",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [5, 3, 27],
+            "look": [0, 8, -10],
+            "fov": 58
+          },
+          "to": {
+            "pos": [3.4, 3, 22],
+            "look": [0, 8, -10],
+            "fov": 58
+          },
+          "S": 26
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "Click",
+          "gain": 1.2
+        },
+        {
+          "sfx": "sleigh",
+          "at": "school",
+          "gain": 0.5
+        }
+      ],
+      "xmas": {
+        "on": {
+          "0": "Click+0.14"
+        }
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [73, 75],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-3, 7, 20],
+            "look": [-1, 6.4, -11],
+            "fov": 70
+          },
+          "to": {
+            "pos": [0, 14, 25],
+            "look": [0, 4.5, -11],
+            "fov": 96
+          },
+          "S": 34
+        }
+      },
+      "fx": [
+        {
+          "sfx": "click",
+          "at": "Click",
+          "gain": 1.2
+        },
+        {
+          "sfx": "click",
+          "at": "whole+0.00",
+          "gain": 0.4
+        },
+        {
+          "sfx": "click",
+          "at": "whole+0.14",
+          "gain": 0.4
+        },
+        {
+          "sfx": "click",
+          "at": "whole+0.28",
+          "gain": 0.4
+        },
+        {
+          "sfx": "click",
+          "at": "whole+0.42",
+          "gain": 0.4
+        },
+        {
+          "sfx": "click",
+          "at": "whole+0.56",
+          "gain": 0.4
+        },
+        {
+          "sfx": "click",
+          "at": "whole+0.70",
+          "gain": 0.4
+        },
+        {
+          "sfx": "sparkle",
+          "at": "street",
+          "gain": 0.7
+        }
+      ],
+      "xmas": {
+        "all": "Click+0.14",
+        "stagger": 0.12,
+        "order": [3, 2, 4, 1, 5, 9, 8, 10, 0, 6, 7, 11]
+      },
+      "look": "snownight"
+    },
+    {
+      "c": [76, 76],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "kid": {
+          "expr": "happy",
+          "at": [-5.4, 0.3, 4.4],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#ffcf3a"
+          }
+        },
+        "girl": {
+          "expr": "happy",
+          "at": [-2.7, 0.3, 5.1000000000000005],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#ff5a5a"
+          }
+        },
+        "grandma": {
+          "expr": "happy",
+          "at": [0.0, 0.3, 4.4],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": 4,
+            "up": true,
+            "color": "#5aff8a"
+          }
+        },
+        "boy": {
+          "expr": "happy",
+          "at": [2.7, 0.3, 5.1000000000000005],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#5ab4ff"
+          }
+        },
+        "worker": {
+          "expr": "happy",
+          "at": [5.4, 0.3, 4.4],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#ff7ad8"
+          }
+        }
+      },
+      "camera": {
+        "on": ["girl", "boy"],
+        "shot": "full",
+        "move": "push",
+        "look": [0, 0.6, 0]
+      },
+      "fx": [
+        {
+          "sfx": "cheer",
+          "at": "Everyone",
+          "gain": 0.35
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [77, 78],
+      "set": "bedroom",
+      "cast": {
+        "girl": {
+          "expr": "happy",
+          "at": [1.6, 0, -0.6],
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ],
+          "face": 5
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2.6, 3.2, 11.4],
+            "look": [0.5, 3.2, -1.2],
+            "fov": 48
+          },
+          "to": {
+            "pos": [2.3, 3.0, 10.2],
+            "look": [0.5, 3.2, -1.2],
+            "fov": 48
+          },
+          "S": 8
+        }
+      },
+      "fx": [
+        {
+          "sparkle": [-0.7, 1.6, 0.6],
+          "at": "present"
+        }
+      ],
+      "mood": "night",
+      "setOpts": {
+        "raised": true,
+        "wall": "#f2c4dc",
+        "blanket": "#ff7eb6"
+      },
+      "props": [
+        {
+          "type": "gift",
+          "at": [-0.7, 0, 0.6],
+          "scale": 1.05,
+          "color": "#25a05a",
+          "open": "found",
+          "yaw": 15
+        }
+      ]
+    },
+    {
+      "c": [79, 80],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-6, 14, 12],
+            "look": [0, 22.6, -20],
+            "fov": 48
+          },
+          "to": {
+            "pos": [-4, 14, 8],
+            "look": [0, 22.6, -20],
+            "fov": 48
+          },
+          "S": 22
+        }
+      },
+      "fx": [
+        {
+          "sfx": "servo",
+          "at": "could",
+          "gain": 0.7
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, 0, 0.1],
+            ["eraser", -35, 0.4],
+            ["could", 30, 0.5]
+          ],
+          "pitch": 14
+        }
+      ],
+      "look": "xmasnight"
+    },
+    {
+      "c": [81, 82],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "kid": {
+          "expr": "grin",
+          "at": [-5.4, 0.3, 4.4],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#ffcf3a"
+          }
+        },
+        "girl": {
+          "expr": "grin",
+          "at": [-2.7, 0.3, 5.1000000000000005],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#ff5a5a"
+          }
+        },
+        "grandma": {
+          "expr": "grin",
+          "at": [0.0, 0.3, 4.4],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": 4,
+            "up": true,
+            "color": "#5aff8a"
+          }
+        },
+        "boy": {
+          "expr": "grin",
+          "at": [2.7, 0.3, 5.1000000000000005],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#5ab4ff"
+          }
+        },
+        "worker": {
+          "expr": "grin",
+          "at": [5.4, 0.3, 4.4],
+          "do": [
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 4,
+              "up": true
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "light": null,
+            "up": true,
+            "color": "#ff7ad8"
+          }
+        }
+      },
+      "camera": {
+        "on": ["kid", "worker"],
+        "shot": "full",
+        "move": "push",
+        "angle": "high",
+        "fov": 60
+      },
+      "fx": [
+        {
+          "pop": "1 AT A TIME",
+          "at": "one",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.15],
+          "size": 0.12
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [83, 83],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "mayor": {
+          "expr": "surprised",
+          "at": [0, 0, 9],
+          "do": [
+            {
+              "do": "panic",
+              "at": 0,
+              "dur": 1
+            }
+          ],
+          "face": "back"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1, 4.5, 21],
+            "look": [0, 12, -14],
+            "fov": 62
+          },
+          "to": {
+            "pos": [1, 4.3, 20],
+            "look": [0, 12, -14],
+            "fov": 62
+          },
+          "S": 30
+        }
+      },
+      "fx": [
+        {
+          "sticker": "arrow",
+          "at": "left",
+          "pos": [0.2, 0.2],
+          "size": 0.2,
+          "dir": 0
+        },
+        {
+          "sfx": "servo",
+          "at": 0,
+          "gain": 0.8
+        }
+      ],
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, 10, 0.1],
+            ["left-0.25", -85, 0.5]
+          ],
+          "beam": true
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [84, 84],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "mayor": {
+          "expr": "shock",
+          "at": [0, 0, 9],
+          "do": [
+            {
+              "do": "panic",
+              "at": 0,
+              "dur": 1
+            }
+          ],
+          "face": "back"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-1, 4.5, 21],
+            "look": [0, 12, -14],
+            "fov": 62
+          },
+          "to": {
+            "pos": [-1, 4.3, 20],
+            "look": [0, 12, -14],
+            "fov": 62
+          },
+          "S": 30
+        }
+      },
+      "fx": [
+        {
+          "sticker": "arrow",
+          "at": "right",
+          "pos": [0.8, 0.2],
+          "size": 0.2,
+          "dir": 180
+        },
+        {
+          "sfx": "servo",
+          "at": 0,
+          "gain": 0.8
+        }
+      ],
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, -85, 0.1],
+            ["right-0.3", 85, 0.5]
+          ],
+          "beam": true
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [85, 86],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [4, 14, 14],
+            "look": [0, 23.4, -20],
+            "fov": 50
+          },
+          "to": {
+            "pos": [2.6, 14, 10],
+            "look": [0, 23.4, -20],
+            "fov": 50
+          },
+          "S": 22
+        }
+      },
+      "fx": [
+        {
+          "sfx": "steam",
+          "at": "started",
+          "gain": 0.9
+        },
+        {
+          "sticker": "warning",
+          "at": "smoking",
+          "pos": [0.5, 0.15],
+          "size": 0.22
+        },
+        {
+          "shake": 0.07,
+          "at": "started",
+          "dur": 1.2
+        }
+      ],
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [
+            [0, 60, 0.1],
+            [0.1, -50, 0.4],
+            [0.5, 50, 0.4],
+            [0.9, -20, 0.4]
+          ],
+          "smoke": "started",
+          "pitch": 14
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [87, 87],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "mayor": {
+          "expr": "terrified",
+          "at": [-2.6, 0, 9.5],
+          "do": [
+            {
+              "do": "scared",
+              "at": 0,
+              "dur": 1
+            }
+          ],
+          "face": "back"
+        },
+        "sam": {
+          "expr": "happy",
+          "at": [2.4, 0, 9.5],
+          "do": [
+            {
+              "do": "cheer",
+              "at": "Boom",
+              "dur": 1,
+              "sfx": false
+            }
+          ],
+          "face": "back"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1, 4, 22],
+            "look": [0, 13, -14],
+            "fov": 64
+          },
+          "to": {
+            "pos": [1, 4.4, 23.5],
+            "look": [0, 13, -14],
+            "fov": 64
+          },
+          "S": 30
+        }
+      },
+      "fx": [
+        {
+          "sfx": "explosion",
+          "at": "Boom",
+          "gain": 1.0
+        },
+        {
+          "flash": true,
+          "at": "Boom",
+          "sfx": false,
+          "color": "#ffd890"
+        },
+        {
+          "shake": 0.35,
+          "at": "Boom",
+          "dur": 0.7,
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "type": "eraser",
+          "at": [0, 0, -26],
+          "aim": [[0, 0, 0.1]],
+          "smoke": -1,
+          "boom": "Boom"
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [88, 90],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [0, 0, 13],
+          "do": [
+            {
+              "expr": "worried",
+              "at": "snow"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "from": "front-left"
+      },
+      "fx": [
+        {
+          "sfx": "silent_c",
+          "at": 0.2,
+          "gain": 0.9
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [91, 93],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "neighbor": {
+          "expr": "happy",
+          "at": [-3.4, 0, 3.5],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 2.2,
+              "to": [-3.06, 0, 8.6],
+              "face": "front"
+            }
+          ]
+        },
+        "mia": {
+          "expr": "happy",
+          "at": [0.2, 0, 1.7],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 2.2,
+              "to": [0.18000000000000002, 0, 6.8],
+              "face": "front"
+            }
+          ]
+        },
+        "grandpa": {
+          "expr": "happy",
+          "at": [3.4, 0, 3.1],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 2.2,
+              "to": [3.06, 0, 8.2],
+              "face": "front"
+            }
+          ]
+        },
+        "baby": {
+          "expr": "happy",
+          "at": [-1.6, 0, 0.2999999999999998],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 2.2,
+              "to": [-1.4400000000000002, 0, 5.3999999999999995],
+              "face": "front"
+            }
+          ],
+          "scale": 0.75
+        },
+        "chef": {
+          "expr": "happy",
+          "at": [2.0, 0, -0.7000000000000002],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 2.2,
+              "to": [1.8, 0, 4.3999999999999995],
+              "face": "front"
+            }
+          ]
+        },
+        "nurse": {
+          "expr": "happy",
+          "at": [-4.6, 0, -1.5],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 2.2,
+              "to": [-4.14, 0, 3.5999999999999996],
+              "face": "front"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.4, 2.8, 25.5],
+            "look": [0, 3.8, 6],
+            "fov": 54
+          },
+          "to": {
+            "pos": [1.0, 2.8, 24.5],
+            "look": [0, 3.8, 6],
+            "fov": 54
+          },
+          "S": 16
+        }
+      },
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [94, 95],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dad": {
+          "expr": "smile",
+          "at": [0, 0, 6.5],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 0.95,
+              "to": [0, 0, 9.5],
+              "face": "front"
+            },
+            {
+              "expr": "happy",
+              "at": "Dad"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.8, 2.0, 18.5],
+            "look": [0, 3.6, 8.5],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.5, 2.0, 16],
+            "look": [0, 4.0, 9.5],
+            "fov": 48
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sticker": "heart",
+          "at": "Dad",
+          "pos": [0.8, 0.17],
+          "size": 0.2,
+          "sfx": "sparkle"
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [96, 98],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dad": {
+          "expr": "smile",
+          "at": [0, 0, 9.5],
+          "do": [
+            {
+              "do": "shrug",
+              "at": "late",
+              "dur": 0.8
+            },
+            {
+              "expr": "embarrassed",
+              "at": "late"
+            }
+          ],
+          "talk": ["start", "late+0.5"]
+        }
+      },
+      "camera": {
+        "on": "dad",
+        "shot": "close",
+        "move": "push",
+        "from": "front-right"
+      },
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [99, 100],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "expr": "cry",
+          "at": [2.6, 0, 9.5],
+          "do": [
+            {
+              "do": "run",
+              "at": 0.1,
+              "dur": 0.5,
+              "to": [1.25, 0, 9.5],
+              "face": -90
+            },
+            {
+              "do": "hug",
+              "at": 0.55,
+              "dur": 3
+            },
+            {
+              "expr": "happy",
+              "at": "had"
+            }
+          ],
+          "face": -90,
+          "scale": 0.86
+        },
+        "dad": {
+          "expr": "happy",
+          "at": [-0.5, 0, 9.5],
+          "do": [
+            {
+              "do": "hug",
+              "at": 0.4,
+              "dur": 3
+            }
+          ],
+          "face": 70,
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": [0.4, 3.4, 9.5],
+        "shot": "full",
+        "move": "push",
+        "fov": 40
+      },
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [101, 102],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "dad": {
+          "expr": "grin",
+          "at": [-1.4, 0, 9.5],
+          "do": [
+            {
+              "do": "wave",
+              "at": "presents",
+              "dur": 1
+            }
+          ],
+          "talk": true
+        },
+        "sam": {
+          "expr": "laugh",
+          "at": [1.5, 0, 9.7],
+          "scale": 0.86
+        }
+      },
+      "camera": {
+        "on": ["dad", "sam"],
+        "shot": "full",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sfx": "sleigh",
+          "at": "presents",
+          "gain": 0.6
+        }
+      ],
+      "props": [
+        {
+          "type": "gift",
+          "at": [-2.6, 0, 11.4],
+          "color": "#25a05a"
+        },
+        {
+          "type": "gift",
+          "at": [-1.0, 0, 11.9],
+          "color": "#2f7bf0",
+          "scale": 0.8,
+          "yaw": 10
+        },
+        {
+          "type": "gift",
+          "at": [-2.4, 1.3, 11.3],
+          "color": "#e0202a",
+          "scale": 0.75,
+          "yaw": 25
+        },
+        {
+          "type": "gift",
+          "at": [2.4, 0, 11.4],
+          "color": "#ffd21f",
+          "ribbon": "#e0202a",
+          "scale": 1.05
+        },
+        {
+          "type": "gift",
+          "at": [0.7, 0, 12.1],
+          "color": "#b05ae0",
+          "scale": 0.75,
+          "yaw": -20
+        },
+        {
+          "type": "gift",
+          "at": [2.5, 1.35, 11.4],
+          "color": "#ff7eb6",
+          "scale": 0.72,
+          "yaw": 15
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [103, 104],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-4, 21, 25],
+            "look": [0, 3, -5],
+            "fov": 62
+          },
+          "to": {
+            "pos": [-1, 16.5, 25],
+            "look": [0, 3, -5],
+            "fov": 62
+          },
+          "S": 34
+        }
+      },
+      "props": [
+        {
+          "type": "xtree",
+          "at": [0, 0, 9],
+          "scale": 1.35
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [105, 106],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "elf1": {
+          "expr": "angry",
+          "at": [-2.4, 0.3, 3.8],
+          "do": [
+            {
+              "do": "armscross",
+              "at": 0,
+              "dur": 3,
+              "hold": true
+            }
+          ]
+        },
+        "elf2": {
+          "expr": "angry",
+          "at": [2.4, 0.3, 3.8],
+          "do": [
+            {
+              "do": "armscross",
+              "at": 0,
+              "dur": 3,
+              "hold": true
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": ["elf1", "elf2"],
+        "shot": "full",
+        "move": "push",
+        "look": [0, 0.8, 0]
+      },
+      "fx": [
+        {
+          "sticker": "no",
+          "at": "illegal",
+          "pos": [0.5, 0.15],
+          "size": 0.26,
+          "slam": true,
+          "gain": 0.5
+        }
+      ],
+      "props": [
+        {
+          "type": "xtree",
+          "at": [0, 0, -1]
+        }
+      ],
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    },
+    {
+      "c": [107, 108],
+      "set": "suburb",
+      "setOpts": {
+        "snow": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "mood": "night",
+      "cast": {
+        "mayor": {
+          "expr": "nervous",
+          "at": [0, 0.3, 3.4],
+          "do": [
+            {
+              "expr": "shock",
+              "at": "down+0.35"
+            },
+            {
+              "eyes": "left",
+              "at": "down+0.5"
+            }
+          ],
+          "hold": {
+            "type": "tinylight",
+            "color": "#ff5a5a",
+            "light": 3
+          }
+        },
+        "elf1": {
+          "expr": "furious",
+          "at": [-6.5, 0.3, 3.0],
+          "do": [
+            {
+              "do": "run",
+              "at": "down+0.15",
+              "dur": 0.45,
+              "to": [-2.5, 0.3, 3.2],
+              "face": 60
+            },
+            {
+              "do": "grab",
+              "at": "down+0.6",
+              "dur": 2
+            }
+          ]
+        },
+        "elf2": {
+          "expr": "furious",
+          "at": [6.5, 0.3, 3.0],
+          "do": [
+            {
+              "do": "run",
+              "at": "down+0.15",
+              "dur": 0.45,
+              "to": [2.5, 0.3, 3.2],
+              "face": -60
+            },
+            {
+              "do": "grab",
+              "at": "down+0.6",
+              "dur": 2,
+              "arm": "L"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "full",
+        "move": "push",
+        "look": [0, 0.5, 0],
+        "amount": 0.12
+      },
+      "fx": [
+        {
+          "stamp": {
+            "text": "ILLEGAL",
+            "y": 0.17
+          },
+          "at": "down+0.7",
+          "gain": 0.5
+        }
+      ],
+      "out": "fade",
+      "xmas": {
+        "all": 0
+      },
+      "look": "xmasnight"
+    }
+  ]
+}
