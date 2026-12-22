@@ -390,9 +390,14 @@
       },
       "fx": [
         {
-          "sfx": "engine",
+          "sfx": "truck_drive",
           "at": 0,
-          "gain": 0.9
+          "gain": 0.35
+        },
+        {
+          "sfx": "tyre_stop",
+          "at": 0.35,
+          "gain": 0.55
         }
       ],
       "props": [
@@ -1139,9 +1144,14 @@
       },
       "fx": [
         {
-          "sfx": "engine",
+          "sfx": "car_door",
           "at": 0,
-          "gain": 0.6
+          "gain": 0.7
+        },
+        {
+          "sfx": "tyre_long",
+          "at": 0.35,
+          "gain": 0.45
         }
       ],
       "props": [
@@ -1532,9 +1542,14 @@
       },
       "fx": [
         {
-          "sfx": "engine",
+          "sfx": "truck_drive",
           "at": 0,
-          "gain": 0.8
+          "gain": 0.4
+        },
+        {
+          "sfx": "tyre_corner",
+          "at": 0.15,
+          "gain": 0.5
         }
       ],
       "props": [
@@ -1988,9 +2003,9 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_turn",
           "at": "winding",
-          "gain": 0.9
+          "gain": 0.8
         }
       ],
       "extras": {
@@ -2913,7 +2928,7 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         }
@@ -2952,7 +2967,7 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         }
@@ -2981,7 +2996,7 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         },
@@ -3186,22 +3201,22 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0.35,
           "gain": 0.9
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0.7,
           "gain": 0.9
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 1.05,
           "gain": 0.9
         },
@@ -3257,7 +3272,7 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         },
@@ -3313,7 +3328,7 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         },
@@ -3419,7 +3434,7 @@
           "gain": 1.5
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": "left",
           "gain": 1
         },
@@ -3535,7 +3550,7 @@
           "gain": 0.4
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 1.45,
           "gain": 0.9
         },
@@ -3660,22 +3675,22 @@
       },
       "fx": [
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0,
           "gain": 0.9
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0.3,
           "gain": 0.9
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0.6,
           "gain": 0.9
         },
         {
-          "sfx": "ratchet",
+          "sfx": "key_twist",
           "at": 0.9,
           "gain": 0.9
         }
