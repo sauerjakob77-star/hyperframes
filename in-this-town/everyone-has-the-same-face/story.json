@@ -1,0 +1,3460 @@
+{
+  "title": "In This World, Everyone Has The Same Face",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "tail": 1.5,
+  "style": {
+    "caption": {
+      "preset": "bold"
+    },
+    "masks": true
+  },
+  "cast": {
+    "sam": {
+      "preset": "hero"
+    },
+    "samm": {
+      "preset": "hero"
+    },
+    "mom": {
+      "preset": "mom",
+      "skin": "#eab98e",
+      "extras": ["bigfreckles", "lashes"]
+    },
+    "dad": {
+      "preset": "dad",
+      "beard": null,
+      "skin": "#c58c5c"
+    },
+    "grandma": {
+      "preset": "grandma",
+      "skin": "#d9a47c"
+    },
+    "neighbor": {
+      "skin": "#8a5a36",
+      "top": "tee",
+      "shirt": "#2b7bf0",
+      "shirtDesign": "stripe",
+      "pants": "#2b3a55",
+      "hair": "short",
+      "hairColor": "#1b120c"
+    },
+    "mom2": {
+      "skin": "#a5714a",
+      "top": "sweater",
+      "shirt": "#ff7a3a",
+      "pants": "#33384a",
+      "hair": "curly",
+      "hairColor": "#2a1810",
+      "extras": ["lashes"]
+    },
+    "girl": {
+      "preset": "girl",
+      "skin": "#c58c5c",
+      "extras": ["blush"]
+    },
+    "tiny": {
+      "preset": "sister",
+      "skin": "#f1c9a5",
+      "extras": ["blush", "freckles"]
+    },
+    "chef": {
+      "preset": "chef",
+      "skin": "#8a5a36"
+    },
+    "teacher": {
+      "preset": "teacher",
+      "hair": "bun",
+      "skin": "#d9a47c"
+    },
+    "worker": {
+      "preset": "worker",
+      "skin": "#5e3b24"
+    },
+    "mailman": {
+      "skin": "#e9b98f",
+      "top": "shirt",
+      "shirt": "#5a9be0",
+      "pants": "#24407a",
+      "hat": "cap",
+      "hatColor": "#24407a",
+      "satchel": true,
+      "hair": "short",
+      "hairColor": "#b8412a",
+      "extras": ["freckles"]
+    },
+    "odd": {
+      "skin": "#c58c5c",
+      "top": "plaid",
+      "shirt": "#f2b430",
+      "third": "#8a5a10",
+      "accent": "#fff2c0",
+      "pants": "#3a3d44",
+      "hair": "spiky",
+      "hairColor": "#b8412a",
+      "extras": ["freckles"]
+    },
+    "cop": {
+      "preset": "cop",
+      "shirt": "#eef2fa",
+      "pants": "#24407a",
+      "hatColor": "#24407a",
+      "shirtDesign": "guard:FACE",
+      "accent": "#e8352e",
+      "extras": [],
+      "skin": "#c58c5c"
+    },
+    "cop2": {
+      "preset": "cop",
+      "shirt": "#eef2fa",
+      "pants": "#24407a",
+      "hatColor": "#24407a",
+      "shirtDesign": "guard:FACE",
+      "accent": "#e8352e",
+      "extras": [],
+      "skin": "#e9b98f"
+    },
+    "mayor": {
+      "skin": "#f7c795",
+      "top": "suit",
+      "shirt": "#1f8a6a",
+      "accent": "#f2c230",
+      "pants": "#14503e",
+      "hat": "top",
+      "hatColor": "#14503e",
+      "hair": "short",
+      "hairColor": "#2a160a",
+      "shoes": "#111111",
+      "facemask": false,
+      "townface": true,
+      "extras": []
+    },
+    "youngmayor": {
+      "skin": "#f7c795",
+      "top": "sweater",
+      "shirt": "#1f8a6a",
+      "pants": "#14503e",
+      "hair": "short",
+      "hairColor": "#2a160a",
+      "facemask": false,
+      "townface": true,
+      "extras": []
+    }
+  },
+  "music": [
+    {
+      "at": "c0",
+      "mood": "mystery"
+    },
+    {
+      "at": "c8",
+      "mood": "funny"
+    },
+    {
+      "at": "c23",
+      "mood": "mystery"
+    },
+    {
+      "at": "c27",
+      "mood": "funny"
+    },
+    {
+      "at": "c41",
+      "mood": "chase"
+    },
+    {
+      "at": "c45",
+      "mood": "spooky"
+    },
+    {
+      "at": "c60",
+      "mood": "tension"
+    },
+    {
+      "at": "c65",
+      "mood": "sad"
+    },
+    {
+      "at": "c75",
+      "mood": "tension"
+    },
+    {
+      "at": "c86",
+      "mood": "calm",
+      "gain": 0.6
+    },
+    {
+      "at": "c90",
+      "mood": "funny"
+    },
+    {
+      "at": "c101",
+      "mood": "happy"
+    },
+    {
+      "at": "c107",
+      "mood": "sad"
+    },
+    {
+      "at": "c113",
+      "mood": "wonder"
+    },
+    {
+      "at": "c118",
+      "mood": "funny"
+    }
+  ],
+  "shots": [
+    {
+      "c": [0, 1],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 4
+      },
+      "cast": {
+        "chef": {
+          "expr": "smile",
+          "at": [-4.35, 0, 6.0]
+        },
+        "mom2": {
+          "expr": "smile",
+          "at": [-1.45, 0, 6.8]
+        },
+        "cop": {
+          "expr": "smile",
+          "at": [1.45, 0, 6.0]
+        },
+        "girl": {
+          "expr": "smile",
+          "at": [4.35, 0, 6.8]
+        },
+        "grandma": {
+          "expr": "smile",
+          "at": [-1.5, 0, 9.3],
+          "do": [
+            {
+              "do": "wave",
+              "at": 0,
+              "dur": 2
+            }
+          ]
+        },
+        "worker": {
+          "expr": "smile",
+          "at": [1.5, 0, 9.3]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.8, 4.6, 24],
+            "look": [0, 4.3, 6],
+            "fov": 52
+          },
+          "to": {
+            "pos": [0.8, 4.4, 20.5],
+            "look": [0, 4.3, 6],
+            "fov": 52
+          },
+          "S": 12
+        }
+      }
+    },
+    {
+      "c": [2, 2],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "grandma": {
+          "expr": "smile",
+          "at": [-1.9, 0, 8]
+        },
+        "girl": {
+          "expr": "smile",
+          "at": [0, 0, 8.6]
+        },
+        "worker": {
+          "expr": "smile",
+          "at": [1.9, 0, 8]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0, 4.7, 17.2],
+            "look": [0, 4.5, 8],
+            "fov": 42
+          },
+          "to": {
+            "pos": [0, 4.7, 14.6],
+            "look": [0, 4.5, 8],
+            "fov": 42
+          },
+          "S": 6
+        }
+      },
+      "fx": [
+        {
+          "punch": 0.08,
+          "at": "same"
+        },
+        {
+          "sfx": "boop",
+          "at": "same",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "c": [3, 4],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "odd": {
+          "expr": "scared",
+          "at": [0, 0, 8.2],
+          "do": [
+            {
+              "do": "tremble",
+              "at": 0.3,
+              "dur": 2
+            }
+          ],
+          "facemask": false
+        },
+        "chef": {
+          "expr": "smile",
+          "at": [-2.9, 0, 6.6],
+          "face": 60
+        },
+        "mom2": {
+          "expr": "smile",
+          "at": [2.9, 0, 6.6],
+          "face": -60
+        },
+        "worker": {
+          "expr": "smile",
+          "at": [-1.6, 0, 4.4],
+          "face": 20
+        },
+        "grandma": {
+          "expr": "smile",
+          "at": [1.6, 0, 4.4],
+          "face": -20
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.8, 4.6, 20.5],
+            "look": [0, 4.4, 7],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.4, 4.6, 17.5],
+            "look": [0, 4.4, 7],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "sticker": "exclaim",
+          "at": "different",
+          "pos": [0.82, 0.14],
+          "size": 0.2
+        }
+      ]
+    },
+    {
+      "c": [5, 7],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "odd": {
+          "expr": "terrified",
+          "at": [1.5, 0, 8.4],
+          "do": [
+            {
+              "do": "slide",
+              "at": "take",
+              "dur": 1.4,
+              "to": [-2.8, 0, 8.4]
+            },
+            {
+              "do": "panic",
+              "at": "take",
+              "dur": 2
+            }
+          ],
+          "facemask": false
+        },
+        "cop": {
+          "expr": "smile",
+          "at": [-0.6, 0, 8.6],
+          "do": [
+            {
+              "do": "walk",
+              "at": "take",
+              "dur": 1.4,
+              "to": [-4.6, 0, 8.6],
+              "face": 90
+            },
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-1.35, 0.25, 0],
+                "aL": [-0.3, 0, 0.1]
+              }
+            }
+          ],
+          "face": 90
+        },
+        "cop2": {
+          "expr": "smile",
+          "at": [3.6, 0, 8.2],
+          "do": [
+            {
+              "do": "walk",
+              "at": "take",
+              "dur": 1.4,
+              "to": [-0.7, 0, 8.2],
+              "face": -90
+            },
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-1.35, 0.25, 0],
+                "aL": [-0.3, 0, 0.1]
+              }
+            }
+          ],
+          "face": -90
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.2, 4.4, 27],
+            "look": [-0.6, 4.1, 7],
+            "fov": 56
+          },
+          "to": {
+            "pos": [-1.6, 4.4, 26],
+            "look": [-2.0, 4.1, 7],
+            "fov": 56
+          },
+          "S": 14
+        }
+      },
+      "fx": [
+        {
+          "sfx": "siren",
+          "at": 0,
+          "gain": 0.5
+        }
+      ],
+      "props": [
+        {
+          "type": "van",
+          "at": [-6.6, 0, 4.6],
+          "yaw": 0,
+          "face": true,
+          "color": "#f2f5fb",
+          "drive": 0
+        }
+      ]
+    },
+    {
+      "c": [8, 9],
+      "set": "suburb",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "neighbor": {
+          "expr": "smile",
+          "at": [-1.7, 0.3, 3.6],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 1
+            },
+            {
+              "do": "shrug",
+              "at": 0.9,
+              "dur": 0.9
+            }
+          ],
+          "face": 60
+        },
+        "mom2": {
+          "expr": "smile",
+          "at": [1.7, 0.3, 3.6],
+          "do": [
+            {
+              "do": "shrug",
+              "at": 0.3,
+              "dur": 0.9
+            }
+          ],
+          "face": -60
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.4, 4.4, 16.5],
+            "look": [0, 4.4, 3.6],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.2, 4.3, 15],
+            "look": [0, 4.4, 3.6],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "sticker": "question",
+          "at": "nobody",
+          "pos": [0.24, 0.13],
+          "size": 0.2
+        },
+        {
+          "sticker": "question",
+          "at": "who's",
+          "pos": [0.76, 0.13],
+          "size": 0.2
+        }
+      ]
+    },
+    {
+      "c": [10, 12],
+      "set": "school",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "teacher": {
+          "expr": "smile",
+          "at": [-1.8, 0, 8],
+          "do": [
+            {
+              "do": "pose",
+              "at": "homework",
+              "dur": 3,
+              "pose": {
+                "aR": [-1.35, 0.1, 0]
+              }
+            }
+          ],
+          "face": 70,
+          "hold": {
+            "type": "paper",
+            "text": "HOMEWORK"
+          }
+        },
+        "mailman": {
+          "expr": "smile",
+          "at": [1.8, 0, 8],
+          "do": [
+            {
+              "do": "shrug",
+              "at": "mailman",
+              "dur": 1
+            }
+          ],
+          "face": -50
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.4, 4.3, 21.5],
+            "look": [0, 4.3, 8],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.2, 4.3, 20],
+            "look": [0, 4.3, 8],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "sfx": "swish_soft",
+          "at": "homework",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "c": [13, 15],
+      "set": "suburb",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "dad": {
+          "expr": "smile",
+          "at": [0, 0.3, 5.6],
+          "do": [
+            {
+              "do": "wave",
+              "at": "home",
+              "dur": 1.2
+            }
+          ],
+          "face": 0
+        },
+        "mom2": {
+          "expr": "smile",
+          "at": [-1.9, 0.3, 3.4]
+        },
+        "boy": {
+          "expr": "smile",
+          "at": [-3.0, 0.3, 6.2],
+          "scale": 0.72
+        },
+        "girl": {
+          "expr": "smile",
+          "at": [2.6, 0.3, 6.2],
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "smile",
+          "at": [2.0, 0.3, 3.4]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.0, 4.4, 21],
+            "look": [0.4, 4.2, 4],
+            "fov": 52
+          },
+          "to": {
+            "pos": [0.6, 4.4, 19.5],
+            "look": [0.4, 4.2, 4],
+            "fov": 52
+          },
+          "S": 12
+        }
+      },
+      "fx": [
+        {
+          "pop": "WRONG FAMILY",
+          "at": "wrong",
+          "color": "#ff4d4d",
+          "pos": [0.5, 0.1],
+          "size": 0.1,
+          "gain": 0.6
+        },
+        {
+          "sfx": "buzzer",
+          "at": "wrong",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "c": [16, 19],
+      "set": "kitchen",
+      "exposure": 0.78,
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "nosetap",
+              "at": "taps",
+              "dur": 1.5,
+              "times": 2
+            }
+          ],
+          "face": -14
+        }
+      },
+      "camera": {
+        "on": "mom",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.7, 0]
+      },
+      "fx": [
+        {
+          "sfx": "boop",
+          "at": "nose-0.25",
+          "gain": 0.9
+        },
+        {
+          "sfx": "boop",
+          "at": "twice",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "c": [20, 21],
+      "set": "kitchen",
+      "exposure": 0.78,
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [-1.2, 0, 5],
+          "do": [
+            {
+              "do": "hug",
+              "at": "me",
+              "dur": 2
+            }
+          ],
+          "face": 70
+        },
+        "sam": {
+          "expr": "smile",
+          "at": [1.2, 0, 5],
+          "do": [
+            {
+              "do": "nosetap",
+              "at": 0,
+              "dur": 0.9,
+              "times": 2
+            },
+            {
+              "do": "hug",
+              "at": "me+0.1",
+              "dur": 2
+            }
+          ],
+          "face": -75,
+          "scale": 0.86
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.4, 4.3, 15],
+            "look": [0, 4.2, 5],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.2, 4.2, 14],
+            "look": [0, 4.2, 5],
+            "fov": 48
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sticker": "heart",
+          "at": "me",
+          "pos": [0.78, 0.13],
+          "size": 0.18,
+          "sfx": "pop_small"
+        }
+      ]
+    },
+    {
+      "c": [22, 22],
+      "set": "suburb",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "smile",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "wave",
+              "at": 0,
+              "dur": 0.9
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.5, 0]
+      }
+    },
+    {
+      "c": [23, 24],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "sleepy",
+          "spot": "bed",
+          "do": [
+            {
+              "expr": "surprised",
+              "at": "woke"
+            }
+          ],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "full",
+        "move": "push",
+        "angle": "top"
+      },
+      "fx": [
+        {
+          "sfx": "day_chime",
+          "at": 0,
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "c": [25, 26],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [-2.0, 0, 6.2],
+          "face": 165,
+          "scale": 0.86,
+          "facemask": false
+        },
+        "samm": {
+          "expr": "surprised",
+          "at": [0.2, 0, 0.6],
+          "do": [
+            {
+              "expr": "terrified",
+              "at": "face"
+            },
+            {
+              "do": "gasp",
+              "at": "face",
+              "dur": 0.8
+            }
+          ],
+          "face": -8,
+          "facemask": false
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-0.9, 4.5, 12.0],
+            "look": [0.1, 4.1, 1],
+            "fov": 44
+          },
+          "to": {
+            "pos": [-0.6, 4.4, 10.8],
+            "look": [0.1, 4.1, 1],
+            "fov": 44
+          },
+          "S": 8
+        }
+      },
+      "fx": [
+        {
+          "sfx": "gasp_hit",
+          "at": "face",
+          "gain": 0.5
+        },
+        {
+          "sticker": "exclaim",
+          "at": "face",
+          "pos": [0.8, 0.12],
+          "size": 0.18
+        }
+      ],
+      "props": [
+        {
+          "type": "mirror",
+          "at": [0, 0, 2.2],
+          "y": 4.0,
+          "w": 4.0,
+          "h": 4.6
+        }
+      ]
+    },
+    {
+      "c": [27, 27],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "panic",
+              "at": 0.1,
+              "dur": 1.4
+            },
+            {
+              "do": "shake",
+              "at": 0.1,
+              "dur": 1.4
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mom",
+        "shot": "medium",
+        "move": "zoom-in",
+        "look": [0, 0.5, 0]
+      },
+      "fx": [
+        {
+          "shake": 0.08,
+          "at": 0.1,
+          "sfx": false
+        },
+        {
+          "sfx": "gasp_hit",
+          "at": 0.1,
+          "gain": 0.6
+        },
+        {
+          "sticker": "exclaim",
+          "at": 0.1,
+          "pos": [0.18, 0.14],
+          "size": 0.2
+        }
+      ]
+    },
+    {
+      "c": [28, 31],
+      "set": "kitchen",
+      "exposure": 0.78,
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-1.05, 0.3, 0],
+                "aL": [-1.05, -0.45, 0]
+              }
+            }
+          ],
+          "hold": {
+            "type": "plateface",
+            "drawn": "paper",
+            "x": 0.95,
+            "r": 0.85,
+            "rx": 1.05
+          }
+        }
+      },
+      "camera": {
+        "on": "mom",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.1, 0]
+      },
+      "fx": [
+        {
+          "sfx": "marker",
+          "at": 0,
+          "gain": 0.9
+        },
+        {
+          "sfx": "sparkle",
+          "at": "plate",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "c": [32, 32],
+      "set": "kitchen",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "smile",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "nod",
+              "at": 0.5,
+              "dur": 0.6
+            }
+          ],
+          "facemask": "plate",
+          "scale": 0.86
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.4, 0]
+      },
+      "fx": [
+        {
+          "sfx": "boop",
+          "at": 0,
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "c": [33, 34],
+      "set": "kitchen",
+      "exposure": 0.78,
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [-1.4, 0, 5],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "face": 50
+        },
+        "sam": {
+          "expr": "smile",
+          "at": [1.6, 0, 5],
+          "do": [
+            {
+              "do": "salute",
+              "at": "laugh",
+              "dur": 1
+            }
+          ],
+          "face": -40,
+          "facemask": "plate",
+          "scale": 0.8
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.3, 4.3, 15],
+            "look": [0, 4.2, 5],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.2, 4.2, 14],
+            "look": [0, 4.2, 5],
+            "fov": 48
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sticker": "no",
+          "at": "laugh",
+          "pos": [0.5, 0.12],
+          "size": 0.18
+        }
+      ]
+    },
+    {
+      "c": [35, 36],
+      "set": "cafeteria",
+      "exposure": 0.85,
+      "cast": {
+        "boy": {
+          "expr": "smile",
+          "at": [-2.6, 0, 4.6],
+          "face": 20
+        },
+        "sam": {
+          "expr": "smile",
+          "at": [0, 0, 5.4],
+          "facemask": "plate",
+          "scale": 0.92,
+          "hold": {
+            "type": "pizza"
+          }
+        },
+        "girl": {
+          "expr": "smile",
+          "at": [2.6, 0, 4.6],
+          "face": -20
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.0, 4.6, 17],
+            "look": [0, 4.2, 4],
+            "fov": 52
+          },
+          "to": {
+            "pos": [0.5, 4.4, 15.2],
+            "look": [0, 4.2, 4],
+            "fov": 52
+          },
+          "S": 11
+        }
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, -2],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      }
+    },
+    {
+      "c": [37, 38],
+      "set": "cafeteria",
+      "exposure": 0.85,
+      "cast": {
+        "sam": {
+          "expr": "shock",
+          "at": [0, 0, 5.4],
+          "do": [
+            {
+              "do": "sneeze",
+              "at": 0,
+              "dur": 1.4
+            },
+            {
+              "expr": "terrified",
+              "at": "sneezed+0.35"
+            }
+          ],
+          "facemask": {
+            "plateoff": "sneezed+0.1"
+          }
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "zoom-in",
+        "look": [0, 0.5, 0]
+      },
+      "fx": [
+        {
+          "sfx": "sneeze",
+          "at": "sneezed",
+          "gain": 1.2
+        },
+        {
+          "shake": 0.1,
+          "at": "sneezed+0.1",
+          "sfx": false
+        }
+      ],
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, -4],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      }
+    },
+    {
+      "c": [39, 40],
+      "set": "cafeteria",
+      "exposure": 0.85,
+      "cast": {
+        "boy": {
+          "expr": "smile",
+          "at": [-3.4, 0, 3],
+          "face": 60
+        },
+        "girl": {
+          "expr": "smile",
+          "at": [3.4, 0, 3],
+          "face": -60
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0, 4.2, 17],
+            "look": [-1.5, 4.8, 3],
+            "fov": 54
+          },
+          "to": {
+            "pos": [0, 4.4, 16],
+            "look": [1.5, 5.4, 3],
+            "fov": 54
+          },
+          "S": 12
+        }
+      },
+      "fx": [
+        {
+          "sfx": "whoosh_long",
+          "at": 0,
+          "gain": 0.8
+        }
+      ],
+      "props": [
+        {
+          "type": "plateface",
+          "at": [-4.2, 4.0, 7],
+          "whirl": true,
+          "r": 1.15,
+          "move": {
+            "to": [4.4, 6.4, 5],
+            "at": 0,
+            "dur": 1.25
+          }
+        }
+      ],
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, -3],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      }
+    },
+    {
+      "c": [41, 42],
+      "set": "cafeteria",
+      "exposure": 0.85,
+      "cast": {
+        "sam": {
+          "expr": "terrified",
+          "at": [0, 0, 9.6],
+          "face": 180,
+          "scale": 0.86,
+          "facemask": false
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.9, 6.6, 18.2],
+            "look": [0, 3.8, 0],
+            "fov": 62
+          },
+          "to": {
+            "pos": [0.6, 6.0, 16.6],
+            "look": [0, 3.8, 0],
+            "fov": 62
+          },
+          "S": 18
+        }
+      },
+      "fx": [
+        {
+          "sfx": "whoosh",
+          "at": "heads",
+          "gain": 0.7
+        },
+        {
+          "sfx": "gasp_hit",
+          "at": "turned",
+          "gain": 0.7
+        },
+        {
+          "punch": 0.1,
+          "at": "turned"
+        }
+      ],
+      "extras": {
+        "crowd": {
+          "n": 42,
+          "rows": 6,
+          "center": [0, 0, -8],
+          "yaw": 180,
+          "spacing": 2.6,
+          "turn": ["heads", 0]
+        }
+      }
+    },
+    {
+      "c": [43, 43],
+      "set": "school",
+      "extras": {
+        "walkers": 0
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.5, 3.6, 24],
+            "look": [-0.6, 4.6, 6],
+            "fov": 56
+          },
+          "to": {
+            "pos": [0.6, 3.6, 23],
+            "look": [-0.6, 4.6, 6],
+            "fov": 56
+          },
+          "S": 15
+        }
+      },
+      "fx": [
+        {
+          "sfx": "siren",
+          "at": 0,
+          "gain": 1
+        },
+        {
+          "shake": 0.03,
+          "at": 0,
+          "sfx": false
+        }
+      ],
+      "props": [
+        {
+          "type": "van",
+          "at": [-13, 0, 10],
+          "face": true,
+          "color": "#f2f5fb",
+          "move": {
+            "to": [0.6, 0, 10],
+            "at": 0,
+            "dur": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "c": [44, 44],
+      "set": "suburb",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "terrified",
+          "at": [2.4, 0, 8],
+          "do": [
+            {
+              "do": "run",
+              "at": 0,
+              "dur": 1.0,
+              "to": [-3.2, 0, 11]
+            }
+          ],
+          "scale": 0.86,
+          "facemask": false
+        },
+        "cop": {
+          "expr": "smile",
+          "at": [6.4, 0, 6.4],
+          "do": [
+            {
+              "do": "run",
+              "at": 0,
+              "dur": 1.0,
+              "to": [1.8, 0, 8.4]
+            }
+          ]
+        },
+        "cop2": {
+          "expr": "smile",
+          "at": [8.4, 0, 7.6],
+          "do": [
+            {
+              "do": "run",
+              "at": 0,
+              "dur": 1.0,
+              "to": [3.8, 0, 9.6]
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.2, 4.0, 24],
+            "look": [0.8, 3.8, 8],
+            "fov": 54
+          },
+          "to": {
+            "pos": [-0.6, 4.0, 23.5],
+            "look": [-0.4, 3.8, 9],
+            "fov": 54
+          },
+          "S": 13
+        }
+      },
+      "fx": [
+        {
+          "sfx": "siren",
+          "at": 0,
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "c": [45, 46],
+      "set": "maskfactory",
+      "cast": {
+        "sam": {
+          "expr": "scared",
+          "at": [0, 0, 12.5],
+          "do": [
+            {
+              "do": "sneak",
+              "at": 0,
+              "dur": 1.2,
+              "to": [0, 0, 9.6],
+              "face": 180
+            }
+          ],
+          "face": 180,
+          "scale": 0.86,
+          "facemask": false
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.2, 4.4, 17],
+            "look": [0, 5.2, -4],
+            "fov": 66
+          },
+          "to": {
+            "pos": [0.6, 5.0, 16.6],
+            "look": [0, 5.8, -8],
+            "fov": 66
+          },
+          "S": 18
+        }
+      },
+      "fx": [
+        {
+          "sfx": "boom_low",
+          "at": 0,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "c": [47, 48],
+      "set": "maskfactory",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-7.4, 7.0, -2.4],
+            "look": [-6.6, 6.9, -12],
+            "fov": 56
+          },
+          "to": {
+            "pos": [5.4, 7.0, -2.8],
+            "look": [6.0, 6.9, -12],
+            "fov": 56
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.5
+        },
+        {
+          "sfx": "sparkle",
+          "at": "face",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "c": [49, 49],
+      "set": "maskfactory",
+      "cast": {
+        "sam": {
+          "expr": "shock",
+          "at": [0, 0, 4],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-0.98, 0.3, 0],
+                "aL": [-0.98, -0.4, 0]
+              }
+            }
+          ],
+          "hold": {
+            "type": "facemask",
+            "x": 0.95,
+            "y": -0.2
+          },
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.1, 0]
+      },
+      "fx": [
+        {
+          "pop": "MASKS",
+          "at": "masks",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.09],
+          "size": 0.15,
+          "gain": 0.7
+        },
+        {
+          "sfx": "ding",
+          "at": "masks",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "c": [50, 51],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "worker": {
+          "expr": "embarrassed",
+          "at": [-1.7, 0, 8],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0.1,
+              "dur": 3,
+              "pose": {
+                "aR": [-2.6, 0.3, 0]
+              }
+            }
+          ],
+          "face": 15,
+          "facemask": {
+            "lift": [0.25, 0.45]
+          }
+        },
+        "grandma": {
+          "expr": "laugh",
+          "at": [1.7, 0, 8],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0.5,
+              "dur": 3,
+              "pose": {
+                "aR": [-2.6, 0.3, 0]
+              }
+            }
+          ],
+          "face": -15,
+          "facemask": {
+            "lift": [0.65, 0.45]
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.3, 5.0, 19.5],
+            "look": [0, 5.0, 8],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.1, 5.0, 18.4],
+            "look": [0, 5.0, 8],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "sfx": "pop",
+          "at": 0.3,
+          "gain": 0.7
+        },
+        {
+          "sfx": "pop",
+          "at": 0.7,
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "c": [52, 53],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "spot": "bed",
+          "facemask": false
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [5.4, 5.2, 8.6],
+            "look": [0.6, 1.6, 0.5],
+            "fov": 52
+          },
+          "to": {
+            "pos": [5.0, 4.8, 8.0],
+            "look": [0.6, 1.6, 0.5],
+            "fov": 52
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sfx": "boing",
+          "at": "fallen-0.1",
+          "gain": 0.5
+        },
+        {
+          "sfx": "clatter",
+          "at": "off",
+          "gain": 0.7
+        },
+        {
+          "sfx": "snore",
+          "at": 0,
+          "gain": 0.5
+        }
+      ],
+      "props": [
+        {
+          "type": "facemask",
+          "at": [1.6, 0, 2.6],
+          "fall": "just",
+          "y": 3.0,
+          "dx": 1.0,
+          "scale": 1.25
+        }
+      ],
+      "mood": "night"
+    },
+    {
+      "c": [54, 57],
+      "set": "maskfactory",
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [-1.6, 0, 9],
+          "do": [
+            {
+              "expr": "scared",
+              "at": "voice"
+            },
+            {
+              "eyes": "left",
+              "at": 0.2
+            },
+            {
+              "do": "turn",
+              "at": "voice",
+              "dur": 0.3,
+              "to": 150
+            }
+          ],
+          "face": 15,
+          "scale": 0.86,
+          "facemask": false
+        },
+        "mayor": {
+          "expr": "smirk",
+          "at": [2.8, 0, 0.4],
+          "face": -10,
+          "talk": ["start", "born"]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.2, 4.4, 17],
+            "look": [0.1, 4.7, 4],
+            "fov": 62
+          },
+          "to": {
+            "pos": [0.1, 4.3, 16.6],
+            "look": [0.1, 4.7, 4],
+            "fov": 62
+          },
+          "S": 12
+        }
+      },
+      "fx": [
+        {
+          "sfx": "boom_low",
+          "at": 0,
+          "gain": 0.3
+        }
+      ]
+    },
+    {
+      "c": [58, 59],
+      "set": "maskfactory",
+      "cast": {
+        "mayor": {
+          "expr": "smirk",
+          "at": [0, 0, 2],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 0.8,
+              "to": [0, 0, 4.6],
+              "face": "front"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.7, 1.8, 14.5],
+            "look": [0, 4.3, 3],
+            "fov": 52
+          },
+          "to": {
+            "pos": [0.4, 1.7, 13],
+            "look": [0, 4.6, 4.6],
+            "fov": 52
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "pop": "THE MAYOR",
+          "at": "Mayor",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.08],
+          "size": 0.12,
+          "gain": 0.6
+        },
+        {
+          "sfx": "ding",
+          "at": "Mayor",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "c": [60, 61],
+      "set": "maskfactory",
+      "cast": {
+        "sam": {
+          "expr": "angry",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "talk": true,
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "from": "front-right",
+        "look": [0, 0.5, 0]
+      }
+    },
+    {
+      "c": [62, 64],
+      "set": "maskfactory",
+      "cast": {
+        "sam": {
+          "expr": "strain",
+          "at": [-1.3, 0, 5],
+          "do": [
+            {
+              "do": "pull",
+              "at": 0.1,
+              "dur": 4
+            }
+          ],
+          "face": 90,
+          "scale": 0.94,
+          "facemask": false
+        },
+        "mayor": {
+          "expr": "surprised",
+          "at": [1.0, 0, 5],
+          "face": -90,
+          "stretch": [0.4, 9]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-0.2, 4.7, 16.4],
+            "look": [-0.2, 4.6, 5],
+            "fov": 50
+          },
+          "to": {
+            "pos": [-0.2, 4.7, 15],
+            "look": [-0.2, 4.6, 5],
+            "fov": 50
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sfx": "stretch",
+          "at": 0.4,
+          "gain": 1
+        },
+        {
+          "sfx": "stretch",
+          "at": "pulled",
+          "gain": 1
+        },
+        {
+          "shake": 0.04,
+          "at": 0.4,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "c": [65, 65],
+      "set": "maskfactory",
+      "cast": {
+        "mayor": {
+          "expr": "bored",
+          "at": [0, 0, 5],
+          "stretch": [0, 0.12]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.3, 0]
+      },
+      "fx": [
+        {
+          "sfx": "boing",
+          "at": 0.12,
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "c": [66, 68],
+      "set": "maskfactory",
+      "cast": {
+        "mayor": {
+          "expr": "sad",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "look",
+              "at": "whispered",
+              "dur": 1.2,
+              "yaw": 0,
+              "down": 0.3
+            }
+          ],
+          "talk": ["start", "mask"]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.5, 0]
+      }
+    },
+    {
+      "c": [69, 70],
+      "set": "maskfactory",
+      "cast": {
+        "mayor": {
+          "expr": "touched",
+          "at": [0, 0, 5],
+          "talk": true,
+          "blink": false
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.2, 0]
+      },
+      "fx": [
+        {
+          "sfx": "thud",
+          "at": "real",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "c": [71, 72],
+      "set": "school",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "girl": {
+          "expr": "laugh",
+          "at": [-3.0, 0, 6.6],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 4
+            }
+          ],
+          "face": 65,
+          "scale": 0.82
+        },
+        "boy": {
+          "expr": "laugh",
+          "at": [3.0, 0, 6.6],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 1
+            },
+            {
+              "do": "laugh",
+              "at": 1,
+              "dur": 4
+            }
+          ],
+          "face": -65,
+          "scale": 0.82
+        },
+        "bully": {
+          "expr": "laugh",
+          "at": [-1.7, 0, 3.6],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "face": 25,
+          "scale": 0.86
+        },
+        "kid": {
+          "expr": "laugh",
+          "at": [1.7, 0, 3.6],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 4
+            }
+          ],
+          "face": -25,
+          "scale": 0.86
+        },
+        "youngmayor": {
+          "expr": "cry",
+          "at": [0, 0, 8.2],
+          "do": [
+            {
+              "do": "look",
+              "at": 0,
+              "dur": 3,
+              "yaw": 0,
+              "down": 0.25
+            }
+          ],
+          "scale": 0.74
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.5, 4.0, 20],
+            "look": [0, 3.7, 6],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.2, 3.7, 17.5],
+            "look": [0, 3.7, 6],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "sfx": "laughs",
+          "at": 0,
+          "gain": 0.9
+        },
+        {
+          "sticker": "broken",
+          "at": "laughed+0.3",
+          "pos": [0.5, 0.1],
+          "size": 0.16,
+          "gain": 0.4
+        }
+      ],
+      "masks": false,
+      "mood": "overcast"
+    },
+    {
+      "c": [73, 74],
+      "set": "maskfactory",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, 4],
+          "do": [
+            {
+              "do": "cheer",
+              "at": "everybody",
+              "dur": 1.4,
+              "sfx": false
+            }
+          ],
+          "talk": true
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.6, 3.4, 16.5],
+            "look": [0, 5.2, 0],
+            "fov": 58
+          },
+          "to": {
+            "pos": [0.3, 3.0, 15],
+            "look": [0, 5.6, 0],
+            "fov": 58
+          },
+          "S": 13
+        }
+      },
+      "fx": [
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.5
+        },
+        {
+          "sfx": "boom_low",
+          "at": "everybody",
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "c": [75, 77],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "scared",
+          "at": [1.8, 0, 7.4],
+          "do": [
+            {
+              "do": "slide",
+              "at": 0,
+              "dur": 1.3,
+              "to": [0, 0, 9.4]
+            },
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "scale": 0.86,
+          "facemask": false
+        },
+        "cop": {
+          "expr": "smile",
+          "at": [-0.4, 0, 7.4],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.3,
+              "to": [-2.2, 0, 9.4],
+              "face": 60
+            },
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-1.35, 0.25, 0],
+                "aL": [-0.3, 0, 0.1]
+              }
+            }
+          ],
+          "face": 60
+        },
+        "cop2": {
+          "expr": "smile",
+          "at": [4.0, 0, 7.4],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.3,
+              "to": [2.2, 0, 9.4],
+              "face": -60
+            },
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-1.35, 0.25, 0],
+                "aL": [-0.3, 0, 0.1]
+              }
+            }
+          ],
+          "face": -60
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.2, 4.2, 23.5],
+            "look": [0.6, 3.9, 7],
+            "fov": 50
+          },
+          "to": {
+            "pos": [0.6, 4.2, 22],
+            "look": [0.6, 3.9, 7],
+            "fov": 50
+          },
+          "S": 12
+        }
+      },
+      "fx": [
+        {
+          "sfx": "siren",
+          "at": 0,
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "c": [78, 79],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "cop": {
+          "expr": "smile",
+          "at": [0, 0, 8],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01,
+              "pose": {
+                "aR": [-1.5, 0.5, 0]
+              }
+            },
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.2,
+              "to": [0, 0, 10]
+            }
+          ],
+          "hold": {
+            "type": "facemask",
+            "scale": 1
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.5, 4.0, 19],
+            "look": [0, 4.0, 8],
+            "fov": 44
+          },
+          "to": {
+            "pos": [0.2, 4.0, 17.6],
+            "look": [0, 4.0, 8],
+            "fov": 44
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "glint": [0, 4, 11],
+          "at": "mask"
+        },
+        {
+          "sfx": "alert",
+          "at": "new",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "c": [80, 81],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 35,
+          "rows": 5,
+          "center": [0, 0, 4],
+          "yaw": 0,
+          "spacing": 2.7
+        }
+      },
+      "cast": {
+        "sam": {
+          "expr": "scared",
+          "at": [0, 0, 13],
+          "face": 180,
+          "scale": 0.86,
+          "facemask": false
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.0, 6.4, 23.5],
+            "look": [0, 3.9, 4],
+            "fov": 54
+          },
+          "to": {
+            "pos": [0.6, 6.0, 22],
+            "look": [0, 3.9, 4],
+            "fov": 54
+          },
+          "S": 16
+        }
+      }
+    },
+    {
+      "c": [82, 83],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 28,
+          "rows": 4,
+          "center": [-0.4, 0, 3.6],
+          "yaw": 0,
+          "spacing": 2.7
+        }
+      },
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [1.3, 0, 6.6]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-3.6, 5.2, 18.5],
+            "look": [-2.4, 4.3, 4],
+            "fov": 46
+          },
+          "to": {
+            "pos": [1.2, 4.9, 16],
+            "look": [1.2, 4.4, 6],
+            "fov": 46
+          },
+          "S": 11
+        }
+      }
+    },
+    {
+      "c": [84, 85],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 1],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      },
+      "cast": {
+        "mom": {
+          "expr": "smile",
+          "at": [0, 0, 7],
+          "do": [
+            {
+              "do": "nosetap",
+              "at": 0,
+              "dur": 1.5,
+              "times": 2
+            }
+          ],
+          "face": -12
+        }
+      },
+      "camera": {
+        "on": "mom",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.6, 0]
+      },
+      "fx": [
+        {
+          "sfx": "boop",
+          "at": 0.35,
+          "gain": 1
+        },
+        {
+          "sfx": "boop",
+          "at": "Twice+0.3",
+          "gain": 0.8
+        },
+        {
+          "sticker": "heart",
+          "at": "Twice",
+          "pos": [0.8, 0.15],
+          "size": 0.17,
+          "sfx": "pop_small"
+        }
+      ]
+    },
+    {
+      "c": [86, 87],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "thinking",
+          "at": [0, 0, 9],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.5, 0],
+        "from": "front-left"
+      }
+    },
+    {
+      "c": [88, 89],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [0, 0, 9],
+          "do": [
+            {
+              "expr": "smirk",
+              "at": "knew"
+            }
+          ],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "zoom-in",
+        "look": [0, 0.5, 0]
+      },
+      "fx": [
+        {
+          "sfx": "ding",
+          "at": "Suddenly",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "c": [90, 92],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "strain",
+          "at": [0, 0, 9],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 0.75,
+              "pose": {
+                "aR": [-2.45, 0.4, 0],
+                "aL": [-2.45, -0.4, 0],
+                "neck": [0.3, 0, 0]
+              }
+            },
+            {
+              "expr": "crossed",
+              "at": "silliest"
+            },
+            {
+              "do": "pose",
+              "at": "silliest",
+              "dur": 9,
+              "pose": {
+                "aR": [-2.0, -0.75, 0],
+                "aL": [-2.0, 0.75, 0],
+                "neck": [0, 0, 0.22]
+              }
+            }
+          ],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.6, 0]
+      },
+      "fx": [
+        {
+          "sfx": "boing",
+          "at": "silliest",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "c": [93, 93],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "crossed",
+          "at": [0, 0, 9],
+          "do": [
+            {
+              "do": "headshake",
+              "at": 0,
+              "dur": 1
+            }
+          ],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.4, 0]
+      },
+      "fx": [
+        {
+          "sfx": "boop",
+          "at": 0,
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "c": [94, 94],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "silly",
+          "at": [0, 0, 9],
+          "do": [
+            {
+              "do": "dance",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.5, 0],
+        "dutch": 8
+      },
+      "fx": [
+        {
+          "sfx": "boing",
+          "at": "Tongue",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "c": [95, 96],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 1],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      },
+      "cast": {
+        "girl": {
+          "expr": "laugh",
+          "at": [0, 0, 7],
+          "do": [
+            {
+              "do": "laugh",
+              "at": "giggled-0.3",
+              "dur": 2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "girl",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.5, 0]
+      },
+      "fx": [
+        {
+          "sfx": "giggle",
+          "at": "Somebody+0.2",
+          "gain": 1
+        }
+      ]
+    },
+    {
+      "c": [97, 97],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 1],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      },
+      "cast": {
+        "girl": {
+          "expr": "gap",
+          "at": [0, 0, 7],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0.3,
+              "dur": 2
+            }
+          ],
+          "facemask": {
+            "crack": 0.05
+          }
+        }
+      },
+      "camera": {
+        "on": "girl",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.1, 0]
+      },
+      "fx": [
+        {
+          "sfx": "crack",
+          "at": 0.05,
+          "gain": 1.1
+        },
+        {
+          "punch": 0.1,
+          "at": 0.05
+        }
+      ]
+    },
+    {
+      "c": [98, 99],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 1],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      },
+      "cast": {
+        "chef": {
+          "expr": "laugh",
+          "at": [0, 0, 7],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 3
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "chef",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 1.0, 0]
+      },
+      "fx": [
+        {
+          "sfx": "manlaugh",
+          "at": 0,
+          "gain": 1
+        }
+      ]
+    },
+    {
+      "c": [100, 100],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 1],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      },
+      "cast": {
+        "chef": {
+          "expr": "laugh",
+          "at": [0, 0, 7],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 3
+            }
+          ],
+          "facemask": {
+            "crack": 0.05
+          }
+        }
+      },
+      "camera": {
+        "on": "chef",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.3, 0]
+      },
+      "fx": [
+        {
+          "sfx": "crack",
+          "at": 0.05,
+          "gain": 1.1
+        },
+        {
+          "punch": 0.1,
+          "at": 0.05
+        }
+      ]
+    },
+    {
+      "c": [101, 101],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 28,
+          "rows": 4,
+          "center": [0, 0, 5],
+          "yaw": 0,
+          "spacing": 2.7,
+          "crack": 0.1,
+          "spread": 0.8,
+          "expr": "laugh",
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 5
+            }
+          ]
+        }
+      },
+      "cast": {
+        "cop": {
+          "expr": "laugh",
+          "at": [-2.8, 0, 9.4],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 3
+            }
+          ],
+          "facemask": {
+            "crack": 0.35
+          }
+        },
+        "cop2": {
+          "expr": "laugh",
+          "at": [2.8, 0, 9.4],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 3
+            }
+          ],
+          "facemask": {
+            "crack": 0.6
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.6, 5.4, 22],
+            "look": [0, 4.0, 5],
+            "fov": 54
+          },
+          "to": {
+            "pos": [0.3, 5.2, 20.5],
+            "look": [0, 4.0, 5],
+            "fov": 54
+          },
+          "S": 14
+        }
+      },
+      "fx": [
+        {
+          "sfx": "laughs",
+          "at": 0,
+          "gain": 1
+        },
+        {
+          "sfx": "crack",
+          "at": 0.2,
+          "gain": 0.8
+        },
+        {
+          "sfx": "crack",
+          "at": 0.45,
+          "gain": 0.8
+        },
+        {
+          "sfx": "shatter",
+          "at": 0.6,
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "c": [102, 103],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "sam": {
+          "expr": "laugh",
+          "at": [0, 0, 8.6],
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 3,
+              "sfx": false
+            }
+          ],
+          "facemask": false
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.0, 2.6, 19.5],
+            "look": [0, 6.0, 5],
+            "fov": 60
+          },
+          "to": {
+            "pos": [0.5, 2.4, 18.5],
+            "look": [0, 6.6, 5],
+            "fov": 60
+          },
+          "S": 15
+        }
+      },
+      "fx": [
+        {
+          "sfx": "laughs",
+          "at": 0,
+          "gain": 0.6
+        },
+        {
+          "sfx": "clatter",
+          "at": 0.5,
+          "gain": 0.7
+        },
+        {
+          "sfx": "clatter",
+          "at": 1.1,
+          "gain": 0.7
+        }
+      ],
+      "props": [
+        {
+          "type": "maskrain",
+          "at": [0, 0, 5],
+          "start": -0.7,
+          "loop": true,
+          "n": 60
+        }
+      ],
+      "masks": false
+    },
+    {
+      "c": [104, 105],
+      "set": "suburb",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "mom": {
+          "expr": "happy",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "expr": "smile",
+              "at": "freckles"
+            }
+          ],
+          "face": 0,
+          "facemask": false
+        }
+      },
+      "camera": {
+        "on": "mom",
+        "shot": "close",
+        "move": "push",
+        "look": [0, 0.2, 0]
+      },
+      "fx": [
+        {
+          "sfx": "sparkle",
+          "at": "freckles",
+          "gain": 0.9
+        }
+      ],
+      "masks": false,
+      "mood": "golden"
+    },
+    {
+      "c": [106, 106],
+      "set": "suburb",
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "mom": {
+          "expr": "proud",
+          "at": [-1.0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "hug",
+              "at": 0,
+              "dur": 3
+            }
+          ],
+          "face": 70
+        },
+        "sam": {
+          "expr": "happy",
+          "at": [0.95, 0.3, 3.6],
+          "do": [
+            {
+              "do": "hug",
+              "at": 0,
+              "dur": 3
+            }
+          ],
+          "face": -80,
+          "scale": 0.86
+        }
+      },
+      "camera": {
+        "on": [0, 4.0, 3.6],
+        "shot": "full",
+        "move": "push",
+        "fov": 40
+      },
+      "fx": [
+        {
+          "sticker": "heart",
+          "at": 0,
+          "pos": [0.8, 0.13],
+          "size": 0.17,
+          "sfx": "pop_small"
+        }
+      ],
+      "masks": false,
+      "mood": "golden"
+    },
+    {
+      "c": [107, 108],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 0],
+          "yaw": 0,
+          "spacing": 2.8
+        }
+      },
+      "cast": {
+        "mayor": {
+          "expr": "sad",
+          "at": [0, 0, 8],
+          "do": [
+            {
+              "do": "hideface",
+              "at": 0.2,
+              "dur": 9
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.6, 4.3, 20.5],
+            "look": [0, 4.4, 6],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0.3, 4.2, 18],
+            "look": [0, 4.4, 6],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "masks": false
+    },
+    {
+      "c": [109, 110],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "crowd": {
+          "n": 14,
+          "rows": 2,
+          "center": [0, 0, 0],
+          "yaw": 0,
+          "spacing": 2.8,
+          "expr": "calm"
+        }
+      },
+      "cast": {
+        "mayor": {
+          "expr": "cry",
+          "at": [0, 0, 8],
+          "do": [
+            {
+              "do": "hideface",
+              "at": 0,
+              "dur": 9,
+              "fade": 0.01
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "medium",
+        "move": "push",
+        "look": [0, 0.9, 0]
+      },
+      "masks": false
+    },
+    {
+      "c": [111, 112],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "tiny": {
+          "expr": "smile",
+          "at": [-1.6, 0, 9],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 0.7,
+              "to": [-1.1, 0, 9],
+              "face": 55
+            }
+          ],
+          "face": 55,
+          "scale": 0.66
+        },
+        "mayor": {
+          "expr": "sad",
+          "at": [1.5, 0, 8],
+          "do": [
+            {
+              "do": "hideface",
+              "at": 0,
+              "dur": 0.9,
+              "fade": 0.05
+            }
+          ],
+          "face": -45
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0, 4.1, 21],
+            "look": [0.1, 4.2, 8],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0, 4.0, 20],
+            "look": [0.1, 4.2, 8],
+            "fov": 48
+          },
+          "S": 10
+        }
+      },
+      "masks": false
+    },
+    {
+      "c": [113, 114],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "cast": {
+        "tiny": {
+          "expr": "grin",
+          "at": [-1.1, 0, 9],
+          "do": [
+            {
+              "do": "pose",
+              "at": 0,
+              "dur": 3,
+              "pose": {
+                "aR": [-1.25, 0.1, 0]
+              }
+            }
+          ],
+          "face": 45,
+          "scale": 0.66,
+          "talk": true
+        },
+        "mayor": {
+          "expr": "surprised",
+          "at": [1.5, 0, 8],
+          "do": [
+            {
+              "expr": "touched",
+              "at": "meet"
+            }
+          ],
+          "face": -40
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0, 4.0, 19.6],
+            "look": [0.1, 4.2, 8],
+            "fov": 48
+          },
+          "to": {
+            "pos": [0, 4.0, 18.4],
+            "look": [0.1, 4.2, 8],
+            "fov": 48
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sticker": "heart",
+          "at": "meet",
+          "pos": [0.45, 0.14],
+          "size": 0.17,
+          "sfx": "pop_small"
+        }
+      ],
+      "masks": false
+    },
+    {
+      "c": [115, 117],
+      "set": "plaza",
+      "setOpts": {
+        "open": true
+      },
+      "extras": {
+        "walkers": 3
+      },
+      "cast": {
+        "worker": {
+          "expr": "grin",
+          "at": [-5.6, 0, 4.6]
+        },
+        "girl": {
+          "expr": "grin",
+          "at": [-2.8, 0, 4.6]
+        },
+        "mom": {
+          "expr": "grin",
+          "at": [0.0, 0, 4.6]
+        },
+        "grandma": {
+          "expr": "grin",
+          "at": [2.8, 0, 4.6]
+        },
+        "mailman": {
+          "expr": "grin",
+          "at": [5.6, 0, 4.6]
+        },
+        "odd": {
+          "expr": "happy",
+          "at": [-2.8, 0, 9]
+        },
+        "tiny": {
+          "expr": "gap",
+          "at": [0, 0, 9.4],
+          "scale": 0.68
+        },
+        "mayor": {
+          "expr": "happy",
+          "at": [2.8, 0, 9]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-2.4, 6.0, 24],
+            "look": [-1.2, 4.0, 6],
+            "fov": 52
+          },
+          "to": {
+            "pos": [1.8, 5.8, 22.5],
+            "look": [1.0, 4.0, 6],
+            "fov": 52
+          },
+          "S": 13
+        }
+      },
+      "fx": [
+        {
+          "sfx": "cheer",
+          "at": "different",
+          "gain": 0.5
+        }
+      ],
+      "masks": false
+    },
+    {
+      "c": [118, 119],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "sleepy",
+          "spot": "bed",
+          "do": [
+            {
+              "do": "stretch",
+              "at": "woke",
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "full",
+        "move": "push",
+        "angle": "top"
+      },
+      "fx": [
+        {
+          "sfx": "day_chime",
+          "at": 0,
+          "gain": 0.4
+        }
+      ],
+      "masks": false
+    },
+    {
+      "c": [120, 121],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "surprised",
+          "at": [-2.0, 0, 6.2],
+          "face": 165,
+          "scale": 0.86,
+          "facex": ["doodle"]
+        },
+        "samm": {
+          "expr": "surprised",
+          "at": [0.2, 0, 0.6],
+          "do": [
+            {
+              "expr": "shock",
+              "at": "face"
+            }
+          ],
+          "face": -8,
+          "facex": ["doodle"]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-0.9, 4.5, 12.0],
+            "look": [0.1, 4.1, 1],
+            "fov": 44
+          },
+          "to": {
+            "pos": [-0.6, 4.4, 10.8],
+            "look": [0.1, 4.1, 1],
+            "fov": 44
+          },
+          "S": 8
+        }
+      },
+      "fx": [
+        {
+          "sfx": "gasp_hit",
+          "at": "face",
+          "gain": 0.4
+        },
+        {
+          "sfx": "boing",
+          "at": "face",
+          "gain": 0.6
+        }
+      ],
+      "props": [
+        {
+          "type": "mirror",
+          "at": [0, 0, 2.2],
+          "y": 4.0,
+          "w": 4.0,
+          "h": 4.6
+        }
+      ],
+      "masks": false
+    },
+    {
+      "c": [122, 124],
+      "set": "bedroom",
+      "exposure": 0.78,
+      "cast": {
+        "sam": {
+          "expr": "bored",
+          "at": [1.3, 0, 5.4],
+          "do": [
+            {
+              "expr": "laugh",
+              "at": "on+0.4"
+            }
+          ],
+          "face": -8,
+          "scale": 0.92,
+          "facex": ["doodle"]
+        },
+        "mom": {
+          "expr": "laugh",
+          "at": [-1.5, 0, 5],
+          "do": [
+            {
+              "do": "laugh",
+              "at": 0,
+              "dur": 4
+            }
+          ],
+          "face": 20,
+          "hold": {
+            "type": "marker"
+          }
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.1, 4.6, 15.4],
+            "look": [-0.1, 4.4, 5],
+            "fov": 52
+          },
+          "to": {
+            "pos": [0, 4.6, 14.6],
+            "look": [-0.1, 4.4, 5],
+            "fov": 52
+          },
+          "S": 9
+        }
+      },
+      "fx": [
+        {
+          "sfx": "sparkle",
+          "at": "mustache",
+          "gain": 0.7
+        },
+        {
+          "sfx": "giggle",
+          "at": "on+0.3",
+          "gain": 0.6
+        }
+      ],
+      "masks": false,
+      "out": "fade"
+    }
+  ]
+}

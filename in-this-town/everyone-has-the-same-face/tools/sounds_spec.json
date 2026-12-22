@@ -1,0 +1,46 @@
+{
+  "sounds": [
+    {
+      "name": "giggle",
+      "want": "a girl giggling"
+    },
+    {
+      "name": "laughs",
+      "want": "a crowd laughing, 4 seconds"
+    },
+    {
+      "name": "manlaugh",
+      "want": "a man laughing"
+    },
+    {
+      "name": "sneeze",
+      "want": "a person sneezing"
+    },
+    {
+      "name": "crack",
+      "want": "a loud crack",
+      "sound": "slapstick/crack"
+    },
+    {
+      "name": "shatter",
+      "want": "a plate breaking",
+      "sound": "plate/break"
+    },
+    {
+      "name": "siren",
+      "want": "a police siren, 2 seconds"
+    },
+    {
+      "name": "stretch",
+      "want": "rubber stretching creak"
+    },
+    {
+      "name": "marker",
+      "want": "a marker pen drawing on paper"
+    },
+    {
+      "name": "clatter",
+      "want": "a cardboard box dropped"
+    }
+  ]
+}
