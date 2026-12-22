@@ -1,0 +1,3156 @@
+{
+  "title": "In This Town, Sleeping Is Illegal",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "tail": 1.2,
+  "style": {
+    "caption": {
+      "preset": "bold"
+    }
+  },
+  "cast": {
+    "sam": {
+      "preset": "hero"
+    },
+    "grandma": {
+      "preset": "grandma",
+      "skin": "#d9a47c",
+      "hairColor": "#b9b9c2",
+      "shirt": "#b0609a"
+    },
+    "mom": {
+      "preset": "mom",
+      "skin": "#e0ab82"
+    },
+    "dad": {
+      "preset": "dad"
+    },
+    "dad2": {
+      "preset": "dad"
+    },
+    "girl": {
+      "preset": "girl"
+    },
+    "teacher": {
+      "preset": "teacher",
+      "tape": true,
+      "extras": []
+    },
+    "baby": {
+      "skin": "#f1c9a5",
+      "hair": "bald",
+      "top": "tee",
+      "shirt": "#8fd3ff",
+      "shirtDesign": "star",
+      "pants": "#ffffff",
+      "shoes": "#8fd3ff",
+      "extras": ["blush"]
+    },
+    "lost": {
+      "preset": "ghost"
+    },
+    "cop1": {
+      "preset": "guard",
+      "shirtDesign": "guard:AWAKE",
+      "accent": "#ffd23f"
+    },
+    "cop2": {
+      "preset": "guard",
+      "shirtDesign": "guard:AWAKE",
+      "accent": "#ffd23f",
+      "skin": "#e9b98f"
+    },
+    "mayor": {
+      "skin": "#cfc3e6",
+      "top": "suit",
+      "shirt": "#3a2470",
+      "accent": "#f2c230",
+      "pants": "#1d1636",
+      "hat": "top",
+      "hatColor": "#1d1636",
+      "bandColor": "#f2c230",
+      "cape": "#5a2ab0",
+      "shoes": "#111111",
+      "expr": "evil"
+    }
+  },
+  "music": [
+    {
+      "at": "c0",
+      "mood": "mystery"
+    },
+    {
+      "at": "c22",
+      "mood": "funny"
+    },
+    {
+      "at": "c36",
+      "mood": "mystery"
+    },
+    {
+      "at": "c54",
+      "mood": "tension"
+    },
+    {
+      "at": "c79",
+      "mood": "spooky"
+    },
+    {
+      "at": "c98",
+      "mood": "calm",
+      "gain": 0
+    },
+    {
+      "at": "c111",
+      "mood": "mystery",
+      "gain": 0.8
+    },
+    {
+      "at": "c118",
+      "mood": "wonder"
+    },
+    {
+      "at": "c125",
+      "mood": "calm",
+      "gain": 0
+    }
+  ],
+  "shots": [
+    {
+      "c": [0, 1],
+      "set": "suburb",
+      "cast": {
+        "dad": {
+          "expr": "asleep",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "sleepstand",
+              "at": 0,
+              "dur": 3
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "dad",
+        "shot": "medium",
+        "move": "push",
+        "angle": "low",
+        "look": [0, 1.3, 0],
+        "amount": 0.1
+      },
+      "fx": [
+        {
+          "icon": "zzz",
+          "pos": [0.74, 0.3],
+          "at": 0,
+          "dur": 1.3
+        },
+        {
+          "pop": "SLEEPING",
+          "at": "sleeping",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.12],
+          "size": 0.15
+        }
+      ],
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [2, 2],
+      "set": "suburb",
+      "cast": {
+        "dad": {
+          "expr": "shock",
+          "at": [0, 0.3, 3.6],
+          "do": [
+            {
+              "do": "panic",
+              "at": 0.1,
+              "dur": 2
+            }
+          ]
+        },
+        "cop1": {
+          "expr": "furious",
+          "at": [-3.1, 0.3, 3.9],
+          "do": [
+            {
+              "do": "grab",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "face": "dad"
+        },
+        "cop2": {
+          "expr": "angry",
+          "at": [3.1, 0.3, 3.9],
+          "do": [
+            {
+              "do": "grab",
+              "at": 0,
+              "dur": 2
+            }
+          ],
+          "face": "dad"
+        }
+      },
+      "camera": {
+        "on": "dad",
+        "shot": "full",
+        "move": "push",
+        "angle": "low",
+        "look": [0, 1.6, 0]
+      },
+      "fx": [
+        {
+          "sticker": "cross",
+          "at": "illegal",
+          "pos": [0.5, 0.15],
+          "size": 0.34,
+          "slam": true,
+          "gain": 0.55
+        },
+        {
+          "shake": 0.12,
+          "at": "illegal"
+        }
+      ],
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [3, 4],
+      "set": "living_room",
+      "cast": {
+        "girl": {
+          "expr": "sleepy",
+          "spot": "sofa",
+          "do": [
+            {
+              "expr": "asleep",
+              "at": "eyes"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "girl",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sticker": "moon",
+          "at": "night",
+          "pos": [0.8, 0.17],
+          "size": 0.24
+        }
+      ],
+      "mood": "night"
+    },
+    {
+      "c": [5, 6],
+      "set": "living_room",
+      "cast": {
+        "girl": {
+          "expr": "asleep",
+          "spot": "sofa",
+          "do": [
+            {
+              "do": "vanish",
+              "at": "gone",
+              "dur": 1.5
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "girl",
+        "shot": "full",
+        "move": "push",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "punch": 0.12,
+          "at": "gone"
+        },
+        {
+          "sticker": "exclaim",
+          "at": "gone+0.15",
+          "pos": [0.5, 0.22],
+          "size": 0.28
+        }
+      ]
+    },
+    {
+      "c": [7, 8],
+      "set": "suburb",
+      "cast": {
+        "cop1": {
+          "expr": "angry",
+          "at": [-3.6, 0.3, 4.4],
+          "do": [
+            {
+              "do": "armscross",
+              "at": 0,
+              "dur": 3,
+              "hold": true
+            }
+          ],
+          "face": "front"
+        },
+        "cop2": {
+          "expr": "angry",
+          "at": [3.6, 0.3, 4.4],
+          "do": [
+            {
+              "do": "armscross",
+              "at": 0,
+              "dur": 3,
+              "hold": true
+            }
+          ],
+          "face": "front"
+        }
+      },
+      "camera": {
+        "on": [0, 3.2, 2.6],
+        "shot": "wide",
+        "move": "push",
+        "angle": "high"
+      },
+      "fx": [
+        {
+          "stamp": "BANNED",
+          "at": "bed"
+        }
+      ],
+      "props": [
+        {
+          "type": "bed",
+          "at": [0, 0.3, 1.8]
+        }
+      ],
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [9, 10],
+      "set": "kitchen",
+      "cast": {
+        "baby": {
+          "expr": "surprised",
+          "spot": "center",
+          "do": [
+            {
+              "do": "eat",
+              "at": 0,
+              "dur": 1.4
+            },
+            {
+              "expr": "dizzy",
+              "at": "coffee"
+            }
+          ],
+          "scale": 0.62,
+          "hold": "cup"
+        }
+      },
+      "camera": {
+        "on": [1.5, 3.3, 3],
+        "shot": "medium",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "shake": 0.06,
+          "at": "coffee",
+          "dur": 0.8
+        },
+        {
+          "sticker": "bolt",
+          "at": "coffee",
+          "pos": [0.8, 0.2],
+          "size": 0.22
+        }
+      ]
+    },
+    {
+      "c": [11, 13],
+      "set": "classroom",
+      "cast": {
+        "teacher": {
+          "expr": "surprised",
+          "at": [0, 0, 5],
+          "do": [
+            {
+              "do": "tremble",
+              "at": "tape",
+              "dur": 1
+            }
+          ],
+          "face": "front",
+          "blink": false,
+          "eyes": "up"
+        }
+      },
+      "camera": {
+        "on": "teacher",
+        "shot": "medium",
+        "move": "push",
+        "crash": {
+          "at": "open",
+          "shot": "close",
+          "dur": 0.3
+        }
+      }
+    },
+    {
+      "c": [14, 15],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "worried",
+          "spot": "sidewalk",
+          "do": [
+            {
+              "do": "headshake",
+              "at": 0,
+              "dur": 0.8
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push",
+        "from": "front-right"
+      },
+      "mood": "overcast",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [16, 17],
+      "set": "kitchen",
+      "cast": {
+        "mom": {
+          "expr": "blank",
+          "at": [-2.4, 0, 4],
+          "do": [
+            {
+              "do": "shrug",
+              "at": "forgets",
+              "dur": 1.0
+            },
+            {
+              "expr": "confused",
+              "at": "forgets"
+            }
+          ],
+          "face": 20
+        },
+        "dad2": {
+          "expr": "blank",
+          "at": [2.4, 0, 4],
+          "do": [
+            {
+              "do": "shrug",
+              "at": "forgets+0.1",
+              "dur": 1.0
+            },
+            {
+              "expr": "confused",
+              "at": "forgets"
+            }
+          ],
+          "face": -20
+        }
+      },
+      "camera": {
+        "on": ["mom", "dad2"],
+        "shot": "full",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "icon": "question",
+          "on": "mom",
+          "at": "forgets"
+        },
+        {
+          "icon": "question",
+          "on": "dad2",
+          "at": "forgets+0.15",
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "c": [18, 19],
+      "set": "plaza",
+      "cast": {
+        "lost": {
+          "expr": "cry",
+          "at": [0, 0, 13.5],
+          "do": [
+            {
+              "do": "vanish",
+              "at": "existed",
+              "dur": 1.5
+            }
+          ],
+          "ghost": true
+        },
+        "p1": {
+          "expr": "smile",
+          "at": [-6, 0, 12.6],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.7,
+              "to": [-2.6, 0, 12.6],
+              "face": "left"
+            }
+          ]
+        },
+        "p2": {
+          "expr": "smile",
+          "at": [6, 0, 12.8],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.7,
+              "to": [2.7, 0, 12.8],
+              "face": "right"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "lost",
+        "shot": "full",
+        "move": "push"
+      }
+    },
+    {
+      "c": [20, 21],
+      "set": "plaza",
+      "cast": {
+        "sam": {
+          "expr": "determined",
+          "at": [0, 0, 12.5]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "crash": {
+          "at": "me",
+          "shot": "close",
+          "dur": 0.25
+        }
+      },
+      "extras": {
+        "crowd": {
+          "n": 18,
+          "rows": 3,
+          "center": [0, 0, 5.5],
+          "yaw": 0,
+          "expr": "sleepy"
+        }
+      }
+    },
+    {
+      "c": [22, 23],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "grin",
+          "spot": "sidewalk",
+          "do": [
+            {
+              "do": "wave",
+              "at": 0,
+              "dur": 1.1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "cowboy",
+        "move": "push",
+        "from": "front-left"
+      },
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [24, 25],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "nervous",
+          "spot": "sidewalk",
+          "do": [
+            {
+              "eyes": "left",
+              "at": 0
+            },
+            {
+              "eyes": "right",
+              "at": "secret"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "sticker": "lock",
+          "at": "secret",
+          "pos": [0.8, 0.12],
+          "size": 0.2
+        }
+      ],
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [26, 26],
+      "set": "closet",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "spot": "nest"
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "angle": "high"
+      },
+      "fx": [
+        {
+          "icon": "zzz",
+          "on": "sam",
+          "at": "nap",
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "c": [27, 28],
+      "set": "school",
+      "cast": {
+        "sam": {
+          "expr": "smile",
+          "spot": "steps",
+          "do": [
+            {
+              "do": "run",
+              "at": 0,
+              "dur": 1.3,
+              "to": [0, 0, 5],
+              "face": "front"
+            }
+          ],
+          "backpack": "#e8352e"
+        }
+      },
+      "camera": {
+        "on": [0, 3.4, 3],
+        "shot": "wide",
+        "move": "pull",
+        "angle": "low"
+      }
+    },
+    {
+      "c": [29, 30],
+      "set": "closet",
+      "cast": {
+        "sam": {
+          "expr": "sleepy",
+          "spot": "nest",
+          "do": [
+            {
+              "do": "yawn",
+              "at": 0,
+              "dur": 1.1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "full",
+        "move": "push",
+        "angle": "high"
+      },
+      "mood": "night"
+    },
+    {
+      "c": [31, 32],
+      "set": "closet",
+      "cast": {
+        "grandma": {
+          "expr": "smile",
+          "spot": "left",
+          "face": 30
+        },
+        "sam": {
+          "expr": "sleepy",
+          "at": [2.2, 0, -0.3],
+          "base": "sit",
+          "face": -10,
+          "seat": 0.12
+        }
+      },
+      "camera": {
+        "on": ["grandma", "sam"],
+        "shot": "full",
+        "move": "push",
+        "angle": "high",
+        "fov": 70
+      },
+      "fx": [
+        {
+          "sfx": "lullaby",
+          "at": 0,
+          "gain": 1.1
+        },
+        {
+          "sticker": "music",
+          "at": "hums",
+          "pos": [0.2, 0.24],
+          "size": 0.2,
+          "sfx": false
+        },
+        {
+          "sticker": "music",
+          "at": "hums",
+          "pos": [0.82, 0.17],
+          "size": 0.16,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "c": [33, 33],
+      "set": "closet",
+      "cast": {
+        "grandma": {
+          "expr": "happy",
+          "spot": "center",
+          "do": [
+            {
+              "do": "nod",
+              "at": 0,
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sticker": "music",
+          "at": 0,
+          "pos": [0.2, 0.24],
+          "size": 0.2,
+          "sfx": false
+        },
+        {
+          "sticker": "music",
+          "at": 0.35,
+          "pos": [0.82, 0.17],
+          "size": 0.16,
+          "sfx": false
+        }
+      ]
+    },
+    {
+      "c": [34, 35],
+      "set": "closet",
+      "cast": {
+        "sam": {
+          "expr": "sleepy",
+          "spot": "nest",
+          "do": [
+            {
+              "expr": "asleep",
+              "at": "seconds"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sticker": "clock",
+          "at": "ten",
+          "pos": [0.8, 0.16],
+          "size": 0.22
+        },
+        {
+          "pop": "10 SEC",
+          "at": "ten",
+          "color": "#ffd21f",
+          "pos": [0.42, 0.17],
+          "size": 0.13
+        }
+      ]
+    },
+    {
+      "c": [36, 37],
+      "set": "living_room",
+      "cast": {
+        "grandma": {
+          "expr": "sleepy",
+          "spot": "sofa",
+          "do": [
+            {
+              "do": "yawn",
+              "at": "yawned",
+              "dur": 0.95
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "medium",
+        "move": "push",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "pop": "ONE NIGHT",
+          "at": 0,
+          "color": "#7fdcff",
+          "pos": [0.5, 0.15],
+          "size": 0.12,
+          "dur": 0.9
+        }
+      ],
+      "mood": "night"
+    },
+    {
+      "c": [38, 39],
+      "set": "living_room",
+      "cast": {
+        "grandma": {
+          "expr": "sleepy",
+          "spot": "sofa",
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "close",
+        "move": "push"
+      },
+      "mood": "night"
+    },
+    {
+      "c": [40, 40],
+      "set": "living_room",
+      "cast": {
+        "grandma": {
+          "expr": "asleep",
+          "spot": "sofa"
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "extreme",
+        "move": "push"
+      },
+      "mood": "night"
+    },
+    {
+      "c": [41, 42],
+      "set": "living_room",
+      "cast": {
+        "sam": {
+          "expr": "smile",
+          "spot": "door",
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.5,
+              "to": [0.5, 0, 0.6],
+              "face": "sofa"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": ["sam", "sofa"],
+        "shot": "full",
+        "move": "push",
+        "from": "front-right"
+      }
+    },
+    {
+      "c": [43, 43],
+      "set": "living_room",
+      "cast": {
+        "sam": {
+          "expr": "shock",
+          "at": [0.5, 0, 0.6],
+          "do": [
+            {
+              "do": "gasp",
+              "at": "empty",
+              "dur": 0.7,
+              "gain": 0.45
+            }
+          ],
+          "face": "front"
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sticker": "broken",
+          "at": "empty",
+          "pos": [0.8, 0.17],
+          "size": 0.22,
+          "gain": 0.4
+        },
+        {
+          "shake": 0.08,
+          "at": "empty"
+        }
+      ]
+    },
+    {
+      "c": [44, 46],
+      "set": "kitchen",
+      "cast": {
+        "sam": {
+          "expr": "worried",
+          "at": [2.4, 0, 3.6],
+          "do": [
+            {
+              "do": "talk",
+              "at": 0,
+              "dur": 1
+            }
+          ],
+          "face": -50,
+          "talk": ["start", "Grandma+0.4"]
+        },
+        "mom": {
+          "expr": "smile",
+          "at": [-2.4, 0, 3.6],
+          "face": 50
+        }
+      },
+      "camera": {
+        "on": ["sam", "mom"],
+        "shot": "full",
+        "move": "push"
+      }
+    },
+    {
+      "c": [47, 48],
+      "set": "kitchen",
+      "cast": {
+        "mom": {
+          "expr": "blank",
+          "spot": "center",
+          "do": [
+            {
+              "expr": "confused",
+              "at": "Who"
+            }
+          ],
+          "talk": ["Who", "end"]
+        }
+      },
+      "camera": {
+        "on": "mom",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sticker": "question",
+          "at": "Who",
+          "pos": [0.8, 0.17],
+          "size": 0.24
+        },
+        {
+          "punch": 0.12,
+          "at": "Who"
+        }
+      ]
+    },
+    {
+      "c": [49, 50],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "thinking",
+          "spot": "sidewalk",
+          "do": [
+            {
+              "expr": "surprised",
+              "at": "got"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push",
+        "from": "front-left"
+      },
+      "fx": [
+        {
+          "sticker": "exclaim",
+          "at": "got",
+          "pos": [0.8, 0.17],
+          "size": 0.24,
+          "sfx": "ding"
+        }
+      ],
+      "mood": "golden",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [51, 52],
+      "set": "plaza",
+      "camera": {
+        "on": "crowd",
+        "shot": "wide",
+        "move": "push",
+        "angle": "high"
+      },
+      "fx": [
+        {
+          "sticker": "brain",
+          "at": "brains",
+          "pos": [0.5, 0.2],
+          "size": 0.26
+        },
+        {
+          "sticker": "cross",
+          "at": "forget",
+          "pos": [0.5, 0.2],
+          "size": 0.3
+        }
+      ],
+      "extras": {
+        "crowd": {
+          "n": 21,
+          "rows": 3,
+          "center": [0, 0, 16],
+          "yaw": 0,
+          "expr": "sleepy",
+          "do": [
+            {
+              "do": "sleepy",
+              "at": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "c": [53, 53],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "smirk",
+          "spot": "sidewalk",
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 1.2,
+              "dir": "up"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "angle": "low",
+        "look": [0, 1.2, 0]
+      },
+      "fx": [
+        {
+          "sticker": "brain",
+          "at": 0,
+          "pos": [0.36, 0.12],
+          "size": 0.2
+        },
+        {
+          "sticker": "check",
+          "at": 0.3,
+          "pos": [0.66, 0.12],
+          "size": 0.2
+        }
+      ],
+      "mood": "golden",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [54, 54],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "determined",
+          "at": [-4.5, 0, 9.4],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 0.95,
+              "to": [0, 0, 9.4],
+              "face": "front"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": [0, 3, 9],
+        "shot": "wide",
+        "move": "crane-down"
+      },
+      "fx": [
+        {
+          "pop": "THAT NIGHT",
+          "at": 0,
+          "color": "#7fdcff",
+          "pos": [0.5, 0.24],
+          "size": 0.13
+        }
+      ],
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [55, 57],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "calm",
+          "at": [0, 0, 9.4],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "on": [0, 2.6, 9.4],
+        "shot": "full",
+        "move": "orbit-left",
+        "angle": "high"
+      },
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [58, 59],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "calm",
+          "at": [0, 0, 9.4],
+          "do": [
+            {
+              "expr": "asleep",
+              "at": "closed"
+            }
+          ],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-2.6, 6.2, 12.2],
+            "look": [-2.4, 0.8, 9.4],
+            "fov": 42
+          },
+          "to": {
+            "pos": [-2.6, 5.2, 11.6],
+            "look": [-2.4, 0.8, 9.4],
+            "fov": 42
+          },
+          "S": 5
+        }
+      },
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [60, 61],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "at": [5, 0, 9.4],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [6.5, 3.4, 20],
+            "look": [0.4, 2, 8.6],
+            "fov": 62
+          },
+          "to": {
+            "pos": [5.5, 2.8, 18.6],
+            "look": [0.4, 2, 8.6],
+            "fov": 62
+          },
+          "S": 16
+        }
+      },
+      "fx": [
+        {
+          "sfx": "whoosh_long",
+          "at": 0
+        },
+        {
+          "shake": 0.08,
+          "at": "stopped"
+        }
+      ],
+      "props": [
+        {
+          "type": "car",
+          "at": [-26, 0, 8.4],
+          "color": "#121216",
+          "yaw": 0,
+          "move": {
+            "to": [-4, 0, 8.4],
+            "at": 0,
+            "dur": 1.05
+          }
+        }
+      ],
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [62, 63],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "at": [0, 0, 9.4],
+          "base": "lie",
+          "face": 90
+        },
+        "cop1": {
+          "expr": "angry",
+          "at": [-4.2, 0, 7.6],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 0.5,
+              "to": [-2.8, 0, 7.4],
+              "face": 20
+            },
+            {
+              "do": "grab",
+              "at": "grabbed",
+              "dur": 1
+            }
+          ],
+          "face": 60
+        },
+        "cop2": {
+          "expr": "angry",
+          "at": [4, 0, 7.6],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 0.5,
+              "to": [2.4, 0, 7.4],
+              "face": -20
+            },
+            {
+              "do": "grab",
+              "at": "grabbed",
+              "dur": 1
+            }
+          ],
+          "face": -60
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.5, 5, 20],
+            "look": [-0.4, 2.8, 8],
+            "fov": 50
+          },
+          "to": {
+            "pos": [1, 4.4, 18],
+            "look": [-0.4, 2.6, 8],
+            "fov": 50
+          },
+          "S": 11
+        }
+      },
+      "fx": [
+        {
+          "shake": 0.1,
+          "at": "grabbed",
+          "sfx": "impact"
+        }
+      ],
+      "props": [
+        {
+          "type": "car",
+          "at": [-7.5, 0, 8.4],
+          "color": "#121216"
+        }
+      ],
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [64, 66],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "expr": "asleep",
+          "at": [0, 0, 9.4],
+          "do": [
+            {
+              "expr": "wink",
+              "at": "faking-0.15"
+            }
+          ],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-2.6, 5.4, 11.8],
+            "look": [-2.4, 0.8, 9.4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [-2.6, 4.6, 11.2],
+            "look": [-2.4, 0.8, 9.4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "punch": 0.12,
+          "at": "faking",
+          "sfx": "ding"
+        }
+      ],
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [67, 69],
+      "set": "plaza",
+      "cast": {
+        "cop1": {
+          "expr": "angry",
+          "at": [-1.9, 0, 18],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.8,
+              "to": [-1.9, 0, 13],
+              "face": "back"
+            },
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 1.8,
+              "up": true
+            }
+          ],
+          "face": "back"
+        },
+        "cop2": {
+          "expr": "angry",
+          "at": [1.9, 0, 18],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.8,
+              "to": [1.9, 0, 13],
+              "face": "back"
+            },
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 1.8,
+              "up": true,
+              "arm": "L"
+            }
+          ],
+          "face": "back"
+        },
+        "sam": {
+          "expr": "asleep",
+          "at": [0, 4.9, 18],
+          "do": [
+            {
+              "do": "slide",
+              "at": 0,
+              "dur": 1.8,
+              "to": [0, 4.9, 13],
+              "face": 90
+            }
+          ],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [7, 8.5, 35],
+            "look": [-0.6, 9.4, 6],
+            "fov": 58
+          },
+          "to": {
+            "pos": [6, 9, 32],
+            "look": [-0.6, 9.8, 6],
+            "fov": 58
+          },
+          "S": 24
+        }
+      },
+      "fx": [
+        {
+          "sticker": "clock",
+          "at": "clock",
+          "pos": [0.8, 0.16],
+          "size": 0.2
+        }
+      ],
+      "props": [
+        {
+          "type": "clocktower",
+          "at": [0, 0, 3]
+        }
+      ],
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [70, 71],
+      "set": "lab",
+      "cast": {
+        "cop1": {
+          "expr": "angry",
+          "at": [-1.9, 0, 12],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.3,
+              "to": [-1.9, 0, 7],
+              "face": "back"
+            },
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 1.3,
+              "up": true
+            }
+          ],
+          "face": "back"
+        },
+        "cop2": {
+          "expr": "angry",
+          "at": [1.9, 0, 12],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0,
+              "dur": 1.3,
+              "to": [1.9, 0, 7],
+              "face": "back"
+            },
+            {
+              "do": "hold",
+              "at": 0,
+              "dur": 1.3,
+              "up": true,
+              "arm": "L"
+            }
+          ],
+          "face": "back"
+        },
+        "sam": {
+          "expr": "asleep",
+          "at": [0, 4.9, 12],
+          "do": [
+            {
+              "do": "slide",
+              "at": 0,
+              "dur": 1.3,
+              "to": [0, 4.9, 7],
+              "face": 90
+            }
+          ],
+          "base": "lie",
+          "face": 90
+        },
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [8, 9.6, 24],
+            "look": [-2, 4, 4],
+            "fov": 58
+          },
+          "to": {
+            "pos": [7, 9, 20],
+            "look": [-3, 4, 1],
+            "fov": 58
+          },
+          "S": 24
+        }
+      },
+      "fx": [
+        {
+          "sfx": "boom_low",
+          "at": 0,
+          "gain": 0.6
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [72, 73],
+      "set": "lab",
+      "cast": {
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-5.5, 4.6, 15],
+            "look": [-12, 3.9, -2],
+            "fov": 60
+          },
+          "to": {
+            "pos": [-6, 4.4, 11],
+            "look": [-12, 3.9, -4],
+            "fov": 60
+          },
+          "S": 14
+        }
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [74, 75],
+      "set": "lab",
+      "cast": {
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-5, 3.6, 6],
+            "look": [-12, 3.6, 4],
+            "fov": 50
+          },
+          "to": {
+            "pos": [-5, 3.6, -2.6],
+            "look": [-12, 3.6, -3.8],
+            "fov": 50
+          },
+          "S": 8
+        }
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [76, 77],
+      "set": "lab",
+      "cast": {
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-6.2, 4.0, 4.8],
+            "look": [-12, 3.7, 4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [-7.2, 4.0, 4.6],
+            "look": [-12, 3.8, 4],
+            "fov": 40
+          },
+          "S": 6
+        }
+      },
+      "fx": [
+        {
+          "icon": "zzz",
+          "pos": [0.66, 0.24],
+          "at": "sleeping",
+          "dur": 0.7
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [78, 78],
+      "set": "lab",
+      "cast": {
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [5.4, 4.2, -3.2],
+            "look": [12, 3.8, -4],
+            "fov": 40
+          },
+          "to": {
+            "pos": [7.4, 4.2, -3.6],
+            "look": [12, 4.0, -4],
+            "fov": 40
+          },
+          "S": 5
+        }
+      },
+      "fx": [
+        {
+          "sticker": "broken",
+          "at": "Grandma",
+          "pos": [0.8, 0.17],
+          "size": 0.22
+        },
+        {
+          "punch": 0.1,
+          "at": "Grandma"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [79, 80],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, -15],
+          "do": [
+            {
+              "do": "walk",
+              "at": 0.1,
+              "dur": 2.0,
+              "to": [0, 0, -9.5],
+              "face": "front"
+            }
+          ],
+          "face": "front"
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2.2, 1.2, 3],
+            "look": [0, 4.2, -10],
+            "fov": 46
+          },
+          "to": {
+            "pos": [1.2, 1.0, 1],
+            "look": [0, 4.2, -10],
+            "fov": 46
+          },
+          "S": 12
+        }
+      },
+      "fx": [
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.6
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      },
+      "tint": "#5a4a9a"
+    },
+    {
+      "c": [81, 82],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "handsonhips",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ],
+          "face": "front"
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "cowboy",
+        "move": "push",
+        "angle": "low"
+      },
+      "fx": [
+        {
+          "pop": "NIGHT\nMAYOR",
+          "at": "Night",
+          "color": "#b27cff",
+          "pos": [0.5, 0.17],
+          "size": 0.14,
+          "sfx": "night_hit"
+        },
+        {
+          "shake": 0.08,
+          "at": "Night"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [83, 83],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, -9],
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "from": "front-left"
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [84, 86],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "angry",
+          "at": [0, 0, -9],
+          "talk": ["start", "years+0.4"],
+          "blink": false
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "dutch": 7
+      },
+      "fx": [
+        {
+          "pop": "100 YEARS",
+          "at": "hundred",
+          "color": "#ff4d4d",
+          "pos": [0.5, 0.13],
+          "size": 0.12
+        },
+        {
+          "sticker": "clock",
+          "at": "said",
+          "pos": [0.8, 0.24],
+          "size": 0.2
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [87, 88],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, -10],
+          "do": [
+            {
+              "do": "cheer",
+              "at": "everyone",
+              "dur": 1.2,
+              "sfx": false
+            }
+          ],
+          "talk": true
+        },
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "wide",
+        "move": "pull",
+        "angle": "low"
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [89, 89],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, -9],
+          "talk": ["start", "sleep+0.4"]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "sticker": "bolt",
+          "at": "sleep",
+          "pos": [0.8, 0.17],
+          "size": 0.22
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [90, 90],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [3, 0, -2],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ],
+          "face": 50
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "cowboy",
+        "move": "push",
+        "from": -40
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [91, 92],
+      "set": "lab",
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2, 4.6, 8],
+            "look": [12, 4, 4],
+            "fov": 50
+          },
+          "to": {
+            "pos": [5, 4.2, 6],
+            "look": [12, 4, 4],
+            "fov": 46
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "sticker": "arrow",
+          "at": "last",
+          "pos": [0.5, 0.16],
+          "size": 0.24,
+          "dir": -90
+        },
+        {
+          "sfx": "boom_low",
+          "at": "empty",
+          "gain": 0.5
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [93, 94],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "evil",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ],
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push",
+        "angle": "low"
+      },
+      "fx": [
+        {
+          "punch": 0.14,
+          "at": "yours"
+        },
+        {
+          "shake": 0.07,
+          "at": "yours"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [95, 95],
+      "set": "lab",
+      "cast": {
+        "sam": {
+          "expr": "terrified",
+          "at": [0, 0, 2],
+          "do": [
+            {
+              "do": "tremble",
+              "at": 0,
+              "dur": 2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "full",
+        "move": "push",
+        "angle": "high"
+      },
+      "fx": [
+        {
+          "icon": "sweat",
+          "on": "sam",
+          "at": "shook"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [96, 97],
+      "set": "lab",
+      "cast": {
+        "sam": {
+          "expr": "worried",
+          "at": [0, 0, 2],
+          "do": [
+            {
+              "do": "shrug",
+              "at": 0,
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "cowboy",
+        "move": "push",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "sticker": "no",
+          "at": "weapon",
+          "pos": [0.8, 0.17],
+          "size": 0.22
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [98, 99],
+      "set": "closet",
+      "cast": {
+        "grandma": {
+          "expr": "smile",
+          "spot": "center",
+          "do": [
+            {
+              "do": "nod",
+              "at": 0,
+              "dur": 2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sticker": "music",
+          "at": "lullaby",
+          "pos": [0.2, 0.24],
+          "size": 0.2,
+          "sfx": false
+        },
+        {
+          "sticker": "music",
+          "at": "lullaby",
+          "pos": [0.82, 0.17],
+          "size": 0.16,
+          "sfx": false
+        }
+      ],
+      "in": "flash"
+    },
+    {
+      "c": [100, 100],
+      "set": "lab",
+      "cast": {
+        "sam": {
+          "expr": "calm",
+          "at": [0, 0, 2],
+          "talk": true
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sfx": "lullabylong",
+          "at": 0.1,
+          "gain": 1.25
+        },
+        {
+          "sticker": "music",
+          "at": "hummed",
+          "pos": [0.2, 0.24],
+          "size": 0.2,
+          "sfx": false
+        },
+        {
+          "sticker": "music",
+          "at": "hummed",
+          "pos": [0.82, 0.17],
+          "size": 0.16,
+          "sfx": false
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [101, 102],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "strain",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "tremble",
+              "at": "twitched-0.1",
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "extreme",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "shake": 0.05,
+          "at": "twitched",
+          "dur": 0.6
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [103, 104],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "dizzy",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "crouch",
+              "at": "knees",
+              "dur": 0.5
+            },
+            {
+              "do": "panic",
+              "at": "wobbled",
+              "dur": 0.8
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "full",
+        "move": "push",
+        "angle": "low"
+      },
+      "fx": [
+        {
+          "sfx": "boing",
+          "at": "wobbled",
+          "gain": 0.6
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [105, 106],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "angry",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "expr": "sleepy",
+              "at": "that+0.5"
+            },
+            {
+              "do": "yawn",
+              "at": "yawned-0.35",
+              "dur": 1.1
+            }
+          ],
+          "talk": ["start", "that+0.5"]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "medium",
+        "move": "push"
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [107, 107],
+      "set": "lab",
+      "cast": {
+        "sam": {
+          "expr": "smirk",
+          "at": [0, 0, 2],
+          "do": [
+            {
+              "do": "point",
+              "at": 0,
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "angle": "low",
+        "look": [0, 1.4, 0]
+      },
+      "fx": [
+        {
+          "pop": "3",
+          "at": "Three",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.13],
+          "size": 0.3
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [108, 108],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "sleepy",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "sleepy",
+              "at": 0,
+              "dur": 1.2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "pop": "2",
+          "at": "Two",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.15],
+          "size": 0.3
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [109, 109],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "asleep",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "sleepstand",
+              "at": 0,
+              "dur": 1
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "mayor",
+        "shot": "extreme",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "pop": "1",
+          "at": "One",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.15],
+          "size": 0.3
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [110, 110],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "asleep",
+          "at": [0, 0, -9],
+          "do": [
+            {
+              "do": "fall",
+              "at": 0,
+              "dur": 0.3,
+              "hold": true,
+              "dir": "back",
+              "face": "asleep"
+            },
+            {
+              "expr": "asleep",
+              "at": 0.3
+            }
+          ]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [6.5, 3.4, -1],
+            "look": [0, 2.6, -11],
+            "fov": 50
+          },
+          "to": {
+            "pos": [6, 3.2, -2],
+            "look": [0, 1.8, -11.5],
+            "fov": 50
+          },
+          "S": 11
+        }
+      },
+      "fx": [
+        {
+          "shake": 0.2,
+          "at": 0.2
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [111, 112],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "asleep",
+          "at": [2.4, 0, -8],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0.6, 6.6, -3.4],
+            "look": [0.4, 0.8, -8],
+            "fov": 46
+          },
+          "to": {
+            "pos": [0.4, 5.4, -4],
+            "look": [0.2, 0.8, -8],
+            "fov": 46
+          },
+          "S": 7
+        }
+      },
+      "fx": [
+        {
+          "icon": "zzz",
+          "pos": [0.6, 0.24],
+          "at": "asleep"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [113, 114],
+      "set": "lab",
+      "cast": {
+        "sam": {
+          "expr": "smirk",
+          "at": [0, 0, 2],
+          "do": [
+            {
+              "do": "armscross",
+              "at": 0,
+              "dur": 2,
+              "hold": true
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "sam",
+        "shot": "medium",
+        "move": "push",
+        "from": "front-left"
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [115, 116],
+      "set": "lab",
+      "cast": {
+        "sam": {
+          "expr": "smirk",
+          "at": [-2.5, 0, -11.2],
+          "do": [
+            {
+              "eyes": "down",
+              "at": 0
+            }
+          ],
+          "face": "front"
+        },
+        "mayor": {
+          "expr": "asleep",
+          "at": [2.4, 0, -8],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "on": [0, 2.8, -9],
+        "shot": "full",
+        "move": "push",
+        "angle": "high"
+      },
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [117, 118],
+      "set": "lab",
+      "cast": {
+        "mayor": {
+          "expr": "asleep",
+          "at": [2.4, 0, -8],
+          "do": [
+            {
+              "do": "vanish",
+              "at": "Poof",
+              "dur": 1.5
+            }
+          ],
+          "base": "lie",
+          "face": 90
+        }
+      },
+      "camera": {
+        "on": [0.6, 1.6, -7.4],
+        "shot": "full",
+        "move": "push",
+        "angle": "high",
+        "from": "front-right"
+      },
+      "fx": [
+        {
+          "pop": "POOF!",
+          "at": "Poof",
+          "color": "#b27cff",
+          "pos": [0.5, 0.3],
+          "size": 0.2,
+          "sfx": false
+        },
+        {
+          "shake": 0.1,
+          "at": "Poof"
+        },
+        {
+          "flash": true,
+          "at": "Poof",
+          "color": "#b27cff"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [119, 119],
+      "set": "lab",
+      "cast": {
+        "z1": {
+          "expr": "asleep",
+          "spot": "tube1",
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "asleep",
+          "spot": "tube2",
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "asleep",
+          "spot": "tube3",
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "asleep",
+          "spot": "tube4",
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "asleep",
+          "spot": "tube5",
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-5.2, 4.6, 14],
+            "look": [-12, 3.9, -3],
+            "fov": 60
+          },
+          "to": {
+            "pos": [-5.6, 4.4, 11.5],
+            "look": [-12, 3.9, -3],
+            "fov": 60
+          },
+          "S": 14
+        }
+      },
+      "fx": [
+        {
+          "shake": 0.12,
+          "at": 0,
+          "dur": 0.7
+        },
+        {
+          "sfx": "riser",
+          "at": 0,
+          "gain": 0.5
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%"
+      }
+    },
+    {
+      "c": [120, 120],
+      "set": "lab",
+      "cast": {
+        "z1": {
+          "expr": "happy",
+          "spot": "tube1",
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ],
+          "scale": 0.72
+        },
+        "z2": {
+          "expr": "happy",
+          "spot": "tube2",
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ],
+          "scale": 0.72
+        },
+        "z3": {
+          "expr": "happy",
+          "spot": "tube3",
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ],
+          "scale": 0.72
+        },
+        "z4": {
+          "expr": "happy",
+          "spot": "tube4",
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ],
+          "scale": 0.72
+        },
+        "grandma": {
+          "expr": "happy",
+          "spot": "tube5",
+          "do": [
+            {
+              "do": "cheer",
+              "at": 0,
+              "dur": 2,
+              "sfx": false
+            }
+          ],
+          "scale": 0.72
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-5.2, 4.6, 14],
+            "look": [-12, 3.9, -3],
+            "fov": 60
+          },
+          "to": {
+            "pos": [-5.6, 4.4, 11.5],
+            "look": [-12, 3.9, -3],
+            "fov": 60
+          },
+          "S": 14
+        }
+      },
+      "fx": [
+        {
+          "flash": true,
+          "at": 0
+        },
+        {
+          "shake": 0.2,
+          "at": 0,
+          "dur": 0.5,
+          "sfx": "boom_low"
+        }
+      ],
+      "setOpts": {
+        "screen": "SLEEP POWER 99%",
+        "open": true
+      }
+    },
+    {
+      "c": [121, 122],
+      "set": "suburb",
+      "cast": {
+        "n0": {
+          "expr": "asleep",
+          "at": [-6, 0.02, 1],
+          "base": "lie",
+          "face": 20
+        },
+        "n1": {
+          "expr": "asleep",
+          "at": [-2.5, 0.02, -1.5],
+          "base": "lie",
+          "face": 80
+        },
+        "n2": {
+          "expr": "asleep",
+          "at": [3, 0.02, 0.5],
+          "base": "lie",
+          "face": 140
+        },
+        "n3": {
+          "expr": "asleep",
+          "at": [7, 0.02, -1],
+          "base": "lie",
+          "face": 60
+        },
+        "n4": {
+          "expr": "asleep",
+          "at": [-5, 0.02, 9.5],
+          "base": "lie",
+          "face": 95
+        },
+        "n5": {
+          "expr": "asleep",
+          "at": [1.5, 0.02, 10],
+          "base": "lie",
+          "face": 85
+        },
+        "n6": {
+          "expr": "asleep",
+          "at": [7.5, 0.02, 9],
+          "base": "lie",
+          "face": 110
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [2, 9, 26],
+            "look": [0, 2, 3],
+            "fov": 52
+          },
+          "to": {
+            "pos": [1, 11, 24],
+            "look": [0, 1.5, 4],
+            "fov": 52
+          },
+          "S": 24
+        }
+      },
+      "fx": [
+        {
+          "icon": "zzz",
+          "pos": [0.3, 0.3],
+          "at": "slept"
+        }
+      ],
+      "mood": "night",
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [123, 124],
+      "set": "suburb",
+      "cast": {
+        "n0": {
+          "expr": "asleep",
+          "at": [-6, 0.02, 1],
+          "base": "lie",
+          "face": 20
+        },
+        "n1": {
+          "expr": "asleep",
+          "at": [-2.5, 0.02, -1.5],
+          "base": "lie",
+          "face": 80
+        },
+        "n2": {
+          "expr": "asleep",
+          "at": [3, 0.02, 0.5],
+          "base": "lie",
+          "face": 140
+        },
+        "n3": {
+          "expr": "asleep",
+          "at": [7, 0.02, -1],
+          "base": "lie",
+          "face": 60
+        },
+        "n4": {
+          "expr": "asleep",
+          "at": [-5, 0.02, 9.5],
+          "base": "lie",
+          "face": 95
+        },
+        "n5": {
+          "expr": "asleep",
+          "at": [1.5, 0.02, 10],
+          "base": "lie",
+          "face": 85
+        },
+        "n6": {
+          "expr": "asleep",
+          "at": [7.5, 0.02, 9],
+          "base": "lie",
+          "face": 110
+        },
+        "cop1": {
+          "expr": "asleep",
+          "at": [-2.6, 0.3, 4.2],
+          "do": [
+            {
+              "do": "sleepstand",
+              "at": 0,
+              "dur": 3
+            }
+          ]
+        },
+        "cop2": {
+          "expr": "asleep",
+          "at": [2.6, 0.3, 4.2],
+          "do": [
+            {
+              "do": "sleepstand",
+              "at": 0,
+              "dur": 3
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": ["cop1", "cop2"],
+        "shot": "full",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "pop": "3 DAYS",
+          "at": "three",
+          "color": "#ffd21f",
+          "pos": [0.5, 0.18],
+          "size": 0.16
+        },
+        {
+          "flicker": ["golden", "night"],
+          "every": 0.28,
+          "at": 0,
+          "sfx": "tick"
+        }
+      ],
+      "extras": {
+        "walkers": 0
+      }
+    },
+    {
+      "c": [125, 125],
+      "set": "living_room",
+      "cast": {
+        "grandma": {
+          "expr": "happy",
+          "spot": "sofa"
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "close",
+        "move": "push"
+      },
+      "fx": [
+        {
+          "sfx": "lullabyend",
+          "at": 0,
+          "gain": 0.9
+        }
+      ],
+      "mood": "golden"
+    },
+    {
+      "c": [126, 126],
+      "set": "living_room",
+      "cast": {
+        "grandma": {
+          "expr": "sleepy",
+          "spot": "sofa",
+          "do": [
+            {
+              "do": "yawn",
+              "at": 0,
+              "dur": 0.85
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "grandma",
+        "shot": "cowboy",
+        "move": "push",
+        "from": "front-right"
+      },
+      "mood": "golden"
+    },
+    {
+      "c": [127, 128],
+      "set": "living_room",
+      "cast": {
+        "grandma": {
+          "expr": "asleep",
+          "spot": "sofa",
+          "do": [
+            {
+              "do": "sleepstand",
+              "at": 0,
+              "dur": 5
+            }
+          ]
+        },
+        "sam": {
+          "expr": "smile",
+          "spot": "sofa2",
+          "do": [
+            {
+              "expr": "asleep",
+              "at": "minutes"
+            },
+            {
+              "do": "sleepstand",
+              "at": "minutes",
+              "dur": 4
+            }
+          ],
+          "offset": [0, 0, 2.4]
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [7.2, 5, 3.6],
+            "look": [-5.2, 4.2, 1.7],
+            "fov": 58
+          },
+          "to": {
+            "pos": [5.6, 4.7, 3],
+            "look": [-5.2, 4.0, 1.7],
+            "fov": 58
+          },
+          "S": 10
+        }
+      },
+      "fx": [
+        {
+          "pop": "5:00",
+          "at": "five",
+          "color": "#7fdcff",
+          "pos": [0.5, 0.2],
+          "size": 0.17
+        },
+        {
+          "icon": "zzz",
+          "on": "grandma",
+          "at": "minutes",
+          "dur": 1.4
+        }
+      ],
+      "mood": "golden",
+      "out": "fade"
+    }
+  ]
+}

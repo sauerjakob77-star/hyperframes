@@ -1,0 +1,5 @@
+{
+  "note": "mix flags used for the final audio; vo_loud.wav = vo.mp3 with highpass 70 Hz, +9 dB, limiter 0.8",
+  "sfx-db": -5,
+  "music-db": -17
+}
