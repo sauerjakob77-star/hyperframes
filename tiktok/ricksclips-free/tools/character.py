@@ -313,6 +313,8 @@ CHARS = [
     {"id": "workerA", "cloth": "#4a6aa0", "detail": "tunic", "hat": "hardhat", "hatColor": "#f2d14a"},
     {"id": "workerB", "cloth": "#5d7a4a", "detail": "tunic", "hat": "hardhat", "hatColor": "#f4f0e6", "moustache": True},
     {"id": "umen", "cloth": "#8a3a3a", "detail": "stripes", "stripe": "#d9c27a", "hat": "cap", "hatColor": "#2f4a7a", "moustache": True},
+    {"id": "hayes", "cloth": "#d63c46", "detail": "tunic", "hat": "cap", "hatColor": "#fad646"},
+    {"id": "steward", "cloth": "#3a3f5a", "detail": "tunic", "hat": "tophat", "hatColor": "#2a2630", "moustache": True},
     {"id": "showman", "cloth": "#7a2f5a", "detail": "stripes", "stripe": "#e3bd45", "hat": "tophat", "hatColor": "#c43a3a", "band": "#e3bd45", "moustache": True},
 ]
 

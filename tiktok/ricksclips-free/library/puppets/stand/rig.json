@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "stand",
+  "size": [2400, 1100],
+  "feetY": 1098,
+  "head": {
+    "center": [1200.0, 385.0],
+    "diameter": 550.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 2400, 1100],
+      "pivot": [1200.0, 1098]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [1198, 0, 4, 4],
+      "pivot": [1200.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

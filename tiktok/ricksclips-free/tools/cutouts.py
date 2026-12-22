@@ -496,6 +496,82 @@ def plunger():
     return im
 
 
+def horse(rider=None, silk=(214, 60, 70), cap=(250, 214, 70), coat=(150, 94, 58), stride=0):
+    """Side view, facing right, galloping race horse; rider None / "up" (alive, crouched) / "slump" (lifeless over the neck)."""
+    W, H = 1500 * SS, 1300 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    C, CD = coat + (255,), tuple(int(v * 0.72) for v in coat) + (255,)
+    def leg(x, y, a1, a2, col):
+        x1, y1 = x + 230 * np.sin(a1), y + 230 * np.cos(a1); x2, y2 = x1 + 220 * np.sin(a2), y1 + 220 * np.cos(a2)
+        d.line(S(x, y, x1, y1, x2, y2), fill=INK, width=64 * SS, joint="curve"); d.line(S(x, y, x1, y1, x2, y2), fill=col, width=44 * SS, joint="curve")
+        d.ellipse(S(x2 - 34, y2 - 20, x2 + 34, y2 + 24), fill=(60, 50, 56, 255), outline=INK, width=8 * SS)
+    g = [(0.6, -0.5, -0.7, 0.4), (-0.7, 0.3, 0.9, -0.3)][stride % 2]
+    leg(1000, 760, g[0] + 0.25, g[1] + 0.2, CD); leg(420, 760, g[2] - 0.25, g[3] - 0.2, CD)
+    d.polygon([(x * SS, y * SS) for x, y in bez((300, 640), (120, 640), (60, 940))] + S(110, 960, 330, 720), fill=(70, 50, 44, 255), outline=INK, width=10 * SS)
+    d.ellipse(S(280, 540, 1120, 880), fill=C, outline=INK, width=16 * SS)
+    neck = S(950, 620, 1150, 330, 1290, 300, 1200, 720)
+    d.polygon(neck, fill=C); d.line(neck + neck[:2], fill=INK, width=16 * SS)
+    d.ellipse(S(980, 580, 1180, 820), fill=C)
+    head = S(1150, 280, 1290, 240, 1460, 420, 1420, 480, 1260, 430)
+    d.polygon(head, fill=C); d.line(head + head[:2], fill=INK, width=16 * SS)
+    d.polygon(S(1180, 290, 1200, 200, 1240, 280), fill=C, outline=INK, width=10 * SS)
+    d.ellipse(S(1290, 300, 1316, 326), fill=INK); d.ellipse(S(1410, 430, 1426, 446), fill=INK)
+    d.line([(x * SS, y * SS) for x, y in bez((1170, 300), (1030, 400), (980, 620))], fill=(70, 50, 44, 255), width=34 * SS)
+    leg(960, 780, g[0], g[1], C); leg(380, 780, g[2], g[3], C)
+    d.ellipse(S(560, 520, 820, 600), fill=(236, 230, 214, 255), outline=INK, width=10 * SS)
+    d.text((690 * SS, 760 * SS), "7", fill=INK, anchor="mm")
+    if rider:
+        SI, CA = silk + (255,), cap + (255,)
+        if rider == "up":
+            body = S(620, 560, 820, 330, 940, 380, 760, 590); hx, hy = 960, 280
+        else:
+            body = S(620, 560, 900, 470, 1010, 540, 760, 600); hx, hy = 1080, 520
+        d.line(S(680, 570, 760, 700, 820, 640), fill=INK, width=50 * SS, joint="curve"); d.line(S(680, 570, 760, 700, 820, 640), fill=(240, 240, 236, 255), width=32 * SS, joint="curve")
+        d.polygon(body, fill=SI); d.line(body + body[:2], fill=INK, width=14 * SS)
+        if rider == "up":
+            d.line(S(860, 400, 1040, 440, 1180, 360), fill=INK, width=40 * SS, joint="curve"); d.line(S(860, 400, 1040, 440, 1180, 360), fill=SI, width=24 * SS, joint="curve")
+        else:
+            d.line(S(940, 520, 1000, 660, 1010, 760), fill=INK, width=40 * SS, joint="curve"); d.line(S(940, 520, 1000, 660, 1010, 760), fill=SI, width=24 * SS, joint="curve")
+        r = 120
+        d.ellipse(S(hx - r, hy - r, hx + r, hy + r), fill=(246, 242, 230, 255), outline=INK, width=14 * SS)
+        d.chord(S(hx - r * 0.95, hy - r - 20, hx + r * 0.95, hy + 40), 180, 360, fill=CA, outline=INK, width=12 * SS)
+        d.ellipse(S(hx + 40, hy - 30, hx + 190, hy + 6), fill=CA, outline=INK, width=10 * SS)
+        if rider == "up":
+            for ex in (hx + 10, hx + 70): d.ellipse(S(ex - 12, hy + 14, ex + 12, hy + 40), fill=INK)
+            d.line(S(hx + 20, hy + 76, hx + 70, hy + 72), fill=INK, width=8 * SS)
+        else:
+            for ex in (hx - 10, hx + 60): d.line(S(ex - 22, hy + 30, ex + 22, hy + 30), fill=INK, width=9 * SS)
+            d.ellipse(S(hx + 14, hy + 64, hx + 46, hy + 92), outline=INK, width=8 * SS)
+    return im
+
+
+def hedge():
+    """A steeplechase fence: brushwood hedge on a white frame."""
+    W, H = 1400 * SS, 560 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); r = np.random.default_rng(4); S = lambda *v: [x * SS for x in v]
+    d.rectangle(S(40, 380, 1360, 540), fill=(246, 244, 236, 255), outline=INK, width=12 * SS)
+    for k in range(40):
+        x = 60 + k * 33; h = r.uniform(250, 340)
+        d.polygon(S(x - 40, 400, x, 400 - h, x + 40, 400), fill=(74 + int(r.uniform(0, 30)), 112, 58, 255), outline=INK, width=6 * SS)
+    return im
+
+
+def stand():
+    """A 1920s wooden grandstand with a striped roof and a crowd."""
+    W, H = 2400 * SS, 1100 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); r = np.random.default_rng(23); S = lambda *v: [x * SS for x in v]
+    d.polygon(S(60, 1090, 2340, 1090, 2340, 420, 60, 420), fill=(214, 200, 176, 255), outline=INK, width=14 * SS)
+    for row in range(4):
+        y = 520 + row * 140
+        d.line(S(60, y + 60, 2340, y + 60), fill=(160, 130, 100, 255), width=12 * SS)
+        for k in range(30):
+            x = 120 + k * 76 + (row % 2) * 38; c = [(214, 70, 70), (70, 110, 170), (230, 190, 80), (90, 140, 90), (240, 236, 226)][int(r.integers(0, 5))]
+            d.rectangle(S(x - 22, y + 10, x + 22, y + 60), fill=c + (255,)); d.ellipse(S(x - 20, y - 30, x + 20, y + 10), fill=(244, 238, 226, 255), outline=INK, width=5 * SS)
+    for k in range(12):
+        x0 = 20 + k * 200; d.polygon(S(x0, 420, x0 + 200, 420, x0 + 200, 300, x0, 300), fill=(200, 60, 60, 255) if k % 2 else (246, 240, 226, 255))
+    d.polygon(S(0, 300, 2400, 300, 2300, 200, 100, 200), fill=(150, 60, 60, 255), outline=INK, width=12 * SS)
+    d.line(S(0, 420, 2400, 420), fill=INK, width=14 * SS); d.rectangle(S(0, 200, 2400, 420), outline=INK, width=14 * SS)
+    for x in (80, 800, 1600, 2320): d.line(S(x, 420, x, 1090), fill=(120, 90, 70, 255), width=22 * SS)
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
@@ -512,6 +588,9 @@ if __name__ == "__main__":
     save(os.path.join(root, "carriage"), carriage(), "carriage")
     for n, f in (("emu", emu), ("truck", truck), ("lewis", lewis), ("pig", pig), ("warship", warship), ("cannon", cannon), ("chicken", chicken),
                  ("headless", lambda: chicken(True)), ("axe", axe), ("dropper", dropper), ("quarter", quarter), ("tent", tent), ("motelsign", motelsign), ("pigdead", pigdead), ("tomb", tomb), ("whale", whale), ("blubberA", lambda: blubber(3)),
-                 ("blubberB", lambda: blubber(11)), ("blast", blast), ("car", car), ("carcrushed", lambda: car(True)), ("gull", gull), ("plunger", plunger)):
+                 ("blubberB", lambda: blubber(11)), ("blast", blast), ("car", car), ("carcrushed", lambda: car(True)), ("gull", gull), ("plunger", plunger), ("horse", horse), ("horseUp", lambda: horse("up")), ("horseUp2", lambda: horse("up", stride=1)),
+                 ("horseSlump", lambda: horse("slump")), ("horseSlump2", lambda: horse("slump", stride=1)),
+                 ("rivalA", lambda: horse("up", (60, 110, 190), (240, 240, 240), (110, 70, 50))), ("rivalB", lambda: horse("up", (60, 150, 80), (40, 40, 50), (70, 50, 44), 1)),
+                 ("rivalC", lambda: horse("up", (240, 180, 50), (130, 60, 160), (190, 130, 80))), ("hedge", hedge), ("stand", stand)):
         save(os.path.join(root, n), f(), n)
     print("ok")

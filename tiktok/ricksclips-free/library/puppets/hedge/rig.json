@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "hedge",
+  "size": [1400, 560],
+  "feetY": 558,
+  "head": {
+    "center": [700.0, 196.0],
+    "diameter": 280.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1400, 560],
+      "pivot": [700.0, 558]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [698, 0, 4, 4],
+      "pivot": [700.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

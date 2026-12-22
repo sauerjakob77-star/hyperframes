@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rivalA",
+  "size": [1500, 1300],
+  "feetY": 1298,
+  "head": {
+    "center": [750.0, 454.99999999999994],
+    "diameter": 650.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1500, 1300],
+      "pivot": [750.0, 1298]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [748, 0, 4, 4],
+      "pivot": [750.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

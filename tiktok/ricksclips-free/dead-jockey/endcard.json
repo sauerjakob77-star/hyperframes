@@ -1,0 +1,12 @@
+{
+  "text": "Can a|*dead* man|win a race?",
+  "tag": "TRUE STORY",
+  "card_at": 21.12,
+  "question": "audio/question.wav",
+  "question_at": 21.42,
+  "question_words": [0.0, 0.1, 0.2, 0.38, 0.7, 0.9, 1.04],
+  "hold": 0.7,
+  "splice_at": 20.96,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}
