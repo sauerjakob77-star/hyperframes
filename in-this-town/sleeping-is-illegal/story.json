@@ -35,7 +35,14 @@
     "teacher": {
       "preset": "teacher",
       "tape": true,
-      "extras": []
+      "extras": ["blush"],
+      "hair": "long",
+      "hairColor": "#8a3f1e",
+      "top": "sweater",
+      "shirt": "#2fa58a",
+      "shirtDesign": "collar",
+      "pants": "#4a3a6a",
+      "bottom": "skirt"
     },
     "baby": {
       "skin": "#f1c9a5",

@@ -116,7 +116,7 @@ story = {
   'style': {'caption': {'preset': 'bold'}},
   'cast': {
     'sam': {'preset': 'hero'}, 'grandma': {'preset': 'grandma', 'skin': '#d9a47c', 'hairColor': '#b9b9c2', 'shirt': '#b0609a'}, 'mom': {'preset': 'mom', 'skin': '#e0ab82'}, 'dad': {'preset': 'dad'}, 'dad2': {'preset': 'dad'},
-    'girl': {'preset': 'girl'}, 'teacher': {'preset': 'teacher', 'tape': True, 'extras': []},
+    'girl': {'preset': 'girl'}, 'teacher': {'preset': 'teacher', 'tape': True, 'extras': ['blush'], 'hair': 'long', 'hairColor': '#8a3f1e', 'top': 'sweater', 'shirt': '#2fa58a', 'shirtDesign': 'collar', 'pants': '#4a3a6a', 'bottom': 'skirt'},
     'baby': {'skin': '#f1c9a5', 'hair': 'bald', 'top': 'tee', 'shirt': '#8fd3ff', 'shirtDesign': 'star', 'pants': '#ffffff', 'shoes': '#8fd3ff', 'extras': ['blush']},
     'lost': {'preset': 'ghost'},
     'cop1': {'preset': 'guard', 'shirtDesign': 'guard:AWAKE', 'accent': '#ffd23f'}, 'cop2': {'preset': 'guard', 'shirtDesign': 'guard:AWAKE', 'accent': '#ffd23f', 'skin': '#e9b98f'},
