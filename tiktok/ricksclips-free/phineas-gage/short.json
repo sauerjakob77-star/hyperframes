@@ -1,0 +1,1625 @@
+{
+  "fps": 30,
+  "audio": {
+    "voice": "audio/voice.mp3",
+    "music": "audio/music.mp3",
+    "musicDb": -17
+  },
+  "words": "audio/words.json",
+  "captions": {
+    "wordsPer": 1
+  },
+  "moods": {
+    "day": {
+      "sun": {
+        "azimuth": 35,
+        "elevation": 55,
+        "color": "#ffe8c0",
+        "intensity": 2.6
+      },
+      "sky": {
+        "top": "#5a92e0",
+        "horizon": "#f4dcae"
+      },
+      "fill": {
+        "sky": "#8ea8ff",
+        "ground": "#5b6a4e",
+        "intensity": 1.1
+      }
+    },
+    "night": {
+      "sun": {
+        "azimuth": -40,
+        "elevation": 42,
+        "color": "#9fb4ff",
+        "intensity": 1.8
+      },
+      "sky": {
+        "top": "#0f1a58",
+        "horizon": "#4a4fa8"
+      },
+      "fill": {
+        "sky": "#6f80ee",
+        "ground": "#4d4290",
+        "intensity": 1.9
+      },
+      "exposure": 1.3
+    }
+  },
+  "lighting": [
+    {
+      "t": 0,
+      "mood": "day"
+    },
+    {
+      "t": "w:67",
+      "mood": "night",
+      "fade": 0.8
+    }
+  ],
+  "ground": {
+    "texture": "textures/grass.jpg",
+    "repeat": [300, 300],
+    "size": 600
+  },
+  "backdrop": {
+    "image": "bg/kentucky.jpg"
+  },
+  "ink": {
+    "set": 4
+  },
+  "characters": [
+    {
+      "id": "hb",
+      "puppet": "puppets/boulder",
+      "pos": [141.3, 0, -3.6],
+      "height": 1.1,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "hgage",
+      "puppet": "puppets/gage",
+      "pos": [140, 0, -3.0],
+      "height": 1.8,
+      "face": "shocked"
+    },
+    {
+      "id": "hrod",
+      "puppet": "puppets/rod",
+      "pos": [140.08, 1.2, -2.9],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "hblast",
+      "puppet": "puppets/blast",
+      "pos": [141.3, -9, -3.8],
+      "height": 3.0,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "hw0",
+      "puppet": "puppets/workerA",
+      "pos": [138.2, 0, -4.4],
+      "height": 1.8,
+      "face": "shocked"
+    },
+    {
+      "id": "hw1",
+      "puppet": "puppets/workerB",
+      "pos": [141.9, 0, -4.4],
+      "height": 1.8,
+      "face": "shocked",
+      "flip": true
+    },
+    {
+      "id": "b",
+      "puppet": "puppets/boulder",
+      "pos": [0.9, 0, -3.6],
+      "height": 1.1,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "gage",
+      "puppet": "puppets/gage",
+      "pos": [-0.2, 0, -3.0],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "wA",
+      "puppet": "puppets/workerA",
+      "pos": [-2.6, 0, -4.8],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "wB",
+      "puppet": "puppets/workerB",
+      "pos": [2.8, 0, -4.8],
+      "height": 1.8,
+      "face": "default",
+      "flip": true
+    },
+    {
+      "id": "trod",
+      "puppet": "puppets/rod",
+      "pos": [0.9, 0.9, -3.5],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "blast",
+      "puppet": "puppets/blast",
+      "pos": [0.9, -9, -3.8],
+      "height": 3.2,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "frod",
+      "puppet": "puppets/rod",
+      "pos": [-0.12, -8, -2.9],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "lrod",
+      "puppet": "puppets/rodTilt",
+      "pos": [4.4, -8, -4.4],
+      "height": 1.4,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "bgage",
+      "puppet": "puppets/gage",
+      "pos": [69.6, 0, -3.0],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "bwA",
+      "puppet": "puppets/workerA",
+      "pos": [71.2, 0, -3.4],
+      "height": 1.8,
+      "face": "shocked",
+      "flip": true
+    },
+    {
+      "id": "cart",
+      "puppet": "puppets/oxcart",
+      "pos": [64.0, 0, -4.2],
+      "height": 2.0,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "cgage",
+      "puppet": "puppets/gage",
+      "pos": [62.6, 0.92, -4.3],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "doc",
+      "puppet": "puppets/doctor",
+      "pos": [75.4, 0, -4.4],
+      "height": 1.8,
+      "face": "default",
+      "flip": true
+    },
+    {
+      "id": "dgage",
+      "puppet": "puppets/gage",
+      "pos": [74.2, 0, -4.0],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "ngage",
+      "puppet": "puppets/gage",
+      "pos": [-70, 0, -3.0],
+      "height": 1.8,
+      "face": "confused"
+    },
+    {
+      "id": "fr0",
+      "puppet": "puppets/townA",
+      "pos": [-71.6, 0, -3.8],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "fr1",
+      "puppet": "puppets/workerA",
+      "pos": [-68.6, 0, -3.8],
+      "height": 1.8,
+      "face": "happy",
+      "flip": true
+    },
+    {
+      "id": "fr2",
+      "puppet": "puppets/workerB",
+      "pos": [-67.6, 0, -3.8],
+      "height": 1.8,
+      "face": "happy",
+      "flip": true
+    },
+    {
+      "id": "wgage",
+      "puppet": "puppets/gage",
+      "pos": [-141.9, 0, -3.2],
+      "height": 1.8,
+      "face": "happy"
+    },
+    {
+      "id": "wrod",
+      "puppet": "puppets/rod",
+      "pos": [-141.48000000000002, 0.05, -3.1],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    }
+  ],
+  "props": [
+    {
+      "type": "wall",
+      "pos": [140, 0, -11],
+      "size": [60, 3.4, 1.6],
+      "texture": "textures/ochre.jpg",
+      "repeat": [16, 1]
+    },
+    {
+      "type": "box",
+      "pos": [126.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [127.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [129.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [130.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [131.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [132.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [133.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [134.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [135.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [136.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [137.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [138.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [140.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [141.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [142.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [143.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [144.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [145.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [146.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [147.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [148.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [149.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [151.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [152.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [153.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [0, 0, -11],
+      "size": [60, 3.4, 1.6],
+      "texture": "textures/ochre.jpg",
+      "repeat": [16, 1]
+    },
+    {
+      "type": "box",
+      "pos": [-13.200000000000001, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-12.100000000000001, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-11.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-9.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-8.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-7.700000000000001, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-6.6000000000000005, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-5.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-4.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-3.3000000000000003, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-2.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-1.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [0.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [1.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [2.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [3.3000000000000003, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [4.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [5.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [6.6000000000000005, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [7.700000000000001, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [8.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [9.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [11.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [12.100000000000001, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [13.200000000000001, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [70, 0, -11],
+      "size": [60, 3.4, 1.6],
+      "texture": "textures/ochre.jpg",
+      "repeat": [16, 1]
+    },
+    {
+      "type": "box",
+      "pos": [56.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [57.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [59.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [60.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [61.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [62.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [63.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [64.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [65.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [66.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [67.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [68.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [70.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [71.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [72.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [73.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [74.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [75.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [76.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [77.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [78.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [79.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [81.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [82.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [83.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [75.0, 0, -7.6],
+      "size": [6, 3.0, 0.4],
+      "texture": "textures/plaster.jpg",
+      "repeat": [2, 1]
+    },
+    {
+      "type": "wall",
+      "pos": [-70, 0, -11],
+      "size": [60, 3.4, 1.6],
+      "texture": "textures/ochre.jpg",
+      "repeat": [16, 1]
+    },
+    {
+      "type": "box",
+      "pos": [-83.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-82.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-81.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-79.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-78.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-77.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-76.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-75.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-74.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-73.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-72.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-71.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-70.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-68.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-67.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-66.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-65.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-64.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-63.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-62.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-61.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-60.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-59.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-57.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-56.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [-140, 0, -11],
+      "size": [60, 3.4, 1.6],
+      "texture": "textures/ochre.jpg",
+      "repeat": [16, 1]
+    },
+    {
+      "type": "box",
+      "pos": [-153.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-152.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-151.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-149.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-148.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-147.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-146.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-145.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-144.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-143.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-142.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-141.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-140.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-138.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-137.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-136.7, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-135.6, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-134.5, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-133.4, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-132.3, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-131.2, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-130.1, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-129.0, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-127.9, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "box",
+      "pos": [-126.8, 0.05, -6.2],
+      "size": [0.3, 0.1, 1.8],
+      "texture": "textures/planks.jpg"
+    }
+  ],
+  "actions": [
+    {
+      "t": -0.1,
+      "who": "hblast",
+      "to": [141.3, 0, -3.8],
+      "over": 0.03
+    },
+    {
+      "t": 0,
+      "who": "hgage",
+      "pose": {
+        "armL": 150,
+        "armR": -150
+      },
+      "shake": 0.8
+    },
+    {
+      "t": 0,
+      "who": "hblast",
+      "shake": 0.6
+    },
+    {
+      "t": 0.1,
+      "who": "hw0",
+      "pose": {
+        "armL": 150,
+        "armR": -150
+      },
+      "shake": 1.0
+    },
+    {
+      "t": 0.1,
+      "who": "hw1",
+      "pose": {
+        "armL": 150,
+        "armR": -150
+      },
+      "shake": 1.0
+    },
+    {
+      "t": 0.7,
+      "who": "hblast",
+      "to": [141.3, -9, -3.8],
+      "over": 0.05
+    },
+    {
+      "t": 0.75,
+      "who": "hrod",
+      "to": [140.08, 12, -2.9],
+      "over": 1.0,
+      "ease": 0.05
+    },
+    {
+      "t": 0.95,
+      "who": "hgage",
+      "pose": {
+        "body": -70,
+        "armL": 40,
+        "armR": -40
+      },
+      "ease": 0.25
+    },
+    {
+      "t": 1.64,
+      "who": "hgage",
+      "pose": {
+        "body": 0,
+        "armL": 0,
+        "armR": 0
+      },
+      "face": "confused",
+      "ease": 0.35
+    },
+    {
+      "t": 2.14,
+      "who": "hgage",
+      "face": "happy",
+      "pose": {
+        "armR": -90
+      }
+    },
+    {
+      "t": 4.26,
+      "who": "trod",
+      "to": [0.9, 1.25, -3.5],
+      "over": 0.14
+    },
+    {
+      "t": 4.26,
+      "who": "gage",
+      "pose": {
+        "armR": -60
+      },
+      "face": "default"
+    },
+    {
+      "t": 4.42,
+      "who": "trod",
+      "to": [0.9, 0.95, -3.5],
+      "over": 0.12
+    },
+    {
+      "t": 4.68,
+      "who": "trod",
+      "to": [0.9, 1.25, -3.5],
+      "over": 0.14
+    },
+    {
+      "t": 4.84,
+      "who": "trod",
+      "to": [0.9, 0.95, -3.5],
+      "over": 0.12
+    },
+    {
+      "t": 5.1,
+      "who": "trod",
+      "to": [0.9, 1.25, -3.5],
+      "over": 0.14
+    },
+    {
+      "t": 5.26,
+      "who": "trod",
+      "to": [0.9, 0.95, -3.5],
+      "over": 0.12
+    },
+    {
+      "t": 5.52,
+      "who": "trod",
+      "to": [0.9, 1.25, -3.5],
+      "over": 0.14
+    },
+    {
+      "t": 5.68,
+      "who": "trod",
+      "to": [0.9, 0.95, -3.5],
+      "over": 0.12
+    },
+    {
+      "t": 5.94,
+      "who": "trod",
+      "to": [0.9, 1.25, -3.5],
+      "over": 0.14
+    },
+    {
+      "t": 6.1,
+      "who": "trod",
+      "to": [0.9, 0.95, -3.5],
+      "over": 0.12
+    },
+    {
+      "t": 6.36,
+      "who": "trod",
+      "to": [0.9, 1.25, -3.5],
+      "over": 0.14
+    },
+    {
+      "t": 6.52,
+      "who": "trod",
+      "to": [0.9, 0.95, -3.5],
+      "over": 0.12
+    },
+    {
+      "t": 6.89,
+      "who": "gage",
+      "face": "shocked"
+    },
+    {
+      "t": 7.37,
+      "who": "blast",
+      "to": [0.9, 0, -3.8],
+      "over": 0.03
+    },
+    {
+      "t": 7.4,
+      "who": "blast",
+      "shake": 1.0
+    },
+    {
+      "t": 7.42,
+      "who": "trod",
+      "to": [0.9, -8, -3.5],
+      "over": 0.02
+    },
+    {
+      "t": 7.5,
+      "who": "wA",
+      "face": "shocked",
+      "pose": {
+        "armL": 150,
+        "armR": -150
+      }
+    },
+    {
+      "t": 7.5,
+      "who": "wB",
+      "face": "shocked",
+      "pose": {
+        "armL": 150,
+        "armR": -150
+      }
+    },
+    {
+      "t": 7.5,
+      "who": "gage",
+      "pose": {
+        "armL": 140,
+        "armR": -140
+      },
+      "shake": 0.6
+    },
+    {
+      "t": 8.4,
+      "who": "blast",
+      "to": [0.9, -9, -3.8],
+      "over": 0.05
+    },
+    {
+      "t": 8.45,
+      "who": "frod",
+      "to": [-0.12, 1.15, -2.9],
+      "over": 0.03
+    },
+    {
+      "t": 9.38,
+      "who": "frod",
+      "to": [-0.12, 12, -2.9],
+      "over": 1.6,
+      "ease": 0.05
+    },
+    {
+      "t": 10.06,
+      "who": "gage",
+      "face": "shocked",
+      "pose": {
+        "body": -60
+      },
+      "ease": 0.3
+    },
+    {
+      "t": 10.89,
+      "who": "lrod",
+      "to": [4.4, 9, -4.4],
+      "over": 0.03
+    },
+    {
+      "t": 10.94,
+      "who": "lrod",
+      "to": [4.4, -0.15, -4.4],
+      "over": 0.35,
+      "ease": 0.05
+    },
+    {
+      "t": 11.29,
+      "who": "lrod",
+      "shake": 0.3
+    },
+    {
+      "t": 13.0,
+      "who": "bgage",
+      "pose": {
+        "armR": -110
+      }
+    },
+    {
+      "t": 13.4,
+      "who": "bgage",
+      "pose": {
+        "armR": -40,
+        "armL": 60
+      }
+    },
+    {
+      "t": 13.62,
+      "who": "cart",
+      "to": [71.0, 0, -4.2],
+      "over": 1.6
+    },
+    {
+      "t": 13.62,
+      "who": "cgage",
+      "to": [69.6, 0.92, -4.3],
+      "over": 1.6
+    },
+    {
+      "t": 13.87,
+      "who": "bgage",
+      "to": [69.6, -6, -3.0],
+      "over": 0.02
+    },
+    {
+      "t": 13.87,
+      "who": "bwA",
+      "to": [71.2, -6, -3.4],
+      "over": 0.02
+    },
+    {
+      "t": 14.22,
+      "who": "cgage",
+      "pose": {
+        "armR": -140
+      }
+    },
+    {
+      "t": 15.0,
+      "who": "doc",
+      "face": "shocked",
+      "pose": {
+        "armL": 140
+      },
+      "shake": 0.4
+    },
+    {
+      "t": 16.16,
+      "who": "dgage",
+      "pose": {
+        "armR": -120
+      },
+      "hop": 0.12
+    },
+    {
+      "t": 19.5,
+      "who": "ngage",
+      "face": "nervous"
+    },
+    {
+      "t": 20.12,
+      "who": "fr0",
+      "face": "confused"
+    },
+    {
+      "t": 20.12,
+      "who": "fr1",
+      "face": "confused"
+    },
+    {
+      "t": 20.12,
+      "who": "fr2",
+      "face": "confused"
+    },
+    {
+      "t": 21.1,
+      "who": "fr0",
+      "flip": true,
+      "face": "nervous"
+    },
+    {
+      "t": 21.15,
+      "who": "fr1",
+      "flip": false,
+      "face": "nervous"
+    },
+    {
+      "t": 21.2,
+      "who": "fr2",
+      "flip": false,
+      "face": "nervous"
+    },
+    {
+      "t": 21.4,
+      "who": "fr0",
+      "to": [-75.6, 0, -4.6],
+      "walk": true,
+      "over": 1.4
+    },
+    {
+      "t": 21.45,
+      "who": "fr1",
+      "to": [-65.1, 0, -4.6],
+      "walk": true,
+      "over": 1.4
+    },
+    {
+      "t": 21.5,
+      "who": "fr2",
+      "to": [-61.6, 0, -4.6],
+      "walk": true,
+      "over": 1.4
+    },
+    {
+      "t": 21.5,
+      "who": "ngage",
+      "face": "shouting",
+      "pose": {
+        "armL": 120
+      }
+    },
+    {
+      "t": 22.12,
+      "who": "wgage",
+      "pose": {
+        "armR": -30
+      }
+    },
+    {
+      "t": 23.24,
+      "who": "wgage",
+      "to": [-140.1, 0, -3.2],
+      "walk": true,
+      "over": 2.2
+    },
+    {
+      "t": 23.24,
+      "who": "wrod",
+      "to": [-139.68, 0.05, -3.1],
+      "over": 2.2
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "target": "hgage",
+      "headWidth": 0.21,
+      "yaw": 8,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 7,
+      "pan": [-10, 8]
+    },
+    {
+      "start": "w:7",
+      "target": "hgage",
+      "headWidth": 0.24,
+      "yaw": -12,
+      "pitch": 4,
+      "zoom": 6,
+      "pan": [10, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:11",
+      "anchor": [0, 1.4, -5.5],
+      "distance": 13,
+      "yaw": 8,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [-12, 4]
+    },
+    {
+      "start": "w:16",
+      "anchor": [0.4, 0.9, -3.3],
+      "distance": 5.0,
+      "yaw": -8,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [10, 0]
+    },
+    {
+      "start": "w:26",
+      "target": "gage",
+      "headWidth": 0.2,
+      "yaw": 10,
+      "pitch": 4,
+      "zoom": 6,
+      "pan": [-10, 0]
+    },
+    {
+      "start": "w:28",
+      "anchor": [0.4, 1.4, -3.6],
+      "distance": 8.0,
+      "yaw": -6,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 8,
+      "pan": [12, 6]
+    },
+    {
+      "start": "w:31",
+      "anchor": [-0.1, 1.9, -3.0],
+      "distance": 5.0,
+      "yaw": 8,
+      "pitch": 0,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [0, 12]
+    },
+    {
+      "start": "w:43",
+      "anchor": [3.4, 1.2, -4.4],
+      "distance": 10,
+      "yaw": -8,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [-14, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:48",
+      "target": "bgage",
+      "headWidth": 0.2,
+      "yaw": -10,
+      "pitch": 4,
+      "zoom": 6,
+      "pan": [10, 0]
+    },
+    {
+      "start": "w:52",
+      "anchor": [68.0, 1.3, -4.2],
+      "distance": 9.5,
+      "yaw": 6,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [-16, 0]
+    },
+    {
+      "start": "w:58",
+      "anchor": [74.8, 1.4, -4.2],
+      "distance": 6.5,
+      "yaw": -8,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [10, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:67",
+      "target": "ngage",
+      "headWidth": 0.22,
+      "yaw": 10,
+      "pitch": 4,
+      "zoom": 6,
+      "pan": [-10, 0]
+    },
+    {
+      "start": "w:79",
+      "anchor": [-69.6, 1.2, -3.6],
+      "distance": 8.5,
+      "yaw": -6,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [12, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:88",
+      "anchor": [-141.4, 1.2, -3.2],
+      "distance": 5.0,
+      "yaw": 8,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [-10, 0]
+    },
+    {
+      "start": "w:92",
+      "anchor": [-140.9, 1.2, -3.2],
+      "distance": 7.5,
+      "yaw": -6,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [-16, 0]
+    }
+  ],
+  "end": 25.9
+}

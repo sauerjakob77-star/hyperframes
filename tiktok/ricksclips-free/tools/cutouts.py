@@ -572,6 +572,55 @@ def stand():
     return im
 
 
+def rod(angle=0):
+    """The tamping iron: a long dark iron rod with a tapered point at the top, tilted by `angle` degrees."""
+    L, w = 1800, 40; W = H = 2000
+    im = Image.new("RGBA", (W * SS, H * SS)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    a = np.radians(angle); dx, dy = np.sin(a), -np.cos(a); cx, cy = W / 2, H / 2
+    p0 = (cx - dx * L / 2, cy - dy * L / 2); p1 = (cx + dx * L * 0.42, cy + dy * L * 0.42); tip = (cx + dx * L / 2, cy + dy * L / 2)
+    d.line(S(*p0, *p1), fill=INK, width=(w + 20) * SS); d.line(S(*p0, *p1), fill=(92, 92, 104, 255), width=w * SS)
+    nx, ny = -dy, dx
+    q = [(p1[0] + nx * w / 2, p1[1] + ny * w / 2), tip, (p1[0] - nx * w / 2, p1[1] - ny * w / 2)]
+    d.polygon(S(*q[0], *q[1], *q[2]), fill=(92, 92, 104, 255), outline=INK, width=10 * SS)
+    d.line(S(p0[0] + nx * 8, p0[1] + ny * 8, p1[0] + nx * 8, p1[1] + ny * 8), fill=(170, 170, 182, 255), width=8 * SS)
+    return im.crop(im.getbbox())
+
+
+def boulder():
+    """A grey rock ledge with a drilled blast hole on top."""
+    W, H = 1400 * SS, 800 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    pts = S(40, 790, 120, 300, 380, 120, 900, 90, 1240, 260, 1370, 790)
+    d.polygon(pts, fill=(150, 146, 140, 255)); d.line(pts + pts[:2], fill=INK, width=16 * SS)
+    for a, b in ((300, 360, ), (800, 420)): d.line(S(a, b, a + 160, b + 120, a + 120, b + 260), fill=(110, 106, 104, 255), width=12 * SS)
+    d.polygon(S(380, 120, 900, 90, 860, 200, 420, 220), fill=(178, 174, 166, 255))
+    d.ellipse(S(600, 110, 680, 150), fill=(50, 44, 50, 255), outline=INK, width=8 * SS)
+    return im
+
+
+def oxcart():
+    """Side view, facing right: an ox pulling a plain wooden cart."""
+    W, H = 2600 * SS, 1000 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    WOOD, WOOD_D = (170, 120, 72, 255), (120, 82, 50, 255)
+    d.rectangle(S(80, 520, 1100, 640), fill=WOOD, outline=INK, width=14 * SS)
+    for x in (120, 360, 600, 840, 1060): d.line(S(x, 440, x, 640), fill=WOOD_D, width=26 * SS)
+    d.line(S(80, 450, 1100, 450), fill=WOOD_D, width=26 * SS)
+    d.line(S(1100, 600, 1640, 560), fill=WOOD_D, width=30 * SS)
+    cx, cy, r = 600, 820, 170
+    d.ellipse(S(cx - r, cy - r, cx + r, cy + r), fill=WOOD, outline=INK, width=16 * SS)
+    for k in range(6):
+        a = k * np.pi / 3; d.line(S(cx, cy, cx + r * np.cos(a), cy + r * np.sin(a)), fill=WOOD_D, width=16 * SS)
+    d.ellipse(S(cx - 34, cy - 34, cx + 34, cy + 34), fill=WOOD_D, outline=INK, width=8 * SS)
+    OX, OX_D = (196, 150, 104, 255), (150, 110, 76, 255)
+    for x in (1700, 1820, 2180, 2300): d.line(S(x, 700, x, 960), fill=INK, width=60 * SS); d.line(S(x, 700, x, 950), fill=OX_D, width=40 * SS)
+    d.ellipse(S(1600, 430, 2400, 780), fill=OX, outline=INK, width=16 * SS)
+    d.ellipse(S(2300, 400, 2560, 640), fill=OX, outline=INK, width=16 * SS)
+    d.line(S(2350, 420, 2300, 330), fill=INK, width=26 * SS); d.line(S(2350, 420, 2300, 330), fill=(240, 230, 210, 255), width=14 * SS)
+    d.line(S(2480, 420, 2540, 330), fill=INK, width=26 * SS); d.line(S(2480, 420, 2540, 330), fill=(240, 230, 210, 255), width=14 * SS)
+    d.ellipse(S(2440, 480, 2466, 506), fill=INK); d.ellipse(S(2490, 560, 2560, 620), fill=(214, 160, 150, 255), outline=INK, width=8 * SS)
+    d.line(S(1620, 520, 1560, 700), fill=INK, width=14 * SS)
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
@@ -591,6 +640,7 @@ if __name__ == "__main__":
                  ("blubberB", lambda: blubber(11)), ("blast", blast), ("car", car), ("carcrushed", lambda: car(True)), ("gull", gull), ("plunger", plunger), ("horse", horse), ("horseUp", lambda: horse("up")), ("horseUp2", lambda: horse("up", stride=1)),
                  ("horseSlump", lambda: horse("slump")), ("horseSlump2", lambda: horse("slump", stride=1)),
                  ("rivalA", lambda: horse("up", (60, 110, 190), (240, 240, 240), (110, 70, 50))), ("rivalB", lambda: horse("up", (60, 150, 80), (40, 40, 50), (70, 50, 44), 1)),
-                 ("rivalC", lambda: horse("up", (240, 180, 50), (130, 60, 160), (190, 130, 80))), ("hedge", hedge), ("stand", stand)):
+                 ("rivalC", lambda: horse("up", (240, 180, 50), (130, 60, 160), (190, 130, 80))), ("hedge", hedge), ("stand", stand),
+                 ("rod", rod), ("rodTilt", lambda: rod(28)), ("boulder", boulder), ("oxcart", oxcart)):
         save(os.path.join(root, n), f(), n)
     print("ok")

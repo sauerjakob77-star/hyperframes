@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "boulder",
+  "size": [1400, 800],
+  "feetY": 798,
+  "head": {
+    "center": [700.0, 280.0],
+    "diameter": 400.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1400, 800],
+      "pivot": [700.0, 798]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [698, 0, 4, 4],
+      "pivot": [700.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

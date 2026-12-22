@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rod",
+  "size": [60, 1800],
+  "feetY": 1798,
+  "head": {
+    "center": [30.0, 630.0],
+    "diameter": 30.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 60, 1800],
+      "pivot": [30.0, 1798]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [28, 0, 4, 4],
+      "pivot": [30.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rodTilt",
+  "size": [871, 1603],
+  "feetY": 1601,
+  "head": {
+    "center": [435.5, 561.05],
+    "diameter": 435.5
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 871, 1603],
+      "pivot": [435.5, 1601]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [433, 0, 4, 4],
+      "pivot": [435.5, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}
