@@ -9,7 +9,7 @@ and `shortkit.py` feeds Whisper decoded audio.
 | Character + emotion sheet (Nano Banana) | `tools/character.py` draws each puppet in code, straight into layers, with 6 faces and `rig.json`                                                     |
 | Slice + rig (`puppet.py slice/faces`)   | not needed: layers and pivots come out of the drawing; `puppet.py preview` still checks them                                                          |
 | Hand-painted textures                   | `tools/paint.py` (cobble, plaster, shingles, planks; all tile seamlessly)                                                                             |
-| Background painting                     | `tools/paint.py` (`bg/strasbourg.jpg`, `bg/hanoi.jpg`, `bg/kentucky.jpg`, `bg/outback.jpg`, `bg/sanjuan.jpg`, `bg/colorado.jpg`)                      |
+| Background painting                     | `tools/paint.py` (`bg/strasbourg.jpg`, `bg/hanoi.jpg`, `bg/kentucky.jpg`, `bg/outback.jpg`, `bg/sanjuan.jpg`, `bg/colorado.jpg`, `bg/oregon.jpg`)     |
 | Image-to-3D hero props                  | `tools/models.py` builds low-poly GLBs with trimesh (stage, chapel, cathedral, vat, sewer, desk, pen, palm, barn, kettle, microscope, fence, chateau) |
 | Voice                                   | Kokoro TTS (`tools/tts.py`, voice `am_michael`, speed 1.25 + atempo 1.12, about 4 words/s)                                                            |
 | Music                                   | `tools/pizzicato.py` synthesizes a plucked pizzicato bed (Karplus-Strong)                                                                             |

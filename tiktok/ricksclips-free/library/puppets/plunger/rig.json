@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "plunger",
+  "size": [500, 700],
+  "feetY": 698,
+  "head": {
+    "center": [250.0, 244.99999999999997],
+    "diameter": 250.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 500, 700],
+      "pivot": [250.0, 698]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [248, 0, 4, 4],
+      "pivot": [250.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

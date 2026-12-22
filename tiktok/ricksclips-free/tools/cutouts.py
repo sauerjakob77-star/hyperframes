@@ -392,6 +392,110 @@ def tomb():
     return im
 
 
+def whale():
+    """A dead sperm whale lying on the sand, side view, head (blunt) to the right."""
+    W, H = 2400 * SS, 760 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    G, G_D, BELLY = (112, 116, 134, 255), (84, 86, 104, 255), (196, 190, 196, 255)
+    body = [(x * SS, y * SS) for x, y in bez((260, 520), (900, 110), (2300, 160))] + [(2340 * SS, 300 * SS), (2340 * SS, 690 * SS)] + \
+           [(x * SS, y * SS) for x, y in bez((2300, 740), (1200, 760), (260, 600))]
+    d.polygon(S(270, 540, 40, 380, 120, 560, 30, 720, 290, 600), fill=G_D); d.line(S(270, 540, 40, 380, 120, 560, 30, 720, 290, 600), fill=INK, width=14 * SS)
+    d.polygon(body, fill=G)
+    m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).polygon(body, fill=255)
+    q = Image.new("RGBA", (W, H)); qd = ImageDraw.Draw(q)
+    qd.ellipse(S(700, 560, 2300, 900), fill=BELLY)
+    for k in range(7): qd.line(S(1000 + k * 170, 280 + (k % 2) * 30, 1080 + k * 170, 330), fill=G_D, width=10 * SS)
+    im.paste(q, (0, 0), Image.fromarray(np.minimum(np.asarray(m), np.asarray(q.getchannel("A")))))
+    d.line(body + [body[0]], fill=INK, width=16 * SS, joint="curve")
+    d.polygon(S(1500, 560, 1720, 700, 1440, 690), fill=G_D); d.line(S(1500, 560, 1720, 700, 1440, 690, 1500, 560), fill=INK, width=12 * SS)
+    for a in (-1, 1): d.line(S(2160 - 22, 330 - 22 * a, 2160 + 22, 330 + 22 * a), fill=INK, width=12 * SS)     # X eye
+    d.line(S(1960, 600, 2330, 600), fill=INK, width=10 * SS)
+    for k in range(3):                                                                                         # stink lines
+        x = 900 + k * 420; d.line([(xx * SS, yy * SS) for xx, yy in bez((x, 150), (x + 60, 90), (x, 30))], fill=(120, 150, 80, 255), width=12 * SS)
+    return im
+
+
+def blubber(seed):
+    """A chunk of whale: pale pink-grey flesh with a dark grey skin edge."""
+    W, H = 600 * SS, 460 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); r = np.random.default_rng(seed)
+    n = 10; ang = np.sort(r.uniform(0, 2 * np.pi, n)); rad = r.uniform(0.72, 1.0, n)
+    pts = [((300 + 250 * rr * np.cos(a)) * SS, (240 + 190 * rr * np.sin(a)) * SS) for a, rr in zip(ang, rad)]
+    d.polygon(pts, fill=(232, 196, 186, 255))
+    m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).polygon(pts, fill=255)
+    q = Image.new("RGBA", (W, H)); qd = ImageDraw.Draw(q)
+    qd.rectangle([0, 0, W, 130 * SS], fill=(96, 98, 116, 255))
+    for k in range(3): qd.line([(x * SS, (200 + k * 60 + 18 * np.sin(x / 70 + k)) * SS) for x in np.linspace(40, 560, 40)], fill=(206, 160, 152, 255), width=10 * SS)
+    im.paste(q, (0, 0), Image.fromarray(np.minimum(np.asarray(m), np.asarray(q.getchannel("A")))))
+    d.line(pts + [pts[0]], fill=INK, width=14 * SS, joint="curve")
+    return im
+
+
+def blast():
+    """A big sand-and-smoke explosion cloud with flying chunks."""
+    W, H = 1800 * SS, 1800 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); r = np.random.default_rng(12); S = lambda *v: [x * SS for x in v]
+    d.polygon(S(600, 1800, 1200, 1800, 1120, 900, 680, 900), fill=(196, 170, 128, 255))
+    for k in range(26):
+        a = r.uniform(np.pi * 1.05, np.pi * 1.95); rr = r.uniform(200, 560); cx = 900 + np.cos(a) * rr * 0.9; cy = 820 + np.sin(a) * rr * 0.9
+        s = r.uniform(120, 230); c = (226, 206, 168, 255) if k % 3 else (180, 160, 130, 255)
+        d.ellipse(S(cx - s, cy - s, cx + s, cy + s), fill=c, outline=INK, width=10 * SS)
+    d.ellipse(S(560, 520, 1240, 1100), fill=(248, 196, 90, 255), outline=INK, width=12 * SS)
+    d.ellipse(S(700, 640, 1100, 980), fill=(255, 238, 170, 255))
+    for k in range(9):
+        a = r.uniform(np.pi * 1.1, np.pi * 1.9); rr = r.uniform(640, 820); cx = 900 + np.cos(a) * rr; cy = 820 + np.sin(a) * rr * 0.9
+        d.ellipse(S(cx - 40, cy - 30, cx + 40, cy + 30), fill=(232, 196, 186, 255), outline=INK, width=8 * SS)
+    return im
+
+
+def car(crushed=False):
+    """Side view, facing right: a shiny new 1970 sedan; crushed: roof caved in, a whale chunk on top."""
+    W, H = 1900 * SS, 760 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    BODY, BODY_L = (60, 132, 160, 255), (120, 186, 206, 255)
+    d.rounded_rectangle(S(60, 330, 1840, 590), 60 * SS, fill=BODY, outline=INK, width=16 * SS)
+    roof = S(440, 340, 600, 140, 1240, 140, 1420, 340) if not crushed else S(440, 340, 640, 300, 1220, 300, 1420, 340)
+    d.polygon(roof, fill=BODY); d.line(roof + roof[:2], fill=INK, width=16 * SS)
+    if not crushed:
+        for wpts in (S(520, 330, 640, 180, 900, 180, 900, 330), S(940, 330, 940, 180, 1200, 180, 1330, 330)):
+            d.polygon(wpts, fill=(206, 230, 240, 255)); d.line(wpts + wpts[:2], fill=INK, width=10 * SS)
+    d.line(S(90, 440, 1810, 440), fill=(236, 236, 240, 255), width=14 * SS)
+    d.line(S(100, 470, 1800, 470), fill=BODY_L, width=6 * SS)
+    d.ellipse(S(1780, 380, 1850, 440), fill=(250, 236, 170, 255), outline=INK, width=8 * SS)
+    for cx in (420, 1480):
+        r = 150; cy = 750 - r
+        d.ellipse(S(cx - r, cy - r, cx + r, cy + r), fill=(40, 36, 44, 255), outline=INK, width=14 * SS)
+        d.ellipse(S(cx - 70, cy - 70, cx + 70, cy + 70), fill=(214, 214, 222, 255), outline=INK, width=10 * SS)
+    if not crushed:
+        for x, y in ((700, 250), (1500, 400)): d.line(S(x - 30, y, x + 30, y), fill=(255, 255, 255, 255), width=8 * SS); d.line(S(x, y - 30, x, y + 30), fill=(255, 255, 255, 255), width=8 * SS)
+    else:
+        ch = blubber(5).resize((700 * SS, 540 * SS)); im.alpha_composite(ch, (560 * SS, 0))
+        for k in range(5): d.line(S(600 + k * 150, 330, 640 + k * 150, 400), fill=INK, width=8 * SS)
+    return im
+
+
+def gull():
+    """A seagull flying, wings up, facing right."""
+    W, H = 900 * SS, 520 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    for wing in (S(430, 300, 200, 40, 120, 70, 330, 330), S(470, 300, 640, 30, 720, 60, 560, 330)):
+        d.polygon(wing, fill=(236, 238, 242, 255)); d.line(wing + wing[:2], fill=INK, width=12 * SS)
+    d.polygon(S(120, 70, 200, 40, 230, 120), fill=(60, 60, 70, 255)); d.polygon(S(640, 30, 720, 60, 660, 120), fill=(60, 60, 70, 255))
+    d.ellipse(S(260, 280, 680, 420), fill=(250, 250, 252, 255), outline=INK, width=12 * SS)
+    d.ellipse(S(620, 250, 760, 360), fill=(250, 250, 252, 255), outline=INK, width=12 * SS)
+    d.polygon(S(750, 300, 850, 320, 750, 335), fill=(240, 190, 60, 255)); d.line(S(750, 300, 850, 320, 750, 335), fill=INK, width=8 * SS)
+    d.ellipse(S(690, 280, 712, 302), fill=INK)
+    d.polygon(S(270, 340, 160, 300, 180, 400), fill=(236, 238, 242, 255)); d.line(S(270, 340, 160, 300, 180, 400, 270, 380), fill=INK, width=10 * SS)
+    return im
+
+
+def plunger():
+    """A TNT plunger detonator box."""
+    W, H = 500 * SS, 700 * SS; im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    d.rectangle(S(230, 60, 270, 360), fill=(150, 150, 160, 255), outline=INK, width=10 * SS)
+    d.rounded_rectangle(S(120, 30, 380, 90), 20 * SS, fill=(60, 56, 64, 255), outline=INK, width=10 * SS)
+    d.rectangle(S(60, 340, 440, 690), fill=(170, 54, 48, 255), outline=INK, width=14 * SS)
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 120 * SS)
+    d.text((250 * SS, 520 * SS), "TNT", font=f, fill=(250, 236, 200, 255), anchor="mm")
+    return im
+
+
 if __name__ == "__main__":
     root = sys.argv[1]
     save(os.path.join(root, "beerwave"), wave(), "beerwave")
@@ -407,6 +511,7 @@ if __name__ == "__main__":
     save(os.path.join(root, "rabbit"), rabbit(), "rabbit")
     save(os.path.join(root, "carriage"), carriage(), "carriage")
     for n, f in (("emu", emu), ("truck", truck), ("lewis", lewis), ("pig", pig), ("warship", warship), ("cannon", cannon), ("chicken", chicken),
-                 ("headless", lambda: chicken(True)), ("axe", axe), ("dropper", dropper), ("quarter", quarter), ("tent", tent), ("motelsign", motelsign), ("pigdead", pigdead), ("tomb", tomb)):
+                 ("headless", lambda: chicken(True)), ("axe", axe), ("dropper", dropper), ("quarter", quarter), ("tent", tent), ("motelsign", motelsign), ("pigdead", pigdead), ("tomb", tomb), ("whale", whale), ("blubberA", lambda: blubber(3)),
+                 ("blubberB", lambda: blubber(11)), ("blast", blast), ("car", car), ("carcrushed", lambda: car(True)), ("gull", gull), ("plunger", plunger)):
         save(os.path.join(root, n), f(), n)
     print("ok")

@@ -1,0 +1,12 @@
+{
+  "text": "Would you|blow up|a *whale*?",
+  "tag": "TRUE STORY",
+  "card_at": 23.56,
+  "question": "audio/question.wav",
+  "question_at": 23.86,
+  "question_words": [0.0, 0.1, 0.22, 0.42, 0.68, 0.9],
+  "hold": 0.7,
+  "splice_at": 23.4,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

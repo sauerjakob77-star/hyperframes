@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "carcrushed",
+  "size": [1900, 760],
+  "feetY": 758,
+  "head": {
+    "center": [950.0, 266.0],
+    "diameter": 380.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1900, 760],
+      "pivot": [950.0, 758]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [948, 0, 4, 4],
+      "pivot": [950.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

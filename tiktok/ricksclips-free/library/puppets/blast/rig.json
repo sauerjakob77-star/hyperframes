@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "blast",
+  "size": [1800, 1800],
+  "feetY": 1798,
+  "head": {
+    "center": [900.0, 630.0],
+    "diameter": 900.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1800, 1800],
+      "pivot": [900.0, 1798]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [898, 0, 4, 4],
+      "pivot": [900.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

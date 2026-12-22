@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "blubberA",
+  "size": [600, 460],
+  "feetY": 458,
+  "head": {
+    "center": [300.0, 161.0],
+    "diameter": 230.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 600, 460],
+      "pivot": [300.0, 458]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [298, 0, 4, 4],
+      "pivot": [300.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

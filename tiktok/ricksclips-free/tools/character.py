@@ -134,6 +134,13 @@ def hat(p, c):
         p.poly([(x - r * 0.52, y - r + 64), (x - r * 0.56, y - r - 46), (x + r * 0.56, y - r - 46), (x + r * 0.52, y - r + 64)], fill=col)
         p.line([(x - r * 0.53, y - r + 40), (x + r * 0.53, y - r + 40)], hexc(c.get("band", "#8a2f3a")), 18)
         p.ellipse((x, y - r + 68), r * 0.95, 24, fill=shade(col, 1.25))
+    elif kind == "hardhat":      # 1970 work hard hat with a ridge and a brim
+        p.ellipse((x, y - r + 74), r * 0.98, 26, fill=shade(col, 0.9))
+        p.d.chord([(x - r * 0.84) * SS, (y - r - 44) * SS, (x + r * 0.84) * SS, (y - r + 170) * SS], 180, 360, fill=col, outline=INK, width=OL * SS)
+        p.line([(x, y - r - 40), (x, y - r + 60)], shade(col, 0.8), 14)
+    elif kind == "cap":          # baseball-style cap with a bill to the right
+        p.d.chord([(x - r * 0.8) * SS, (y - r - 36) * SS, (x + r * 0.8) * SS, (y - r + 150) * SS], 180, 360, fill=col, outline=INK, width=OL * SS)
+        p.ellipse((x + r * 0.7, y - r + 66), 88, 18, fill=shade(col, 0.8))
     elif kind == "hair":
         hc = hexc(c.get("hatColor", "#5a3a2a"))
         p.d.chord([(x - r - 4) * SS, (y - r - 8) * SS, (x + r + 4) * SS, (y + r * 0.2) * SS], 185, 355, fill=hc, outline=INK, width=OL * SS)
@@ -302,6 +309,10 @@ CHARS = [
     {"id": "rmA", "cloth": "#b8323a", "detail": "redcoat", "hat": "shako", "hatColor": "#1f1c26"},
     {"id": "rmB", "cloth": "#a82e36", "detail": "redcoat", "hat": "shako", "hatColor": "#1f1c26", "moustache": True},
     {"id": "baynes", "cloth": "#1f2a4a", "detail": "uniform", "hat": "bicorne", "hatColor": "#1c1a24", "cockade": False, "moustache": True},
+    {"id": "thornton", "cloth": "#e07a2e", "detail": "khaki", "hat": "hardhat", "hatColor": "#f2d14a", "glasses": True},
+    {"id": "workerA", "cloth": "#4a6aa0", "detail": "tunic", "hat": "hardhat", "hatColor": "#f2d14a"},
+    {"id": "workerB", "cloth": "#5d7a4a", "detail": "tunic", "hat": "hardhat", "hatColor": "#f4f0e6", "moustache": True},
+    {"id": "umen", "cloth": "#8a3a3a", "detail": "stripes", "stripe": "#d9c27a", "hat": "cap", "hatColor": "#2f4a7a", "moustache": True},
     {"id": "showman", "cloth": "#7a2f5a", "detail": "stripes", "stripe": "#e3bd45", "hat": "tophat", "hatColor": "#c43a3a", "band": "#e3bd45", "moustache": True},
 ]
 

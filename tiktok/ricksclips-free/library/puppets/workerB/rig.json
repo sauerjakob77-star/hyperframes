@@ -1,0 +1,98 @@
+{
+  "version": 2,
+  "name": "workerB",
+  "size": [470, 1000],
+  "feetY": 994,
+  "head": {
+    "center": [235, 262],
+    "diameter": 400
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "legL": {
+      "file": "legL.png",
+      "box": [136, 768, 64, 232],
+      "pivot": [192, 776]
+    },
+    "legR": {
+      "file": "legR.png",
+      "box": [270, 768, 64, 232],
+      "pivot": [278, 776]
+    },
+    "armL": {
+      "file": "armL.png",
+      "box": [40, 512, 76, 262],
+      "pivot": [108, 520]
+    },
+    "armR": {
+      "file": "armR.png",
+      "box": [354, 512, 76, 262],
+      "pivot": [362, 520]
+    },
+    "body": {
+      "file": "body.png",
+      "box": [80, 446, 310, 363],
+      "pivot": [235, 786]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [34, 14, 402, 449],
+      "pivot": [235, 468]
+    }
+  },
+  "order": ["legL", "legR", "armL", "armR", "body", "head"],
+  "eyes": [
+    {
+      "c": [183, 284],
+      "r": 15
+    },
+    {
+      "c": [297, 284],
+      "r": 15
+    }
+  ],
+  "faces": {
+    "happy": {
+      "file": "faces/happy.png",
+      "size": [522, 473],
+      "pivot": [261, 468],
+      "center": [261, 262],
+      "diameter": 400
+    },
+    "nervous": {
+      "file": "faces/nervous.png",
+      "size": [522, 473],
+      "pivot": [261, 468],
+      "center": [261, 262],
+      "diameter": 400
+    },
+    "shocked": {
+      "file": "faces/shocked.png",
+      "size": [522, 473],
+      "pivot": [261, 468],
+      "center": [261, 262],
+      "diameter": 400
+    },
+    "shouting": {
+      "file": "faces/shouting.png",
+      "size": [522, 473],
+      "pivot": [261, 468],
+      "center": [261, 262],
+      "diameter": 400
+    },
+    "confused": {
+      "file": "faces/confused.png",
+      "size": [522, 473],
+      "pivot": [261, 468],
+      "center": [261, 262],
+      "diameter": 400
+    },
+    "neutral": {
+      "file": "faces/neutral.png",
+      "size": [522, 473],
+      "pivot": [261, 468],
+      "center": [261, 262],
+      "diameter": 400
+    }
+  }
+}

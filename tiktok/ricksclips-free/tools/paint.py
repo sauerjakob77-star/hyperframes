@@ -306,6 +306,44 @@ def colorado(W=2520, H=1080):
     return np.asarray(im.convert("RGB"), float)
 
 
+def sand(n=1024):
+    """Pale beach sand: soft warm patches, fine grain, a few shell flecks. Tiles."""
+    a = np.array([226, 204, 160], float) * (0.9 + 0.16 * pnoise(n, 10, 51))[..., None]
+    a *= (0.95 + 0.08 * pnoise(n, 60, 52))[..., None]
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im); r = np.random.default_rng(1970)
+    for _ in range(5000):
+        x, y = r.uniform(0, n, 2); c = (196, 172, 128) if r.random() < 0.7 else (246, 236, 214)
+        d.point([(x, y)], fill=c)
+    for _ in range(400):
+        x, y = r.uniform(0, n, 2); w = r.uniform(18, 50)
+        for ox in (-n, 0, n):
+            for oy in (-n, 0, n): d.arc([x + ox - w, y + oy - 6, x + ox + w, y + oy + 6], 200, 340, fill=(206, 182, 138), width=2)
+    return np.asarray(im, float)
+
+
+def oregon(W=2520, H=1080):
+    """Grey-blue Pacific sky, the sea, a dark headland and grassy dunes (Florence, Oregon, 1970)."""
+    im, r = _sky(W, H, [104, 150, 206], [226, 226, 216], 70, 7)
+    hz = int(H * 0.8); xs = np.arange(0, W + 20, 20)
+    d = ImageDraw.Draw(im); d.rectangle([0, hz - 150, W, H], fill=(70, 120, 168, 255))
+    for k in range(5): d.line([(0, hz - 140 + k * 26), (W, hz - 140 + k * 26)], fill=(110, 156, 196, 255), width=3)
+    head = hz - 150 - 220 * np.exp(-((xs - W * 0.18) / 220.0) ** 2) - 120 * np.exp(-((xs - W * 0.78) / 160.0) ** 2)
+    head = np.where(head < hz - 152, head, hz + 50)
+    _ridge(im, xs, head, (62, 92, 84), H, 1.4)
+    dune = hz - 40 - 30 * np.abs(np.sin(xs / W * 2 * np.pi * 3.3))
+    _ridge(im, xs, dune, (206, 188, 146), H, 1.0)
+    d = ImageDraw.Draw(im)
+    for _ in range(160):
+        x = r.uniform(0, W); y = np.interp(x, xs, dune) + r.uniform(2, 12)
+        d.line([(x, y), (x + r.uniform(-8, 8), y - r.uniform(14, 30))], fill=(120, 142, 86, 255), width=3)
+    d.rectangle([0, hz, W, H], fill=(214, 194, 150, 255))
+    return np.asarray(im.convert("RGB"), float)
+
+
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "oregon":
+    lib = sys.argv[1]; save(oregon(), lib + "/bg/oregon.jpg"); save(sand(), lib + "/textures/sand.jpg"); print("ok"); sys.exit()
+
+
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "three":
     lib = sys.argv[1]; save(outback(), lib + "/bg/outback.jpg"); save(wheat(), lib + "/textures/wheat.jpg")
     save(sanjuan(), lib + "/bg/sanjuan.jpg"); save(water(), lib + "/textures/water.jpg"); save(colorado(), lib + "/bg/colorado.jpg"); print("ok"); sys.exit()
