@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rabbit",
+  "size": [760, 680],
+  "feetY": 678,
+  "head": {
+    "center": [380.0, 237.99999999999997],
+    "diameter": 340.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 760, 680],
+      "pivot": [380.0, 678]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [378, 0, 4, 4],
+      "pivot": [380.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

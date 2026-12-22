@@ -1,0 +1,12 @@
+{
+  "text": "Who cures a|plague with|a *band*?",
+  "tag": "TRUE STORY",
+  "card_at": 40.5,
+  "question": "audio/question.wav",
+  "question_at": 40.8,
+  "question_words": [0.0, 0.12, 0.4, 0.52, 0.8, 1.08, 1.18],
+  "hold": 0.7,
+  "splice_at": 40.3,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

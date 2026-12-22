@@ -1,0 +1,2080 @@
+{
+  "fps": 30,
+  "audio": {
+    "voice": "audio/voice.mp3",
+    "music": "audio/music.mp3",
+    "musicDb": -17
+  },
+  "words": "audio/words.json",
+  "captions": {
+    "wordsPer": 1
+  },
+  "moods": {
+    "day": {
+      "sun": {
+        "azimuth": 35,
+        "elevation": 55,
+        "color": "#ffe8c0",
+        "intensity": 2.6
+      },
+      "sky": {
+        "top": "#5a92e0",
+        "horizon": "#f4dcae"
+      },
+      "fill": {
+        "sky": "#8ea8ff",
+        "ground": "#5b6a4e",
+        "intensity": 1.1
+      }
+    },
+    "night": {
+      "sun": {
+        "azimuth": -40,
+        "elevation": 42,
+        "color": "#9fb4ff",
+        "intensity": 1.8
+      },
+      "sky": {
+        "top": "#0f1a58",
+        "horizon": "#4a4fa8"
+      },
+      "fill": {
+        "sky": "#6f80ee",
+        "ground": "#4d4290",
+        "intensity": 1.9
+      },
+      "exposure": 1.3
+    }
+  },
+  "lighting": [
+    {
+      "t": 0,
+      "mood": "day"
+    },
+    {
+      "t": "w:60",
+      "mood": "night",
+      "fade": 0.8
+    }
+  ],
+  "ground": {
+    "texture": "textures/grass.jpg",
+    "repeat": [300, 300],
+    "size": 600
+  },
+  "backdrop": {
+    "image": "bg/kentucky.jpg"
+  },
+  "ink": {
+    "set": 4
+  },
+  "characters": [
+    {
+      "id": "hwife",
+      "puppet": "puppets/farmwife",
+      "pos": [138.4, 0, -4.4],
+      "height": 1.8,
+      "face": "shocked"
+    },
+    {
+      "id": "hman1",
+      "puppet": "puppets/farmer",
+      "pos": [140.9, 0, -4.0],
+      "height": 1.8,
+      "face": "confused"
+    },
+    {
+      "id": "hman2",
+      "puppet": "puppets/townA",
+      "pos": [142.2, 0, -4.6],
+      "height": 1.8,
+      "face": "shocked",
+      "flip": true
+    },
+    {
+      "id": "meat0",
+      "puppet": "puppets/meatB",
+      "pos": [137.4, -4, -3.2],
+      "height": 0.55,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat1",
+      "puppet": "puppets/meatA",
+      "pos": [140.2, -4, -2.6],
+      "height": 0.55,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat2",
+      "puppet": "puppets/meatB",
+      "pos": [141.6, -4, -3.4],
+      "height": 0.55,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat3",
+      "puppet": "puppets/meatA",
+      "pos": [139.2, -4, -2.0],
+      "height": 0.55,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat4",
+      "puppet": "puppets/meatB",
+      "pos": [143.0, -4, -2.8],
+      "height": 0.55,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat5",
+      "puppet": "puppets/meatA",
+      "pos": [136.6, -4, -5.6],
+      "height": 0.55,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat6",
+      "puppet": "puppets/meatB",
+      "pos": [140.6, -4, -6.0],
+      "height": 0.55,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat7",
+      "puppet": "puppets/meatA",
+      "pos": [142.4, -4, -1.6],
+      "height": 0.55,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat8",
+      "puppet": "puppets/meatB",
+      "pos": [138.2, -4, -1.4],
+      "height": 0.55,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat9",
+      "puppet": "puppets/meatA",
+      "pos": [141.0, -4, -1.2],
+      "height": 0.55,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "hbite",
+      "puppet": "puppets/meatA",
+      "pos": [140.5, 1.15, -3.7],
+      "height": 0.28,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "wife",
+      "puppet": "puppets/farmwife",
+      "pos": [-0.2, 0, -4.4],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "man1",
+      "puppet": "puppets/farmer",
+      "pos": [6.5, 0, -2.0],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "man2",
+      "puppet": "puppets/townA",
+      "pos": [7.8, 0, -2.6],
+      "height": 1.8,
+      "face": "default",
+      "flip": true
+    },
+    {
+      "id": "meat10",
+      "puppet": "puppets/meatB",
+      "pos": [-3.0, -4, -3.0],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat11",
+      "puppet": "puppets/meatA",
+      "pos": [0.9, -4, -2.6],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat12",
+      "puppet": "puppets/meatB",
+      "pos": [-1.0, -4, -1.8],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat13",
+      "puppet": "puppets/meatA",
+      "pos": [2.2, -4, -3.6],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat14",
+      "puppet": "puppets/meatB",
+      "pos": [-4.2, -4, -5.0],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat15",
+      "puppet": "puppets/meatA",
+      "pos": [1.6, -4, -1.6],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat16",
+      "puppet": "puppets/meatB",
+      "pos": [-2.2, -4, -6.2],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat17",
+      "puppet": "puppets/meatA",
+      "pos": [3.4, -4, -2.2],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat18",
+      "puppet": "puppets/meatB",
+      "pos": [0.0, -4, -6.4],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat19",
+      "puppet": "puppets/meatA",
+      "pos": [-3.6, -4, -1.6],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat20",
+      "puppet": "puppets/meatB",
+      "pos": [4.6, -4, -4.4],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat21",
+      "puppet": "puppets/meatA",
+      "pos": [-5.4, -4, -3.2],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat22",
+      "puppet": "puppets/meatB",
+      "pos": [-0.6, -4, -2.4],
+      "height": 0.62,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat23",
+      "puppet": "puppets/meatA",
+      "pos": [-6.0, -4, -7.35],
+      "height": 0.36,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat24",
+      "puppet": "puppets/meatB",
+      "pos": [-4.6, -4, -7.35],
+      "height": 0.36,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat25",
+      "puppet": "puppets/meatA",
+      "pos": [-2.8, -4, -7.35],
+      "height": 0.36,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat26",
+      "puppet": "puppets/meatB",
+      "pos": [-1.2, -4, -7.35],
+      "height": 0.36,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat27",
+      "puppet": "puppets/meatA",
+      "pos": [4.6, -4, -7.35],
+      "height": 0.36,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat28",
+      "puppet": "puppets/meatB",
+      "pos": [6.4, -4, -7.35],
+      "height": 0.36,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "abite1",
+      "puppet": "puppets/meatB",
+      "pos": [1.0, -3, -2.1],
+      "height": 0.26,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "abite2",
+      "puppet": "puppets/meatA",
+      "pos": [2.4, -3, -2.6],
+      "height": 0.26,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "doc",
+      "puppet": "puppets/doctor",
+      "pos": [70.9, 0, -3.3],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "slide",
+      "puppet": "puppets/meatA",
+      "pos": [69.95, 1.12, -1.8],
+      "height": 0.24,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "cwife",
+      "puppet": "puppets/farmwife",
+      "pos": [-71.0, 0, -4.6],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "vul0",
+      "puppet": "puppets/vulture",
+      "pos": [-84.0, 6.2, -5.5],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "vul1",
+      "puppet": "puppets/vulture",
+      "pos": [-86.2, 7.1000000000000005, -7.5],
+      "height": 1.7,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "vul2",
+      "puppet": "puppets/vulture",
+      "pos": [-88.4, 8.0, -5.5],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "vul3",
+      "puppet": "puppets/vulture",
+      "pos": [-90.6, 6.2, -7.5],
+      "height": 1.7,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "vul4",
+      "puppet": "puppets/vulture",
+      "pos": [-92.8, 7.1000000000000005, -5.5],
+      "height": 1.5,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat29",
+      "puppet": "puppets/meatA",
+      "pos": [-74.4, -4, -4.0],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat30",
+      "puppet": "puppets/meatB",
+      "pos": [-73.30000000000001, -4, -4.9],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat31",
+      "puppet": "puppets/meatA",
+      "pos": [-72.2, -4, -5.8],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat32",
+      "puppet": "puppets/meatB",
+      "pos": [-71.10000000000001, -4, -4.0],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat33",
+      "puppet": "puppets/meatA",
+      "pos": [-70.0, -4, -4.9],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat34",
+      "puppet": "puppets/meatB",
+      "pos": [-68.9, -4, -5.8],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat35",
+      "puppet": "puppets/meatA",
+      "pos": [-67.80000000000001, -4, -4.0],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "meat36",
+      "puppet": "puppets/meatB",
+      "pos": [-66.7, -4, -4.9],
+      "height": 0.42,
+      "face": "default",
+      "flip": true,
+      "idle": false
+    },
+    {
+      "id": "meat37",
+      "puppet": "puppets/meatA",
+      "pos": [-65.60000000000001, -4, -5.8],
+      "height": 0.42,
+      "face": "default",
+      "idle": false
+    }
+  ],
+  "props": [
+    {
+      "type": "model",
+      "file": "models/barn.glb",
+      "pos": [144.5, 0, -13],
+      "height": 6.8,
+      "rotY": -12
+    },
+    {
+      "type": "model",
+      "file": "models/fence.glb",
+      "pos": [136.5, 0, -7.5],
+      "height": 1.2
+    },
+    {
+      "type": "model",
+      "file": "models/fence.glb",
+      "pos": [146.8, 0, -7.7],
+      "height": 1.2
+    },
+    {
+      "type": "house",
+      "pos": [131.5, 0, -14],
+      "size": [6, 4.2, 5],
+      "wall": "textures/planks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "tree",
+      "pos": [135.8, 0, -11],
+      "scale": 2.0
+    },
+    {
+      "type": "tree",
+      "pos": [150, 0, -10],
+      "scale": 1.7
+    },
+    {
+      "type": "tree",
+      "pos": [127, 0, -9],
+      "scale": 1.8
+    },
+    {
+      "type": "barrel",
+      "pos": [143.0, 0, -5.2]
+    },
+    {
+      "type": "crate",
+      "pos": [143.7, 0, -5.8],
+      "size": 0.7,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "model",
+      "file": "models/barn.glb",
+      "pos": [4.5, 0, -13],
+      "height": 6.8,
+      "rotY": -12
+    },
+    {
+      "type": "model",
+      "file": "models/fence.glb",
+      "pos": [-3.5, 0, -7.5],
+      "height": 1.2
+    },
+    {
+      "type": "model",
+      "file": "models/fence.glb",
+      "pos": [6.8, 0, -7.7],
+      "height": 1.2
+    },
+    {
+      "type": "house",
+      "pos": [-8.5, 0, -14],
+      "size": [6, 4.2, 5],
+      "wall": "textures/planks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "tree",
+      "pos": [-4.2, 0, -11],
+      "scale": 2.0
+    },
+    {
+      "type": "tree",
+      "pos": [10, 0, -10],
+      "scale": 1.7
+    },
+    {
+      "type": "tree",
+      "pos": [-13, 0, -9],
+      "scale": 1.8
+    },
+    {
+      "type": "barrel",
+      "pos": [3.0, 0, -5.2]
+    },
+    {
+      "type": "crate",
+      "pos": [3.7, 0, -5.8],
+      "size": 0.7,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "model",
+      "file": "models/kettle.glb",
+      "pos": [-1.7, 0, -4.4],
+      "height": 1.5
+    },
+    {
+      "type": "model",
+      "file": "models/desk.glb",
+      "pos": [70, 0, -2.2],
+      "height": 1.22
+    },
+    {
+      "type": "model",
+      "file": "models/microscope.glb",
+      "pos": [69.5, 1.12, -2.2],
+      "height": 0.6
+    },
+    {
+      "type": "house",
+      "pos": [70, 0, -8.5],
+      "size": [7.6, 5.4, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [61.8, 0, -9.5],
+      "size": [6.4, 4.8, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [78.2, 0, -9.5],
+      "size": [6.4, 5.0, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "model",
+      "file": "models/barn.glb",
+      "pos": [-65.5, 0, -13],
+      "height": 6.8,
+      "rotY": -12
+    },
+    {
+      "type": "model",
+      "file": "models/fence.glb",
+      "pos": [-73.5, 0, -7.5],
+      "height": 1.2
+    },
+    {
+      "type": "model",
+      "file": "models/fence.glb",
+      "pos": [-63.2, 0, -7.7],
+      "height": 1.2
+    },
+    {
+      "type": "house",
+      "pos": [-78.5, 0, -14],
+      "size": [6, 4.2, 5],
+      "wall": "textures/planks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "tree",
+      "pos": [-74.2, 0, -11],
+      "scale": 2.0
+    },
+    {
+      "type": "tree",
+      "pos": [-60, 0, -10],
+      "scale": 1.7
+    },
+    {
+      "type": "tree",
+      "pos": [-83, 0, -9],
+      "scale": 1.8
+    },
+    {
+      "type": "barrel",
+      "pos": [-67.0, 0, -5.2]
+    },
+    {
+      "type": "crate",
+      "pos": [-66.3, 0, -5.8],
+      "size": 0.7,
+      "texture": "textures/planks.jpg"
+    }
+  ],
+  "actions": [
+    {
+      "t": -0.29,
+      "who": "meat0",
+      "to": [137.4, 3.4, -3.2],
+      "over": 0.03
+    },
+    {
+      "t": -0.25,
+      "who": "meat0",
+      "to": [137.4, 0, -3.2],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": -0.14,
+      "who": "meat1",
+      "to": [140.2, 3.4, -2.6],
+      "over": 0.03
+    },
+    {
+      "t": -0.1,
+      "who": "meat1",
+      "to": [140.2, 0, -2.6],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0,
+      "who": "hwife",
+      "pose": {
+        "armL": 140,
+        "armR": -140,
+        "head": -14
+      }
+    },
+    {
+      "t": 0,
+      "who": "hman2",
+      "pose": {
+        "armL": 120,
+        "armR": -120
+      }
+    },
+    {
+      "t": 0.01,
+      "who": "meat2",
+      "to": [141.6, 3.4, -3.4],
+      "over": 0.03
+    },
+    {
+      "t": 0.05,
+      "who": "meat2",
+      "to": [141.6, 0, -3.4],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0.16,
+      "who": "meat3",
+      "to": [139.2, 3.4, -2.0],
+      "over": 0.03
+    },
+    {
+      "t": 0.2,
+      "who": "meat3",
+      "to": [139.2, 0, -2.0],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0.31,
+      "who": "meat4",
+      "to": [143.0, 3.4, -2.8],
+      "over": 0.03
+    },
+    {
+      "t": 0.35,
+      "who": "meat4",
+      "to": [143.0, 0, -2.8],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0.45,
+      "who": "meat0",
+      "hop": 0.12
+    },
+    {
+      "t": 0.46,
+      "who": "meat5",
+      "to": [136.6, 3.4, -5.6],
+      "over": 0.03
+    },
+    {
+      "t": 0.5,
+      "who": "meat5",
+      "to": [136.6, 0, -5.6],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0.6,
+      "who": "meat1",
+      "hop": 0.12
+    },
+    {
+      "t": 0.61,
+      "who": "meat6",
+      "to": [140.6, 3.4, -6.0],
+      "over": 0.03
+    },
+    {
+      "t": 0.65,
+      "who": "meat6",
+      "to": [140.6, 0, -6.0],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0.75,
+      "who": "meat2",
+      "hop": 0.12
+    },
+    {
+      "t": 0.76,
+      "who": "meat7",
+      "to": [142.4, 3.4, -1.6],
+      "over": 0.03
+    },
+    {
+      "t": 0.8,
+      "who": "meat7",
+      "to": [142.4, 0, -1.6],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 0.9,
+      "who": "meat3",
+      "hop": 0.12
+    },
+    {
+      "t": 0.91,
+      "who": "meat8",
+      "to": [138.2, 3.4, -1.4],
+      "over": 0.03
+    },
+    {
+      "t": 0.95,
+      "who": "meat8",
+      "to": [138.2, 0, -1.4],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 1.05,
+      "who": "meat4",
+      "hop": 0.12
+    },
+    {
+      "t": 1.06,
+      "who": "meat9",
+      "to": [141.0, 3.4, -1.2],
+      "over": 0.03
+    },
+    {
+      "t": 1.1,
+      "who": "meat9",
+      "to": [141.0, 0, -1.2],
+      "over": 0.7,
+      "ease": 0.1
+    },
+    {
+      "t": 1.2,
+      "who": "meat5",
+      "hop": 0.12
+    },
+    {
+      "t": 1.22,
+      "who": "hman1",
+      "face": "happy",
+      "pose": {
+        "armR": -95,
+        "head": 6
+      }
+    },
+    {
+      "t": 1.35,
+      "who": "meat6",
+      "hop": 0.12
+    },
+    {
+      "t": 1.5,
+      "who": "meat7",
+      "hop": 0.12
+    },
+    {
+      "t": 1.52,
+      "who": "hman2",
+      "face": "happy",
+      "pose": {
+        "armL": 0,
+        "armR": 0
+      }
+    },
+    {
+      "t": 1.57,
+      "who": "hman1",
+      "hop": 0.15
+    },
+    {
+      "t": 1.65,
+      "who": "meat8",
+      "hop": 0.12
+    },
+    {
+      "t": 1.8,
+      "who": "meat9",
+      "hop": 0.12
+    },
+    {
+      "t": 4.1,
+      "who": "wife",
+      "face": "happy",
+      "pose": {
+        "armR": -60
+      }
+    },
+    {
+      "t": 6.09,
+      "who": "meat10",
+      "to": [-3.0, 11, -3.0],
+      "over": 0.03
+    },
+    {
+      "t": 6.13,
+      "who": "meat10",
+      "to": [-3.0, 0, -3.0],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 6.28,
+      "who": "wife",
+      "face": "shocked",
+      "pose": {
+        "armL": 150,
+        "armR": -150,
+        "head": -16
+      }
+    },
+    {
+      "t": 6.31,
+      "who": "meat11",
+      "to": [0.9, 11, -2.6],
+      "over": 0.03
+    },
+    {
+      "t": 6.35,
+      "who": "meat11",
+      "to": [0.9, 0, -2.6],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 6.53,
+      "who": "meat12",
+      "to": [-1.0, 11, -1.8],
+      "over": 0.03
+    },
+    {
+      "t": 6.57,
+      "who": "meat12",
+      "to": [-1.0, 0, -1.8],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 6.75,
+      "who": "meat13",
+      "to": [2.2, 11, -3.6],
+      "over": 0.03
+    },
+    {
+      "t": 6.79,
+      "who": "meat13",
+      "to": [2.2, 0, -3.6],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 6.88,
+      "who": "meat10",
+      "hop": 0.12
+    },
+    {
+      "t": 6.97,
+      "who": "meat14",
+      "to": [-4.2, 11, -5.0],
+      "over": 0.03
+    },
+    {
+      "t": 7.01,
+      "who": "meat14",
+      "to": [-4.2, 0, -5.0],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 7.1,
+      "who": "meat11",
+      "hop": 0.12
+    },
+    {
+      "t": 7.19,
+      "who": "meat15",
+      "to": [1.6, 11, -1.6],
+      "over": 0.03
+    },
+    {
+      "t": 7.23,
+      "who": "meat15",
+      "to": [1.6, 0, -1.6],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 7.32,
+      "who": "meat12",
+      "hop": 0.12
+    },
+    {
+      "t": 7.41,
+      "who": "meat16",
+      "to": [-2.2, 11, -6.2],
+      "over": 0.03
+    },
+    {
+      "t": 7.45,
+      "who": "meat16",
+      "to": [-2.2, 0, -6.2],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 7.54,
+      "who": "meat13",
+      "hop": 0.12
+    },
+    {
+      "t": 7.63,
+      "who": "meat17",
+      "to": [3.4, 11, -2.2],
+      "over": 0.03
+    },
+    {
+      "t": 7.67,
+      "who": "meat17",
+      "to": [3.4, 0, -2.2],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 7.76,
+      "who": "meat14",
+      "hop": 0.12
+    },
+    {
+      "t": 7.85,
+      "who": "meat18",
+      "to": [0.0, 11, -6.4],
+      "over": 0.03
+    },
+    {
+      "t": 7.89,
+      "who": "meat18",
+      "to": [0.0, 0, -6.4],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 7.98,
+      "who": "meat15",
+      "hop": 0.12
+    },
+    {
+      "t": 8.07,
+      "who": "meat19",
+      "to": [-3.6, 11, -1.6],
+      "over": 0.03
+    },
+    {
+      "t": 8.1,
+      "who": "meat22",
+      "to": [-0.6, 11, -2.4],
+      "over": 0.03
+    },
+    {
+      "t": 8.11,
+      "who": "meat19",
+      "to": [-3.6, 0, -1.6],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 8.14,
+      "who": "meat22",
+      "to": [-0.6, 0, -2.4],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 8.2,
+      "who": "meat16",
+      "hop": 0.12
+    },
+    {
+      "t": 8.29,
+      "who": "meat20",
+      "to": [4.6, 11, -4.4],
+      "over": 0.03
+    },
+    {
+      "t": 8.33,
+      "who": "meat20",
+      "to": [4.6, 0, -4.4],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 8.42,
+      "who": "meat17",
+      "hop": 0.12
+    },
+    {
+      "t": 8.51,
+      "who": "meat21",
+      "to": [-5.4, 11, -3.2],
+      "over": 0.03
+    },
+    {
+      "t": 8.55,
+      "who": "meat21",
+      "to": [-5.4, 0, -3.2],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 8.64,
+      "who": "meat18",
+      "hop": 0.12
+    },
+    {
+      "t": 8.86,
+      "who": "meat19",
+      "hop": 0.12
+    },
+    {
+      "t": 8.89,
+      "who": "meat22",
+      "hop": 0.12
+    },
+    {
+      "t": 9.08,
+      "who": "meat20",
+      "hop": 0.12
+    },
+    {
+      "t": 9.3,
+      "who": "meat21",
+      "hop": 0.12
+    },
+    {
+      "t": 9.79,
+      "who": "meat23",
+      "to": [-6.0, 11.5, -7.35],
+      "over": 0.03
+    },
+    {
+      "t": 9.83,
+      "who": "meat23",
+      "to": [-6.0, 0.5, -7.35],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 9.92,
+      "who": "meat24",
+      "to": [-4.6, 11.98, -7.35],
+      "over": 0.03
+    },
+    {
+      "t": 9.96,
+      "who": "meat24",
+      "to": [-4.6, 0.98, -7.35],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 10.05,
+      "who": "meat25",
+      "to": [-2.8, 11.5, -7.35],
+      "over": 0.03
+    },
+    {
+      "t": 10.08,
+      "who": "wife",
+      "face": "nervous",
+      "pose": {
+        "armL": 30,
+        "armR": -30,
+        "head": 0
+      }
+    },
+    {
+      "t": 10.09,
+      "who": "meat25",
+      "to": [-2.8, 0.5, -7.35],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 10.18,
+      "who": "meat26",
+      "to": [-1.2, 11.98, -7.35],
+      "over": 0.03
+    },
+    {
+      "t": 10.22,
+      "who": "meat26",
+      "to": [-1.2, 0.98, -7.35],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 10.31,
+      "who": "meat27",
+      "to": [4.6, 11.5, -7.35],
+      "over": 0.03
+    },
+    {
+      "t": 10.35,
+      "who": "meat27",
+      "to": [4.6, 0.5, -7.35],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 10.44,
+      "who": "meat28",
+      "to": [6.4, 11.98, -7.35],
+      "over": 0.03
+    },
+    {
+      "t": 10.48,
+      "who": "meat28",
+      "to": [6.4, 0.98, -7.35],
+      "over": 0.75,
+      "ease": 0.1
+    },
+    {
+      "t": 10.58,
+      "who": "meat23",
+      "hop": 0.12
+    },
+    {
+      "t": 10.71,
+      "who": "meat24",
+      "hop": 0.12
+    },
+    {
+      "t": 10.84,
+      "who": "meat25",
+      "hop": 0.12
+    },
+    {
+      "t": 10.97,
+      "who": "meat26",
+      "hop": 0.12
+    },
+    {
+      "t": 11.1,
+      "who": "meat27",
+      "hop": 0.12
+    },
+    {
+      "t": 11.23,
+      "who": "meat28",
+      "hop": 0.12
+    },
+    {
+      "t": 11.26,
+      "who": "man1",
+      "to": [1.4, 0, -2.4],
+      "walk": true,
+      "over": 1.0
+    },
+    {
+      "t": 11.41,
+      "who": "man2",
+      "to": [2.8, 0, -2.9],
+      "walk": true,
+      "over": 1.0
+    },
+    {
+      "t": 12.06,
+      "who": "abite1",
+      "to": [1.0, 1.15, -2.1],
+      "over": 0.3
+    },
+    {
+      "t": 12.06,
+      "who": "man1",
+      "pose": {
+        "armR": -95
+      }
+    },
+    {
+      "t": 12.16,
+      "who": "abite2",
+      "to": [2.4, 1.15, -2.6],
+      "over": 0.3
+    },
+    {
+      "t": 12.16,
+      "who": "man2",
+      "pose": {
+        "armL": 95
+      }
+    },
+    {
+      "t": 12.7,
+      "who": "man1",
+      "face": "happy",
+      "hop": 0.2,
+      "pose": {
+        "head": 8
+      }
+    },
+    {
+      "t": 13.5,
+      "who": "man2",
+      "face": "happy",
+      "hop": 0.2,
+      "pose": {
+        "head": -8
+      }
+    },
+    {
+      "t": 13.7,
+      "who": "man1",
+      "face": "confused"
+    },
+    {
+      "t": 14.56,
+      "who": "man1",
+      "face": "default",
+      "pose": {
+        "armR": 0,
+        "head": 0
+      }
+    },
+    {
+      "t": 14.56,
+      "who": "man2",
+      "face": "default",
+      "pose": {
+        "armL": 0,
+        "head": 0
+      }
+    },
+    {
+      "t": 14.56,
+      "who": "abite1",
+      "to": [1.0, -3, -2.1],
+      "over": 0.05
+    },
+    {
+      "t": 14.56,
+      "who": "abite2",
+      "to": [2.4, -3, -2.6],
+      "over": 0.05
+    },
+    {
+      "t": 14.86,
+      "who": "doc",
+      "pose": {
+        "head": -14,
+        "armR": -40
+      }
+    },
+    {
+      "t": 16.96,
+      "who": "doc",
+      "face": "shocked",
+      "pose": {
+        "head": 0,
+        "armR": -150
+      }
+    },
+    {
+      "t": 17.21,
+      "who": "doc",
+      "hop": 0.2
+    },
+    {
+      "t": 17.74,
+      "who": "doc",
+      "face": "nervous",
+      "pose": {
+        "armR": -60,
+        "armL": 60
+      }
+    },
+    {
+      "t": 18.76,
+      "who": "vul0",
+      "to": [-68.5, 6.2, -5.5],
+      "over": 2.8
+    },
+    {
+      "t": 18.76,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 18.86,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 18.96,
+      "who": "vul1",
+      "to": [-70.1, 7.1000000000000005, -7.5],
+      "over": 2.8
+    },
+    {
+      "t": 18.96,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 19.06,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 19.11,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 19.16,
+      "who": "vul2",
+      "to": [-71.7, 8.0, -5.5],
+      "over": 2.8
+    },
+    {
+      "t": 19.16,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 19.21,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 19.31,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 19.36,
+      "who": "vul3",
+      "to": [-73.3, 6.2, -7.5],
+      "over": 2.8
+    },
+    {
+      "t": 19.41,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 19.46,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 19.51,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 19.56,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 19.56,
+      "who": "vul4",
+      "to": [-74.9, 7.1000000000000005, -5.5],
+      "over": 2.8
+    },
+    {
+      "t": 19.66,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 19.76,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 19.81,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 19.86,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 19.91,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 20.01,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 20.11,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 20.16,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 20.21,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 20.26,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 20.36,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 20.46,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 20.51,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 20.56,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 20.61,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 20.71,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 20.81,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 20.86,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 20.91,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 20.96,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 21.06,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 21.16,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 21.21,
+      "who": "vul0",
+      "hop": 0.25
+    },
+    {
+      "t": 21.26,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 21.31,
+      "who": "vul1",
+      "hop": 0.25
+    },
+    {
+      "t": 21.41,
+      "who": "vul2",
+      "hop": 0.25
+    },
+    {
+      "t": 21.41,
+      "who": "meat29",
+      "to": [-74.4, 6.4, -4.0],
+      "over": 0.03
+    },
+    {
+      "t": 21.45,
+      "who": "meat29",
+      "to": [-74.4, 0, -4.0],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 21.51,
+      "who": "vul3",
+      "hop": 0.25
+    },
+    {
+      "t": 21.52,
+      "who": "meat30",
+      "to": [-73.30000000000001, 6.4, -4.9],
+      "over": 0.03
+    },
+    {
+      "t": 21.56,
+      "who": "meat30",
+      "to": [-73.30000000000001, 0, -4.9],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 21.61,
+      "who": "vul4",
+      "hop": 0.25
+    },
+    {
+      "t": 21.63,
+      "who": "meat31",
+      "to": [-72.2, 6.4, -5.8],
+      "over": 0.03
+    },
+    {
+      "t": 21.67,
+      "who": "meat31",
+      "to": [-72.2, 0, -5.8],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 21.74,
+      "who": "meat32",
+      "to": [-71.10000000000001, 6.4, -4.0],
+      "over": 0.03
+    },
+    {
+      "t": 21.78,
+      "who": "meat32",
+      "to": [-71.10000000000001, 0, -4.0],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 21.8,
+      "who": "cwife",
+      "face": "shocked",
+      "pose": {
+        "armL": 140,
+        "armR": -140,
+        "head": -16
+      }
+    },
+    {
+      "t": 21.85,
+      "who": "meat33",
+      "to": [-70.0, 6.4, -4.9],
+      "over": 0.03
+    },
+    {
+      "t": 21.89,
+      "who": "meat33",
+      "to": [-70.0, 0, -4.9],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 21.96,
+      "who": "meat34",
+      "to": [-68.9, 6.4, -5.8],
+      "over": 0.03
+    },
+    {
+      "t": 22.0,
+      "who": "meat34",
+      "to": [-68.9, 0, -5.8],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 22.07,
+      "who": "meat35",
+      "to": [-67.80000000000001, 6.4, -4.0],
+      "over": 0.03
+    },
+    {
+      "t": 22.1,
+      "who": "meat29",
+      "hop": 0.12
+    },
+    {
+      "t": 22.11,
+      "who": "meat35",
+      "to": [-67.80000000000001, 0, -4.0],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 22.18,
+      "who": "meat36",
+      "to": [-66.7, 6.4, -4.9],
+      "over": 0.03
+    },
+    {
+      "t": 22.21,
+      "who": "meat30",
+      "hop": 0.12
+    },
+    {
+      "t": 22.22,
+      "who": "meat36",
+      "to": [-66.7, 0, -4.9],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 22.24,
+      "who": "vul0",
+      "to": [-54, 10.7, -7.5],
+      "over": 1.6
+    },
+    {
+      "t": 22.29,
+      "who": "meat37",
+      "to": [-65.60000000000001, 6.4, -5.8],
+      "over": 0.03
+    },
+    {
+      "t": 22.32,
+      "who": "meat31",
+      "hop": 0.12
+    },
+    {
+      "t": 22.33,
+      "who": "meat37",
+      "to": [-65.60000000000001, 0, -5.8],
+      "over": 0.65,
+      "ease": 0.1
+    },
+    {
+      "t": 22.34,
+      "who": "vul1",
+      "to": [-55, 11.600000000000001, -9.5],
+      "over": 1.6
+    },
+    {
+      "t": 22.43,
+      "who": "meat32",
+      "hop": 0.12
+    },
+    {
+      "t": 22.44,
+      "who": "vul2",
+      "to": [-56, 12.5, -7.5],
+      "over": 1.6
+    },
+    {
+      "t": 22.54,
+      "who": "vul3",
+      "to": [-57, 10.7, -9.5],
+      "over": 1.6
+    },
+    {
+      "t": 22.54,
+      "who": "meat33",
+      "hop": 0.12
+    },
+    {
+      "t": 22.64,
+      "who": "vul4",
+      "to": [-58, 11.600000000000001, -7.5],
+      "over": 1.6
+    },
+    {
+      "t": 22.65,
+      "who": "meat34",
+      "hop": 0.12
+    },
+    {
+      "t": 22.76,
+      "who": "meat35",
+      "hop": 0.12
+    },
+    {
+      "t": 22.87,
+      "who": "meat36",
+      "hop": 0.12
+    },
+    {
+      "t": 22.98,
+      "who": "meat37",
+      "hop": 0.12
+    },
+    {
+      "t": 24.12,
+      "who": "man1",
+      "face": "nervous"
+    },
+    {
+      "t": 24.22,
+      "who": "man2",
+      "face": "nervous"
+    },
+    {
+      "t": 25.45,
+      "who": "man1",
+      "face": "shocked",
+      "shake": 1.4,
+      "pose": {
+        "armL": 140,
+        "armR": -140
+      }
+    },
+    {
+      "t": 25.55,
+      "who": "man2",
+      "face": "shocked",
+      "shake": 1.4,
+      "pose": {
+        "armL": 140,
+        "armR": -140
+      }
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "anchor": [139.6, 1.5, -3.6],
+      "distance": 7.4,
+      "yaw": 8,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 8,
+      "pan": [-16, 6]
+    },
+    {
+      "start": "w:5",
+      "anchor": [141.4, 1.6, -4.2],
+      "distance": 5.2,
+      "yaw": -12,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [14, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:10",
+      "anchor": [0, 1.8, -5],
+      "distance": 14,
+      "yaw": 12,
+      "pitch": 9,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [-14, 4]
+    },
+    {
+      "start": "w:13",
+      "target": "wife",
+      "headWidth": 0.2,
+      "yaw": -12,
+      "zoom": 6,
+      "pan": [12, 0]
+    },
+    {
+      "start": "w:22",
+      "anchor": [-0.8, 2.0, -3.8],
+      "distance": 6.5,
+      "yaw": 10,
+      "pitch": -2,
+      "frameY": 0.0,
+      "zoom": 7,
+      "pan": [-12, 6]
+    },
+    {
+      "start": "w:34",
+      "anchor": [-0.6, 0.35, -2.4],
+      "distance": 3.2,
+      "yaw": -14,
+      "pitch": 14,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [10, 0]
+    },
+    {
+      "start": "w:40",
+      "anchor": [-0.5, 0.8, -4.5],
+      "distance": 13,
+      "yaw": 14,
+      "pitch": 22,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [-14, 0]
+    },
+    {
+      "start": "w:49",
+      "anchor": [2.0, 1.5, -2.6],
+      "distance": 7,
+      "yaw": -10,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [12, 0]
+    },
+    {
+      "start": "w:53",
+      "target": "man1",
+      "headWidth": 0.22,
+      "yaw": 12,
+      "zoom": 6,
+      "pan": [-12, 0]
+    },
+    {
+      "start": "w:56",
+      "target": "man2",
+      "headWidth": 0.22,
+      "yaw": -12,
+      "zoom": 6,
+      "pan": [12, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:60",
+      "anchor": [70, 1.6, -2.6],
+      "distance": 8.5,
+      "yaw": 10,
+      "pitch": 9,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [-12, 4]
+    },
+    {
+      "start": "w:69",
+      "anchor": [69.9, 1.5, -2.2],
+      "distance": 4.2,
+      "yaw": -12,
+      "pitch": 8,
+      "frameY": 0.0,
+      "zoom": 7,
+      "pan": [12, 0]
+    },
+    {
+      "start": "w:71",
+      "target": "doc",
+      "headWidth": 0.22,
+      "yaw": 10,
+      "zoom": 6,
+      "pan": [-12, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:74",
+      "anchor": [-70, 2.6, -4.5],
+      "distance": 13,
+      "yaw": 8,
+      "pitch": 2,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [-12, 6]
+    },
+    {
+      "start": "w:77",
+      "anchor": [-71.5, 6.4, -6],
+      "distance": 11,
+      "yaw": -10,
+      "pitch": -14,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [12, 0]
+    },
+    {
+      "start": "w:85",
+      "anchor": [-70.5, 2.4, -4.4],
+      "distance": 11,
+      "yaw": 10,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [-10, 0]
+    },
+    {
+      "start": "w:88",
+      "anchor": [-66, 7, -7],
+      "distance": 13,
+      "yaw": -8,
+      "pitch": -12,
+      "frameY": 0.0,
+      "zoom": -5,
+      "pan": [16, 6],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:96",
+      "anchor": [2.1, 1.6, -2.6],
+      "distance": 5.5,
+      "yaw": 8,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [-10, 0]
+    },
+    {
+      "start": "w:102",
+      "target": "man1",
+      "headWidth": 0.24,
+      "yaw": -8,
+      "pitch": 4,
+      "zoom": 9,
+      "pan": [10, 0]
+    }
+  ],
+  "end": 26.84
+}

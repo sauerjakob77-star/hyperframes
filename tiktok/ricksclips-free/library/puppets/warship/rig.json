@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "warship",
+  "size": [2000, 1700],
+  "feetY": 1698,
+  "head": {
+    "center": [1000.0, 595.0],
+    "diameter": 850.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 2000, 1700],
+      "pivot": [1000.0, 1698]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [998, 0, 4, 4],
+      "pivot": [1000.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

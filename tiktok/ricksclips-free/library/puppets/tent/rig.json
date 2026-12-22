@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "tent",
+  "size": [1800, 1600],
+  "feetY": 1598,
+  "head": {
+    "center": [900.0, 560.0],
+    "diameter": 800.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1800, 1600],
+      "pivot": [900.0, 1598]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [898, 0, 4, 4],
+      "pivot": [900.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

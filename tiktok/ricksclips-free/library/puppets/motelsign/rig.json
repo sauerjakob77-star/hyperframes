@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "motelsign",
+  "size": [900, 1300],
+  "feetY": 1298,
+  "head": {
+    "center": [450.0, 454.99999999999994],
+    "diameter": 450.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 900, 1300],
+      "pivot": [450.0, 1298]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [448, 0, 4, 4],
+      "pivot": [450.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

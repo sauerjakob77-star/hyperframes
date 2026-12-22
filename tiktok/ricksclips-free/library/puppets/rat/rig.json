@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rat",
+  "size": [1000, 460],
+  "feetY": 458,
+  "head": {
+    "center": [500.0, 161.0],
+    "diameter": 230.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1000, 460],
+      "pivot": [500.0, 458]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [498, 0, 4, 4],
+      "pivot": [500.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

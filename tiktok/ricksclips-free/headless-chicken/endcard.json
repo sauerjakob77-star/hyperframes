@@ -1,0 +1,12 @@
+{
+  "text": "Can a chicken|live without|a *head*?",
+  "tag": "TRUE STORY",
+  "card_at": 23.94,
+  "question": "audio/question.wav",
+  "question_at": 24.24,
+  "question_words": [0.0, 0.12, 0.22, 0.44, 0.84, 1.2, 1.36],
+  "hold": 0.7,
+  "splice_at": 23.78,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

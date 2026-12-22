@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "carriage",
+  "size": [1600, 1100],
+  "feetY": 1098,
+  "head": {
+    "center": [800.0, 385.0],
+    "diameter": 550.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1600, 1100],
+      "pivot": [800.0, 1098]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [798, 0, 4, 4],
+      "pivot": [800.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

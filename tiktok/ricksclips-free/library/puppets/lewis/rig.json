@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "lewis",
+  "size": [1100, 520],
+  "feetY": 518,
+  "head": {
+    "center": [550.0, 182.0],
+    "diameter": 260.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 1100, 520],
+      "pivot": [550.0, 518]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [548, 0, 4, 4],
+      "pivot": [550.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

@@ -1,0 +1,12 @@
+{
+  "text": "Would you|go to war|over a *pig*?",
+  "tag": "TRUE STORY",
+  "card_at": 26.54,
+  "question": "audio/question.wav",
+  "question_at": 26.84,
+  "question_words": [0.0, 0.08, 0.22, 0.36, 0.52, 0.8, 1.12, 1.26],
+  "hold": 0.7,
+  "splice_at": 26.38,
+  "source": "out.mp4",
+  "out": "final.mp4"
+}

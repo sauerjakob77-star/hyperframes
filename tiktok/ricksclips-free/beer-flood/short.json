@@ -1,0 +1,1136 @@
+{
+  "fps": 30,
+  "audio": {
+    "voice": "audio/voice.mp3",
+    "music": "audio/music.mp3",
+    "musicDb": -17
+  },
+  "words": "audio/words.json",
+  "captions": {
+    "wordsPer": 1
+  },
+  "moods": {
+    "day": {
+      "sun": {
+        "azimuth": 35,
+        "elevation": 52,
+        "color": "#ffe0b5",
+        "intensity": 2.5
+      },
+      "sky": {
+        "top": "#5f86d8",
+        "horizon": "#f2b98a"
+      },
+      "fill": {
+        "sky": "#8ea2ff",
+        "ground": "#6a3b6e",
+        "intensity": 1.1
+      }
+    },
+    "night": {
+      "sun": {
+        "azimuth": -40,
+        "elevation": 42,
+        "color": "#9fb4ff",
+        "intensity": 1.8
+      },
+      "sky": {
+        "top": "#0f1a58",
+        "horizon": "#4a4fa8"
+      },
+      "fill": {
+        "sky": "#6f80ee",
+        "ground": "#4d4290",
+        "intensity": 1.9
+      },
+      "exposure": 1.3
+    }
+  },
+  "lighting": [
+    {
+      "t": 0,
+      "mood": "day"
+    },
+    {
+      "t": "w:56",
+      "mood": "night",
+      "fade": 0.8
+    }
+  ],
+  "ground": {
+    "texture": "textures/cobble.jpg",
+    "repeat": [300, 300],
+    "size": 600
+  },
+  "backdrop": {
+    "image": "bg/strasbourg.jpg"
+  },
+  "ink": {
+    "set": 4
+  },
+  "characters": [
+    {
+      "id": "hwave0",
+      "puppet": "puppets/beerwave",
+      "pos": [138.4, 0, -15.0],
+      "height": 4.6,
+      "face": "default"
+    },
+    {
+      "id": "hwave1",
+      "puppet": "puppets/beerwave",
+      "pos": [142.4, 0, -16.5],
+      "height": 4.2,
+      "face": "default"
+    },
+    {
+      "id": "hrun0",
+      "puppet": "puppets/townA",
+      "pos": [138.6, 0, -8.0],
+      "height": 1.8,
+      "face": "shocked"
+    },
+    {
+      "id": "hrun1",
+      "puppet": "puppets/townB",
+      "pos": [141.3, 0, -9.4],
+      "height": 1.8,
+      "face": "shocked"
+    },
+    {
+      "id": "hrun2",
+      "puppet": "puppets/clerk",
+      "pos": [140.1, 0, -10.8],
+      "height": 1.8,
+      "face": "shocked"
+    },
+    {
+      "id": "hoop",
+      "puppet": "puppets/hoop",
+      "pos": [-3.5, 5.4, -6.68],
+      "height": 1.6,
+      "face": "default",
+      "idle": false
+    },
+    {
+      "id": "clerk",
+      "puppet": "puppets/clerk",
+      "pos": [0.8, 0, -3.4],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "brewer",
+      "puppet": "puppets/brewer",
+      "pos": [2.6, 0, -2.4],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "awave0",
+      "puppet": "puppets/beerwave",
+      "pos": [-3.5, -4.8, -6.4],
+      "height": 4.8,
+      "face": "default"
+    },
+    {
+      "id": "awave1",
+      "puppet": "puppets/beerwave",
+      "pos": [4.8, -4.8, -8.2],
+      "height": 4.4,
+      "face": "default"
+    },
+    {
+      "id": "awave2",
+      "puppet": "puppets/beerwave",
+      "pos": [-11, -4.8, -8.2],
+      "height": 4.4,
+      "face": "default"
+    },
+    {
+      "id": "fam0",
+      "puppet": "puppets/townB",
+      "pos": [66.8, 0, -4.2],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "fam1",
+      "puppet": "puppets/townC",
+      "pos": [67.8, 0, -3.0],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "fam2",
+      "puppet": "puppets/troffea",
+      "pos": [73.0, 0, -9.6],
+      "height": 1.8,
+      "face": "default",
+      "flip": true
+    },
+    {
+      "id": "fam3",
+      "puppet": "puppets/townA",
+      "pos": [72.4, 0, -3.4],
+      "height": 1.8,
+      "face": "default",
+      "flip": true
+    },
+    {
+      "id": "bwave0",
+      "puppet": "puppets/beerwave",
+      "pos": [68.6, 0, -24.5],
+      "height": 4.6,
+      "face": "default"
+    },
+    {
+      "id": "bwave1",
+      "puppet": "puppets/beerwave",
+      "pos": [72.0, 0, -25.7],
+      "height": 4.3,
+      "face": "default"
+    },
+    {
+      "id": "mourn0",
+      "puppet": "puppets/townB",
+      "pos": [208.0, 0, -2.0],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "mourn1",
+      "puppet": "puppets/townA",
+      "pos": [209.4, 0, -2.6],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "mourn2",
+      "puppet": "puppets/troffea",
+      "pos": [210.8, 0, -2.3],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "mourn3",
+      "puppet": "puppets/townC",
+      "pos": [212.1, 0, -1.8],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "mourn4",
+      "puppet": "puppets/clerk",
+      "pos": [206.8, 0, -1.4],
+      "height": 1.8,
+      "face": "nervous"
+    },
+    {
+      "id": "coroner",
+      "puppet": "puppets/doctor",
+      "pos": [-141.4, 0, -0.6],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "brewerD",
+      "puppet": "puppets/brewer",
+      "pos": [-138.7, 0, 0],
+      "height": 1.8,
+      "face": "default"
+    },
+    {
+      "id": "bag",
+      "puppet": "puppets/moneybag",
+      "pos": [-137.6, 7.5, 0.6],
+      "height": 1.0,
+      "face": "default",
+      "idle": false
+    }
+  ],
+  "props": [
+    {
+      "type": "house",
+      "pos": [133.8, 0, -3.5],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [133.8, 0, -10],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [133.8, 0, -16.5],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [146.2, 0, -3.5],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [146.2, 0, -10],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [146.2, 0, -16.5],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [140, 0, -22],
+      "size": [16, 6.5, 0.8],
+      "texture": "textures/bricks.jpg",
+      "repeat": [3, 1]
+    },
+    {
+      "type": "barrel",
+      "pos": [136.6, 0, -6.5]
+    },
+    {
+      "type": "crate",
+      "pos": [143.3, 0, -7.2],
+      "size": 0.8,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "post",
+      "pos": [136.4, 0, 0.8],
+      "h": 2.6
+    },
+    {
+      "type": "model",
+      "file": "models/vat.glb",
+      "pos": [-3.5, 0, -9],
+      "height": 7.6
+    },
+    {
+      "type": "model",
+      "file": "models/vat.glb",
+      "pos": [4.8, 0, -10.5],
+      "height": 7.6,
+      "rotY": 30
+    },
+    {
+      "type": "model",
+      "file": "models/vat.glb",
+      "pos": [-11, 0, -10.5],
+      "height": 7.6,
+      "rotY": -20
+    },
+    {
+      "type": "house",
+      "pos": [-13, 0, -20],
+      "size": [8.4, 9.5, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-4.5, 0, -20],
+      "size": [8.4, 8.3, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [4, 0, -20],
+      "size": [8.4, 9.5, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [12.5, 0, -20],
+      "size": [8.4, 8.3, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [12, 0, -6],
+      "size": [0.8, 5.5, 14],
+      "texture": "textures/bricks.jpg"
+    },
+    {
+      "type": "barrel",
+      "pos": [2.5, 0, -3.8]
+    },
+    {
+      "type": "barrel",
+      "pos": [3.4, 0, -4.4],
+      "color": "#6a4030"
+    },
+    {
+      "type": "barrel",
+      "pos": [2.9, 0.95, -4.1]
+    },
+    {
+      "type": "crate",
+      "pos": [-7.5, 0, -4.5],
+      "size": 0.9,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [63.8, 0, -3.5],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [63.8, 0, -10],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [63.8, 0, -16.5],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [76.2, 0, -3.5],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [76.2, 0, -10],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [76.2, 0, -16.5],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [70, 0, -22],
+      "size": [16, 6.5, 0.8],
+      "texture": "textures/bricks.jpg",
+      "repeat": [3, 1]
+    },
+    {
+      "type": "barrel",
+      "pos": [66.6, 0, -6.5]
+    },
+    {
+      "type": "crate",
+      "pos": [73.3, 0, -7.2],
+      "size": 0.8,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "post",
+      "pos": [66.4, 0, 0.8],
+      "h": 2.6
+    },
+    {
+      "type": "house",
+      "pos": [210, 0, -6.5],
+      "size": [8, 5.2, 6],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [201, 0, -7],
+      "size": [6, 5.6, 6],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [219, 0, -7],
+      "size": [6, 4.8, 6],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "post",
+      "pos": [213.4, 0, -2.2],
+      "h": 2.2
+    },
+    {
+      "type": "house",
+      "pos": [-76.2, 0, -3.5],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-76.2, 0, -10],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-76.2, 0, -16.5],
+      "size": [4.4, 4.6, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-63.8, 0, -3.5],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-63.8, 0, -16.5],
+      "size": [4.4, 5.199999999999999, 6.0],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "wall",
+      "pos": [-70, 0, -22],
+      "size": [16, 6.5, 0.8],
+      "texture": "textures/bricks.jpg",
+      "repeat": [3, 1]
+    },
+    {
+      "type": "barrel",
+      "pos": [-73.4, 0, -6.5]
+    },
+    {
+      "type": "crate",
+      "pos": [-66.7, 0, -7.2],
+      "size": 0.8,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "post",
+      "pos": [-73.6, 0, 0.8],
+      "h": 2.6
+    },
+    {
+      "type": "box",
+      "pos": [-70, 0, -8],
+      "size": [16, 0.06, 36],
+      "color": "#b07a48"
+    },
+    {
+      "type": "crate",
+      "pos": [-64.8, 0.03, -9.5],
+      "size": 1.1,
+      "rotY": 25,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "crate",
+      "pos": [-65.8, 0.03, -11],
+      "size": 0.9500000000000001,
+      "rotY": -18,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "crate",
+      "pos": [-63.4, 0.03, -11.8],
+      "size": 0.8,
+      "rotY": 40,
+      "texture": "textures/planks.jpg"
+    },
+    {
+      "type": "barrel",
+      "pos": [-72.0, 0.03, -4.2],
+      "color": "#6a4030"
+    },
+    {
+      "type": "house",
+      "pos": [-143.6, 0, -9.5],
+      "size": [6.4, 7.2, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-137.0, 0, -9.5],
+      "size": [6.4, 6.4, 5],
+      "wall": "textures/bricks.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-129.5, 0, -9.5],
+      "size": [6, 6, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "house",
+      "pos": [-151, 0, -9.5],
+      "size": [6, 6.4, 5],
+      "wall": "textures/plaster.jpg",
+      "roofTexture": "textures/shingles.jpg"
+    },
+    {
+      "type": "barrel",
+      "pos": [-144.2, 0, -4.2]
+    },
+    {
+      "type": "tree",
+      "pos": [-133.5, 0, -5.5],
+      "scale": 1.3
+    }
+  ],
+  "actions": [
+    {
+      "t": 0.0,
+      "who": "hwave0",
+      "to": [138.4, 0, 3],
+      "over": 3.6
+    },
+    {
+      "t": 0.0,
+      "who": "hrun0",
+      "to": [137.76, 0, 9],
+      "walk": true,
+      "over": 3.2,
+      "shake": 3.0,
+      "pose": {
+        "armL": 130,
+        "armR": -130
+      }
+    },
+    {
+      "t": 0.0,
+      "who": "hrun1",
+      "to": [142.08, 0, 10],
+      "walk": true,
+      "over": 3.2,
+      "shake": 3.0,
+      "pose": {
+        "armL": 130,
+        "armR": -130
+      }
+    },
+    {
+      "t": 0.0,
+      "who": "hrun2",
+      "to": [140.16, 0, 11],
+      "walk": true,
+      "over": 3.2,
+      "shake": 3.0,
+      "pose": {
+        "armL": 130,
+        "armR": -130
+      }
+    },
+    {
+      "t": 0,
+      "who": "mourn0",
+      "pose": {
+        "head": 12
+      }
+    },
+    {
+      "t": 0,
+      "who": "mourn1",
+      "pose": {
+        "head": -12
+      }
+    },
+    {
+      "t": 0,
+      "who": "mourn2",
+      "pose": {
+        "head": 12
+      }
+    },
+    {
+      "t": 0,
+      "who": "mourn3",
+      "pose": {
+        "head": -12
+      }
+    },
+    {
+      "t": 0,
+      "who": "mourn4",
+      "pose": {
+        "head": 12
+      }
+    },
+    {
+      "t": 0.15,
+      "who": "hwave1",
+      "to": [142.4, 0, 3],
+      "over": 3.6
+    },
+    {
+      "t": 8.79,
+      "who": "hoop",
+      "to": [-1.9, 0, -5.6],
+      "over": 0.55,
+      "ease": 0.1
+    },
+    {
+      "t": 8.84,
+      "who": "clerk",
+      "face": "shocked",
+      "pose": {
+        "armR": -120,
+        "head": -10
+      }
+    },
+    {
+      "t": 9.34,
+      "who": "hoop",
+      "hop": 0.25
+    },
+    {
+      "t": 9.44,
+      "who": "clerk",
+      "face": "nervous",
+      "pose": {
+        "armR": 0
+      }
+    },
+    {
+      "t": 9.54,
+      "who": "brewer",
+      "face": "happy",
+      "pose": {
+        "armL": 60,
+        "armR": -60,
+        "head": 8
+      }
+    },
+    {
+      "t": 10.44,
+      "who": "brewer",
+      "face": "default",
+      "pose": {
+        "armL": 0,
+        "armR": 0,
+        "head": 0
+      }
+    },
+    {
+      "t": 11.23,
+      "who": "clerk",
+      "face": "shocked",
+      "shake": 1.4,
+      "pose": {
+        "armL": 140,
+        "armR": -140
+      }
+    },
+    {
+      "t": 11.23,
+      "who": "awave0",
+      "to": [-3.5, 0, -6.4],
+      "over": 0.45,
+      "shake": 0.6
+    },
+    {
+      "t": 11.28,
+      "who": "brewer",
+      "face": "shocked",
+      "shake": 1.2,
+      "pose": {
+        "armL": 120,
+        "armR": -120
+      }
+    },
+    {
+      "t": 11.89,
+      "who": "awave1",
+      "to": [4.8, 0, -8.2],
+      "over": 0.45,
+      "shake": 0.6
+    },
+    {
+      "t": 12.09,
+      "who": "awave2",
+      "to": [-11, 0, -8.2],
+      "over": 0.45,
+      "shake": 0.6
+    },
+    {
+      "t": 13.18,
+      "who": "awave0",
+      "to": [-2, 0, 6],
+      "over": 1.7
+    },
+    {
+      "t": 13.33,
+      "who": "awave1",
+      "to": [3.5, 0, 5],
+      "over": 1.9
+    },
+    {
+      "t": 13.38,
+      "who": "clerk",
+      "to": [4, 0, 6],
+      "walk": true,
+      "over": 1.6
+    },
+    {
+      "t": 13.48,
+      "who": "brewer",
+      "to": [7.5, 0, 5],
+      "walk": true,
+      "over": 1.6
+    },
+    {
+      "t": 14.26,
+      "who": "awave2",
+      "to": [-7, 0, 5],
+      "over": 1.6
+    },
+    {
+      "t": 20.02,
+      "who": "bwave0",
+      "to": [68.6, 0, 8],
+      "over": 2.4
+    },
+    {
+      "t": 20.27,
+      "who": "fam0",
+      "face": "shocked",
+      "shake": 0.8,
+      "pose": {
+        "armL": 110,
+        "armR": -110
+      }
+    },
+    {
+      "t": 20.27,
+      "who": "bwave1",
+      "to": [72.0, 0, 8],
+      "over": 2.4
+    },
+    {
+      "t": 20.37,
+      "who": "fam1",
+      "face": "shocked",
+      "shake": 0.8,
+      "pose": {
+        "armL": 110,
+        "armR": -110
+      }
+    },
+    {
+      "t": 20.47,
+      "who": "fam2",
+      "face": "shocked",
+      "shake": 0.8,
+      "pose": {
+        "armL": 110,
+        "armR": -110
+      }
+    },
+    {
+      "t": 20.57,
+      "who": "fam3",
+      "face": "shocked",
+      "shake": 0.8,
+      "pose": {
+        "armL": 110,
+        "armR": -110
+      }
+    },
+    {
+      "t": 25.2,
+      "who": "coroner",
+      "face": "default",
+      "pose": {
+        "armR": -150,
+        "head": 6
+      }
+    },
+    {
+      "t": 26.62,
+      "who": "coroner",
+      "pose": {
+        "armR": 0,
+        "armL": 40,
+        "head": -6
+      },
+      "face": "confused"
+    },
+    {
+      "t": 26.92,
+      "who": "brewerD",
+      "face": "happy",
+      "pose": {
+        "head": 8
+      }
+    },
+    {
+      "t": 27.58,
+      "who": "brewerD",
+      "face": "default",
+      "pose": {
+        "head": -6
+      }
+    },
+    {
+      "t": 28.44,
+      "who": "brewerD",
+      "face": "happy",
+      "pose": {
+        "armR": -110,
+        "head": 8
+      }
+    },
+    {
+      "t": 28.84,
+      "who": "bag",
+      "to": [-137.6, 0, 0.6],
+      "over": 0.5,
+      "ease": 0.1
+    },
+    {
+      "t": 29.34,
+      "who": "bag",
+      "hop": 0.3
+    },
+    {
+      "t": 29.56,
+      "who": "brewerD",
+      "face": "happy",
+      "hop": 0.35,
+      "pose": {
+        "armL": 140,
+        "armR": -140
+      }
+    },
+    {
+      "t": 30.01,
+      "who": "brewerD",
+      "hop": 0.25
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "anchor": [140, 1.8, -6],
+      "distance": 15,
+      "yaw": 10,
+      "pitch": 9,
+      "frameY": 0.0,
+      "zoom": 8,
+      "pan": [-20, 6]
+    },
+    {
+      "start": "w:6",
+      "target": "hrun2",
+      "headWidth": 0.2,
+      "yaw": -14,
+      "pitch": 6,
+      "zoom": 7,
+      "pan": [20, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:8",
+      "anchor": [-2, 3.0, -6],
+      "distance": 20,
+      "yaw": 14,
+      "pitch": 10,
+      "frameY": -0.04,
+      "zoom": 6,
+      "pan": [-16, 6]
+    },
+    {
+      "start": "w:15",
+      "anchor": [-3.5, 4.4, -7],
+      "distance": 12,
+      "yaw": -12,
+      "pitch": -4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [0, 12]
+    },
+    {
+      "start": "w:23",
+      "anchor": [-3.5, 5.6, -6.6],
+      "distance": 7,
+      "yaw": 10,
+      "pitch": 2,
+      "frameY": 0.0,
+      "zoom": 8,
+      "pan": [-16, 0]
+    },
+    {
+      "start": "w:28",
+      "anchor": [-2.7, 3.2, -6],
+      "distance": 11,
+      "yaw": -6,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [0, -16]
+    },
+    {
+      "start": "w:31",
+      "target": "brewer",
+      "headWidth": 0.2,
+      "yaw": 16,
+      "frameX": 0.12,
+      "zoom": 6,
+      "pan": [-18, 0]
+    },
+    {
+      "start": "w:33",
+      "anchor": [-2.5, 3.6, -6],
+      "distance": 15,
+      "yaw": -10,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 10,
+      "pan": [0, 8]
+    },
+    {
+      "start": "w:39",
+      "anchor": [-2, 3, -6],
+      "distance": 21,
+      "yaw": 16,
+      "pitch": 12,
+      "frameY": -0.03,
+      "zoom": 6,
+      "pan": [-18, 0]
+    },
+    {
+      "start": "w:46",
+      "anchor": [0, 1.6, 0],
+      "distance": 12,
+      "yaw": -18,
+      "pitch": 8,
+      "frameY": 0.0,
+      "zoom": -6,
+      "pan": [22, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:56",
+      "anchor": [70, 2.4, -8],
+      "distance": 16,
+      "yaw": 8,
+      "pitch": 10,
+      "frameY": 0.0,
+      "zoom": 7,
+      "pan": [-14, 0]
+    },
+    {
+      "start": "w:69",
+      "target": "fam0",
+      "headWidth": 0.2,
+      "yaw": 18,
+      "zoom": 6,
+      "pan": [-18, 4]
+    },
+    {
+      "start": "w:74",
+      "anchor": [70, 1.8, -4],
+      "distance": 14,
+      "yaw": -10,
+      "pitch": 8,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [16, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:77",
+      "anchor": [210, 1.3, -2],
+      "distance": 8.5,
+      "yaw": 8,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 4,
+      "pan": [-10, 0]
+    },
+    {
+      "start": "w:89",
+      "anchor": [-70, 1.2, -8],
+      "distance": 16,
+      "yaw": 0,
+      "pitch": 22,
+      "frameY": 0.0,
+      "zoom": 3,
+      "pan": [-8, 0],
+      "out": "dissolve"
+    },
+    {
+      "start": "w:96",
+      "target": "coroner",
+      "headWidth": 0.22,
+      "yaw": 12,
+      "zoom": 6,
+      "pan": [-16, 4]
+    },
+    {
+      "start": "w:102",
+      "anchor": [-140, 1.5, 0],
+      "distance": 10.5,
+      "yaw": -14,
+      "pitch": 6,
+      "frameY": 0.0,
+      "zoom": 5,
+      "pan": [16, 0]
+    },
+    {
+      "start": "w:105",
+      "target": "brewerD",
+      "headWidth": 0.26,
+      "yaw": 10,
+      "zoom": 9,
+      "pan": [0, -8]
+    },
+    {
+      "start": "w:108",
+      "anchor": [-138.1, 1.4, 0.2],
+      "distance": 7,
+      "yaw": -12,
+      "pitch": 4,
+      "frameY": 0.0,
+      "zoom": 6,
+      "pan": [14, 0]
+    },
+    {
+      "start": "w:115",
+      "target": "brewerD",
+      "headWidth": 0.2,
+      "yaw": 8,
+      "pitch": 6,
+      "frameX": -0.12,
+      "zoom": 8,
+      "pan": [-14, 0]
+    }
+  ],
+  "end": 31.12
+}
