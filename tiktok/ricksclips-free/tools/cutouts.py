@@ -572,9 +572,9 @@ def stand():
     return im
 
 
-def rod(angle=0):
-    """The tamping iron: a long dark iron rod with a tapered point at the top, tilted by `angle` degrees."""
-    L, w = 1800, 40; W = H = 2000
+def rod(angle=0, streaks=False):
+    """The tamping iron: a long dark iron rod with a tapered point at the top, tilted by `angle` degrees; streaks: speed lines behind it."""
+    L, w = 1800, 40; W = H = 2600 if streaks else 2000
     im = Image.new("RGBA", (W * SS, H * SS)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
     a = np.radians(angle); dx, dy = np.sin(a), -np.cos(a); cx, cy = W / 2, H / 2
     p0 = (cx - dx * L / 2, cy - dy * L / 2); p1 = (cx + dx * L * 0.42, cy + dy * L * 0.42); tip = (cx + dx * L / 2, cy + dy * L / 2)
@@ -583,7 +583,35 @@ def rod(angle=0):
     q = [(p1[0] + nx * w / 2, p1[1] + ny * w / 2), tip, (p1[0] - nx * w / 2, p1[1] - ny * w / 2)]
     d.polygon(S(*q[0], *q[1], *q[2]), fill=(92, 92, 104, 255), outline=INK, width=10 * SS)
     d.line(S(p0[0] + nx * 8, p0[1] + ny * 8, p1[0] + nx * 8, p1[1] + ny * 8), fill=(170, 170, 182, 255), width=8 * SS)
+    if streaks:
+        for k, off in enumerate((-70, 0, 70)):
+            a0 = (p0[0] - dx * 60 + nx * off, p0[1] - dy * 60 + ny * off); ln = 420 - 120 * abs(k - 1)
+            a1 = (a0[0] - dx * ln, a0[1] - dy * ln)
+            d.line(S(*a0, *a1), fill=(255, 255, 255, 230), width=22 * SS); d.line(S(*a0, *a1), fill=INK, width=6 * SS)
     return im.crop(im.getbbox())
+
+
+def rodstub(angle=24, L=600):
+    """The tail end of the rod (no point), for the piece that sticks out below the cheek."""
+    w = 40; W = H = 1000; im = Image.new("RGBA", (W * SS, H * SS)); d = ImageDraw.Draw(im); S = lambda *v: [x * SS for x in v]
+    a = np.radians(angle); dx, dy = np.sin(a), -np.cos(a)
+    p0 = (500 - dx * L / 2, 500 - dy * L / 2); p1 = (500 + dx * L / 2, 500 + dy * L / 2)
+    d.line(S(*p0, *p1), fill=INK, width=(w + 20) * SS); d.line(S(*p0, *p1), fill=(92, 92, 104, 255), width=w * SS)
+    d.line(S(p0[0] - dy * 8, p0[1] + dx * 8, p1[0] - dy * 8, p1[1] + dx * 8), fill=(170, 170, 182, 255), width=8 * SS)
+    d.ellipse(S(p1[0] - 40, p1[1] - 40, p1[0] + 40, p1[1] + 40), fill=(206, 60, 60, 255), outline=INK, width=8 * SS)   # entry wound
+    return im.crop(im.getbbox())
+
+
+def star():
+    """A jagged yellow impact star."""
+    W = H = 700; im = Image.new("RGBA", (W * SS, H * SS)); d = ImageDraw.Draw(im)
+    pts = []
+    for k in range(20):
+        a = k * np.pi / 10; r = 330 if k % 2 == 0 else 150
+        pts.append(((350 + r * np.cos(a)) * SS, (350 + r * np.sin(a)) * SS))
+    d.polygon(pts, fill=(255, 214, 70, 255)); d.line(pts + pts[:1], fill=INK, width=16 * SS)
+    d.polygon([((350 + 0.5 * (x / SS - 350)) * SS, (350 + 0.5 * (y / SS - 350)) * SS) for x, y in pts], fill=(255, 248, 200, 255))
+    return im
 
 
 def boulder():
@@ -641,6 +669,6 @@ if __name__ == "__main__":
                  ("horseSlump", lambda: horse("slump")), ("horseSlump2", lambda: horse("slump", stride=1)),
                  ("rivalA", lambda: horse("up", (60, 110, 190), (240, 240, 240), (110, 70, 50))), ("rivalB", lambda: horse("up", (60, 150, 80), (40, 40, 50), (70, 50, 44), 1)),
                  ("rivalC", lambda: horse("up", (240, 180, 50), (130, 60, 160), (190, 130, 80))), ("hedge", hedge), ("stand", stand),
-                 ("rod", rod), ("rodTilt", lambda: rod(28)), ("boulder", boulder), ("oxcart", oxcart)):
+                 ("rod", rod), ("rodTilt", lambda: rod(28)), ("rodFly", lambda: rod(24, True)), ("rodT", lambda: rod(24)), ("star", star), ("rodStub", rodstub), ("boulder", boulder), ("oxcart", oxcart)):
         save(os.path.join(root, n), f(), n)
     print("ok")

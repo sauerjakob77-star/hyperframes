@@ -42,10 +42,39 @@ def flyrod(id_, x, z, t0, y0=1.1, over=1.0, hold=0.0):
     act(t0 - 0.03, id_, to=[x, y0, z], over=0.03); act(t0 + hold, id_, to=[x, 12, z], over=over, ease=0.05)
 
 
+DIR = (0.407, 0.914)      # rod axis (24 degrees from vertical, top leaning right)
+HEADY = 1.325             # Gage's head centre at height 1.8
+
+
+def impale(p, gx, gz, t_in, t_fly, s_in=0.1, s_hold=0.3, t_hold=None, enter=0.0, fly_over=0.9):
+    """The tamping iron through Gage's head: the rod passes BEHIND the head (so it seems to go through it),
+    a short tail with an entry wound sits on the cheek, a star marks the exit; then the rod (now with speed lines) flies off."""
+    lx = gx - 0.07                                       # the rod's line passes just left of the head centre
+    def flypos(s): return [lx + s * DIR[0] - 0.105, HEADY + s * DIR[1] - 1.212, gz - 0.06]
+    def rodpos(s): return [lx + s * DIR[0], HEADY + s * DIR[1] - 0.80, gz - 0.06]
+    ch(p + "rod", "rodT", [gx, -9, gz - 0.06], h=1.6, idle=False)
+    ch(p + "fly", "rodFly", [gx, -9, gz - 0.06], h=2.0, idle=False)
+    ch(p + "stub", "rodStub", [gx, -9, gz + 0.06], h=0.32, idle=False)
+    ch(p + "star", "star", [gx, -9, gz + 0.08], h=0.42, idle=False)
+    wound = (lx - 0.16 * DIR[0], HEADY - 0.16 * DIR[1]); ex = (lx + 0.36 * DIR[0], HEADY + 0.36 * DIR[1])
+    if enter > 0:
+        act(t_in - 0.03, p + "fly", to=flypos(-1.7), over=0.02); act(t_in, p + "fly", to=flypos(s_in), over=enter, ease=0.05)
+        act(t_in + enter, p + "fly", to=[gx, -9, gz - 0.06], over=0.02)
+    act(t_in + enter - 0.02, p + "rod", to=rodpos(s_in), over=0.02)
+    act(t_in + enter, p + "stub", to=[wound[0] - 0.0965 * 0.64, wound[1] - 0.467 * 0.64, gz + 0.06], over=0.02)
+    act(t_in + enter, p + "star", to=[ex[0], ex[1] - 0.21, gz + 0.08], over=0.02); act(t_in + enter, p + "star", shake=0.5)
+    th = t_hold if t_hold is not None else t_in + enter + 0.05
+    act(th, p + "rod", to=rodpos(s_hold), over=max(0.1, t_fly - th), ease=0.1)
+    # swap the still rod for the flying one with speed lines, at the same place, and send it up and away
+    act(t_fly, p + "rod", to=[gx, -9, gz - 0.06], over=0.02)
+    act(t_fly - 0.02, p + "fly", to=flypos(s_hold), over=0.02); act(t_fly, p + "fly", to=flypos(12), over=fly_over, ease=0.05)
+    act(t_fly, p + "stub", to=[gx, -9, gz + 0.06], over=0.02)
+    act(t_fly + 0.25, p + "star", to=[gx, -9, gz + 0.08], over=0.02)
+
 T = {k: at(*v) for k, v in {
     "hook": ("An iron",), "satup": ("and he sat",), "vt": ("Vermont",), "foreman": ("A railroad",), "packs": ("packs gunpowder",),
     "rod1": ("with a long",), "spark": ("A spark",), "explodes": ("The powder",), "rockets": ("The rod rockets",),
-    "top": ("out the top",), "lands": ("and lands",), "minutes": ("Minutes later",), "cart": ("He rides",),
+    "top": ("out the top",), "head": ("his head",), "lands": ("and lands",), "minutes": ("Minutes later",), "cart": ("He rides",),
     "doctor": ("and tells",), "business": ("here's business",), "yousee": ("You see",), "survived": ("He survived",),
     "friends": ("but his",), "longer": ("no longer",), "ironrod": ("And the iron",), "kept": ("He kept",), "carried": ("and carried",)}.items()}
 t = lambda k: T[k][1]
@@ -57,9 +86,8 @@ HX = 140
 site(HX)
 ch("hb", "boulder", [HX + 1.3, 0, -3.6], h=1.1, idle=False)
 ch("hgage", "gage", [HX, 0, -3.0], face="shocked")
-act(0, "hgage", pose={"armL": 150, "armR": -150}, shake=0.8)
-ch("hrod", "rod", [HX + 0.08, 1.2, -2.9], h=ROD, idle=False); act(0.75, "hrod", to=[HX + 0.08, 12, -2.9], over=1.0, ease=0.05)
-ch("hblast", "blast", [HX + 1.3, -9, -3.8], h=3.0, idle=False); act(-0.1, "hblast", to=[HX + 1.3, 0, -3.8], over=0.03); act(0, "hblast", shake=0.6); act(0.7, "hblast", to=[HX + 1.3, -9, -3.8], over=0.05)
+act(0, "hgage", pose={"armL": 150, "armR": -150})
+impale("h", HX, -3.0, 0.0, 0.8, s_in=0.05, s_hold=0.25)
 act(0.95, "hgage", pose={"body": -70, "armL": 40, "armR": -40}, ease=0.25)
 act(t("satup"), "hgage", pose={"body": 0, "armL": 0, "armR": 0}, face="confused", ease=0.35)
 act(t("satup") + 0.5, "hgage", face="happy", pose={"armR": -90})
@@ -84,8 +112,8 @@ act(t("explodes") - 0.03, blast, to=[AX + 0.9, 0, -3.8], over=0.03); act(t("expl
 act(t("explodes") + 0.02, "trod", to=[AX + 0.9, -8, -3.5], over=0.02)
 act(t("explodes") + 0.1, "wA", face="shocked", pose={"armL": 150, "armR": -150}); act(t("explodes") + 0.1, "wB", face="shocked", pose={"armL": 150, "armR": -150})
 act(t("explodes") + 0.1, "gage", pose={"armL": 140, "armR": -140}, shake=0.6)
-flyrod("frod", AX - 0.12, -2.9, t("rockets") + 0.1, y0=1.15, over=1.6, hold=0.9)               # through cheek and out the top
-act(t("top"), "gage", face="shocked", pose={"body": -60}, ease=0.3)
+impale("f", AX - 0.2, -3.0, t("rockets") + 0.1, t("head") + 0.05, s_in=0.0, s_hold=0.35, t_hold=t("top"), enter=0.3)               # through cheek and out the top
+act(t("head") + 0.35, "gage", face="shocked", pose={"body": -60}, ease=0.3)
 ch("lrod", "rodTilt", [AX + 4.4, -8, -4.4], h=1.4, idle=False)
 act(t("lands") - 0.05, "lrod", to=[AX + 4.4, 9, -4.4], over=0.03); act(t("lands"), "lrod", to=[AX + 4.4, -0.15, -4.4], over=0.35, ease=0.05)
 act(t("lands") + 0.35, "lrod", shake=0.3)
@@ -132,13 +160,13 @@ act(t("kept") + 0.3, "wgage", to=G1, walk=True, over=2.2); act(t("kept") + 0.3, 
 
 # ---------------------------------------------------------------- shots
 shots = [
-    {"start": 0, "target": "hgage", "headWidth": 0.21, "yaw": 8, "pitch": 4, "frameY": 0.0, "zoom": 7, "pan": [-10, 8]},
+    {"start": 0, "target": "hgage", "headWidth": 0.28, "yaw": 6, "pitch": 2, "frameY": -0.02, "zoom": 6, "pan": [-8, 10]},
     {"start": S("satup"), "target": "hgage", "headWidth": 0.24, "yaw": -12, "pitch": 4, "zoom": 6, "pan": [10, 0], "out": "dissolve"},
     {"start": S("vt"), "anchor": [AX, 1.4, -5.5], "distance": 13, "yaw": 8, "pitch": 6, "frameY": 0.0, "zoom": 6, "pan": [-12, 4]},
     {"start": S("packs"), "anchor": [AX + 0.4, 0.9, -3.3], "distance": 5.0, "yaw": -8, "pitch": 6, "frameY": 0.0, "zoom": 6, "pan": [10, 0]},
     {"start": S("spark"), "target": "gage", "headWidth": 0.2, "yaw": 10, "pitch": 4, "zoom": 6, "pan": [-10, 0]},
     {"start": S("explodes"), "anchor": [AX + 0.4, 1.4, -3.6], "distance": 8.0, "yaw": -6, "pitch": 4, "frameY": 0.0, "zoom": 8, "pan": [12, 6]},
-    {"start": S("rockets"), "anchor": [AX - 0.1, 1.9, -3.0], "distance": 5.0, "yaw": 8, "pitch": 0, "frameY": 0.0, "zoom": 6, "pan": [0, 12]},
+    {"start": S("rockets"), "target": "gage", "headWidth": 0.27, "yaw": 6, "pitch": 2, "frameY": -0.02, "zoom": 6, "pan": [0, 10]},
     {"start": S("lands"), "anchor": [AX + 3.4, 1.2, -4.4], "distance": 10, "yaw": -8, "pitch": 4, "frameY": 0.0, "zoom": 5, "pan": [-14, 0], "out": "dissolve"},
     {"start": S("minutes"), "target": "bgage", "headWidth": 0.2, "yaw": -10, "pitch": 4, "zoom": 6, "pan": [10, 0]},
     {"start": S("cart"), "anchor": [BX - 2.0, 1.3, -4.2], "distance": 9.5, "yaw": 6, "pitch": 4, "frameY": 0.0, "zoom": 5, "pan": [-16, 0]},

@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rodFly",
+  "size": [952, 2087],
+  "feetY": 2085,
+  "head": {
+    "center": [476.0, 730.4499999999999],
+    "diameter": 476.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 952, 2087],
+      "pivot": [476.0, 2085]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [474, 0, 4, 4],
+      "pivot": [476.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

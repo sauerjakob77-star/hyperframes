@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rodStub",
+  "size": [312, 601],
+  "feetY": 599,
+  "head": {
+    "center": [156.0, 210.35],
+    "diameter": 156.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 312, 601],
+      "pivot": [156.0, 599]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [154, 0, 4, 4],
+      "pivot": [156.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

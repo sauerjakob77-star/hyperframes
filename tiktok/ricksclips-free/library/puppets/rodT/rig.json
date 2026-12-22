@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "rodT",
+  "size": [760, 1657],
+  "feetY": 1655,
+  "head": {
+    "center": [380.0, 579.9499999999999],
+    "diameter": 380.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 760, 1657],
+      "pivot": [380.0, 1655]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [378, 0, 4, 4],
+      "pivot": [380.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}

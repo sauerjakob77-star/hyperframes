@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "star",
+  "size": [700, 700],
+  "feetY": 698,
+  "head": {
+    "center": [350.0, 244.99999999999997],
+    "diameter": 350.0
+  },
+  "skin": "#f6f3e4",
+  "layers": {
+    "body": {
+      "file": "body.png",
+      "box": [0, 0, 700, 700],
+      "pivot": [350.0, 698]
+    },
+    "head": {
+      "file": "head.png",
+      "box": [348, 0, 4, 4],
+      "pivot": [350.0, 4]
+    }
+  },
+  "order": ["body", "head"],
+  "faces": {}
+}
