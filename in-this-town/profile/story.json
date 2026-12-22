@@ -1,0 +1,144 @@
+{
+  "title": "profile",
+  "fps": 30,
+  "width": 720,
+  "height": 720,
+  "style": {
+    "drift": 0,
+    "vignette": 0.12
+  },
+  "cast": {
+    "sam": {
+      "preset": "hero"
+    }
+  },
+  "shots": [
+    {
+      "c": [0, 1],
+      "set": "studio",
+      "setOpts": {
+        "color": "#5a2ab0"
+      },
+      "cast": {
+        "sam": {
+          "at": [0, 0, 4],
+          "expr": "shock",
+          "blink": false,
+          "eyes": null
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.0, 4.569999999999999, 10.6],
+            "look": [0, 4.72, 4],
+            "fov": 21.5
+          },
+          "to": {
+            "pos": [1.0, 4.569999999999999, 10.6],
+            "look": [0, 4.72, 4],
+            "fov": 21.5
+          },
+          "S": 3
+        },
+        "dof": 0
+      },
+      "captions": false
+    },
+    {
+      "c": [2, 2],
+      "set": "suburb",
+      "cast": {
+        "sam": {
+          "at": [0, 0.3, 3.6],
+          "expr": "grin",
+          "blink": false
+        }
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-1.5, 4.869999999999999, 10.2],
+            "look": [0, 5.02, 3.6],
+            "fov": 21.5
+          },
+          "to": {
+            "pos": [-1.5, 4.869999999999999, 10.2],
+            "look": [0, 5.02, 3.6],
+            "fov": 21.5
+          },
+          "S": 3
+        },
+        "dof": 0.8
+      },
+      "captions": false
+    },
+    {
+      "c": [3, 4],
+      "set": "studio",
+      "setOpts": {
+        "color": "#ffb21f"
+      },
+      "cast": {
+        "sam": {
+          "at": [0, 0, 4],
+          "expr": "smirk",
+          "blink": false,
+          "eyes": null
+        }
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [-1.4, 4.569999999999999, 10.6],
+            "look": [0, 4.72, 4],
+            "fov": 21.5
+          },
+          "to": {
+            "pos": [-1.4, 4.569999999999999, 10.6],
+            "look": [0, 4.72, 4],
+            "fov": 21.5
+          },
+          "S": 3
+        },
+        "dof": 0
+      },
+      "captions": false
+    },
+    {
+      "c": [5, 128],
+      "set": "suburb",
+      "mood": "night",
+      "cast": {
+        "sam": {
+          "at": [0, 0.3, 3.6],
+          "expr": "surprised",
+          "blink": false
+        }
+      },
+      "extras": {
+        "walkers": 0
+      },
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [1.3, 4.869999999999999, 10.2],
+            "look": [0, 5.02, 3.6],
+            "fov": 21.5
+          },
+          "to": {
+            "pos": [1.3, 4.869999999999999, 10.2],
+            "look": [0, 5.02, 3.6],
+            "fov": 21.5
+          },
+          "S": 3
+        },
+        "dof": 0.8
+      },
+      "captions": false
+    }
+  ]
+}
