@@ -1103,7 +1103,7 @@
         {
           "sfx": "boing",
           "at": "balloon",
-          "gain": 0.7
+          "gain": 0.35
         }
       ],
       "ropes": [
@@ -1613,12 +1613,12 @@
         {
           "sfx": "poof",
           "at": 0.08,
-          "gain": 1
+          "gain": 0.5
         },
         {
           "sfx": "boing",
           "at": 0.15,
-          "gain": 0.6
+          "gain": 0.3
         },
         {
           "shake": 0.08,
@@ -2232,18 +2232,13 @@
       "fx": [
         {
           "sfx": "pan",
-          "at": 0.15,
-          "gain": 0.8
-        },
-        {
-          "sfx": "pan",
-          "at": 0.5,
-          "gain": 0.8
+          "at": 0.1,
+          "gain": 0.4
         },
         {
           "sfx": "pan",
           "at": "floated",
-          "gain": 0.9
+          "gain": 0.5
         }
       ],
       "mood": "golden"
@@ -2870,7 +2865,7 @@
         {
           "sfx": "swish_soft",
           "at": "jumped",
-          "gain": 0.8
+          "gain": 0.4
         }
       ],
       "extras": {
@@ -3110,12 +3105,12 @@
         {
           "sfx": "pan",
           "at": "Frying",
-          "gain": 0.9
+          "gain": 0.5
         },
         {
           "sfx": "pan",
           "at": "pans",
-          "gain": 0.9
+          "gain": 0.6
         },
         {
           "sfx": "laughs",
