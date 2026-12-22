@@ -1,1 +1,6 @@
-{ "audio": "build/vo_loud.wav (highpass 70 Hz, +9 dB, limiter 0.8)", "sfx_db": -5, "music_db": -17 }
+{
+  "audio": "build/vo_loud.wav (highpass 70 Hz, +9 dB, limiter 0.8)",
+  "sfx_db": -5,
+  "music_db": -17,
+  "real_sounds": "siren, snip, laughs, cash, cheer come from assets/real (scripts/fetch_real_sfx.py)"
+}

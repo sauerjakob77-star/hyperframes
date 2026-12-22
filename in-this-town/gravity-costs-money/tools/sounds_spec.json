@@ -14,15 +14,6 @@
       "want": "paper tearing"
     },
     {
-      "name": "snip",
-      "want": "scissors snip",
-      "sound": "scissors/snip"
-    },
-    {
-      "name": "siren",
-      "want": "a police siren, 2 seconds"
-    },
-    {
       "name": "stretch",
       "want": "a rope creaking"
     },
@@ -40,10 +31,6 @@
       "name": "wings",
       "want": "a bird flapping its wings",
       "sound": "wings/flap"
-    },
-    {
-      "name": "laughs",
-      "want": "a crowd laughing, 3 seconds"
     },
     {
       "name": "scream",
