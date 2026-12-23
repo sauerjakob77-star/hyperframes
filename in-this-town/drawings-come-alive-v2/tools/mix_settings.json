@@ -1,0 +1,7 @@
+{
+  "audio": "build/vo_loud.wav (highpass 70 Hz, +9 dB, limiter 0.8)",
+  "sfx_db": -5,
+  "music_db": -17,
+  "real_sounds": "CC0 recordings in assets/sfx (see CREDITS.md there); cheer, lock_heavy from assets/real (scripts/fetch_real_sfx.py)",
+  "voice": "new voice-over with directions; whispered parts raised: 47.2-49.6 s by 8 dB, 82.95-84.6 s by 9 dB"
+}
