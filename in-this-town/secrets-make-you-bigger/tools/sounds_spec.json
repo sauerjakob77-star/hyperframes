@@ -1,0 +1,10 @@
+{
+  "sounds": [
+    { "name": "stretch", "want": "a rope creaking" },
+    { "name": "squeak", "want": "a rubber duck toy squeak" },
+    { "name": "munch", "want": "eating, chewing a crunchy bite" },
+    { "name": "slidewhistle", "want": "a slide whistle going down" },
+    { "name": "wind", "want": "a gust of wind, 3 seconds" },
+    { "name": "murmur", "want": "a crowd murmuring, 2 seconds" }
+  ]
+}
