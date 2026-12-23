@@ -1,0 +1,7 @@
+{
+  "audio": "build/vo_loud.wav (highpass 70 Hz, +9 dB, limiter 0.8)",
+  "sfx_db": -5,
+  "music_db": -17,
+  "real_sounds": "CC0 recordings in assets/sfx (see CREDITS.md there); others from assets/real (scripts/fetch_real_sfx.py)",
+  "voice": "whispered lines 46.1-48.75 s raised by 6 dB"
+}
