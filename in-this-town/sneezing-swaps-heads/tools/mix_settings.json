@@ -3,5 +3,5 @@
   "sfx_db": -5,
   "music_db": -17,
   "real_sounds": "CC0 recordings in assets/sfx (see CREDITS.md there); others from assets/real (scripts/fetch_real_sfx.py)",
-  "voice": "whispered lines 46.1-48.75 s raised by 6 dB"
+  "voice": "both spoken \"Achoo\" cut out (21.45-22.8, 65.18-66.5 s), only the recorded sneeze; whisper 46.1-48.75 s +6 dB"
 }

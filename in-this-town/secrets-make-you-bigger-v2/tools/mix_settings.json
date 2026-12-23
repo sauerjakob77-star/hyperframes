@@ -1,0 +1,7 @@
+{
+  "audio": "build/vo_loud.wav (highpass 70 Hz, +9 dB, limiter 0.8)",
+  "sfx_db": -5,
+  "music_db": -17,
+  "real_sounds": "CC0 recordings in assets/sfx (see CREDITS.md there); cheer, gasp_m, lock_heavy, door_creak, glass_break from assets/real (scripts/fetch_real_sfx.py)",
+  "voice": "spoken \"Pop\" x5 and \"Bonk\" cut out, only the recorded sounds; whisper 42.85-45.65 s +4 dB, last line +3 dB"
+}

@@ -1782,8 +1782,8 @@
       "fx": [
         {
           "sfx": "sneeze2",
-          "at": "achoo+0.04",
-          "gain": 0.5
+          "at": "achoo+0.0",
+          "gain": 3.3
         },
         {
           "sfx": "cork_pop",
@@ -4160,8 +4160,8 @@
       "fx": [
         {
           "sfx": "sneeze4",
-          "at": "achoo+0.02",
-          "gain": 0.5
+          "at": "achoo+0.0",
+          "gain": 3.3
         },
         {
           "sfx": "cork_pop",
