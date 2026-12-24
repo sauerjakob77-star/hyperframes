@@ -1,32 +1,41 @@
-// Cover: any frame of the film without captions, plus a short title inside the 3:4 area of the profile grid.
+// Cover pictures (staged in shots.ts, one per second from second 100) with a short title inside the 3:4 profile crop.
 import React from "react";
-import { AbsoluteFill } from "remotion";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { Captions, FAMILY } from "../../shared/Captions";
 import { LakeShort } from "./LakeShort";
 
-export const LakeCover: React.FC = () => (
-  <AbsoluteFill>
-    <LakeShort captions={false} />
-    {/* loads the font */}
-    <Captions words={[]} />
-    <div
-      style={{
-        position: "absolute",
-        top: 425,
-        width: "100%",
-        textAlign: "center",
-        fontFamily: FAMILY,
-        fontSize: 132,
-        lineHeight: 1.02,
-        letterSpacing: -5,
-        color: "#fff",
-        WebkitTextStroke: "24px #101018",
-        paintOrder: "stroke fill",
-      }}
-    >
-      this lake
-      <br />
-      got swallowed
-    </div>
-  </AbsoluteFill>
-);
+const TITLES = [
+  { text: ["a hole this big", "ate a lake"], size: 134, top: 290 },
+  { text: ["10 feet deep?"], size: 140, top: 330 },
+  { text: ["uh oh"], size: 230, top: 290 },
+];
+
+export const LakeCover: React.FC = () => {
+  const title = TITLES[Math.min(2, Math.max(0, Math.floor(useCurrentFrame() / 30) - 100))];
+  return (
+    <AbsoluteFill>
+      <LakeShort captions={false} />
+      {/* loads the font */}
+      <Captions words={[]} />
+      <div
+        style={{
+          position: "absolute",
+          top: title.top,
+          width: "100%",
+          textAlign: "center",
+          fontFamily: FAMILY,
+          fontSize: title.size,
+          lineHeight: 1.0,
+          letterSpacing: -5,
+          color: "#fff",
+          WebkitTextStroke: "26px #101018",
+          paintOrder: "stroke fill",
+        }}
+      >
+        {title.text.map((l) => (
+          <div key={l}>{l}</div>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};

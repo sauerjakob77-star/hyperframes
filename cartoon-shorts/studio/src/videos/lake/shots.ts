@@ -1379,7 +1379,69 @@ const POPXZ: [number, number][] = [
   [13, 16],
 ];
 
-export const SHOTS = RAW.map((s, i) => ({ ...s, id: i + 1, fa: F(s.a), fb: F(s.b) }));
+// ---------------- cover pictures: staged for a still, after the end of the film ----------------
+const COVER_T = 100;
+export const COVER_FRAMES = (COVER_T + 3) * FPS;
+const COVERS: Shot[] = [
+  {
+    // A: the pizza above the hole
+    a: COVER_T,
+    b: COVER_T + 1,
+    set: "lake",
+    light: "day",
+    cam: [{ t: COVER_T, pos: [0, 36, 44], look: [0, 2, 1], fov: 42, push: 0 }],
+    stage: (c) => {
+      hideLake(c);
+      setWater(c, { depth: 22, w: 11, k: 1 });
+      const k = c.S.lake;
+      k.rigRoot.visible = false;
+      k.pizza.visible = true;
+      k.pizza.position.set(0, 7, 6);
+      k.pizza.scale.setScalar(6);
+      k.pizza.rotation.set(0.35, 0.4, 0);
+    },
+  },
+  {
+    // B: the foreman and the vanishing tower
+    a: COVER_T + 1,
+    b: COVER_T + 2,
+    set: "lake",
+    light: "day",
+    cam: [{ t: COVER_T + 1, pos: [0, 3.1, 101], look: [0, 3.7, 90], fov: 42, push: 0 }],
+    lens: () => ({ c: 0 }),
+    stage: (c) => {
+      hideLake(c);
+      setWater(c, CALM);
+      const k = c.S.lake;
+      k.rigRoot.position.set(4, -8, -4);
+      k.rigRoot.rotation.z = 0.36;
+      front(c, BOSS, -0.55, GROUND, 95.6, "shock", { scale: 1.15 });
+      splash(c, COVER_T + 1.1, 1.5, -0.5, 4, 22);
+    },
+  },
+  {
+    // C: the swimmer has not noticed yet
+    a: COVER_T + 2,
+    b: COVER_T + 3,
+    set: "lake",
+    light: "day",
+    cam: [{ t: COVER_T + 2, pos: [1, 23, 45], look: [0, -3.5, 6], fov: 42, push: 0 }],
+    stage: (c) => {
+      hideLake(c);
+      const v = { depth: 22, w: 10, k: 1 };
+      setWater(c, v);
+      c.S.lake.rigRoot.visible = false;
+      swimmer(c, -2.4, 20, "grin", funnel(20.1, v.depth, v.w) - 0.3, 4.6);
+    },
+  },
+];
+
+export const SHOTS = [...RAW, ...COVERS].map((s, i) => ({
+  ...s,
+  id: i + 1,
+  fa: F(s.a),
+  fb: F(s.b),
+}));
 export type ShotR = (typeof SHOTS)[number];
 /** white flash after the hook; short crossfades where the place changes */
 export const FLASH_AT = SHOTS[1].fa;
