@@ -101,7 +101,7 @@ const ShotView: React.FC<{ id: number; alpha: number }> = ({ id, alpha }) => (
   </AbsoluteFill>
 );
 
-export const LakeShort: React.FC = () => {
+export const LakeShort: React.FC<{ captions?: boolean }> = ({ captions = true }) => {
   const f = useCurrentFrame();
   const flash = f >= FLASH_AT && f < FLASH_AT + 4 ? [1, 0.75, 0.45, 0.2][f - FLASH_AT] : 0;
   return (
@@ -110,7 +110,7 @@ export const LakeShort: React.FC = () => {
         <ShotView key={i ? "over" : "base"} id={l.id} alpha={l.alpha} />
       ))}
       {flash > 0 && <AbsoluteFill style={{ background: "#fff", opacity: flash }} />}
-      <Captions words={words} />
+      {captions && <Captions words={words} />}
     </AbsoluteFill>
   );
 };

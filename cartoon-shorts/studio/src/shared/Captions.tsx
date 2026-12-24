@@ -12,7 +12,7 @@ import {
 
 export type Word = { word: string; start: number; end: number };
 
-const FAMILY = "CaptionInter";
+export const FAMILY = "CaptionInter";
 const PROPER = new Set(["Louisiana"]);
 const HOLD = 0.35; // s a word stays up when a pause follows it
 
