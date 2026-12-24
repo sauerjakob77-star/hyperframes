@@ -131,7 +131,7 @@ export class SwirlDisc {
     this.mesh.receiveShadow = true;
   }
   /** depth 0 = calm; hole = inner radius left open (tub drain); sx stretches it to an ellipse */
-  set(depth: number, w: number, hole = 0.02, sx = 1) {
+  set(depth: number, w: number, hole = 0.0001, sx = 1) {
     const p = this.g.attributes.position.array as Float32Array,
       n = this.g.attributes.normal.array as Float32Array;
     for (let i = 0; i < NR; i++) {

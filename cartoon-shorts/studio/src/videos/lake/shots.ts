@@ -68,7 +68,7 @@ const KICKS: [number, number][] = [
   [32.62, 2],
   [33.16, 1],
   [44.9, 0.7],
-  [46.4, 0.8],
+  [46.8, 0.8],
   [55.2, 1.2],
   [66.24, 1.6],
   [67.1, 0.8],
@@ -381,7 +381,10 @@ const ride = (c: Ctx, r: Rider, v: Whirl, i: number) => {
   const th = r.th + c.t * (0.28 + 5 / (r.r + 8)) + 5.5 * u ** 3;
   const y = funnel(rr, v.depth, v.w),
     sl = Math.atan((funnel(rr + 0.5, v.depth, v.w) - y) / 0.5);
-  r.o.visible = c.t < r.gone;
+  const nearLens =
+    Math.hypot(rr * Math.cos(th) - c.cam.pos.x, rr * Math.sin(th) - c.cam.pos.z) < 24 &&
+    r.kind === "tree";
+  r.o.visible = c.t < r.gone && !nearLens;
   r.o.position.set(
     rr * Math.cos(th),
     y + 0.15 * Math.sin(c.t * 3 + i) - 7 * ramp(u, 0.93, 1),
@@ -703,7 +706,7 @@ const RAW: Shot[] = [
           0.95 * u,
           1.0 * u,
         );
-      swimmer(c, 4.7, 84.6, c.t > 25.2 ? "smile" : "neutral", 0.12);
+      swimmer(c, 4.7, 84.6, c.t > 25.2 ? "smile" : "neutral");
     },
   },
   {
@@ -955,7 +958,7 @@ const RAW: Shot[] = [
     set: "lake",
     light: "day",
     cam: [
-      { t: 63.06, pos: [-20, 15, 96], look: [0, 3, 0], fov: 42, push: 0.05 },
+      { t: 63.06, pos: [-9, 17, 47], look: [0, -2, 3], fov: 42, push: 0.05 },
       { t: 65.5, dur: 0.75, pos: [6, 5.4, 50], look: [0, 3.2, 8], fov: 44, push: 0.04 },
       { t: 67.0, dur: 0.9, pos: [17, 11, 58], look: [0, 3, 6], fov: 48, roll: -0.05, push: 0.03 },
       {
@@ -970,7 +973,17 @@ const RAW: Shot[] = [
     ],
     stage: (c) => {
       hideLake(c);
-      setWater(c, CALM);
+      // the last of the whirlpool closes while the swimmer rides it out
+      const open = 1 - smooth(ramp(c.t, 62.9, 65.3));
+      const v = { depth: 15 * open, w: 9, k: open };
+      setWater(c, v);
+      {
+        const th = 2.6 + 1.8 * (1 - (1 - ramp(c.t, 62.9, 66)) ** 2);
+        const x = 15 * Math.cos(th);
+        const z = 6 - 15 * Math.sin(th) * 0.9;
+        const y = funnel(Math.hypot(x, z), v.depth, v.w);
+        swimmer(c, x, z, open > 0.4 ? "shock" : "grin", y, 2);
+      }
       const k = c.S.lake;
       k.rigRoot.visible = false;
       k.popped.forEach((o, i) => {
@@ -1133,12 +1146,13 @@ function tiltedCrew(c: Ctx, a: number) {
     });
   });
 }
-function swimmer(c: Ctx, x: number, z: number, e: Expr, dy = 0) {
-  const y = -0.72 + dy + bobY(c.t);
-  front(c, SWIM, x, y, z, e, { shadow: false });
+function swimmer(c: Ctx, x: number, z: number, e: Expr, dy = 0, k = 1) {
+  const y = -0.72 * k + dy + bobY(c.t);
+  front(c, SWIM, x, y, z, e, { shadow: false, scale: k });
   const r = c.S.lake.ring;
   r.visible = true;
-  r.position.set(x, 0.12 + bobY(c.t), z);
+  r.scale.setScalar(k);
+  r.position.set(x, 0.12 * k + dy + bobY(c.t), z);
   r.rotation.set(0, 0.2 * Math.sin(c.t), 0);
 }
 type CutS = { drill: number | null; broken: boolean; flood: number; bit?: number; jet?: number };
@@ -1312,7 +1326,8 @@ function fall(c: Ctx) {
   k.bottom.m.u.uSwirl.value = 0.9;
   k.bottom.m.u.uSpin.value = t * 1.4;
   k.bottom.m.u.uDark.value = 30;
-  const bz = t < back ? -60 - 1.6 * (t - 50.2) : -63.7 + 2.2 * d + 5.2 * d * d;
+  const bz =
+    t < back ? -60 - 1.6 * (t - 50.2) : -63.7 + 19 * Math.tanh((2.2 * d + 5.2 * d * d) / 19);
   k.boat.visible = bz < -34;
   k.boat.position.set(0.2, 0.45 + 0.1 * Math.sin(t * 5), bz);
   k.boat.rotation.set(0, Math.PI / 2 + 0.06 * Math.sin(t * 3), 0.04 * Math.sin(t * 6));
@@ -1360,7 +1375,7 @@ const POPXZ: [number, number][] = [
   [9, -22],
   [-20, -20],
   [21, -14],
-  [-11, 20],
+  [-15, 24],
   [13, 16],
 ];
 

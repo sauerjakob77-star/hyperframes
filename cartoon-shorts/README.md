@@ -17,4 +17,4 @@ ffmpeg -framerate 30 -i out/frames/f%05d.jpeg -i out/sfx.wav -c:v libx264 -crf 1
 Two files are too large for plain git and must be put in place first:
 
 - `lake-peigneur/voice/voice.mp3`: the ElevenLabs export of `lake-peigneur/vo_script.txt`
-- `studio/public/fonts/Inter-ExtraBold.otf`: from the skill above (Inter, SIL Open Font License)
+- `studio/public/fonts/Inter-ExtraBold.otf`: static Extra Bold from the Inter release on github.com/rsms/inter (SIL Open Font License)

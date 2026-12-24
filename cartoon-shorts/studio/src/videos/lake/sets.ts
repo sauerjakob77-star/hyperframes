@@ -175,9 +175,9 @@ const buildLake = (wm: WaterMat): Lake => {
   };
   for (let i = 0; i < 11; i++)
     add(barge(i), 24 + ((i * 7) % 11) * 3.6, i * 2.4, 45.0 + i * 0.13, "barge");
-  add(tug(), 21, 5.2, 46.35, "tug");
+  add(tug(), 21, 5.2, 46.85, "tug");
   for (let i = 0; i < 6; i++)
-    add(tree(8 + (i % 3) * 1.5, i), 44 + i * 5, i * 1.05 + 0.4, 47.1 + i * 0.22, "tree");
+    add(tree(8 + (i % 3) * 1.5, i), 44 + i * 5, i * 1.05 + 0.4, 47.3 + i * 0.24, "tree");
   const pz = pizza();
   g.add(pz);
   const boat = lifeboat();
