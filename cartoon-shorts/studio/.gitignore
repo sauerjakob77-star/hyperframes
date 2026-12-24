@@ -1,0 +1,4 @@
+# the repo root ignores "videos/" (render output); here it holds source code
+!src/videos/
+out/
+/public/fonts/*.otf

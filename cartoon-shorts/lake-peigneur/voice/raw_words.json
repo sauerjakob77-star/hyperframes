@@ -1,0 +1,1152 @@
+[
+  {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.16
+  },
+  {
+    "word": "drill",
+    "start": 0.16,
+    "end": 0.42
+  },
+  {
+    "word": "hole",
+    "start": 0.42,
+    "end": 0.64
+  },
+  {
+    "word": "the",
+    "start": 0.64,
+    "end": 0.8
+  },
+  {
+    "word": "size",
+    "start": 0.8,
+    "end": 1.0
+  },
+  {
+    "word": "of",
+    "start": 1.0,
+    "end": 1.12
+  },
+  {
+    "word": "a",
+    "start": 1.12,
+    "end": 1.26
+  },
+  {
+    "word": "pizza",
+    "start": 1.26,
+    "end": 1.58
+  },
+  {
+    "word": "swallowed",
+    "start": 1.58,
+    "end": 1.96
+  },
+  {
+    "word": "an",
+    "start": 1.96,
+    "end": 2.18
+  },
+  {
+    "word": "entire",
+    "start": 2.18,
+    "end": 2.6
+  },
+  {
+    "word": "lake!",
+    "start": 2.6,
+    "end": 3.06
+  },
+  {
+    "word": "It's",
+    "start": 3.66,
+    "end": 3.84
+  },
+  {
+    "word": "1980",
+    "start": 3.84,
+    "end": 4.24
+  },
+  {
+    "word": "in",
+    "start": 4.24,
+    "end": 4.48
+  },
+  {
+    "word": "Louisiana,",
+    "start": 4.48,
+    "end": 4.9
+  },
+  {
+    "word": "and",
+    "start": 5.3,
+    "end": 5.4
+  },
+  {
+    "word": "an",
+    "start": 5.4,
+    "end": 5.52
+  },
+  {
+    "word": "oil",
+    "start": 5.52,
+    "end": 5.78
+  },
+  {
+    "word": "crew",
+    "start": 5.78,
+    "end": 6.0
+  },
+  {
+    "word": "is",
+    "start": 6.0,
+    "end": 6.16
+  },
+  {
+    "word": "drilling",
+    "start": 6.16,
+    "end": 6.4
+  },
+  {
+    "word": "in",
+    "start": 6.4,
+    "end": 6.6
+  },
+  {
+    "word": "a",
+    "start": 6.6,
+    "end": 6.72
+  },
+  {
+    "word": "quiet",
+    "start": 6.72,
+    "end": 6.98
+  },
+  {
+    "word": "lake,",
+    "start": 6.98,
+    "end": 7.32
+  },
+  {
+    "word": "about",
+    "start": 7.62,
+    "end": 7.74
+  },
+  {
+    "word": "as",
+    "start": 7.74,
+    "end": 7.9
+  },
+  {
+    "word": "deep",
+    "start": 7.9,
+    "end": 8.06
+  },
+  {
+    "word": "as",
+    "start": 8.06,
+    "end": 8.2
+  },
+  {
+    "word": "a",
+    "start": 8.2,
+    "end": 8.36
+  },
+  {
+    "word": "swimming",
+    "start": 8.36,
+    "end": 8.54
+  },
+  {
+    "word": "pool.",
+    "start": 8.54,
+    "end": 8.82
+  },
+  {
+    "word": "Suddenly",
+    "start": 9.54,
+    "end": 9.8
+  },
+  {
+    "word": "the",
+    "start": 9.8,
+    "end": 10.2
+  },
+  {
+    "word": "drill",
+    "start": 10.2,
+    "end": 10.4
+  },
+  {
+    "word": "gets",
+    "start": 10.4,
+    "end": 10.58
+  },
+  {
+    "word": "stuck.",
+    "start": 10.58,
+    "end": 10.96
+  },
+  {
+    "word": "They",
+    "start": 11.4,
+    "end": 11.6
+  },
+  {
+    "word": "pull.",
+    "start": 11.6,
+    "end": 11.86
+  },
+  {
+    "word": "It",
+    "start": 12.24,
+    "end": 12.34
+  },
+  {
+    "word": "won't",
+    "start": 12.34,
+    "end": 12.52
+  },
+  {
+    "word": "move.",
+    "start": 12.52,
+    "end": 12.8
+  },
+  {
+    "word": "Then",
+    "start": 13.46,
+    "end": 13.58
+  },
+  {
+    "word": "they",
+    "start": 13.58,
+    "end": 13.7
+  },
+  {
+    "word": "hear",
+    "start": 13.7,
+    "end": 13.9
+  },
+  {
+    "word": "loud",
+    "start": 13.9,
+    "end": 14.14
+  },
+  {
+    "word": "pops,",
+    "start": 14.14,
+    "end": 14.54
+  },
+  {
+    "word": "and",
+    "start": 14.74,
+    "end": 14.84
+  },
+  {
+    "word": "the",
+    "start": 14.84,
+    "end": 14.94
+  },
+  {
+    "word": "whole",
+    "start": 14.94,
+    "end": 15.22
+  },
+  {
+    "word": "rig",
+    "start": 15.22,
+    "end": 15.52
+  },
+  {
+    "word": "starts",
+    "start": 15.52,
+    "end": 15.78
+  },
+  {
+    "word": "to",
+    "start": 15.78,
+    "end": 16.04
+  },
+  {
+    "word": "tilt.",
+    "start": 16.04,
+    "end": 16.26
+  },
+  {
+    "word": "The",
+    "start": 16.82,
+    "end": 16.92
+  },
+  {
+    "word": "crew",
+    "start": 16.92,
+    "end": 17.14
+  },
+  {
+    "word": "races",
+    "start": 17.14,
+    "end": 17.5
+  },
+  {
+    "word": "to",
+    "start": 17.5,
+    "end": 17.72
+  },
+  {
+    "word": "shore,",
+    "start": 17.72,
+    "end": 17.98
+  },
+  {
+    "word": "looks",
+    "start": 18.16,
+    "end": 18.36
+  },
+  {
+    "word": "back,",
+    "start": 18.36,
+    "end": 18.68
+  },
+  {
+    "word": "and",
+    "start": 18.94,
+    "end": 19.08
+  },
+  {
+    "word": "watches",
+    "start": 19.08,
+    "end": 19.32
+  },
+  {
+    "word": "a",
+    "start": 19.32,
+    "end": 19.62
+  },
+  {
+    "word": "giant",
+    "start": 19.62,
+    "end": 19.92
+  },
+  {
+    "word": "steel",
+    "start": 19.92,
+    "end": 20.26
+  },
+  {
+    "word": "tower",
+    "start": 20.26,
+    "end": 20.66
+  },
+  {
+    "word": "vanish",
+    "start": 20.66,
+    "end": 21.12
+  },
+  {
+    "word": "into",
+    "start": 21.12,
+    "end": 21.44
+  },
+  {
+    "word": "10",
+    "start": 21.44,
+    "end": 21.76
+  },
+  {
+    "word": "feet",
+    "start": 21.76,
+    "end": 21.96
+  },
+  {
+    "word": "of",
+    "start": 21.96,
+    "end": 22.14
+  },
+  {
+    "word": "water.",
+    "start": 22.14,
+    "end": 22.42
+  },
+  {
+    "word": "Wait,",
+    "start": 23.12,
+    "end": 23.26
+  },
+  {
+    "word": "how",
+    "start": 23.68,
+    "end": 23.8
+  },
+  {
+    "word": "does",
+    "start": 23.8,
+    "end": 23.94
+  },
+  {
+    "word": "a",
+    "start": 23.94,
+    "end": 24.1
+  },
+  {
+    "word": "tower",
+    "start": 24.1,
+    "end": 24.46
+  },
+  {
+    "word": "vanish",
+    "start": 24.46,
+    "end": 24.86
+  },
+  {
+    "word": "in",
+    "start": 24.86,
+    "end": 25.06
+  },
+  {
+    "word": "10",
+    "start": 25.06,
+    "end": 25.32
+  },
+  {
+    "word": "feet",
+    "start": 25.32,
+    "end": 25.48
+  },
+  {
+    "word": "of",
+    "start": 25.48,
+    "end": 25.64
+  },
+  {
+    "word": "water?",
+    "start": 25.64,
+    "end": 25.94
+  },
+  {
+    "word": "You",
+    "start": 25.94,
+    "end": 26.76
+  },
+  {
+    "word": "see,",
+    "start": 26.76,
+    "end": 27.0
+  },
+  {
+    "word": "under",
+    "start": 27.32,
+    "end": 27.42
+  },
+  {
+    "word": "that",
+    "start": 27.42,
+    "end": 27.64
+  },
+  {
+    "word": "lake",
+    "start": 27.64,
+    "end": 27.86
+  },
+  {
+    "word": "was",
+    "start": 27.86,
+    "end": 28.02
+  },
+  {
+    "word": "a",
+    "start": 28.02,
+    "end": 28.32
+  },
+  {
+    "word": "huge",
+    "start": 28.32,
+    "end": 28.62
+  },
+  {
+    "word": "salt",
+    "start": 28.62,
+    "end": 28.96
+  },
+  {
+    "word": "mine,",
+    "start": 28.96,
+    "end": 29.22
+  },
+  {
+    "word": "with",
+    "start": 29.46,
+    "end": 29.56
+  },
+  {
+    "word": "about",
+    "start": 29.56,
+    "end": 29.74
+  },
+  {
+    "word": "50",
+    "start": 29.74,
+    "end": 30.12
+  },
+  {
+    "word": "people",
+    "start": 30.12,
+    "end": 30.46
+  },
+  {
+    "word": "inside.",
+    "start": 30.46,
+    "end": 30.86
+  },
+  {
+    "word": "And",
+    "start": 31.44,
+    "end": 31.54
+  },
+  {
+    "word": "the",
+    "start": 31.54,
+    "end": 31.64
+  },
+  {
+    "word": "drill",
+    "start": 31.64,
+    "end": 31.9
+  },
+  {
+    "word": "had",
+    "start": 31.9,
+    "end": 32.1
+  },
+  {
+    "word": "most",
+    "start": 32.1,
+    "end": 32.3
+  },
+  {
+    "word": "likely",
+    "start": 32.3,
+    "end": 32.64
+  },
+  {
+    "word": "punched",
+    "start": 32.64,
+    "end": 32.92
+  },
+  {
+    "word": "through",
+    "start": 32.92,
+    "end": 33.16
+  },
+  {
+    "word": "the",
+    "start": 33.16,
+    "end": 33.28
+  },
+  {
+    "word": "roof.",
+    "start": 33.28,
+    "end": 33.54
+  },
+  {
+    "word": "Picture",
+    "start": 34.34,
+    "end": 34.5
+  },
+  {
+    "word": "pulling",
+    "start": 34.5,
+    "end": 34.78
+  },
+  {
+    "word": "the",
+    "start": 34.78,
+    "end": 34.96
+  },
+  {
+    "word": "plug",
+    "start": 34.96,
+    "end": 35.14
+  },
+  {
+    "word": "in",
+    "start": 35.14,
+    "end": 35.26
+  },
+  {
+    "word": "your",
+    "start": 35.26,
+    "end": 35.38
+  },
+  {
+    "word": "bathtub.",
+    "start": 35.38,
+    "end": 35.8
+  },
+  {
+    "word": "Now",
+    "start": 36.28,
+    "end": 36.4
+  },
+  {
+    "word": "imagine",
+    "start": 36.4,
+    "end": 36.68
+  },
+  {
+    "word": "the",
+    "start": 36.68,
+    "end": 36.9
+  },
+  {
+    "word": "drain",
+    "start": 36.9,
+    "end": 37.24
+  },
+  {
+    "word": "is",
+    "start": 37.24,
+    "end": 37.44
+  },
+  {
+    "word": "made",
+    "start": 37.44,
+    "end": 37.58
+  },
+  {
+    "word": "of",
+    "start": 37.58,
+    "end": 37.78
+  },
+  {
+    "word": "salt.",
+    "start": 37.78,
+    "end": 38.06
+  },
+  {
+    "word": "Water",
+    "start": 38.7,
+    "end": 38.88
+  },
+  {
+    "word": "dissolves",
+    "start": 38.88,
+    "end": 39.36
+  },
+  {
+    "word": "salt,",
+    "start": 39.36,
+    "end": 39.78
+  },
+  {
+    "word": "so",
+    "start": 39.94,
+    "end": 40.1
+  },
+  {
+    "word": "the",
+    "start": 40.1,
+    "end": 40.22
+  },
+  {
+    "word": "hole",
+    "start": 40.22,
+    "end": 40.42
+  },
+  {
+    "word": "just",
+    "start": 40.42,
+    "end": 40.62
+  },
+  {
+    "word": "keeps",
+    "start": 40.62,
+    "end": 40.86
+  },
+  {
+    "word": "growing.",
+    "start": 40.86,
+    "end": 41.28
+  },
+  {
+    "word": "The",
+    "start": 41.88,
+    "end": 42.06
+  },
+  {
+    "word": "lake",
+    "start": 42.06,
+    "end": 42.26
+  },
+  {
+    "word": "turns",
+    "start": 42.26,
+    "end": 42.5
+  },
+  {
+    "word": "into",
+    "start": 42.5,
+    "end": 42.76
+  },
+  {
+    "word": "a",
+    "start": 42.76,
+    "end": 43.06
+  },
+  {
+    "word": "giant",
+    "start": 43.06,
+    "end": 43.34
+  },
+  {
+    "word": "whirlpool!",
+    "start": 43.34,
+    "end": 43.94
+  },
+  {
+    "word": "It",
+    "start": 44.34,
+    "end": 44.48
+  },
+  {
+    "word": "swallows",
+    "start": 44.48,
+    "end": 44.86
+  },
+  {
+    "word": "11",
+    "start": 44.86,
+    "end": 45.26
+  },
+  {
+    "word": "barges,",
+    "start": 45.26,
+    "end": 45.74
+  },
+  {
+    "word": "a",
+    "start": 45.94,
+    "end": 46.02
+  },
+  {
+    "word": "tugboat,",
+    "start": 46.02,
+    "end": 46.42
+  },
+  {
+    "word": "and",
+    "start": 46.66,
+    "end": 46.78
+  },
+  {
+    "word": "65",
+    "start": 46.78,
+    "end": 47.42
+  },
+  {
+    "word": "acres",
+    "start": 47.42,
+    "end": 47.76
+  },
+  {
+    "word": "of",
+    "start": 47.76,
+    "end": 48.0
+  },
+  {
+    "word": "land.",
+    "start": 48.0,
+    "end": 48.26
+  },
+  {
+    "word": "Then",
+    "start": 48.8,
+    "end": 49.08
+  },
+  {
+    "word": "it",
+    "start": 49.08,
+    "end": 49.28
+  },
+  {
+    "word": "gets",
+    "start": 49.28,
+    "end": 49.44
+  },
+  {
+    "word": "weirder.",
+    "start": 49.44,
+    "end": 49.88
+  },
+  {
+    "word": "The",
+    "start": 50.32,
+    "end": 50.44
+  },
+  {
+    "word": "canal",
+    "start": 50.44,
+    "end": 50.66
+  },
+  {
+    "word": "that",
+    "start": 50.66,
+    "end": 50.86
+  },
+  {
+    "word": "carries",
+    "start": 50.86,
+    "end": 51.1
+  },
+  {
+    "word": "water",
+    "start": 51.1,
+    "end": 51.42
+  },
+  {
+    "word": "away",
+    "start": 51.42,
+    "end": 51.8
+  },
+  {
+    "word": "from",
+    "start": 51.8,
+    "end": 51.98
+  },
+  {
+    "word": "the",
+    "start": 51.98,
+    "end": 52.12
+  },
+  {
+    "word": "lake",
+    "start": 52.12,
+    "end": 52.3
+  },
+  {
+    "word": "starts",
+    "start": 52.3,
+    "end": 52.54
+  },
+  {
+    "word": "flowing",
+    "start": 52.54,
+    "end": 52.9
+  },
+  {
+    "word": "backward",
+    "start": 52.9,
+    "end": 53.42
+  },
+  {
+    "word": "and",
+    "start": 53.42,
+    "end": 53.86
+  },
+  {
+    "word": "crashes",
+    "start": 53.86,
+    "end": 54.28
+  },
+  {
+    "word": "into",
+    "start": 54.28,
+    "end": 54.52
+  },
+  {
+    "word": "the",
+    "start": 54.52,
+    "end": 54.68
+  },
+  {
+    "word": "hole",
+    "start": 54.68,
+    "end": 54.88
+  },
+  {
+    "word": "as",
+    "start": 54.88,
+    "end": 55.08
+  },
+  {
+    "word": "a",
+    "start": 55.08,
+    "end": 55.24
+  },
+  {
+    "word": "waterfall",
+    "start": 55.24,
+    "end": 55.68
+  },
+  {
+    "word": "15",
+    "start": 55.68,
+    "end": 56.32
+  },
+  {
+    "word": "stories",
+    "start": 56.32,
+    "end": 56.7
+  },
+  {
+    "word": "high.",
+    "start": 56.7,
+    "end": 57.14
+  },
+  {
+    "word": "And",
+    "start": 57.84,
+    "end": 57.94
+  },
+  {
+    "word": "the",
+    "start": 57.94,
+    "end": 58.02
+  },
+  {
+    "word": "people",
+    "start": 58.02,
+    "end": 58.2
+  },
+  {
+    "word": "in",
+    "start": 58.2,
+    "end": 58.38
+  },
+  {
+    "word": "the",
+    "start": 58.38,
+    "end": 58.48
+  },
+  {
+    "word": "mine?",
+    "start": 58.48,
+    "end": 58.74
+  },
+  {
+    "word": "Every",
+    "start": 59.42,
+    "end": 59.72
+  },
+  {
+    "word": "single",
+    "start": 59.72,
+    "end": 60.08
+  },
+  {
+    "word": "one",
+    "start": 60.08,
+    "end": 60.38
+  },
+  {
+    "word": "got",
+    "start": 60.38,
+    "end": 60.58
+  },
+  {
+    "word": "out",
+    "start": 60.58,
+    "end": 60.76
+  },
+  {
+    "word": "alive.",
+    "start": 60.76,
+    "end": 61.14
+  },
+  {
+    "word": "So",
+    "start": 61.64,
+    "end": 61.74
+  },
+  {
+    "word": "did",
+    "start": 61.74,
+    "end": 61.86
+  },
+  {
+    "word": "the",
+    "start": 61.86,
+    "end": 61.98
+  },
+  {
+    "word": "drill",
+    "start": 61.98,
+    "end": 62.18
+  },
+  {
+    "word": "crew.",
+    "start": 62.18,
+    "end": 62.42
+  },
+  {
+    "word": "Days",
+    "start": 63.18,
+    "end": 63.3
+  },
+  {
+    "word": "later,",
+    "start": 63.3,
+    "end": 63.64
+  },
+  {
+    "word": "the",
+    "start": 63.86,
+    "end": 63.96
+  },
+  {
+    "word": "hole",
+    "start": 63.96,
+    "end": 64.18
+  },
+  {
+    "word": "is",
+    "start": 64.18,
+    "end": 64.4
+  },
+  {
+    "word": "finally",
+    "start": 64.4,
+    "end": 64.82
+  },
+  {
+    "word": "full.",
+    "start": 64.82,
+    "end": 65.2
+  },
+  {
+    "word": "And",
+    "start": 65.7,
+    "end": 65.84
+  },
+  {
+    "word": "then,",
+    "start": 65.84,
+    "end": 66.08
+  },
+  {
+    "word": "pop!",
+    "start": 66.28,
+    "end": 66.54
+  },
+  {
+    "word": "Nine",
+    "start": 67.14,
+    "end": 67.32
+  },
+  {
+    "word": "of",
+    "start": 67.32,
+    "end": 67.4
+  },
+  {
+    "word": "the",
+    "start": 67.4,
+    "end": 67.54
+  },
+  {
+    "word": "barges",
+    "start": 67.54,
+    "end": 67.84
+  },
+  {
+    "word": "shoot",
+    "start": 67.84,
+    "end": 68.12
+  },
+  {
+    "word": "back",
+    "start": 68.12,
+    "end": 68.34
+  },
+  {
+    "word": "up,",
+    "start": 68.34,
+    "end": 68.62
+  },
+  {
+    "word": "like",
+    "start": 68.74,
+    "end": 68.9
+  },
+  {
+    "word": "rubber",
+    "start": 68.9,
+    "end": 69.14
+  },
+  {
+    "word": "ducks.",
+    "start": 69.14,
+    "end": 69.5
+  },
+  {
+    "word": "The",
+    "start": 70.18,
+    "end": 70.38
+  },
+  {
+    "word": "crew",
+    "start": 70.38,
+    "end": 70.56
+  },
+  {
+    "word": "came",
+    "start": 70.56,
+    "end": 70.76
+  },
+  {
+    "word": "looking",
+    "start": 70.76,
+    "end": 70.98
+  },
+  {
+    "word": "for",
+    "start": 70.98,
+    "end": 71.22
+  },
+  {
+    "word": "oil.",
+    "start": 71.22,
+    "end": 71.48
+  },
+  {
+    "word": "They",
+    "start": 71.92,
+    "end": 72.04
+  },
+  {
+    "word": "left",
+    "start": 72.04,
+    "end": 72.2
+  },
+  {
+    "word": "behind",
+    "start": 72.2,
+    "end": 72.54
+  },
+  {
+    "word": "the",
+    "start": 72.54,
+    "end": 72.72
+  },
+  {
+    "word": "deepest",
+    "start": 72.72,
+    "end": 73.12
+  },
+  {
+    "word": "lake",
+    "start": 73.12,
+    "end": 73.44
+  },
+  {
+    "word": "in",
+    "start": 73.44,
+    "end": 73.62
+  },
+  {
+    "word": "Louisiana.",
+    "start": 73.62,
+    "end": 74.08
+  }
+]
