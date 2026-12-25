@@ -8,7 +8,7 @@ const TITLES: { text: string[]; size: number; top: number; plain?: boolean }[] =
   { text: ["a hole this big", "ate a lake"], size: 134, top: 290 },
   { text: ["10 feet deep?"], size: 140, top: 330 },
   { text: ["uh oh"], size: 230, top: 290 },
-  { text: ["LAKE", "GONE"], size: 356, top: 225, plain: true },
+  { text: ["LAKE", "GONE"], size: 350, top: 325, plain: true },
 ];
 
 export const LakeCover: React.FC = () => {
