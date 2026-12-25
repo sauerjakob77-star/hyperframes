@@ -9,7 +9,7 @@ const DECL = `#include <common>
 varying vec3 vWP;
 uniform vec3 wNearC, wMidC, wFarC, wCrest, wTrough, wGlint, wShade;
 uniform sampler2D wNearTex, wFarTex;
-uniform float wTime, uSwirl, uSpin, uScale, uDark, uFlow;
+uniform float wTime, uSwirl, uSpin, uScale, uDark, uFlow, uFoam;
 uniform vec2 uCentre;`;
 const COLOUR = `
   vec3 wV = vWP - cameraPosition;
@@ -30,7 +30,7 @@ const COLOUR = `
   float s2 = sin(9.0 * th + 15.0 * lg + 0.9 * sin(2.0 * th - r * 0.33));
   wc = mix(wc, wTrough, uSwirl * 0.55 * smoothstep(0.1, 0.35, -s1));
   wc = mix(wc, wCrest, uSwirl * 0.5 * smoothstep(0.62, 0.72, s1));
-  wc = mix(wc, vec3(0.95), uSwirl * 0.8 * smoothstep(0.9, 0.95, s2) * smoothstep(-0.2, 0.6, s1));
+  wc = mix(wc, vec3(0.95), uSwirl * uFoam * smoothstep(0.9, 0.95, s2) * smoothstep(-0.2, 0.6, s1));
   wc = mix(wc, vec3(0.006, 0.03, 0.07), uSwirl * smoothstep(0.35, 0.95, -vWP.y / max(uDark, 0.01)));
   diffuseColor.rgb = wc;`;
 
@@ -64,6 +64,7 @@ export const waterMat = (scale = 1): WaterMat => {
     uScale: { value: scale },
     uDark: { value: 1 },
     uFlow: { value: 0 },
+    uFoam: { value: 0.8 },
     uCentre: { value: new THREE.Vector2() },
   };
   const mat = new THREE.MeshLambertMaterial({ color: 0xffffff, side: THREE.DoubleSide });
@@ -84,7 +85,7 @@ export const waterMat = (scale = 1): WaterMat => {
         "#include <lights_fragment_end>\n  reflectedLight.directDiffuse = diffuseColor.rgb * mix(wShade, vec3(1.0), sunVis);\n  reflectedLight.indirectDiffuse = vec3(0.0);",
       );
   };
-  mat.customProgramCacheKey = () => "lakeWater1";
+  mat.customProgramCacheKey = () => "lakeWater2";
   const look = (w: WorldLook["water"]) => {
     untone(w.near, u.wNearC.value);
     untone(w.mid, u.wMidC.value);

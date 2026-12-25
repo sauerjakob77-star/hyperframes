@@ -15,6 +15,7 @@ import { Stage, Who, CamInfo, person, blob, lidAt, hh } from "./cast";
 import { Sets, SetName, SHORE, GROUND, CAVE, Rider } from "./sets";
 import { DECK } from "./models";
 import { funnel } from "./water";
+import { untone } from "../bridge/shade";
 import type { Light } from "./lights";
 
 export const FPS = 30;
@@ -366,6 +367,7 @@ const setWater = (c: Ctx, v: Whirl) => {
   wm.u.uSpin.value = c.t * 0.9;
 };
 const hideLake = (c: Ctx) => {
+  c.S.wm.u.uFoam.value = 0.8;
   const k = c.S.lake;
   for (const r of k.riders) r.o.visible = false;
   for (const o of [k.pizza, k.boat, k.duck, k.ring, ...k.popped, ...k.hats]) o.visible = false;
@@ -1381,7 +1383,7 @@ const POPXZ: [number, number][] = [
 
 // ---------------- cover pictures: staged for a still, after the end of the film ----------------
 const COVER_T = 100;
-export const COVER_FRAMES = (COVER_T + 3) * FPS;
+export const COVER_FRAMES = (COVER_T + 4) * FPS;
 const COVERS: Shot[] = [
   {
     // A: the pizza above the hole
@@ -1432,6 +1434,36 @@ const COVERS: Shot[] = [
       setWater(c, v);
       c.S.lake.rigRoot.visible = false;
       swimmer(c, -2.4, 20, "grin", funnel(20.1, v.depth, v.w) - 0.3, 4.6);
+    },
+  },
+  {
+    // D: two colours, one red boat at the edge of the drain
+    a: COVER_T + 3,
+    b: COVER_T + 4,
+    set: "lake",
+    light: "day",
+    cam: [{ t: COVER_T + 3, pos: [0, 58, 40], look: [0, -2, 0.5], fov: 42, push: 0 }],
+    stage: (c) => {
+      hideLake(c);
+      const v = { depth: 26, w: 11, k: 0.85 };
+      setWater(c, v);
+      const k = c.S.lake;
+      k.rigRoot.visible = false;
+      const flat = {
+        wNearC: "#12679a",
+        wMidC: "#12679a",
+        wFarC: "#12679a",
+        wCrest: "#1c7bb0",
+        wTrough: "#0d5483",
+        wGlint: "#12679a",
+      };
+      for (const [n, h] of Object.entries(flat)) untone(h, c.S.wm.u[n].value);
+      const tug = k.riders.find((r) => r.kind === "tug");
+      if (!tug) return;
+      ride(c, { ...tug, r: 15.5, th: 2.3 - c.t * (0.28 + 5 / 23), gone: 999 }, v, 0);
+      tug.o.scale.setScalar(1.05);
+      c.S.wm.u.uFoam.value = 0;
+      c.S.wm.u.uDark.value = 15;
     },
   },
 ];

@@ -10,7 +10,7 @@ MIT licensed skill `mromidev/claude-animated-shorts` (licence in that folder).
 cd cartoon-shorts/studio && npm install --no-package-lock
 node scripts/stills.mjs LakeShort out/stills 0.1,14.2,45.6      # stills at these seconds
 node scripts/render.mjs LakeShort out/frames 4                  # resumable, one browser per core
-node scripts/stills.mjs LakeCover out/cover 100.5,101.5,102.5 1  # three cover pictures
+node scripts/stills.mjs LakeCover out/cover 100.5,101.5,102.5,103.5 1  # four cover pictures
 python3 ../lake-peigneur/sound/mix.py <recordings> out/sfx.wav  # sound, see sound/SOURCES.md
 ffmpeg -framerate 30 -i out/frames/f%05d.jpeg -i out/sfx.wav -c:v libx264 -crf 16 -pix_fmt yuv420p -c:a aac -b:a 256k -shortest out/lake.mp4
 ```
