@@ -1,0 +1,42 @@
+{
+  "title": "cover",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": { "drift": 0, "vignette": 0.1, "caption": { "preset": "bold" } },
+  "cast": { "sam": { "preset": "hero" }, "mia": { "preset": "sister" } },
+  "shots": [
+    {
+      "c": [0, 113],
+      "captions": false,
+      "set": "studio",
+      "setOpts": { "color": "#ff4a5e" },
+      "cast": {
+        "sam": {
+          "at": [0, 0, 4],
+          "face": 2,
+          "expr": "shock",
+          "do": [
+            {
+              "do": "pose",
+              "at": -1,
+              "dur": 9,
+              "pose": { "aR": [-2.75, 0, -0.35], "aL": [-2.75, 0, 0.35] }
+            }
+          ]
+        }
+      },
+      "props": [
+        { "type": "thumb", "at": [0.3, 6.7, 4.3], "size": 2.5, "lean": -14, "ring": false }
+      ],
+      "camera": {
+        "raw": {
+          "from": { "pos": [0.3, 3.6, 21], "look": [0, 6.2, 3], "fov": 46 },
+          "to": { "pos": [0.3, 3.6, 21], "look": [0, 6.2, 3], "fov": 46 },
+          "S": 9
+        },
+        "dof": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,2663 @@
+{
+  "source": "faster-whisper:base.en",
+  "total": 73.953,
+  "match": 0.9956896551724138,
+  "words": [
+    {
+      "text": "In",
+      "w": "in",
+      "hl": 0,
+      "start": 0.14,
+      "end": 0.227,
+      "raw": "In"
+    },
+    {
+      "text": "this",
+      "w": "this",
+      "hl": 0,
+      "start": 0.244,
+      "end": 0.443,
+      "raw": "this"
+    },
+    {
+      "text": "town",
+      "w": "town",
+      "hl": 0,
+      "start": 0.443,
+      "end": 0.716,
+      "raw": "town,"
+    },
+    {
+      "text": "everyone",
+      "w": "everyone",
+      "hl": 0,
+      "start": 0.853,
+      "end": 1.305,
+      "raw": "everyone"
+    },
+    {
+      "text": "can",
+      "w": "can",
+      "hl": 0,
+      "start": 1.305,
+      "end": 1.576,
+      "raw": "can"
+    },
+    {
+      "text": "see",
+      "w": "see",
+      "hl": 0,
+      "start": 1.576,
+      "end": 1.813,
+      "raw": "see"
+    },
+    {
+      "text": "you",
+      "w": "you",
+      "hl": 1,
+      "start": 1.813,
+      "end": 2.038,
+      "raw": "you."
+    },
+    {
+      "text": "And",
+      "w": "and",
+      "hl": 0,
+      "start": 2.22,
+      "end": 2.36,
+      "raw": "And"
+    },
+    {
+      "text": "every",
+      "w": "every",
+      "hl": 0,
+      "start": 2.355,
+      "end": 2.653,
+      "raw": "every"
+    },
+    {
+      "text": "time",
+      "w": "time",
+      "hl": 0,
+      "start": 2.653,
+      "end": 2.903,
+      "raw": "time"
+    },
+    {
+      "text": "you",
+      "w": "you",
+      "hl": 0,
+      "start": 2.903,
+      "end": 3.094,
+      "raw": "you"
+    },
+    {
+      "text": "scroll",
+      "w": "scroll",
+      "hl": 0,
+      "start": 3.094,
+      "end": 3.406,
+      "raw": "scroll,"
+    },
+    {
+      "text": "one",
+      "w": "one",
+      "hl": 0,
+      "start": 3.611,
+      "end": 3.813,
+      "raw": "one"
+    },
+    {
+      "text": "of",
+      "w": "of",
+      "hl": 0,
+      "start": 3.813,
+      "end": 3.968,
+      "raw": "of"
+    },
+    {
+      "text": "us",
+      "w": "us",
+      "hl": 0,
+      "start": 3.968,
+      "end": 4.124,
+      "raw": "us"
+    },
+    {
+      "text": "disappears",
+      "w": "disappears",
+      "hl": 2,
+      "start": 4.124,
+      "end": 4.557,
+      "raw": "disappears."
+    },
+    {
+      "text": "That",
+      "w": "that",
+      "hl": 0,
+      "start": 4.734,
+      "end": 4.918,
+      "raw": "That"
+    },
+    {
+      "text": "giant",
+      "w": "giant",
+      "hl": 0,
+      "start": 4.918,
+      "end": 5.244,
+      "raw": "giant"
+    },
+    {
+      "text": "thumb",
+      "w": "thumb",
+      "hl": 1,
+      "start": 5.244,
+      "end": 5.583,
+      "raw": "thumb"
+    },
+    {
+      "text": "just",
+      "w": "just",
+      "hl": 0,
+      "start": 5.583,
+      "end": 5.838,
+      "raw": "just"
+    },
+    {
+      "text": "took",
+      "w": "took",
+      "hl": 0,
+      "start": 5.838,
+      "end": 6.07,
+      "raw": "took"
+    },
+    {
+      "text": "our",
+      "w": "our",
+      "hl": 0,
+      "start": 6.07,
+      "end": 6.255,
+      "raw": "our"
+    },
+    {
+      "text": "school",
+      "w": "school",
+      "hl": 0,
+      "start": 6.255,
+      "end": 6.592,
+      "raw": "school."
+    },
+    {
+      "text": "Yesterday",
+      "w": "yesterday",
+      "hl": 0,
+      "start": 6.779,
+      "end": 7.282,
+      "raw": "Yesterday,"
+    },
+    {
+      "text": "it",
+      "w": "it",
+      "hl": 0,
+      "start": 7.366,
+      "end": 7.621,
+      "raw": "it"
+    },
+    {
+      "text": "took",
+      "w": "took",
+      "hl": 0,
+      "start": 7.621,
+      "end": 7.831,
+      "raw": "took"
+    },
+    {
+      "text": "my",
+      "w": "my",
+      "hl": 0,
+      "start": 7.831,
+      "end": 8.003,
+      "raw": "my"
+    },
+    {
+      "text": "teacher",
+      "w": "teacher",
+      "hl": 0,
+      "start": 8.003,
+      "end": 8.373,
+      "raw": "teacher."
+    },
+    {
+      "text": "She",
+      "w": "she",
+      "hl": 0,
+      "start": 8.584,
+      "end": 8.794,
+      "raw": "She"
+    },
+    {
+      "text": "was",
+      "w": "was",
+      "hl": 0,
+      "start": 8.794,
+      "end": 8.978,
+      "raw": "was"
+    },
+    {
+      "text": "still",
+      "w": "still",
+      "hl": 0,
+      "start": 8.978,
+      "end": 9.274,
+      "raw": "still"
+    },
+    {
+      "text": "talking",
+      "w": "talking",
+      "hl": 0,
+      "start": 9.274,
+      "end": 9.745,
+      "raw": "talking."
+    },
+    {
+      "text": "So",
+      "w": "so",
+      "hl": 0,
+      "start": 9.949,
+      "end": 10.135,
+      "raw": "So"
+    },
+    {
+      "text": "we",
+      "w": "we",
+      "hl": 0,
+      "start": 10.135,
+      "end": 10.363,
+      "raw": "we"
+    },
+    {
+      "text": "do",
+      "w": "do",
+      "hl": 0,
+      "start": 10.363,
+      "end": 10.549,
+      "raw": "do"
+    },
+    {
+      "text": "anything",
+      "w": "anything",
+      "hl": 0,
+      "start": 10.549,
+      "end": 10.984,
+      "raw": "anything"
+    },
+    {
+      "text": "to",
+      "w": "to",
+      "hl": 0,
+      "start": 10.984,
+      "end": 11.255,
+      "raw": "to"
+    },
+    {
+      "text": "keep",
+      "w": "keep",
+      "hl": 0,
+      "start": 11.255,
+      "end": 11.491,
+      "raw": "keep"
+    },
+    {
+      "text": "you",
+      "w": "you",
+      "hl": 0,
+      "start": 11.491,
+      "end": 11.692,
+      "raw": "you"
+    },
+    {
+      "text": "here",
+      "w": "here",
+      "hl": 0,
+      "start": 11.692,
+      "end": 11.939,
+      "raw": "here."
+    },
+    {
+      "text": "The",
+      "w": "the",
+      "hl": 0,
+      "start": 12.114,
+      "end": 12.311,
+      "raw": "The"
+    },
+    {
+      "text": "police",
+      "w": "police",
+      "hl": 0,
+      "start": 12.311,
+      "end": 12.655,
+      "raw": "police"
+    },
+    {
+      "text": "dance",
+      "w": "dance",
+      "hl": 0,
+      "start": 12.655,
+      "end": 12.997,
+      "raw": "dance."
+    },
+    {
+      "text": "My",
+      "w": "my",
+      "hl": 0,
+      "start": 13.196,
+      "end": 13.356,
+      "raw": "My"
+    },
+    {
+      "text": "grandpa",
+      "w": "grandpa",
+      "hl": 0,
+      "start": 13.356,
+      "end": 13.796,
+      "raw": "grandpa"
+    },
+    {
+      "text": "juggles",
+      "w": "juggles",
+      "hl": 0,
+      "start": 13.796,
+      "end": 14.224,
+      "raw": "juggles"
+    },
+    {
+      "text": "chickens",
+      "w": "chickens",
+      "hl": 1,
+      "start": 14.224,
+      "end": 14.583,
+      "raw": "chickens."
+    },
+    {
+      "text": "The",
+      "w": "the",
+      "hl": 0,
+      "start": 14.718,
+      "end": 14.853,
+      "raw": "The"
+    },
+    {
+      "text": "mayor",
+      "w": "mayor",
+      "hl": 0,
+      "start": 14.842,
+      "end": 15.139,
+      "raw": "mayor"
+    },
+    {
+      "text": "set",
+      "w": "set",
+      "hl": 0,
+      "start": 15.139,
+      "end": 15.394,
+      "raw": "set"
+    },
+    {
+      "text": "his",
+      "w": "his",
+      "hl": 0,
+      "start": 15.394,
+      "end": 15.57,
+      "raw": "his"
+    },
+    {
+      "text": "hat",
+      "w": "hat",
+      "hl": 0,
+      "start": 15.57,
+      "end": 15.802,
+      "raw": "hat"
+    },
+    {
+      "text": "on",
+      "w": "on",
+      "hl": 0,
+      "start": 15.802,
+      "end": 15.977,
+      "raw": "on"
+    },
+    {
+      "text": "fire",
+      "w": "fire",
+      "hl": 2,
+      "start": 15.977,
+      "end": 16.302,
+      "raw": "fire."
+    },
+    {
+      "text": "I'm",
+      "w": "i'm",
+      "hl": 0,
+      "start": 16.544,
+      "end": 16.78,
+      "raw": "I'm"
+    },
+    {
+      "text": "Sam",
+      "w": "sam",
+      "hl": 0,
+      "start": 16.78,
+      "end": 17.074,
+      "raw": "Sam."
+    },
+    {
+      "text": "And",
+      "w": "and",
+      "hl": 0,
+      "start": 17.2882,
+      "end": 17.4,
+      "raw": "And"
+    },
+    {
+      "text": "yes",
+      "w": "yes",
+      "hl": 0,
+      "start": 17.4,
+      "end": 17.66,
+      "raw": "yes,"
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 17.66,
+      "end": 18.04,
+      "raw": "I"
+    },
+    {
+      "text": "can",
+      "w": "can",
+      "hl": 0,
+      "start": 18.04,
+      "end": 18.32,
+      "raw": "can"
+    },
+    {
+      "text": "see",
+      "w": "see",
+      "hl": 0,
+      "start": 18.32,
+      "end": 18.62,
+      "raw": "see"
+    },
+    {
+      "text": "you",
+      "w": "you",
+      "hl": 0,
+      "start": 18.62,
+      "end": 18.9123,
+      "raw": "you."
+    },
+    {
+      "text": "Nice",
+      "w": "nice",
+      "hl": 0,
+      "start": 19.134,
+      "end": 19.39,
+      "raw": "Nice"
+    },
+    {
+      "text": "pajamas",
+      "w": "pajamas",
+      "hl": 1,
+      "start": 19.39,
+      "end": 19.917,
+      "raw": "pajamas."
+    },
+    {
+      "text": "This",
+      "w": "this",
+      "hl": 0,
+      "start": 20.128,
+      "end": 20.344,
+      "raw": "This"
+    },
+    {
+      "text": "is",
+      "w": "is",
+      "hl": 0,
+      "start": 20.344,
+      "end": 20.467,
+      "raw": "is"
+    },
+    {
+      "text": "my",
+      "w": "my",
+      "hl": 0,
+      "start": 20.467,
+      "end": 20.623,
+      "raw": "my"
+    },
+    {
+      "text": "little",
+      "w": "little",
+      "hl": 0,
+      "start": 20.623,
+      "end": 20.856,
+      "raw": "little"
+    },
+    {
+      "text": "sister",
+      "w": "sister",
+      "hl": 0,
+      "start": 20.856,
+      "end": 21.155,
+      "raw": "sister"
+    },
+    {
+      "text": "Mia",
+      "w": "mia",
+      "hl": 0,
+      "start": 21.155,
+      "end": 21.374,
+      "raw": "Mia."
+    },
+    {
+      "text": "She",
+      "w": "she",
+      "hl": 0,
+      "start": 21.532,
+      "end": 21.705,
+      "raw": "She"
+    },
+    {
+      "text": "waves",
+      "w": "waves",
+      "hl": 0,
+      "start": 21.705,
+      "end": 21.931,
+      "raw": "waves"
+    },
+    {
+      "text": "at",
+      "w": "at",
+      "hl": 0,
+      "start": 21.931,
+      "end": 22.105,
+      "raw": "at"
+    },
+    {
+      "text": "you",
+      "w": "you",
+      "hl": 0,
+      "start": 22.105,
+      "end": 22.267,
+      "raw": "you"
+    },
+    {
+      "text": "every",
+      "w": "every",
+      "hl": 0,
+      "start": 22.267,
+      "end": 22.549,
+      "raw": "every"
+    },
+    {
+      "text": "day",
+      "w": "day",
+      "hl": 0,
+      "start": 22.549,
+      "end": 22.799,
+      "raw": "day."
+    },
+    {
+      "text": "You",
+      "w": "you",
+      "hl": 0,
+      "start": 23.011,
+      "end": 23.224,
+      "raw": "You"
+    },
+    {
+      "text": "never",
+      "w": "never",
+      "hl": 0,
+      "start": 23.224,
+      "end": 23.477,
+      "raw": "never"
+    },
+    {
+      "text": "wave",
+      "w": "wave",
+      "hl": 0,
+      "start": 23.477,
+      "end": 23.771,
+      "raw": "wave"
+    },
+    {
+      "text": "back",
+      "w": "back",
+      "hl": 0,
+      "start": 23.771,
+      "end": 24.111,
+      "raw": "back."
+    },
+    {
+      "text": "And",
+      "w": "and",
+      "hl": 0,
+      "start": 24.352,
+      "end": 24.541,
+      "raw": "And"
+    },
+    {
+      "text": "at",
+      "w": "at",
+      "hl": 0,
+      "start": 24.541,
+      "end": 24.653,
+      "raw": "at"
+    },
+    {
+      "text": "the",
+      "w": "the",
+      "hl": 0,
+      "start": 24.653,
+      "end": 24.807,
+      "raw": "the"
+    },
+    {
+      "text": "edge",
+      "w": "edge",
+      "hl": 0,
+      "start": 24.807,
+      "end": 25.003,
+      "raw": "edge"
+    },
+    {
+      "text": "of",
+      "w": "of",
+      "hl": 0,
+      "start": 25.003,
+      "end": 25.139,
+      "raw": "of"
+    },
+    {
+      "text": "town",
+      "w": "town",
+      "hl": 0,
+      "start": 25.139,
+      "end": 25.38,
+      "raw": "town,"
+    },
+    {
+      "text": "there's",
+      "w": "there's",
+      "hl": 0,
+      "start": 25.563,
+      "end": 25.867,
+      "raw": "there's"
+    },
+    {
+      "text": "a",
+      "w": "a",
+      "hl": 0,
+      "start": 25.867,
+      "end": 25.953,
+      "raw": "a"
+    },
+    {
+      "text": "white",
+      "w": "white",
+      "hl": 0,
+      "start": 25.953,
+      "end": 26.204,
+      "raw": "white"
+    },
+    {
+      "text": "line",
+      "w": "line",
+      "hl": 1,
+      "start": 26.204,
+      "end": 26.494,
+      "raw": "line."
+    },
+    {
+      "text": "It",
+      "w": "it",
+      "hl": 0,
+      "start": 26.695,
+      "end": 26.872,
+      "raw": "It"
+    },
+    {
+      "text": "gets",
+      "w": "gets",
+      "hl": 0,
+      "start": 26.872,
+      "end": 27.079,
+      "raw": "gets"
+    },
+    {
+      "text": "longer",
+      "w": "longer",
+      "hl": 0,
+      "start": 27.079,
+      "end": 27.425,
+      "raw": "longer"
+    },
+    {
+      "text": "every",
+      "w": "every",
+      "hl": 0,
+      "start": 27.425,
+      "end": 27.748,
+      "raw": "every"
+    },
+    {
+      "text": "second",
+      "w": "second",
+      "hl": 0,
+      "start": 27.748,
+      "end": 28.205,
+      "raw": "second."
+    },
+    {
+      "text": "Nobody",
+      "w": "nobody",
+      "hl": 0,
+      "start": 28.442,
+      "end": 28.736,
+      "raw": "Nobody"
+    },
+    {
+      "text": "knows",
+      "w": "knows",
+      "hl": 0,
+      "start": 28.736,
+      "end": 29.062,
+      "raw": "knows"
+    },
+    {
+      "text": "why",
+      "w": "why",
+      "hl": 0,
+      "start": 29.062,
+      "end": 29.339,
+      "raw": "why."
+    },
+    {
+      "text": "This",
+      "w": "this",
+      "hl": 0,
+      "start": 29.627,
+      "end": 29.944,
+      "raw": "This"
+    },
+    {
+      "text": "morning",
+      "w": "morning",
+      "hl": 0,
+      "start": 29.944,
+      "end": 30.22,
+      "raw": "morning,"
+    },
+    {
+      "text": "the",
+      "w": "the",
+      "hl": 0,
+      "start": 30.38,
+      "end": 30.681,
+      "raw": "the"
+    },
+    {
+      "text": "sky",
+      "w": "sky",
+      "hl": 0,
+      "start": 30.681,
+      "end": 30.892,
+      "raw": "sky"
+    },
+    {
+      "text": "went",
+      "w": "went",
+      "hl": 0,
+      "start": 30.892,
+      "end": 31.128,
+      "raw": "went"
+    },
+    {
+      "text": "dark",
+      "w": "dark",
+      "hl": 0,
+      "start": 31.128,
+      "end": 31.371,
+      "raw": "dark."
+    },
+    {
+      "text": "The",
+      "w": "the",
+      "hl": 0,
+      "start": 31.58,
+      "end": 31.729,
+      "raw": "The"
+    },
+    {
+      "text": "thumb",
+      "w": "thumb",
+      "hl": 0,
+      "start": 31.729,
+      "end": 32.025,
+      "raw": "thumb"
+    },
+    {
+      "text": "stopped",
+      "w": "stopped",
+      "hl": 0,
+      "start": 32.025,
+      "end": 32.367,
+      "raw": "stopped"
+    },
+    {
+      "text": "right",
+      "w": "right",
+      "hl": 0,
+      "start": 32.367,
+      "end": 32.731,
+      "raw": "right"
+    },
+    {
+      "text": "above",
+      "w": "above",
+      "hl": 0,
+      "start": 32.731,
+      "end": 33.027,
+      "raw": "above"
+    },
+    {
+      "text": "Mia",
+      "w": "mia",
+      "hl": 2,
+      "start": 33.027,
+      "end": 33.277,
+      "raw": "Mia."
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 33.488,
+      "end": 33.608,
+      "raw": "I"
+    },
+    {
+      "text": "grabbed",
+      "w": "grabbed",
+      "hl": 0,
+      "start": 33.608,
+      "end": 33.884,
+      "raw": "grabbed"
+    },
+    {
+      "text": "her",
+      "w": "her",
+      "hl": 0,
+      "start": 33.884,
+      "end": 34.09,
+      "raw": "her"
+    },
+    {
+      "text": "hand",
+      "w": "hand",
+      "hl": 0,
+      "start": 34.09,
+      "end": 34.35,
+      "raw": "hand."
+    },
+    {
+      "text": "Please",
+      "w": "please",
+      "hl": 0,
+      "start": 34.569,
+      "end": 35.081,
+      "raw": "\"Please,\""
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 35.273,
+      "end": 35.431,
+      "raw": "I"
+    },
+    {
+      "text": "whispered",
+      "w": "whispered",
+      "hl": 0,
+      "start": 35.431,
+      "end": 35.795,
+      "raw": "whispered."
+    },
+    {
+      "text": "Don't",
+      "w": "don't",
+      "hl": 0,
+      "start": 36.016,
+      "end": 36.318,
+      "raw": "\"Don't"
+    },
+    {
+      "text": "scroll",
+      "w": "scroll",
+      "hl": 0,
+      "start": 36.318,
+      "end": 36.708,
+      "raw": "scroll.\""
+    },
+    {
+      "text": "Then",
+      "w": "then",
+      "hl": 0,
+      "start": 37.018,
+      "end": 37.426,
+      "raw": "Then"
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 37.426,
+      "end": 37.649,
+      "raw": "I"
+    },
+    {
+      "text": "was",
+      "w": "was",
+      "hl": 0,
+      "start": 37.649,
+      "end": 37.817,
+      "raw": "was"
+    },
+    {
+      "text": "holding",
+      "w": "holding",
+      "hl": 0,
+      "start": 37.817,
+      "end": 38.118,
+      "raw": "holding"
+    },
+    {
+      "text": "nothing",
+      "w": "nothing",
+      "hl": 2,
+      "start": 38.118,
+      "end": 38.499,
+      "raw": "nothing."
+    },
+    {
+      "text": "So",
+      "w": "so",
+      "hl": 0,
+      "start": 38.725,
+      "end": 39.049,
+      "raw": "So"
+    },
+    {
+      "text": "we",
+      "w": "we",
+      "hl": 0,
+      "start": 39.049,
+      "end": 39.194,
+      "raw": "we"
+    },
+    {
+      "text": "stacked",
+      "w": "stacked",
+      "hl": 0,
+      "start": 39.194,
+      "end": 39.515,
+      "raw": "stacked"
+    },
+    {
+      "text": "every",
+      "w": "every",
+      "hl": 0,
+      "start": 39.515,
+      "end": 39.851,
+      "raw": "every"
+    },
+    {
+      "text": "car",
+      "w": "car",
+      "hl": 0,
+      "start": 39.851,
+      "end": 40.142,
+      "raw": "car,"
+    },
+    {
+      "text": "every",
+      "w": "every",
+      "hl": 0,
+      "start": 40.268,
+      "end": 40.624,
+      "raw": "every"
+    },
+    {
+      "text": "couch",
+      "w": "couch",
+      "hl": 0,
+      "start": 40.624,
+      "end": 41.008,
+      "raw": "couch"
+    },
+    {
+      "text": "and",
+      "w": "and",
+      "hl": 0,
+      "start": 41.008,
+      "end": 41.279,
+      "raw": "and"
+    },
+    {
+      "text": "every",
+      "w": "every",
+      "hl": 0,
+      "start": 41.279,
+      "end": 41.645,
+      "raw": "every"
+    },
+    {
+      "text": "cow",
+      "w": "cow",
+      "hl": 1,
+      "start": 41.645,
+      "end": 41.906,
+      "raw": "cow."
+    },
+    {
+      "text": "All",
+      "w": "all",
+      "hl": 0,
+      "start": 42.045,
+      "end": 42.345,
+      "raw": "All"
+    },
+    {
+      "text": "the",
+      "w": "the",
+      "hl": 0,
+      "start": 42.345,
+      "end": 42.53,
+      "raw": "the"
+    },
+    {
+      "text": "way",
+      "w": "way",
+      "hl": 0,
+      "start": 42.53,
+      "end": 42.695,
+      "raw": "way"
+    },
+    {
+      "text": "up",
+      "w": "up",
+      "hl": 0,
+      "start": 42.695,
+      "end": 42.819,
+      "raw": "up"
+    },
+    {
+      "text": "to",
+      "w": "to",
+      "hl": 0,
+      "start": 42.819,
+      "end": 42.963,
+      "raw": "to"
+    },
+    {
+      "text": "the",
+      "w": "the",
+      "hl": 0,
+      "start": 42.963,
+      "end": 43.109,
+      "raw": "the"
+    },
+    {
+      "text": "sky",
+      "w": "sky",
+      "hl": 0,
+      "start": 43.109,
+      "end": 43.322,
+      "raw": "sky."
+    },
+    {
+      "text": "The",
+      "w": "the",
+      "hl": 0,
+      "start": 43.521,
+      "end": 43.847,
+      "raw": "The"
+    },
+    {
+      "text": "sky",
+      "w": "sky",
+      "hl": 0,
+      "start": 43.847,
+      "end": 44.045,
+      "raw": "sky"
+    },
+    {
+      "text": "was",
+      "w": "was",
+      "hl": 0,
+      "start": 44.045,
+      "end": 44.244,
+      "raw": "was"
+    },
+    {
+      "text": "cold",
+      "w": "cold",
+      "hl": 0,
+      "start": 44.244,
+      "end": 44.516,
+      "raw": "cold."
+    },
+    {
+      "text": "It",
+      "w": "it",
+      "hl": 0,
+      "start": 44.726,
+      "end": 45.041,
+      "raw": "It"
+    },
+    {
+      "text": "was",
+      "w": "was",
+      "hl": 0,
+      "start": 45.041,
+      "end": 45.221,
+      "raw": "was"
+    },
+    {
+      "text": "glass",
+      "w": "glass",
+      "hl": 1,
+      "start": 45.221,
+      "end": 45.538,
+      "raw": "glass."
+    },
+    {
+      "text": "And",
+      "w": "and",
+      "hl": 0,
+      "start": 45.697,
+      "end": 45.964,
+      "raw": "And"
+    },
+    {
+      "text": "behind",
+      "w": "behind",
+      "hl": 0,
+      "start": 45.964,
+      "end": 46.204,
+      "raw": "behind"
+    },
+    {
+      "text": "it",
+      "w": "it",
+      "hl": 0,
+      "start": 46.204,
+      "end": 46.343,
+      "raw": "it,"
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 46.526,
+      "end": 46.726,
+      "raw": "I"
+    },
+    {
+      "text": "saw",
+      "w": "saw",
+      "hl": 0,
+      "start": 46.726,
+      "end": 47.005,
+      "raw": "saw"
+    },
+    {
+      "text": "a",
+      "w": "a",
+      "hl": 0,
+      "start": 47.005,
+      "end": 47.137,
+      "raw": "a"
+    },
+    {
+      "text": "giant",
+      "w": "giant",
+      "hl": 0,
+      "start": 47.137,
+      "end": 47.61,
+      "raw": "giant"
+    },
+    {
+      "text": "face",
+      "w": "face",
+      "hl": 0,
+      "start": 47.61,
+      "end": 48.003,
+      "raw": "face."
+    },
+    {
+      "text": "Yours",
+      "w": "yours",
+      "hl": 1,
+      "start": 48.25,
+      "end": 48.809,
+      "raw": "Yours."
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 49.048,
+      "end": 49.344,
+      "raw": "I"
+    },
+    {
+      "text": "knocked",
+      "w": "knocked",
+      "hl": 0,
+      "start": 49.344,
+      "end": 49.666,
+      "raw": "knocked."
+    },
+    {
+      "text": "Give",
+      "w": "give",
+      "hl": 0,
+      "start": 49.825,
+      "end": 50.197,
+      "raw": "\"Give"
+    },
+    {
+      "text": "her",
+      "w": "her",
+      "hl": 0,
+      "start": 50.197,
+      "end": 50.382,
+      "raw": "her"
+    },
+    {
+      "text": "back!",
+      "w": "back",
+      "hl": 2,
+      "start": 50.382,
+      "end": 50.657,
+      "raw": "back!\""
+    },
+    {
+      "text": "You",
+      "w": "you",
+      "hl": 0,
+      "start": 50.887,
+      "end": 51.214,
+      "raw": "You"
+    },
+    {
+      "text": "just",
+      "w": "just",
+      "hl": 0,
+      "start": 51.214,
+      "end": 51.421,
+      "raw": "just"
+    },
+    {
+      "text": "blinked",
+      "w": "blinked",
+      "hl": 0,
+      "start": 51.421,
+      "end": 51.721,
+      "raw": "blinked."
+    },
+    {
+      "text": "Then",
+      "w": "then",
+      "hl": 0,
+      "start": 51.95,
+      "end": 52.277,
+      "raw": "Then"
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 52.277,
+      "end": 52.374,
+      "raw": "I"
+    },
+    {
+      "text": "looked",
+      "w": "looked",
+      "hl": 0,
+      "start": 52.374,
+      "end": 52.559,
+      "raw": "looked"
+    },
+    {
+      "text": "down",
+      "w": "down",
+      "hl": 0,
+      "start": 52.559,
+      "end": 52.754,
+      "raw": "down."
+    },
+    {
+      "text": "And",
+      "w": "and",
+      "hl": 0,
+      "start": 52.966,
+      "end": 53.257,
+      "raw": "And"
+    },
+    {
+      "text": "I",
+      "w": "i",
+      "hl": 0,
+      "start": 53.257,
+      "end": 53.36,
+      "raw": "I"
+    },
+    {
+      "text": "finally",
+      "w": "finally",
+      "hl": 0,
+      "start": 53.36,
+      "end": 53.7,
+      "raw": "finally"
+    },
+    {
+      "text": "understood",
+      "w": "understood",
+      "hl": 0,
+      "start": 53.7,
+      "end": 54.181,
+      "raw": "understood"
+    },
+    {
+      "text": "the",
+      "w": "the",
+      "hl": 0,
+      "start": 54.181,
+      "end": 54.454,
+      "raw": "the"
+    },
+    {
+      "text": "line",
+      "w": "line",
+      "hl": 0,
+      "start": 54.454,
+      "end": 54.698,
+      "raw": "line."
+    },
+    {
+      "text": "It",
+      "w": "it",
+      "hl": 0,
+      "start": 54.871,
+      "end": 55.127,
+      "raw": "It"
+    },
+    {
+      "text": "wasn't",
+      "w": "wasn't",
+      "hl": 0,
+      "start": 55.127,
+      "end": 55.476,
+      "raw": "wasn't"
+    },
+    {
+      "text": "a",
+      "w": "a",
+      "hl": 0,
+      "start": 55.476,
+      "end": 55.574,
+      "raw": "a"
+    },
+    {
+      "text": "road",
+      "w": "road",
+      "hl": 0,
+      "start": 55.574,
+      "end": 55.837,
+      "raw": "road."
+    },
+    {
+      "text": "It",
+      "w": "it",
+      "hl": 0,
+      "start": 56.02,
+      "end": 56.221,
+      "raw": "It"
+    },
+    {
+      "text": "was",
+      "w": "was",
+      "hl": 0,
+      "start": 56.221,
+      "end": 56.423,
+      "raw": "was"
+    },
+    {
+      "text": "this",
+      "w": "this",
+      "hl": 0,
+      "start": 56.423,
+      "end": 56.663,
+      "raw": "this"
+    },
+    {
+      "text": "video",
+      "w": "video",
+      "hl": 1,
+      "start": 56.663,
+      "end": 57.052,
+      "raw": "video."
+    },
+    {
+      "text": "And",
+      "w": "and",
+      "hl": 0,
+      "start": 57.259,
+      "end": 57.608,
+      "raw": "And"
+    },
+    {
+      "text": "it",
+      "w": "it",
+      "hl": 0,
+      "start": 57.608,
+      "end": 57.721,
+      "raw": "it"
+    },
+    {
+      "text": "was",
+      "w": "was",
+      "hl": 0,
+      "start": 57.721,
+      "end": 57.877,
+      "raw": "was"
+    },
+    {
+      "text": "almost",
+      "w": "almost",
+      "hl": 0,
+      "start": 57.877,
+      "end": 58.218,
+      "raw": "almost"
+    },
+    {
+      "text": "over",
+      "w": "over",
+      "hl": 0,
+      "start": 58.218,
+      "end": 58.55,
+      "raw": "over."
+    },
+    {
+      "text": "When",
+      "w": "when",
+      "hl": 0,
+      "start": 58.7356,
+      "end": 58.83,
+      "raw": "When"
+    },
+    {
+      "text": "the",
+      "w": "the",
+      "hl": 0,
+      "start": 58.81,
+      "end": 58.9,
+      "raw": "the"
+    },
+    {
+      "text": "line",
+      "w": "line",
+      "hl": 0,
+      "start": 58.9,
+      "end": 59.1,
+      "raw": "line"
+    },
+    {
+      "text": "ends",
+      "w": "ends",
+      "hl": 0,
+      "start": 59.1,
+      "end": 59.558,
+      "raw": "ends,"
+    },
+    {
+      "text": "everything",
+      "w": "everything",
+      "hl": 0,
+      "start": 59.71,
+      "end": 60.122,
+      "raw": "everything"
+    },
+    {
+      "text": "starts",
+      "w": "starts",
+      "hl": 0,
+      "start": 60.122,
+      "end": 60.517,
+      "raw": "starts"
+    },
+    {
+      "text": "again",
+      "w": "again",
+      "hl": 0,
+      "start": 60.517,
+      "end": 60.82,
+      "raw": "again."
+    },
+    {
+      "text": "The",
+      "w": "the",
+      "hl": 0,
+      "start": 60.992,
+      "end": 61.12,
+      "raw": "The"
+    },
+    {
+      "text": "school",
+      "w": "school",
+      "hl": 0,
+      "start": 61.109,
+      "end": 61.369,
+      "raw": "school"
+    },
+    {
+      "text": "comes",
+      "w": "comes",
+      "hl": 0,
+      "start": 61.369,
+      "end": 61.668,
+      "raw": "comes"
+    },
+    {
+      "text": "back",
+      "w": "back",
+      "hl": 0,
+      "start": 61.668,
+      "end": 61.955,
+      "raw": "back."
+    },
+    {
+      "text": "My",
+      "w": "my",
+      "hl": 0,
+      "start": 62.087,
+      "end": 62.209,
+      "raw": "My"
+    },
+    {
+      "text": "teacher",
+      "w": "teacher",
+      "hl": 0,
+      "start": 62.209,
+      "end": 62.53,
+      "raw": "teacher"
+    },
+    {
+      "text": "comes",
+      "w": "comes",
+      "hl": 0,
+      "start": 62.53,
+      "end": 62.861,
+      "raw": "comes"
+    },
+    {
+      "text": "back",
+      "w": "back",
+      "hl": 0,
+      "start": 62.861,
+      "end": 63.126,
+      "raw": "back."
+    },
+    {
+      "text": "Mia",
+      "w": "mia",
+      "hl": 1,
+      "start": 63.255,
+      "end": 63.409,
+      "raw": "Mia"
+    },
+    {
+      "text": "comes",
+      "w": "comes",
+      "hl": 0,
+      "start": 63.403,
+      "end": 63.778,
+      "raw": "comes"
+    },
+    {
+      "text": "back",
+      "w": "back",
+      "hl": 0,
+      "start": 63.778,
+      "end": 64.141,
+      "raw": "back."
+    },
+    {
+      "text": "But",
+      "w": "but",
+      "hl": 0,
+      "start": 64.321,
+      "end": 64.51,
+      "raw": "But"
+    },
+    {
+      "text": "only",
+      "w": "only",
+      "hl": 0,
+      "start": 64.51,
+      "end": 64.828,
+      "raw": "only"
+    },
+    {
+      "text": "if",
+      "w": "if",
+      "hl": 0,
+      "start": 64.828,
+      "end": 65.025,
+      "raw": "if"
+    },
+    {
+      "text": "you're",
+      "w": "you're",
+      "hl": 0,
+      "start": 65.025,
+      "end": 65.263,
+      "raw": "you're"
+    },
+    {
+      "text": "still",
+      "w": "still",
+      "hl": 0,
+      "start": 65.263,
+      "end": 65.551,
+      "raw": "still"
+    },
+    {
+      "text": "here",
+      "w": "here",
+      "hl": 0,
+      "start": 65.551,
+      "end": 65.859,
+      "raw": "here."
+    },
+    {
+      "text": "So",
+      "w": "so",
+      "hl": 0,
+      "start": 66.048,
+      "end": 66.243,
+      "raw": "So"
+    },
+    {
+      "text": "stay",
+      "w": "stay",
+      "hl": 0,
+      "start": 66.243,
+      "end": 66.672,
+      "raw": "stay."
+    },
+    {
+      "text": "Five",
+      "w": "five",
+      "hl": 0,
+      "start": 66.829,
+      "end": 67.175,
+      "raw": "Five"
+    },
+    {
+      "text": "more",
+      "w": "more",
+      "hl": 0,
+      "start": 67.175,
+      "end": 67.461,
+      "raw": "more"
+    },
+    {
+      "text": "seconds",
+      "w": "seconds",
+      "hl": 0,
+      "start": 67.461,
+      "end": 67.927,
+      "raw": "seconds."
+    },
+    {
+      "text": "Look!",
+      "w": "look",
+      "hl": 0,
+      "start": 68.109,
+      "end": 68.432,
+      "raw": "Look!"
+    },
+    {
+      "text": "There",
+      "w": "there",
+      "hl": 0,
+      "start": 68.593,
+      "end": 68.884,
+      "raw": "There"
+    },
+    {
+      "text": "she",
+      "w": "she",
+      "hl": 0,
+      "start": 68.884,
+      "end": 69.121,
+      "raw": "she"
+    },
+    {
+      "text": "is",
+      "w": "is",
+      "hl": 0,
+      "start": 69.121,
+      "end": 69.354,
+      "raw": "is."
+    },
+    {
+      "text": "She's",
+      "w": "she's",
+      "hl": 0,
+      "start": 69.529,
+      "end": 69.796,
+      "raw": "She's"
+    },
+    {
+      "text": "waving",
+      "w": "waving",
+      "hl": 1,
+      "start": 69.796,
+      "end": 70.126,
+      "raw": "waving."
+    },
+    {
+      "text": "Now",
+      "w": "now",
+      "hl": 0,
+      "start": 70.309,
+      "end": 70.483,
+      "raw": "Now"
+    },
+    {
+      "text": "wave",
+      "w": "wave",
+      "hl": 0,
+      "start": 70.483,
+      "end": 70.751,
+      "raw": "wave"
+    },
+    {
+      "text": "back",
+      "w": "back",
+      "hl": 0,
+      "start": 70.751,
+      "end": 71.128,
+      "raw": "back."
+    },
+    {
+      "text": "Uh-oh",
+      "w": "uhoh",
+      "hl": 0,
+      "start": 71.35,
+      "end": 71.844,
+      "raw": "Uh-oh."
+    },
+    {
+      "text": "It's",
+      "w": "it's",
+      "hl": 0,
+      "start": 71.999,
+      "end": 72.197,
+      "raw": "It's"
+    },
+    {
+      "text": "starting",
+      "w": "starting",
+      "hl": 0,
+      "start": 72.197,
+      "end": 72.507,
+      "raw": "starting"
+    },
+    {
+      "text": "again",
+      "w": "again",
+      "hl": 0,
+      "start": 72.507,
+      "end": 72.847,
+      "raw": "again."
+    },
+    {
+      "text": "Don't",
+      "w": "don't",
+      "hl": 2,
+      "start": 73.0558,
+      "end": 73.26,
+      "raw": "Don't"
+    },
+    {
+      "text": "move",
+      "w": "move",
+      "hl": 2,
+      "start": 73.26,
+      "end": 73.5,
+      "raw": "move."
+    }
+  ],
+  "chunks": [
+    {
+      "text": "In this town,",
+      "start": 0.14,
+      "end": 0.716,
+      "w0": 0,
+      "w1": 2
+    },
+    {
+      "text": "everyone can see",
+      "start": 0.853,
+      "end": 1.813,
+      "w0": 3,
+      "w1": 5
+    },
+    {
+      "text": "*you.*",
+      "start": 1.813,
+      "end": 2.038,
+      "w0": 6,
+      "w1": 6
+    },
+    {
+      "text": "And every time",
+      "start": 2.22,
+      "end": 2.903,
+      "w0": 7,
+      "w1": 9
+    },
+    {
+      "text": "you scroll,",
+      "start": 2.903,
+      "end": 3.406,
+      "w0": 10,
+      "w1": 11
+    },
+    {
+      "text": "one of us",
+      "start": 3.611,
+      "end": 4.124,
+      "w0": 12,
+      "w1": 14
+    },
+    {
+      "text": "**disappears.**",
+      "start": 4.124,
+      "end": 4.557,
+      "w0": 15,
+      "w1": 15
+    },
+    {
+      "text": "That giant",
+      "start": 4.734,
+      "end": 5.244,
+      "w0": 16,
+      "w1": 17
+    },
+    {
+      "text": "*thumb* just took",
+      "start": 5.244,
+      "end": 6.07,
+      "w0": 18,
+      "w1": 20
+    },
+    {
+      "text": "our school.",
+      "start": 6.07,
+      "end": 6.592,
+      "w0": 21,
+      "w1": 22
+    },
+    {
+      "text": "Yesterday,",
+      "start": 6.779,
+      "end": 7.282,
+      "w0": 23,
+      "w1": 23
+    },
+    {
+      "text": "it took",
+      "start": 7.366,
+      "end": 7.831,
+      "w0": 24,
+      "w1": 25
+    },
+    {
+      "text": "my teacher.",
+      "start": 7.831,
+      "end": 8.373,
+      "w0": 26,
+      "w1": 27
+    },
+    {
+      "text": "She was still",
+      "start": 8.584,
+      "end": 9.274,
+      "w0": 28,
+      "w1": 30
+    },
+    {
+      "text": "talking.",
+      "start": 9.274,
+      "end": 9.745,
+      "w0": 31,
+      "w1": 31
+    },
+    {
+      "text": "So we do",
+      "start": 9.949,
+      "end": 10.549,
+      "w0": 32,
+      "w1": 34
+    },
+    {
+      "text": "anything to keep",
+      "start": 10.549,
+      "end": 11.491,
+      "w0": 35,
+      "w1": 37
+    },
+    {
+      "text": "you here.",
+      "start": 11.491,
+      "end": 11.939,
+      "w0": 38,
+      "w1": 39
+    },
+    {
+      "text": "The police",
+      "start": 12.114,
+      "end": 12.655,
+      "w0": 40,
+      "w1": 41
+    },
+    {
+      "text": "dance.",
+      "start": 12.655,
+      "end": 12.997,
+      "w0": 42,
+      "w1": 42
+    },
+    {
+      "text": "My grandpa",
+      "start": 13.196,
+      "end": 13.796,
+      "w0": 43,
+      "w1": 44
+    },
+    {
+      "text": "juggles",
+      "start": 13.796,
+      "end": 14.224,
+      "w0": 45,
+      "w1": 45
+    },
+    {
+      "text": "*chickens.*",
+      "start": 14.224,
+      "end": 14.583,
+      "w0": 46,
+      "w1": 46
+    },
+    {
+      "text": "The mayor set",
+      "start": 14.718,
+      "end": 15.394,
+      "w0": 47,
+      "w1": 49
+    },
+    {
+      "text": "his hat",
+      "start": 15.394,
+      "end": 15.802,
+      "w0": 50,
+      "w1": 51
+    },
+    {
+      "text": "on **fire.**",
+      "start": 15.802,
+      "end": 16.302,
+      "w0": 52,
+      "w1": 53
+    },
+    {
+      "text": "I'm Sam.",
+      "start": 16.544,
+      "end": 17.074,
+      "w0": 54,
+      "w1": 55
+    },
+    {
+      "text": "And yes,",
+      "start": 17.2882,
+      "end": 17.66,
+      "w0": 56,
+      "w1": 57
+    },
+    {
+      "text": "I can see",
+      "start": 17.66,
+      "end": 18.62,
+      "w0": 58,
+      "w1": 60
+    },
+    {
+      "text": "you.",
+      "start": 18.62,
+      "end": 18.9123,
+      "w0": 61,
+      "w1": 61
+    },
+    {
+      "text": "Nice *pajamas.*",
+      "start": 19.134,
+      "end": 19.917,
+      "w0": 62,
+      "w1": 63
+    },
+    {
+      "text": "This is",
+      "start": 20.128,
+      "end": 20.467,
+      "w0": 64,
+      "w1": 65
+    },
+    {
+      "text": "my little sister",
+      "start": 20.467,
+      "end": 21.155,
+      "w0": 66,
+      "w1": 68
+    },
+    {
+      "text": "Mia.",
+      "start": 21.155,
+      "end": 21.374,
+      "w0": 69,
+      "w1": 69
+    },
+    {
+      "text": "She waves",
+      "start": 21.532,
+      "end": 21.931,
+      "w0": 70,
+      "w1": 71
+    },
+    {
+      "text": "at you every",
+      "start": 21.931,
+      "end": 22.549,
+      "w0": 72,
+      "w1": 74
+    },
+    {
+      "text": "day.",
+      "start": 22.549,
+      "end": 22.799,
+      "w0": 75,
+      "w1": 75
+    },
+    {
+      "text": "You never wave",
+      "start": 23.011,
+      "end": 23.771,
+      "w0": 76,
+      "w1": 78
+    },
+    {
+      "text": "back.",
+      "start": 23.771,
+      "end": 24.111,
+      "w0": 79,
+      "w1": 79
+    },
+    {
+      "text": "And at the",
+      "start": 24.352,
+      "end": 24.807,
+      "w0": 80,
+      "w1": 82
+    },
+    {
+      "text": "edge of town,",
+      "start": 24.807,
+      "end": 25.38,
+      "w0": 83,
+      "w1": 85
+    },
+    {
+      "text": "there's a white",
+      "start": 25.563,
+      "end": 26.204,
+      "w0": 86,
+      "w1": 88
+    },
+    {
+      "text": "*line.*",
+      "start": 26.204,
+      "end": 26.494,
+      "w0": 89,
+      "w1": 89
+    },
+    {
+      "text": "It gets longer",
+      "start": 26.695,
+      "end": 27.425,
+      "w0": 90,
+      "w1": 92
+    },
+    {
+      "text": "every second.",
+      "start": 27.425,
+      "end": 28.205,
+      "w0": 93,
+      "w1": 94
+    },
+    {
+      "text": "Nobody knows",
+      "start": 28.442,
+      "end": 29.062,
+      "w0": 95,
+      "w1": 96
+    },
+    {
+      "text": "why.",
+      "start": 29.062,
+      "end": 29.339,
+      "w0": 97,
+      "w1": 97
+    },
+    {
+      "text": "This morning,",
+      "start": 29.627,
+      "end": 30.22,
+      "w0": 98,
+      "w1": 99
+    },
+    {
+      "text": "the sky went",
+      "start": 30.38,
+      "end": 31.128,
+      "w0": 100,
+      "w1": 102
+    },
+    {
+      "text": "dark.",
+      "start": 31.128,
+      "end": 31.371,
+      "w0": 103,
+      "w1": 103
+    },
+    {
+      "text": "The thumb",
+      "start": 31.58,
+      "end": 32.025,
+      "w0": 104,
+      "w1": 105
+    },
+    {
+      "text": "stopped right",
+      "start": 32.025,
+      "end": 32.731,
+      "w0": 106,
+      "w1": 107
+    },
+    {
+      "text": "above **Mia.**",
+      "start": 32.731,
+      "end": 33.277,
+      "w0": 108,
+      "w1": 109
+    },
+    {
+      "text": "I grabbed",
+      "start": 33.488,
+      "end": 33.884,
+      "w0": 110,
+      "w1": 111
+    },
+    {
+      "text": "her hand.",
+      "start": 33.884,
+      "end": 34.35,
+      "w0": 112,
+      "w1": 113
+    },
+    {
+      "text": "\"Please,\"",
+      "start": 34.569,
+      "end": 35.081,
+      "w0": 114,
+      "w1": 114
+    },
+    {
+      "text": "I whispered.",
+      "start": 35.273,
+      "end": 35.795,
+      "w0": 115,
+      "w1": 116
+    },
+    {
+      "text": "\"Don't scroll.\"",
+      "start": 36.016,
+      "end": 36.708,
+      "w0": 117,
+      "w1": 118
+    },
+    {
+      "text": "Then I",
+      "start": 37.018,
+      "end": 37.649,
+      "w0": 119,
+      "w1": 120
+    },
+    {
+      "text": "was holding",
+      "start": 37.649,
+      "end": 38.118,
+      "w0": 121,
+      "w1": 122
+    },
+    {
+      "text": "**nothing.**",
+      "start": 38.118,
+      "end": 38.499,
+      "w0": 123,
+      "w1": 123
+    },
+    {
+      "text": "So we stacked",
+      "start": 38.725,
+      "end": 39.515,
+      "w0": 124,
+      "w1": 126
+    },
+    {
+      "text": "every car,",
+      "start": 39.515,
+      "end": 40.142,
+      "w0": 127,
+      "w1": 128
+    },
+    {
+      "text": "every couch",
+      "start": 40.268,
+      "end": 41.008,
+      "w0": 129,
+      "w1": 130
+    },
+    {
+      "text": "and every",
+      "start": 41.008,
+      "end": 41.645,
+      "w0": 131,
+      "w1": 132
+    },
+    {
+      "text": "*cow.*",
+      "start": 41.645,
+      "end": 41.906,
+      "w0": 133,
+      "w1": 133
+    },
+    {
+      "text": "All the way",
+      "start": 42.045,
+      "end": 42.695,
+      "w0": 134,
+      "w1": 136
+    },
+    {
+      "text": "up",
+      "start": 42.695,
+      "end": 42.819,
+      "w0": 137,
+      "w1": 137
+    },
+    {
+      "text": "to the sky.",
+      "start": 42.819,
+      "end": 43.322,
+      "w0": 138,
+      "w1": 140
+    },
+    {
+      "text": "The sky",
+      "start": 43.521,
+      "end": 44.045,
+      "w0": 141,
+      "w1": 142
+    },
+    {
+      "text": "was cold.",
+      "start": 44.045,
+      "end": 44.516,
+      "w0": 143,
+      "w1": 144
+    },
+    {
+      "text": "It was *glass.*",
+      "start": 44.726,
+      "end": 45.538,
+      "w0": 145,
+      "w1": 147
+    },
+    {
+      "text": "And behind it,",
+      "start": 45.697,
+      "end": 46.343,
+      "w0": 148,
+      "w1": 150
+    },
+    {
+      "text": "I saw",
+      "start": 46.526,
+      "end": 47.005,
+      "w0": 151,
+      "w1": 152
+    },
+    {
+      "text": "a giant face.",
+      "start": 47.005,
+      "end": 48.003,
+      "w0": 153,
+      "w1": 155
+    },
+    {
+      "text": "*Yours.*",
+      "start": 48.25,
+      "end": 48.809,
+      "w0": 156,
+      "w1": 156
+    },
+    {
+      "text": "I knocked.",
+      "start": 49.048,
+      "end": 49.666,
+      "w0": 157,
+      "w1": 158
+    },
+    {
+      "text": "\"Give her **back!\"**",
+      "start": 49.825,
+      "end": 50.657,
+      "w0": 159,
+      "w1": 161
+    },
+    {
+      "text": "You just",
+      "start": 50.887,
+      "end": 51.421,
+      "w0": 162,
+      "w1": 163
+    },
+    {
+      "text": "blinked.",
+      "start": 51.421,
+      "end": 51.721,
+      "w0": 164,
+      "w1": 164
+    },
+    {
+      "text": "Then I looked",
+      "start": 51.95,
+      "end": 52.559,
+      "w0": 165,
+      "w1": 167
+    },
+    {
+      "text": "down.",
+      "start": 52.559,
+      "end": 52.754,
+      "w0": 168,
+      "w1": 168
+    },
+    {
+      "text": "And I finally",
+      "start": 52.966,
+      "end": 53.7,
+      "w0": 169,
+      "w1": 171
+    },
+    {
+      "text": "understood",
+      "start": 53.7,
+      "end": 54.181,
+      "w0": 172,
+      "w1": 172
+    },
+    {
+      "text": "the line.",
+      "start": 54.181,
+      "end": 54.698,
+      "w0": 173,
+      "w1": 174
+    },
+    {
+      "text": "It wasn't",
+      "start": 54.871,
+      "end": 55.476,
+      "w0": 175,
+      "w1": 176
+    },
+    {
+      "text": "a road.",
+      "start": 55.476,
+      "end": 55.837,
+      "w0": 177,
+      "w1": 178
+    },
+    {
+      "text": "It was this",
+      "start": 56.02,
+      "end": 56.663,
+      "w0": 179,
+      "w1": 181
+    },
+    {
+      "text": "*video.*",
+      "start": 56.663,
+      "end": 57.052,
+      "w0": 182,
+      "w1": 182
+    },
+    {
+      "text": "And it",
+      "start": 57.259,
+      "end": 57.721,
+      "w0": 183,
+      "w1": 184
+    },
+    {
+      "text": "was almost over.",
+      "start": 57.721,
+      "end": 58.55,
+      "w0": 185,
+      "w1": 187
+    },
+    {
+      "text": "When the line",
+      "start": 58.7356,
+      "end": 59.1,
+      "w0": 188,
+      "w1": 190
+    },
+    {
+      "text": "ends,",
+      "start": 59.1,
+      "end": 59.558,
+      "w0": 191,
+      "w1": 191
+    },
+    {
+      "text": "everything",
+      "start": 59.71,
+      "end": 60.122,
+      "w0": 192,
+      "w1": 192
+    },
+    {
+      "text": "starts again.",
+      "start": 60.122,
+      "end": 60.82,
+      "w0": 193,
+      "w1": 194
+    },
+    {
+      "text": "The school comes",
+      "start": 60.992,
+      "end": 61.668,
+      "w0": 195,
+      "w1": 197
+    },
+    {
+      "text": "back.",
+      "start": 61.668,
+      "end": 61.955,
+      "w0": 198,
+      "w1": 198
+    },
+    {
+      "text": "My teacher comes",
+      "start": 62.087,
+      "end": 62.861,
+      "w0": 199,
+      "w1": 201
+    },
+    {
+      "text": "back.",
+      "start": 62.861,
+      "end": 63.126,
+      "w0": 202,
+      "w1": 202
+    },
+    {
+      "text": "*Mia* comes back.",
+      "start": 63.255,
+      "end": 64.141,
+      "w0": 203,
+      "w1": 205
+    },
+    {
+      "text": "But only if",
+      "start": 64.321,
+      "end": 65.025,
+      "w0": 206,
+      "w1": 208
+    },
+    {
+      "text": "you're still",
+      "start": 65.025,
+      "end": 65.551,
+      "w0": 209,
+      "w1": 210
+    },
+    {
+      "text": "here.",
+      "start": 65.551,
+      "end": 65.859,
+      "w0": 211,
+      "w1": 211
+    },
+    {
+      "text": "So stay.",
+      "start": 66.048,
+      "end": 66.672,
+      "w0": 212,
+      "w1": 213
+    },
+    {
+      "text": "Five more",
+      "start": 66.829,
+      "end": 67.461,
+      "w0": 214,
+      "w1": 215
+    },
+    {
+      "text": "seconds.",
+      "start": 67.461,
+      "end": 67.927,
+      "w0": 216,
+      "w1": 216
+    },
+    {
+      "text": "Look!",
+      "start": 68.109,
+      "end": 68.432,
+      "w0": 217,
+      "w1": 217
+    },
+    {
+      "text": "There she is.",
+      "start": 68.593,
+      "end": 69.354,
+      "w0": 218,
+      "w1": 220
+    },
+    {
+      "text": "She's *waving.*",
+      "start": 69.529,
+      "end": 70.126,
+      "w0": 221,
+      "w1": 222
+    },
+    {
+      "text": "Now wave back.",
+      "start": 70.309,
+      "end": 71.128,
+      "w0": 223,
+      "w1": 225
+    },
+    {
+      "text": "Uh-oh.",
+      "start": 71.35,
+      "end": 71.844,
+      "w0": 226,
+      "w1": 226
+    },
+    {
+      "text": "It's starting",
+      "start": 71.999,
+      "end": 72.507,
+      "w0": 227,
+      "w1": 228
+    },
+    {
+      "text": "again.",
+      "start": 72.507,
+      "end": 72.847,
+      "w0": 229,
+      "w1": 229
+    },
+    {
+      "text": "**Don't** **move.**",
+      "start": 73.0558,
+      "end": 73.5,
+      "w0": 230,
+      "w1": 231
+    }
+  ]
+}
