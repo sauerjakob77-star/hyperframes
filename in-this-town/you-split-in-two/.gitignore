@@ -1,0 +1,6 @@
+audio/
+out/
+sfx/
+build/*
+!build/chunks.json
+!build/vo_script.txt
