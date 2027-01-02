@@ -30,7 +30,7 @@
       },
       "cast": {
         "sam": {
-          "at": [1.45, 0, 5],
+          "at": [1.5, 0, 5],
           "face": -22,
           "expr": "shock",
           "blink": false,
@@ -48,7 +48,7 @@
           ]
         },
         "samb": {
-          "at": [-1.45, 0, 4.8],
+          "at": [-1.5, 0, 4.55],
           "face": 22,
           "expr": "shock",
           "blink": false,
