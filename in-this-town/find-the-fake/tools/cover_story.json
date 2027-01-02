@@ -1,0 +1,118 @@
+{
+  "title": "cover",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "drift": 0,
+    "vignette": 0.1,
+    "caption": {
+      "preset": "bold"
+    }
+  },
+  "cast": {
+    "sam": {
+      "preset": "hero",
+      "blink": false,
+      "noshadow": true
+    },
+    "gary": {
+      "skin": "#f1c9a5",
+      "top": "plaid",
+      "shirt": "#2f9e57",
+      "pants": "#6b4a2e",
+      "hair": "short",
+      "hairColor": "#d9661f",
+      "extras": ["stache"]
+    },
+    "gran": {
+      "preset": "grandma"
+    },
+    "mail": {
+      "skin": "#8a5a36",
+      "top": "uniform",
+      "shirt": "#2f5fbf",
+      "pants": "#26365e",
+      "hat": "cap",
+      "hatColor": "#2f5fbf",
+      "satchel": true,
+      "hair": "short",
+      "hairColor": "#1b1410"
+    },
+    "mia": {
+      "preset": "sister"
+    }
+  },
+  "shots": [
+    {
+      "c": [0, 123],
+      "captions": false,
+      "set": "studio",
+      "setOpts": {
+        "color": "#7a3cff"
+      },
+      "cast": {
+        "gary": {
+          "at": [0, 0, 5.4],
+          "face": 0,
+          "expr": "shock",
+          "blink": false
+        },
+        "gran": {
+          "at": [2.2, 0, 3.0],
+          "face": -12,
+          "expr": "shock",
+          "blink": false,
+          "do": [
+            {
+              "do": "point",
+              "at": -1,
+              "dur": 9,
+              "dir": "right"
+            }
+          ]
+        },
+        "sam": {
+          "at": [-2.2, 0, 3.0],
+          "face": 12,
+          "expr": "sus",
+          "do": [
+            {
+              "do": "point",
+              "at": -1,
+              "dur": 9,
+              "dir": "left",
+              "arm": "L"
+            }
+          ]
+        }
+      },
+      "props": [],
+      "fx": [
+        {
+          "sticker": "question",
+          "at": -1,
+          "pos": [0.5, 0.135],
+          "size": 0.3,
+          "sfx": false
+        }
+      ],
+      "camera": {
+        "raw": {
+          "from": {
+            "pos": [0, 4.4, 18.6],
+            "look": [0, 3.3, 3],
+            "fov": 44
+          },
+          "to": {
+            "pos": [0, 4.4, 18.6],
+            "look": [0, 3.3, 3],
+            "fov": 44
+          },
+          "S": 9
+        },
+        "dof": 0
+      }
+    }
+  ]
+}

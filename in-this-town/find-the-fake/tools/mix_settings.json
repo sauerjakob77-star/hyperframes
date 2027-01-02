@@ -1,0 +1,8 @@
+{
+  "audio": "build/vo_loud.wav = audio/vo.mp3 with the whispers raised 1.5 to 12 dB, highpass 70 Hz, +9 dB, limiter 0.8",
+  "vo_filter": "volume=2dB:enable='between(t,1.38,1.95)',volume=1.5dB:enable='between(t,9.05,9.5)',volume=3dB:enable='between(t,12.96,14.95)',volume=4dB:enable='between(t,23.25,24.28)',volume=5dB:enable='between(t,41.4,42.0)',volume=3.5dB:enable='between(t,42.05,43.5)',volume=8dB:enable='between(t,43.52,44.35)',volume=2dB:enable='between(t,48.45,49.15)',volume=2.5dB:enable='between(t,53.05,54.05)',volume=4.5dB:enable='between(t,54.98,55.9)',volume=8.5dB:enable='between(t,55.9,56.38)',volume=2dB:enable='between(t,61.2,62.25)',volume=4dB:enable='between(t,62.25,65.0)',volume=4.5dB:enable='between(t,65.0,67.85)',volume=2dB:enable='between(t,74.1,74.95)',volume=5dB:enable='between(t,83.68,84.34)',volume=12dB:enable='between(t,84.34,84.75)',volume=8dB:enable='between(t,84.8,85.2)'",
+  "sfx_db": -3,
+  "music_db": -17,
+  "music_tail": 0.1,
+  "real_sounds": "CC0 recordings in assets/sfx (see CREDITS.md there); others from assets/real (scripts/fetch_real_sfx.py)"
+}
